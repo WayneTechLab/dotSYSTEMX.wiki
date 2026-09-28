@@ -1,5 +1,7 @@
 # Setup
 
+> **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
+
 New users should start with [First-Time Setup](First-Time-Setup), including preview,
 local installation logs, first project facts, verification, and removal planning.
 

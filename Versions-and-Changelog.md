@@ -1,44 +1,76 @@
 # Versions and changelog
 
-**Current managed-install release: 1.5.0** · [GitHub releases](https://github.com/WayneTechLab/dotSYSTEMX/releases)
+**Current alpha: 1.6.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1)
 
-Template versions, per-project selection, and application versions are separate.
-Managed projects report their selected defaults with `systemx status --target ...`.
-The outer `.SYSTEMX/VERSION` is preserved as the original seed version; it does
-not change when a managed project selects newer defaults.
+**Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
+for maturity, exact version pins, channels, migration, and compatibility limits.
+Python package metadata spells this release `1.6.0a1`. Template versions,
+per-project selection, and application versions remain separate. `systemx --version`
+reports the external tool; `systemx status --target ...` reports project defaults.
+The original outer `VERSION` and existing files remain preserved during updates.
 
-## Downloads
+## Downloads and evidence
 
-- [Folder-only SYSTEMX ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.5.0/SYSTEMX-1.5.0.zip)
-- [Python library wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.5.0/dotsystemx-1.5.0-py3-none-any.whl)
-- [Platform verification](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/36394919943)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/dotsystemx-1.6.0a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SHA256SUMS-1.6.0-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/PUBLIC-REVIEW-1.6.0-alpha.1.json)
+- [Platform checks](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/36397677027)
 
-The suite includes 95 tests across Windows, macOS, and Linux with Python 3.9
-and 3.13. Filesystem-specific alias cases run where supported. Lifecycle checks
-cover preview-only behavior, records and host-file preservation, failed operations,
-backup integrity, restore refusal, scoped audits, and read-only guide menus.
-The library's install/uninstall lifecycle is also checked in an isolated environment.
-These checks do not measure an LLM's token savings or certify cloud synchronization.
+The suite includes 108 tests across Windows, macOS, and Linux with Python 3.9 and
+3.13. Case-sensitive alias checks run where supported. Checks cover task records,
+additive preservation, exact casing, alpha ordering/discovery, channel separation,
+pins, lifecycle receipts, reversible removal, and restore conflicts. The release
+wheel is inspected and exercised in an isolated environment, including package
+uninstall. Upgrade checks from 1.3.0, 1.4.0, and 1.5.0 verify prior files and
+snapshots remain. These checks do not certify production readiness, cloud sync,
+or a particular LLM token saving.
 
-## Reproducible setup URLs
+## Reproducible setup
 
 | Purpose | URL or command |
 | --- | --- |
-| Stable discovery | [Getting started](Getting-Started) |
-| Exact source release | [v1.5.0](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.5.0) |
-| Exact chat setup | [Chat guide at v1.5.0](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.5.0/.SYSTEMX/profiles/chat.md) |
-| Exact Python package from Git | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.5.0"` |
-| Version selection for an unpinned project | `systemx update --target "/path/to/project" --version 1.5.0` |
+| Current documentation | [Getting started](Getting-Started) |
+| Exact source | [v1.6.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.6.0-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.6.0-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.6.0-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.6.0-alpha.1` |
 
-The library's initial install uses its bundled release unless an exact version
-or local source is supplied. New installs are pinned and use manual updates.
-See [Installation and updates](Installation-and-Updates) for unlocking, selection,
-relocking, and opt-in startup updates. Older manual-copy releases do not have
-installer manifests; adopt a managed-install release without overwriting their
-records, then reconcile compatibility through [Upgrading](Upgrading).
+New installs are pinned/manual. Older managers need the external tool upgrade
+before they can parse alpha IDs; follow [alpha migration](Release-Policy).
+Release history belongs here; the README shows the current maturity and adoption
+entry points, while the portable folder includes an offline changelog.
 
-Release details belong here. The public README remains the product overview and
-adoption entry point; an offline changelog remains inside the portable folder.
+## Branch consolidation
+
+At Alpha1 publication, these earlier branch tips were already ancestors of `main`
+and are included in `Alpha1`. No changes or historical branches were discarded.
+
+| Branch | Included tip |
+| --- | --- |
+| `codex/live-project-workflow` | `d0f62c4` |
+| `codex/multi-project-installer` | `1b62d52` |
+| `codex/exact-case-standard` | `51f9428` |
+| `codex/setup-uninstall-guides` | `8a04258` |
+| `main` before Alpha1 | `8a04258` |
+
+`main` remains the default branch. `Alpha1` and `main` share the verified alpha
+publication commit. Exact tags provide the repeatable release reference.
+
+## 1.6.0-alpha.1 — Alpha1
+
+- Consolidated all existing template branches into `Alpha1`, retaining `main`
+  as the default public branch and preserving branch history.
+- Declared alpha maturity, use-at-own-risk status, and possible daily changes
+  across public entry points; immutable release IDs distinguish reviewed snapshots.
+- Added strict alpha IDs, numeric prerelease ordering, stable-channel isolation,
+  alpha discovery, final-release graduation, and implicit-downgrade refusal.
+- Added `systemx --version`, selected release-channel reporting, Python alpha
+  package metadata, and documented migration from pre-alpha managers.
+- Added discoverable licensing, contribution/support/security reporting paths,
+  bug-report templates, and release/compatibility guidance for public adopters.
+- Kept pins/manual updates by default, additive preservation, operation receipts,
+  exact casing, reversible removal, and blank reusable project records.
 
 ## 1.5.0
 

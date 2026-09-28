@@ -1,4 +1,4 @@
-**.SYSTEMX**
+**.SYSTEMX · Alpha**
 
 - [Documentation home](Home)
 - [About .SYSTEMX](About)
@@ -19,6 +19,7 @@
 - [Exact casing and alias](Exact-Case-and-Alias)
 - [Installation and updates](Installation-and-Updates)
 - [Library integration](Library-Integration)
+- [Release policy](Release-Policy)
 - [Versions and changelog](Versions-and-Changelog)
 
 **Project workflow**
@@ -35,6 +36,7 @@
 - [Operations and troubleshooting](Operations-and-Troubleshooting)
 - [Upgrading](Upgrading)
 - [Contributing](Contributing)
+- [Security and support](Security-and-Support)
 
 **Project links**
 

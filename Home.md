@@ -1,5 +1,11 @@
 # .SYSTEMX documentation
 
+> **ALPHA — USE AT YOUR OWN RISK.** `.SYSTEMX` is experimental and may change daily.
+> Pin a reviewed release, keep recoverable backups, and validate it in your project.
+> Template checks do not certify production readiness. See [release policy](Release-Policy).
+
+**Current alpha: [1.6.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+
 **A portable operating standard for human and AI-assisted projects.**
 
 .SYSTEMX gives a project one versioned `.SYSTEMX` folder for shared context,
@@ -27,6 +33,8 @@ an illustrative calculation, and how to compare accepted outcomes fairly.
 
 | Your goal | Start here |
 | --- | --- |
+| Review alpha maturity, version pins, and migration | [Release policy](Release-Policy) |
+| Get help or report a security issue | [Security and support](Security-and-Support) |
 | Learn the purpose, ownership, and design principles | [About .SYSTEMX](About) |
 | Understand internals and lifecycle behavior | [Technical Guide](Technical-Guide) |
 | Choose runtimes and integrate an existing project stack | [Stack Guide](Stack-Guide) |

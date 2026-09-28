@@ -3,5 +3,6 @@
 [Documentation home](Home) ·
 [MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)
 
-Guidance for template 1.5.0. Project records, configured commands, and verified
+Alpha 1.6.0-alpha.1 — use at your own risk; may change daily.
+[Release policy](Release-Policy). Project records, configured commands, and verified
 evidence determine the state of each adopted project.

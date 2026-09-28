@@ -1,5 +1,9 @@
 # Contributing
 
+This is an alpha project. Review the canonical [contribution guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/CONTRIBUTING.md), [release policy](Release-Policy), and
+[security and support](Security-and-Support). `Alpha1` contains the integrated
+branch history; `main` remains the public default. Released tags are retained.
+
 Contributions should make `.SYSTEMX` clearer, more reliable, or easier to adopt
 while preserving its stack-neutral scope.
 
@@ -26,7 +30,7 @@ features and individual project records out of the reusable base.
 ```bash
 python3 -B .SYSTEMX/scripts/release.py
 bash .SYSTEMX/SYSTEMX.sh validate
-bash .SYSTEMX/SYSTEMX.sh validate --template
+python3 -B .SYSTEMX/scripts/release.py --check
 python3 -B -m unittest discover -s .SYSTEMX/tests -v
 git diff --check
 ```
@@ -43,7 +47,7 @@ Keep the blank-seed fingerprint review separate. The CI matrix checks Python on
 Windows, macOS, and Linux. Validate wheel contents and test a real installation
 from the built package before publishing a tagged release. Put release IDs and
 change history in [Versions and changelog](Versions-and-Changelog), leaving the
-README focused on public adoption.
+README focused on public adoption and the current alpha notice.
 
 ## Pull requests and bug reports
 
