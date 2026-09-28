@@ -1,6 +1,6 @@
 # Standard format
 
-SYSTEMX 1.2.0 is a portable project operating convention. It defines a stable
+SYSTEMX 1.3.0 is a portable project operating convention. It defines a stable
 place for context, planning, tasks, evidence, and memory while leaving the
 project's language, framework, provider, and deployment choices unconfigured.
 It does not certify an adopted project or install an agent runtime.
@@ -52,3 +52,21 @@ This check is not a secret scanner or an authenticity guarantee. Maintainers
 review the actual source and exported artifact. Publish a tracked-file export,
 retain the MIT license and provenance, and validate the extracted folder before
 sharing. An active project's folder should not be copied as a blank template.
+
+## Managed defaults and project ownership
+
+A managed installation adds `INSTALLATION.json` with the selected version,
+profile, repository, pin, update policy, timestamps, and retained release
+fingerprints. Default files live in `.systemx/releases/<version>/`. Tasks,
+configuration, context, and memory remain in the outer `.SYSTEMX` directory.
+
+An update appends a verified default snapshot and missing root files. It never
+replaces or deletes an existing local file, directory, customization, or older
+release. The root VERSION stays at its original seed value; the installation
+state identifies the active defaults. See [Installation and updates](Installation-and-Updates).
+
+`config/distribution.json` lists all release files except itself and fingerprints
+their LF-normalized bytes. The manager verifies a selected snapshot before
+running its tools. Profiles share the same records; they change setup guidance
+and persistence expectations, not the task schema. The CLI/library boundary can
+support a future MCP adapter, but no MCP server is included.

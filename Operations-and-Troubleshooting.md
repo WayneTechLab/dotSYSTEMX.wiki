@@ -89,3 +89,12 @@ memory records.
 For more detail, read the checked-in
 [operations guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/OPERATIONS.md)
 and [recovery playbook](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/AI/RECOVERY-PLAYBOOK.md).
+
+## Managed version troubleshooting
+
+Use `systemx status --target ...` to distinguish the active defaults from the
+preserved outer VERSION file. An older root launcher may still run its old
+runner after adoption; use `systemx run --target ... -- ...` to select managed
+defaults. For pins, offline operation, partial snapshots, and stale update locks,
+follow [Installation and updates](Installation-and-Updates). Never delete a local
+project directory or reset its records to make an update pass.

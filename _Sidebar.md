@@ -4,6 +4,16 @@
 - [Getting started](Getting-Started)
 - [Standard format](Standard-Format)
 
+**Setup and versions**
+
+- [Project / VS Code](Setup-Project)
+- [OS directory](Setup-Directory)
+- [Google Drive](Setup-Google-Drive)
+- [LLM chat](Setup-LLM-Chat)
+- [Installation and updates](Installation-and-Updates)
+- [Library integration](Library-Integration)
+- [Versions and changelog](Versions-and-Changelog)
+
 **Project workflow**
 
 - [Agent 0 and subagents](Agent-0-and-Subagents)
@@ -24,5 +34,5 @@
 - [Repository](https://github.com/WayneTechLab/dotSYSTEMX)
 - [Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate)
 - [Start/resume instructions](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md)
-- [Changelog](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/CHANGELOG.md)
+- [Changelog](Versions-and-Changelog)
 - [MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)

@@ -1,41 +1,84 @@
-# Upgrading an adopted project
+# Adoption and upgrades
 
-The **[checked-in upgrade guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/UPGRADING.md)**
-is the detailed migration reference. Establish the intended checkout and local
-changes, preserve a recoverable copy, and review the changes before merging.
+Treat the reusable standard and an active project's records as different kinds
+of content. Review an update in the intended checkout, preserve local changes,
+and merge the standard without replacing the project's accepted plan or memory.
+Each project selects its own defaults; updates do not synchronize project memory
+or configure automatic updates in other projects.
 
-## From 1.1.0 to 1.2.0
+## Managed installs and preserved files
 
-Preserve project configuration, task IDs/history, registry, Global context,
-Master Plan, project memory, worker notes, and session checkpoints. Merge new
-tooling and guidance around those records. Add the blank `WORK/FOCUS.json` only
-if absent. If the project already owns a hand-written `CURRENT.md`, retain it as
-a dated checkpoint before adopting the new generated view and review its links.
+The [installer and updater](Installation-and-Updates) add versioned default snapshots and
+missing root files while preserving every existing project file and directory.
+Use them to adopt a current managed-install release, then select the desired
+version independently for each project. New installs are pinned with manual
+updates. The root VERSION remains the initial seed version; installation state
+identifies the currently selected defaults.
 
-Then run:
+An older project's launcher is preserved, too. During adoption use the installed
+`systemx run --target ... -- ...` command or the added `manager.py run` interface
+to select new defaults. Existing old shell scripts cannot be silently replaced.
+Review any custom root guidance against the selected release, and use `validate`
+to check the existing records before continuing. Adoption does not migrate or
+clear incompatible legacy ledgers, rewrite old generated views, or assert
+application readiness. Perform any needed record reconciliation explicitly.
+
+## Existing 1.1.0 projects
+
+1. Record the current Git state and preserve a recoverable copy or commit under
+   the project's normal workflow.
+2. Review changes to tooling, tests, guidance, templates, version, and provenance.
+   Preserve `project.json`, `WORK/TASKS.json`, `AGENTS/REGISTRY.json`, all agent
+   memories, `GLOBAL/CONTEXT.md`, `PLAN/MASTER-PLAN.md`, `MEMORY/PROJECT.md`, and
+   session records. Merge instructional additions around populated content.
+3. Add the blank `WORK/FOCUS.json` only if it does not exist. Preserve an existing
+   focus record. `CURRENT.md` is a new generated view: if the project already has
+   a hand-written file by that name, preserve it as a dated session checkpoint
+   before adopting the generator. Review links to that former file.
+4. Run `bash .SYSTEMX/SYSTEMX.sh refresh-work`, then `validate`. Both use the
+   existing task IDs, statuses, evidence, and history; no task schema migration
+   or renumbering is required.
+5. Select the existing objective and relevant task IDs using `focus`. Link the
+   preserved checkpoint if useful, then inspect `context --agent agent.0`.
+
+Use ordinary `validate` on the adopted project. `validate --template` is for
+blank public distributions and should reject real project records. The updated
+validator also checks chronological history and rejects stale current blockers,
+reviewers, or terminal next actions. If a manual edit or old integration left
+inconsistent metadata, reconcile it against original evidence; do not fabricate
+timestamps or clear acceptance history merely to satisfy the validator.
+
+Example after the project already has `TASK-001`:
 
 ```bash
-bash .SYSTEMX/SYSTEMX.sh refresh-work
-bash .SYSTEMX/SYSTEMX.sh validate
+bash .SYSTEMX/SYSTEMX.sh focus --objective "Finish the accepted milestone" --task TASK-001
+bash .SYSTEMX/SYSTEMX.sh task-ready
+bash .SYSTEMX/SYSTEMX.sh context --agent agent.0
 ```
 
-Select the existing objective and task IDs with `focus`, optionally linking the
-preserved checkpoint. Inspect `context --agent agent.0`. The task schema remains
-version 1 and no renumbering is required. The validator now also checks history
-chronology and consistent current fields; reconcile old manual edits against
-their original evidence instead of fabricating timestamps or erasing history.
+The focus record is a compact pointer. It contains no hand-maintained task
+status, blocker, next action, totals, or runtime health. Those come from the
+task ledger or freshly inspected evidence. The command replaces the selection;
+include every task ID to retain in the next focus.
 
-Use ordinary `validate` for real project records. The public `--template` check
-should reject a populated project.
+## Other SYSTEMX layouts
 
-## Other layouts
+Existing projects may use `status/`, `TODO/`, `MasterPlan/`, `plans/`, `CURRENT.md`,
+or domain-specific ledgers. Inventory their actual authorities before migration.
+Do not copy the blank template over them or import historical queues as if they
+were new assignments.
 
-Older projects may have different directories, identifiers, receipt formats,
-controllers, and domain-specific acceptance rules. This CLI is not a lossless
-importer for those systems. Preserve the existing authority and original IDs
-while adopting useful written guidance. Any later migration needs a reviewed
-mapping that retains dependencies, original evidence, and unfinished obligations.
+Preserve original IDs and acceptance credit in their existing ledger. Keep one
+authority during a staged adoption: either retain that project's ledger and
+adopt the written guidance only, or design and verify an explicit migration.
+The generic CLI currently accepts `TASK-001` task IDs and `M-001` milestone IDs;
+it is not a lossless importer for arbitrary legacy IDs, receipt schemas, or
+controllers. A mapping must retain provenance, dependencies, open obligations,
+and original evidence before switching authority. Parallel advisory views must
+never become independent completion ledgers.
 
-Keep project-specific extensions in their chosen directories and reference them
-from Global context. A template update should not introduce another editable
-completion ledger, copy historical private memory, or overwrite active runtime data.
+Keep domain extensions in the host project's chosen directories and link them
+from Global context. Trading controllers, contract release policies, provider
+deployment scripts, local dashboards, and active-project history are not part
+of this universal template. Keep operational/private content outside public
+build outputs.

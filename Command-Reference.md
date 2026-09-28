@@ -1,16 +1,45 @@
 # Command reference
 
-Run commands from the repository containing `.SYSTEMX`, or invoke its launcher
-using an absolute path. Configured project commands always execute from that
-repository's root.
+Run commands from the project directory containing `.SYSTEMX`, or invoke its
+launcher using an absolute path. Configured project commands always execute
+from that project root.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh --help
 ```
 
 The compatibility launcher `.SYSTEMX/WSG-MENU.sh` accepts the same arguments.
-On native Windows, use `py -3 .SYSTEMX/scripts/systemx.py` with the same command
-and flags.
+On native Windows, use `.SYSTEMX\SYSTEMX.ps1` with the same command and flags.
+For a managed installation, the package command `systemx run --target ... -- <command>`
+selects the intended release even when an older root launcher is retained.
+
+## Installation and version management
+
+These commands belong to the `systemx` package CLI, also available through
+`python3 -B .SYSTEMX/manager.py`. All targets are explicit local project roots.
+
+| Command | Behavior |
+| --- | --- |
+| `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
+| `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
+| `install --target PATH --version 1.3.0` | Install an exact published GitHub release |
+| `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
+| `update --target PATH --version 1.3.0` | Select an exact release after unlocking; preserve existing project files |
+| `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
+| `policy --target PATH --pin none` | Explicitly unlock the selected version |
+| `policy --target PATH --pin current` | Lock the current selection and disable automatic updates |
+| `policy --target PATH --pin none --auto on-start` | Opt into additive same-major updates at startup |
+| `policy --target PATH --auto manual` | Disable automatic checks without changing the version selection |
+| `status --target PATH` | Verify and show defaults version, pin, profile, and retained versions; no network |
+| `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
+| `export-chat --target PATH --output NEW_FILE` | Write a new local chat packet; no upload or overwrite |
+
+Manager `status` describes the installation. Project `run ... -- status`
+describes the task ledger. New installs are pinned and manual. Omitting the
+version on an unpinned update selects the latest stable release. Read
+[Installation and updates](Installation-and-Updates) for retention, startup timing,
+major-version boundaries, and recovery. A dry run can download and verify a
+requested release, but it makes no target changes.
 
 ## Inspection and setup
 
@@ -27,7 +56,9 @@ and flags.
 | `refresh-work` | Regenerate six work views and CURRENT.md from valid canonical records. |
 | `task-ready` | List TODO tasks with completed dependencies; optional `--agent` filters the registered owner. |
 
-`doctor` does not contact services or prove authentication. `validate` does not
+`doctor` itself does not contact services or prove authentication. An opted-in
+managed launcher may check for updates before running it; use `run --offline`
+to prevent that startup check. `validate` does not
 check external URLs, heading anchors, application behavior, or the truth of
 recorded evidence. `context` defaults to `agent.0` and labels truncated output.
 Use `--template` only for a pristine distribution. Real project records are

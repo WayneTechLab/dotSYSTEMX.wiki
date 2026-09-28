@@ -15,7 +15,9 @@ wiki explains how to adopt that folder and use it throughout a project's life.
 | Your goal | Start here |
 | --- | --- |
 | Understand canonical records and distribution requirements | [Standard format](Standard-Format) |
-| Adopt SYSTEMX in a new or existing project | [Getting started](Getting-Started) |
+| Adopt SYSTEMX in a project, OS directory, Drive folder, or chat | [Getting started](Getting-Started) |
+| Install, lock a version, or update defaults without replacing local files | [Installation and updates](Installation-and-Updates) |
+| Add SYSTEMX as a CLI or Python library | [Library integration](Library-Integration) |
 | Coordinate a primary agent and scoped workers | [Agent 0 and subagents](Agent-0-and-Subagents) |
 | Organize project context, milestones, and LLM memory | [Planning and memory](Planning-and-Memory) |
 | Track work from TODO to reviewed completion | [Task workflow](Task-Workflow) |
@@ -50,10 +52,9 @@ that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointer
 and evidence references, while live state
 still needs verification.
 
-These guides describe template **1.2.0**. Consult the
-[version file](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/VERSION)
-and [changelog](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/CHANGELOG.md)
-when working with a different revision.
+These guides describe template **1.3.0**. See [Versions and changelog](Versions-and-Changelog)
+for release IDs and exact setup URLs. Each managed project selects its own
+default version and update policy without replacing its project records.
 
 ## Scope and license
 

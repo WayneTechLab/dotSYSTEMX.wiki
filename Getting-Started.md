@@ -1,96 +1,80 @@
 # Getting started
 
-This guide takes you from a clean copy of `.SYSTEMX` to an initialized project
-with shared context and a clear next task.
+Use one SYSTEMX format across different working locations. Select a profile,
+choose the project directory, and initialize its own records.
 
-## 1. Choose how to adopt it
+## 1. Choose a setup profile
 
-**For a new repository:** select
-[Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate), create
-your repository, and clone it locally.
+| Working location | Profile flag | Guide |
+| --- | --- | --- |
+| Repository or VS Code project root | `--profile project` | [Project setup](Setup-Project) |
+| Windows, macOS, or Linux directory | `--profile directory` | [Directory setup](Setup-Directory) |
+| Local Google Drive project folder | `--profile drive` | [Google Drive setup](Setup-Google-Drive) |
+| LLM chat context and handoffs | `--profile chat` | [LLM chat setup](Setup-LLM-Chat) |
 
-**For an existing repository:** copy the complete `.SYSTEMX` folder into the
-project root. Preserve its license. If a `.SYSTEMX` folder already exists,
-compare and merge its files instead of overwriting configuration or project
-history. The source template's wiki is reference documentation; the copied
-folder contains its own local instructions.
-Copy from a clean checkout or reviewed archive: copying a working project's
-folder can include ignored private data. See [Upgrading](Upgrading) for existing layouts.
+Each profile uses the same template, ledger, memory, and version-management rules.
+A filesystem target is a path on the current computer. A Drive URL or a chat
+conversation does not itself provide writable filesystem access.
 
-## 2. Check the prerequisites
+## 2. Install the tools or use an extracted template
 
-| Use | Requirement |
-| --- | --- |
-| Read and edit project documents | A Markdown editor or assistant with file access |
-| Run the CLI | Python 3.9+; no third-party Python packages |
-| Use the shell launchers | Bash on macOS, Linux, WSL, or Git Bash |
-| Use native Windows Python | `py -3 .SYSTEMX/scripts/systemx.py` followed by the command |
-| Run project checks or builds | The runtimes and tools selected by that project |
+Optional CLI tools need Python 3.9+. Documentation works without Python.
+Use [Library integration](Library-Integration) to install from Git or a release
+wheel into a chosen Python environment. Exact release commands are in
+[Versions and changelog](Versions-and-Changelog).
 
-Git is useful for versioning and synchronization. `doctor` reports Git state
-when Git is available, but it does not contact remote services.
-
-## 3. Inspect the clean template
-
-Run these commands from the repository root:
+From a reviewed checkout or extracted template:
 
 ```bash
-bash .SYSTEMX/SYSTEMX.sh validate
 bash .SYSTEMX/SYSTEMX.sh validate --template
-bash .SYSTEMX/SYSTEMX.sh doctor
-bash .SYSTEMX/SYSTEMX.sh status
+bash .SYSTEMX/INSTALL.sh --target "/path/to/project" --profile project --dry-run
+bash .SYSTEMX/INSTALL.sh --target "/path/to/project" --profile project
 ```
 
-Expect template validation to pass, no initialized project command config, and
-zero recorded tasks. An empty task list means no work has been recorded; it
-does not establish project completion.
-The additional `--template` check is only for a pristine distribution. Once the
-project has real records or configuration, use ordinary `validate`.
+Windows users can call `.SYSTEMX\INSTALL.ps1` with the same flags or use
+`py -3 -B .SYSTEMX\manager.py install`. The target is the containing project
+folder. It may already have SYSTEMX: installation preserves existing files and
+adds missing ones. Inspect the dry run and read [Upgrading](Upgrading) first.
 
-## 4. Initialize project commands
+## 3. Verify the selected defaults and project records
+
+With the installed library:
 
 ```bash
-bash .SYSTEMX/SYSTEMX.sh init
+systemx status --target "/path/to/project"
+systemx run --target "/path/to/project" -- validate
+systemx run --target "/path/to/project" -- doctor
+systemx run --target "/path/to/project" -- context --agent agent.0
 ```
 
-This creates `.SYSTEMX/project.json` from the empty example. It refuses to
-overwrite an existing config. Edit the file to provide your project name and
-real command arrays. See [Configuration and quality](Configuration-and-Quality).
+Without package installation, use `python3 -B .SYSTEMX/manager.py` in place of
+`systemx`. The managed launcher also works from the adopted project root.
+New installs are pinned with manual updates. A zero task count means no work has
+been recorded; it is not project completion. The blank `--template` validation
+mode applies before installation; normal `validate` applies after adoption.
 
-The task and memory workflow can be used before command initialization. Running
-`check`, `build`, or `deploy` requires the corresponding configuration.
+## 4. Record context and configure relevant commands
 
-## 5. Establish project context
+Fill the outer `.SYSTEMX/GLOBAL/CONTEXT.md`, `PLAN/MASTER-PLAN.md`,
+`MEMORY/PROJECT.md`, and `AGENTS/agent.0/MEMORY.md` with the project's facts.
+Never put active work into the blank records under `.systemx/releases/`.
 
-Fill these records with facts about the adopted project:
+Run `systemx run --target ... -- init` only if project commands are needed.
+It creates `project.json` without replacing an existing config. See
+[Configuration and quality](Configuration-and-Quality). Create concrete tasks
+through [Task workflow](Task-Workflow), then select existing task IDs with `focus`.
 
-- `GLOBAL/CONTEXT.md`: purpose, constraints, sources, and shared expectations.
-- `PLAN/MASTER-PLAN.md`: outcomes, milestone IDs, dependencies, and acceptance.
-- `MEMORY/PROJECT.md`: verified facts, decisions, lessons, and continuity references.
-- `AGENTS/agent.0/MEMORY.md`: the coordinator's current mission and next action.
+## 5. Connect your assistant and resume consistently
 
-All paths above are inside `.SYSTEMX`. Copy the project-brief and architecture
-templates into `.SYSTEMX/project/` when needed. Leave reusable templates blank.
-Create the first concrete tasks using the [task workflow](Task-Workflow).
-Select the objective and existing task IDs with `focus`; its generated
-`CURRENT.md` becomes the current resume pointer.
+Load the selected defaults' START-HERE and STANDARD, then the outer project's
+current focus, shared records, task ledger, and assigned agent memory. The
+`context` command identifies both locations. Reconcile root discovery instructions
+with the supplied entry-point template instead of overwriting them.
 
-## 6. Connect your assistant
+For chats without file access, [export a reviewed packet](Setup-LLM-Chat) and
+retain proposed changes explicitly. For shared Drive folders, use one writer
+and verify synchronization before another computer resumes the project.
 
-Start each session with `.SYSTEMX/START-HERE.md`, then load:
-
-```bash
-bash .SYSTEMX/SYSTEMX.sh context --agent agent.0
-```
-
-Merge the guidance in `.SYSTEMX/templates/AGENT-ENTRYPOINT.md` into your existing
-root `AGENTS.md` or your tool's equivalent discovery file. Do not replace
-repository instructions. Tools differ in which files they automatically read;
-the hidden folder alone does not guarantee automatic discovery.
-
-## Adoption complete
-
-You are ready to begin project work when the shared context is recorded, the
-next task has a clear owner and acceptance criteria, and the selected tools are
-available. Treat release readiness as a separate decision supported by the
-project's checks and [operations process](Operations-and-Troubleshooting).
+Follow [Installation and updates](Installation-and-Updates) to change the version,
+lock it again, or opt into startup updates. Updates preserve your project records
+and all existing local folders.
