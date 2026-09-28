@@ -57,8 +57,9 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 | `codex/setup-uninstall-guides` | `8a04258` |
 | `main` before Alpha1 | `8a04258` |
 
-`main` remains the default branch. `Alpha1` and `main` share the verified alpha
-publication commit. Exact tags provide the repeatable release reference.
+`main` remains the default branch, and `Alpha1` is kept in sync with it.
+Documentation-only commits can advance these branches after a release; the exact
+tag remains the repeatable reference for that published template snapshot.
 
 ## 1.6.0-alpha.1 — Alpha1
 

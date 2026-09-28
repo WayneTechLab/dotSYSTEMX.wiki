@@ -39,6 +39,7 @@ an illustrative calculation, and how to compare accepted outcomes fairly.
 | Understand internals and lifecycle behavior | [Technical Guide](Technical-Guide) |
 | Choose runtimes and integrate an existing project stack | [Stack Guide](Stack-Guide) |
 | Set up a project for the first time | [First-Time Setup](First-Time-Setup) |
+| Copy a prompt to set up a new project or resume in another chat | [New Chat Setup Prompt](New-Chat-Setup-Prompt) |
 | Remove, restore, and verify installation cleanup | [Uninstall and Cleanup](Uninstall-and-Cleanup) |
 | Understand canonical records and distribution requirements | [Standard format](Standard-Format) |
 | Adopt SYSTEMX in a project, OS directory, Drive folder, or chat | [Getting started](Getting-Started) |
@@ -78,7 +79,7 @@ that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointer
 and evidence references, while live state
 still needs verification.
 
-These guides describe template **1.5.0**. See [Versions and changelog](Versions-and-Changelog)
+These guides describe template **1.6.0-alpha.1**. See [Versions and changelog](Versions-and-Changelog)
 for release IDs and exact setup URLs. Each managed project selects its own
 default version and update policy without replacing its project records.
 

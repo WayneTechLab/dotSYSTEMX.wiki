@@ -1,5 +1,9 @@
 # LLM chat setup
 
+Start with the copyable [New Chat Setup Prompt](New-Chat-Setup-Prompt). That page
+includes project installation, chat-only use, and a prompt for resuming from
+exported project context.
+
 Use the exact directory name **`.SYSTEMX`**. Do not create or upload a separate
 `.systemx` tree. OS aliases are local conveniences and are not part of this
 cloud/chat format; see the [case contract](Exact-Case-and-Alias).

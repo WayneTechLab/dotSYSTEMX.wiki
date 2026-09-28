@@ -11,6 +11,7 @@
 **Setup and versions**
 
 - [First-Time Setup](First-Time-Setup)
+- [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 - [Uninstall and Cleanup](Uninstall-and-Cleanup)
 - [Project / VS Code](Setup-Project)
 - [OS directory](Setup-Directory)

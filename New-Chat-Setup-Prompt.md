@@ -1,0 +1,144 @@
+# New chat setup prompt
+
+Use this page to start a new project with `.SYSTEMX` or carry its current records
+into another chat. Copy the prompt below, replace the three project fields, and
+paste it into your assistant. It works with an assistant that can write project
+files and includes a separate path for a chat without writable tools.
+
+> **Alpha: use at your own risk; may change daily.** The prompt selects the
+> published `1.6.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> release identifies the defaults you chose. See [release policy](Release-Policy).
+
+## Setup URLs
+
+| Purpose | Link |
+| --- | --- |
+| Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
+| Add the folder to a project | [First-Time Setup](First-Time-Setup) |
+| Repository or VS Code project root | [Project setup](Setup-Project) |
+| Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
+| Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
+| LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
+| Download only the operating folder | [`.SYSTEMX 1.6.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1) |
+
+The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
+if your file browser hides names beginning with a dot. The installation target
+is the containing project directory, such as `C:\Projects\Example` or
+`/home/me/projects/example`, rather than the `.SYSTEMX` directory or an OS root.
+
+## Copy into a new chat
+
+```text
+Set up the public .SYSTEMX template for my project, then use it to
+coordinate this project's work.
+
+Project name: [PROJECT NAME]
+Project folder or workspace: [FULL PATH, OR "CHAT ONLY"]
+Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
+
+Public template:
+https://github.com/WayneTechLab/dotSYSTEMX
+
+Pinned release: 1.6.0-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1
+
+Folder-only download:
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip
+
+Setup guidance:
+https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
+
+1. Determine whether you have filesystem access, authorized workspace
+   tools, or only chat access. Ask for the project location if it is
+   missing and required. If you cannot read the setup URL, request the
+   release ZIP or the relevant extracted files instead of guessing.
+
+2. Treat dotSYSTEMX as the reusable public source template. Install its
+   .SYSTEMX content into MY project. Keep my project facts, tasks, and
+   memory in my project, outside the public template repository.
+
+3. Use the exact folder name ".SYSTEMX", including the leading dot and
+   uppercase letters. Inspect existing hidden folders first. Never create
+   a separate ".systemx" folder. Keep the lowercase symbolic-link option
+   disabled unless I request it. If conflicting folders already exist,
+   preserve them and explain the conflict before making changes.
+
+4. With local filesystem access, read the selected release's first-run
+   instructions and use its manager to preview setup, then apply it if
+   there are no conflicts. Choose the appropriate project, directory,
+   or locally synchronized Drive profile. Preserve existing files,
+   project records, Git settings, and repository instructions.
+   Keep new installations pinned with manual updates. An already managed
+   project retains its selected version and policy; explain any mismatch
+   with the requested release and follow the documented update workflow
+   rather than overwriting its installation state.
+
+5. Read START-HERE.md from the selected defaults. Initialize this
+   project's Global context, Master Plan, project memory, current focus,
+   and task ledger using only facts and objectives established here.
+   Record unknowns instead of inventing requirements. Do not import
+   the template repository's development history or another project's
+   backlog. In managed installs, write project records to the outer
+   .SYSTEMX directory, never into the cached default snapshots.
+
+6. Use agent.0 as coordinator. Keep WORK/TASKS.json as the task-status
+   authority and generate its status views with the supplied tools.
+   Creating a role record does not authorize spawning subagents.
+
+7. Validate the adopted project, inspect the Agent 0 context, and report
+   the actual folder path, selected version, changes, operation-log
+   location, unresolved questions, and next actionable step.
+
+If this is chat-only or you cannot write files, follow:
+https://github.com/WayneTechLab/dotSYSTEMX/wiki/Setup-LLM-Chat
+
+Use the same structure through attached records and explicit handoff
+documents. Clearly distinguish proposed changes from saved changes.
+Do not claim a folder was installed or memory persisted without a
+successful write and readback.
+```
+
+The prompt authorizes adopting the format in the identified project. It does
+not change the assistant's instruction hierarchy or grant access to unrelated
+files, accounts, agents, or services. `.SYSTEMX` remains a public blank template;
+each adopting project owns its populated records.
+
+## Chat-only sessions and continuity
+
+A URL provides instructions but does not give an LLM filesystem access or durable
+memory. Use `CHAT ONLY` when there is no writable project folder. Attach relevant
+files or an exported context packet. If an assistant cannot read ZIP files,
+provide the extracted documents it needs. Keep proposed updates as explicit
+documents or record changes that the owner can save and later reload.
+
+For an existing managed project, use the installed command to export context:
+
+```bash
+systemx export-chat --target "/path/to/project" --output "/path/to/new-session.md"
+```
+
+Choose a new output filename: the exporter refuses to overwrite an existing file.
+Review the packet for private information before attaching it. It contains
+bounded context, so provide referenced source records when the packet indicates
+truncation or the next task requires more detail. Export does not upload anything.
+
+To resume an existing project, attach its current packet and use:
+
+```text
+Resume this project's .SYSTEMX workflow using the attached current context.
+Project: [PROJECT NAME]
+Objective: [CURRENT OBJECTIVE]
+
+Use the recorded selected version and START-HERE instructions. Inspect the
+current focus, project context, Master Plan, canonical tasks, and agent.0
+memory. Continue from the next incomplete accepted step. Recheck live facts
+before relying on them. Preserve existing task IDs, evidence, and memory;
+do not replace them with blank template records or restart completed work.
+If context is missing or truncated, request the relevant source records.
+Distinguish proposed edits from applied, read-back file changes, and leave
+a clear checkpoint for the next session.
+```
+
+Keep session exports and project records according to that project's privacy and
+retention rules. For removal, use [Uninstall and Cleanup](Uninstall-and-Cleanup).

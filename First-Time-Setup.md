@@ -6,6 +6,9 @@ This guide takes a new user from choosing a workspace to a project with a pinned
 `.SYSTEMX` installation, empty command configuration, and a clear next step.
 It does not install a product stack, fill in invented requirements, or start agents.
 
+To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
+and fill in the project name, location, and objective.
+
 ## 1. Choose the project and profile
 
 Choose the **containing project directory**, such as `/home/me/projects/example`
