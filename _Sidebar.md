@@ -2,18 +2,21 @@
 
 - [Documentation home](Home)
 - [Getting started](Getting-Started)
+- [Standard format](Standard-Format)
 
 **Project workflow**
 
 - [Agent 0 and subagents](Agent-0-and-Subagents)
 - [Planning and memory](Planning-and-Memory)
 - [Task workflow](Task-Workflow)
+- [Evidence and acceptance](Evidence-and-Acceptance)
 
 **Reference and operations**
 
 - [Command reference](Command-Reference)
 - [Configuration and quality](Configuration-and-Quality)
 - [Operations and troubleshooting](Operations-and-Troubleshooting)
+- [Upgrading](Upgrading)
 - [Contributing](Contributing)
 
 **Project links**

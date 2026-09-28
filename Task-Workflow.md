@@ -116,5 +116,5 @@ bash .SYSTEMX/SYSTEMX.sh validate
 ```
 
 Preserve coherent transition history when editing records manually. Do not edit
-the six generated status views independently. See
+the six generated status views or `CURRENT.md` independently. See
 [Operations and troubleshooting](Operations-and-Troubleshooting) for lock recovery.

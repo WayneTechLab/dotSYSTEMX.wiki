@@ -14,6 +14,7 @@ wiki explains how to adopt that folder and use it throughout a project's life.
 
 | Your goal | Start here |
 | --- | --- |
+| Understand canonical records and distribution requirements | [Standard format](Standard-Format) |
 | Adopt SYSTEMX in a new or existing project | [Getting started](Getting-Started) |
 | Coordinate a primary agent and scoped workers | [Agent 0 and subagents](Agent-0-and-Subagents) |
 | Organize project context, milestones, and LLM memory | [Planning and memory](Planning-and-Memory) |
@@ -21,6 +22,8 @@ wiki explains how to adopt that folder and use it throughout a project's life.
 | Find syntax and flags | [Command reference](Command-Reference) |
 | Connect existing checks, builds, and deployment scripts | [Configuration and quality](Configuration-and-Quality) |
 | Resolve setup issues or prepare a release | [Operations and troubleshooting](Operations-and-Troubleshooting) |
+| Review what each kind of verification actually proves | [Evidence and acceptance](Evidence-and-Acceptance) |
+| Merge an update while preserving active work | [Upgrading](Upgrading) |
 | Improve the reusable template | [Contributing](Contributing) |
 
 ## The operating model
@@ -42,10 +45,12 @@ The wiki teaches the workflow. The project's checked-in `.SYSTEMX` files hold
 its actual state. Start or resume at
 [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md).
 Task status belongs in `WORK/TASKS.json`; generated status pages are views of
-that ledger. Memory supplies context and evidence references, while live state
+that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointers;
+`CURRENT.md` is generated from those canonical records. Memory supplies context
+and evidence references, while live state
 still needs verification.
 
-These guides describe template **1.1.0**. Consult the
+These guides describe template **1.2.0**. Consult the
 [version file](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/VERSION)
 and [changelog](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/CHANGELOG.md)
 when working with a different revision.
@@ -56,6 +61,9 @@ dotSYSTEMX provides project records, standards, and optional command tools. It
 does not start agent processes, provide an application framework, or grant
 authority to external services. Project records ship blank, with only the
 `agent.0` coordinator role registered.
+SYSTEMX is a project-maintained operating convention, not an external certification.
+Use `validate --template` to check a pristine distribution and `validate` for an
+adopted project. See the [format guide](Standard-Format) for the distinction.
 
 Maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab) and distributed
 under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE).

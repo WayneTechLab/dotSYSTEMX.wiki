@@ -46,6 +46,11 @@ Agent 0 also supplies the relevant repository instructions, constraints,
 dependencies, allowed tools, and stop conditions through the agent environment.
 The task's `scope` field records intended boundaries; it is not a filesystem
 sandbox.
+Use `task-ready` to discover dependency-ready TODO work and `task-packet` to
+prepare bounded context from an existing record. Verify the reported base
+revision, concrete requirement or failure, exact file scope, permitted actions,
+required evidence, and stop condition. Reuse suitable existing workers and choose
+work based on dependencies; this standard prescribes no provider, model, or worker count.
 
 ## Load worker context
 
@@ -54,7 +59,7 @@ bash .SYSTEMX/SYSTEMX.sh context --agent agent.1
 bash .SYSTEMX/SYSTEMX.sh task-show TASK-001
 ```
 
-The context packet includes shared context, the master plan, project memory,
+The context packet includes current focus, shared context, the master plan, project memory,
 that worker's notes, and a summary of its open tasks. It does not preload other
 workers' memory or the entire session archive. Use `task-show` to read full
 acceptance criteria and dependency IDs, then inspect those dependency records
@@ -70,6 +75,11 @@ acceptance criteria are satisfied.
 Workers propose changes to shared context and project memory. Agent 0 reviews
 and applies those changes. Coordinate shared-file writes explicitly; the local
 task-ledger lock does not prevent two workers from editing application files.
+Also assign ownership of shared test databases, compilers, browser sessions,
+installers, and deployment targets. Retain live job handles and reconcile their
+terminal results before starting conflicting replacement work. Run relevant
+combined checks after integration; repeat after a relevant change or failure.
+The portable `.SYSTEMX/templates/WORKER-REPORT.md` provides a compact report format.
 
 ## Session continuity
 

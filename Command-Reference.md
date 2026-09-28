@@ -19,15 +19,51 @@ and flags.
 | No arguments or `menu` | Open the interactive menu; EOF exits. |
 | `help` or `--help` | Print command usage. |
 | `validate` | Check template files, JSON/config structure, local Markdown file links, coordination records, and generated work views. |
+| `validate --template` | Also require reviewed blank records and only distribution files; inspect normally ignored folders for extras. |
 | `doctor` | Report paths, Python version, available Git state, configuration, and executable availability. |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
-| `context --agent agent.0` | Load shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
-| `refresh-work` | Regenerate all six work views from valid canonical records. |
+| `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
+| `refresh-work` | Regenerate six work views and CURRENT.md from valid canonical records. |
+| `task-ready` | List TODO tasks with completed dependencies; optional `--agent` filters the registered owner. |
 
 `doctor` does not contact services or prove authentication. `validate` does not
 check external URLs, heading anchors, application behavior, or the truth of
 recorded evidence. `context` defaults to `agent.0` and labels truncated output.
+Use `--template` only for a pristine distribution. Real project records are
+expected to fail that extra check after adoption; use ordinary `validate` then.
+
+## Select current focus
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh focus --objective 'Finish the accepted outcome' --task TASK-001
+```
+
+`--objective` is required unless using `--clear` and allows up to 600 characters.
+Repeat `--task` for up to ten unique existing IDs. `--checkpoint` optionally names
+an existing Markdown file under `MEMORY/sessions/`, relative to `.SYSTEMX`.
+The command replaces the complete selection, so repeat every ID to retain.
+`focus --clear` accepts no selection fields and preserves tasks and checkpoints.
+
+Current task status, next actions, and blockers are always read from the ledger.
+The focus timestamp records the selection, not a fresh runtime observation.
+
+## Prepare a worker packet
+
+```bash
+# Supply the source revision you have just observed.
+bash .SYSTEMX/SYSTEMX.sh task-packet TASK-001 --base 'REPLACE_WITH_VERIFIED_REVISION'
+```
+
+Both the existing task ID and `--base` are required. The caller-supplied revision
+is recorded as context; this command does not verify it. The packet includes the
+task scope/acceptance, dependency summaries, and selected owner's memory, capped
+at 14,000 and 3,000 characters respectively with explicit truncation notices.
+
+`task-ready` and `task-packet` are read-only and do not dispatch agents. Dependency
+readiness alone does not establish write-scope, resource, or permission readiness.
+A packet may describe blocked work for diagnosis; inspect the actual task state
+before dispatch. Use `task-show` for original dependency evidence and full detail.
 
 ## Project commands
 

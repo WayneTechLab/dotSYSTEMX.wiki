@@ -8,10 +8,11 @@ individual worker notes.
 
 | Record inside `.SYSTEMX` | Keep here | Avoid duplicating |
 | --- | --- | --- |
+| `WORK/FOCUS.json` → generated `CURRENT.md` | Selected objective, existing task IDs, optional checkpoint pointer | Hand-maintained task state, blockers, or runtime health |
 | `GLOBAL/CONTEXT.md` | Purpose, constraints, terminology, authoritative sources | Whole task lists or session transcripts |
 | `PLAN/MASTER-PLAN.md` | Outcomes, milestones, acceptance criteria, dependencies | A second set of task-status checkboxes |
 | `WORK/TASKS.json` | Task owner, state, dependencies, evidence, history | Hand-edited copies of generated status pages |
-| `MEMORY/PROJECT.md` | Verified facts, accepted decisions, lessons, resume checkpoint | Unreviewed worker conclusions stated as facts |
+| `MEMORY/PROJECT.md` | Verified facts, accepted decisions, lessons, historical references | Unreviewed worker conclusions or another current task list |
 | `AGENTS/<id>/MEMORY.md` | One worker's scope, observations, blockers, next action | Other workers' notes or a duplicate backlog |
 | `MEMORY/sessions/` | Longer, sanitized historical checkpoints | An archive that every session must fully reload |
 
@@ -19,6 +20,10 @@ individual worker notes.
 organization-wide standards with their source, version, scope, and review date.
 The template does not synchronize other projects' memory or change a host tool's
 global memory settings.
+
+Select the active objective and existing tasks with `focus`. Changing focus does
+not change task states or delete old checkpoints. See the
+[command reference](Command-Reference#select-current-focus).
 
 ## Connect a milestone to work
 
@@ -58,8 +63,9 @@ forces the next session to reconstruct the work.
 
 Use `.SYSTEMX/templates/SESSION-CHECKPOINT.md` for a longer record. Archive it
 under `MEMORY/sessions/` with a unique timestamp, task ID, and agent ID. Link the
-record from the current memory rather than copying its full contents into every
-context file.
+record using `focus --checkpoint` when selecting the current objective. Keep task
+next actions and blockers in the ledger; the dated checkpoint retains what was
+observed then. Do not copy its full contents into every context file.
 
 ## Resume with current evidence
 
@@ -67,14 +73,20 @@ context file.
 bash .SYSTEMX/SYSTEMX.sh context --agent agent.0
 ```
 
-The packet includes up to 6,000 characters from each of four shared/agent memory
-documents, plus up to 25 relevant open-task summaries. Truncation is labeled;
+The packet includes up to 6,000 characters of the generated current view and
+up to 6,000 from each of four shared/agent documents, plus up to 25 relevant
+open-task summaries (2,000 characters each). Selected focus tasks come first.
+Other workers' private memory and the historical archive are not preloaded.
+Truncation is labeled;
 read the indicated file or task directly for the remainder.
 
 Recheck facts that can change: repository and branch, local changes, remote
 revisions, ports, processes, active accounts, permissions, and service state.
 Continue the accepted plan at the next incomplete step instead of restarting
 planning or rerunning all historical tests.
+Retain original evidence at its proven scope. Follow retained live job handles
+to a terminal result before starting conflicting replacement work. A timeout
+does not establish cancellation. See [Evidence and acceptance](Evidence-and-Acceptance).
 
 ## Promote evidence into shared memory
 

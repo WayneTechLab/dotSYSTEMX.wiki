@@ -89,6 +89,12 @@ These validate the template and its command behavior in isolated fixtures.
 They do not test the adopted application or its cloud services. Application
 quality is established by the real checks configured for that project.
 
+For a pristine public distribution, additionally run `validate --template`.
+It checks only the distribution inventory and reviewed blank seeds; it is
+expected to reject initialized projects. See [Standard format](Standard-Format).
+For scoped source, deployed, functional, and operational claims, use
+[Evidence and acceptance](Evidence-and-Acceptance).
+
 See the local
 [quality standard](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/QUALITY.md)
 for the evidence contract and the

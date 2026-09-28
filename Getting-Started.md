@@ -14,6 +14,8 @@ project root. Preserve its license. If a `.SYSTEMX` folder already exists,
 compare and merge its files instead of overwriting configuration or project
 history. The source template's wiki is reference documentation; the copied
 folder contains its own local instructions.
+Copy from a clean checkout or reviewed archive: copying a working project's
+folder can include ignored private data. See [Upgrading](Upgrading) for existing layouts.
 
 ## 2. Check the prerequisites
 
@@ -34,6 +36,7 @@ Run these commands from the repository root:
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh validate
+bash .SYSTEMX/SYSTEMX.sh validate --template
 bash .SYSTEMX/SYSTEMX.sh doctor
 bash .SYSTEMX/SYSTEMX.sh status
 ```
@@ -41,6 +44,8 @@ bash .SYSTEMX/SYSTEMX.sh status
 Expect template validation to pass, no initialized project command config, and
 zero recorded tasks. An empty task list means no work has been recorded; it
 does not establish project completion.
+The additional `--template` check is only for a pristine distribution. Once the
+project has real records or configuration, use ordinary `validate`.
 
 ## 4. Initialize project commands
 
@@ -61,12 +66,14 @@ Fill these records with facts about the adopted project:
 
 - `GLOBAL/CONTEXT.md`: purpose, constraints, sources, and shared expectations.
 - `PLAN/MASTER-PLAN.md`: outcomes, milestone IDs, dependencies, and acceptance.
-- `MEMORY/PROJECT.md`: verified facts, decisions, and a concise resume checkpoint.
+- `MEMORY/PROJECT.md`: verified facts, decisions, lessons, and continuity references.
 - `AGENTS/agent.0/MEMORY.md`: the coordinator's current mission and next action.
 
 All paths above are inside `.SYSTEMX`. Copy the project-brief and architecture
 templates into `.SYSTEMX/project/` when needed. Leave reusable templates blank.
 Create the first concrete tasks using the [task workflow](Task-Workflow).
+Select the objective and existing task IDs with `focus`; its generated
+`CURRENT.md` becomes the current resume pointer.
 
 ## 6. Connect your assistant
 

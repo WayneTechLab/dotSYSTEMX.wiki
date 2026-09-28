@@ -34,11 +34,13 @@ publication, provider deployment, and production acceptance distinct.
 | Depends on unfinished work | Complete the prerequisite or correct an inaccurate dependency before starting the task. |
 | Invalid task transition | Follow the transition table in [Task workflow](Task-Workflow). |
 | Generated work page is stale | Review the canonical ledger, run `refresh-work`, then `validate`. |
+| Public-template check fails on an adopted project | Use ordinary `validate`; `--template` intentionally requires blank records. |
+| Checkpoint pointer no longer exists | Preserve/reconcile the original file, then replace the focus pointer or use `focus --clear`. |
 | Context output is truncated | Read the named file or `task-show` record directly. |
 
 ## Recover a coordination lock
 
-Task and registry writes use `.SYSTEMX/state/coordination.lock` to serialize
+Task, registry, and focus writes use `.SYSTEMX/state/coordination.lock` to serialize
 CLI writers in one checkout. A second writer fails instead of overwriting a
 concurrent update.
 
@@ -54,7 +56,7 @@ views are not one distributed transaction; if interruption leaves a stale view,
 ## Reconcile a Git merge
 
 Coordinate shared writes through Agent 0. Resolve the canonical task ledger and
-agent registry first, preserving IDs, owners, dependencies, evidence, and coherent
+agent registry and focus first, preserving IDs, owners, dependencies, evidence, and chronological
 history. Review agent notes and shared-memory changes by their sources.
 
 Then run:
@@ -73,6 +75,8 @@ Compare the upstream template version and changelog with the project's copy.
 Merge the relevant standards and tooling while preserving `project.json`, the
 master plan, task history, agent registry, memory, and private runtime data.
 Do not replace an active `.SYSTEMX` wholesale with a blank template.
+Follow [Upgrading](Upgrading) for the 1.1.0 migration and adoption of older
+project-specific layouts. No automatic importer renumbers legacy tasks.
 
 ## Incidents and sensitive information
 

@@ -3,5 +3,5 @@
 [Documentation home](Home) ·
 [MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)
 
-Guidance for template 1.1.0. Project records, configured commands, and verified
+Guidance for template 1.2.0. Project records, configured commands, and verified
 evidence determine the state of each adopted project.

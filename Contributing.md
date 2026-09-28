@@ -25,12 +25,17 @@ features and individual project records out of the reusable base.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh validate
+bash .SYSTEMX/SYSTEMX.sh validate --template
 python3 -B -m unittest discover -s .SYSTEMX/tests -v
 git diff --check
 ```
 
 For documentation changes, also check the actual links, command examples, and
 rendered GitHub page. Do not add a test merely to repeat static prose.
+Review `FORMAT.md` when changing canonical fields or lifecycle rules. Update
+blank seed hashes only for deliberately reviewed prompt changes; never rebaseline
+populated project records. Validate the extracted, tracked-file export before
+publication so ignored runtime artifacts are not shipped.
 
 ## Pull requests and bug reports
 
