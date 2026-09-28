@@ -1,11 +1,17 @@
 **.SYSTEMX**
 
 - [Documentation home](Home)
+- [About .SYSTEMX](About)
+- [Technical Guide](Technical-Guide)
+- [Stack Guide](Stack-Guide)
+- [Tokens, cost, and time](Tokens-Cost-and-Time)
 - [Getting started](Getting-Started)
 - [Standard format](Standard-Format)
 
 **Setup and versions**
 
+- [First-Time Setup](First-Time-Setup)
+- [Uninstall and Cleanup](Uninstall-and-Cleanup)
 - [Project / VS Code](Setup-Project)
 - [OS directory](Setup-Directory)
 - [Google Drive](Setup-Google-Drive)

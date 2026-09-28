@@ -20,11 +20,18 @@ These commands belong to the `systemx` package CLI, also available through
 
 | Command | Behavior |
 | --- | --- |
+| `first-run --target PATH` | Preview installation/adoption and empty config initialization |
+| `first-run --target PATH --apply` | Apply first-run setup without running project commands; preserve existing files/settings |
+| `audit --target PATH` | Offline inspection of the selected folder, case variants, and operation receipts |
+| `uninstall --target PATH --backup NEW_PATH` | Preview archiving the whole folder, including user records, outside the project |
+| `uninstall --target PATH --backup NEW_PATH --apply` | Archive, verify, remove the local alias if present, and write an external log |
+| `restore --target PATH --backup PATH` | Verify a removal backup and preview restoration |
+| `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.4.0` | Install an exact published GitHub release |
+| `install --target PATH --version 1.5.0` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.4.0` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.5.0` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
@@ -44,6 +51,12 @@ version on an unpinned update selects the latest stable release. Read
 major-version boundaries, and recovery. A dry run can download and verify a
 requested release, but it makes no target changes.
 
+Removal and restore require the external library or a separate reviewed checkout,
+not a manager or current directory inside the folder being moved. The backup must
+be a new external path on the same filesystem. Preview makes no target changes;
+`--apply` is explicit. See [first-time setup](First-Time-Setup) and
+[uninstall, logs, and cleanup scope](Uninstall-and-Cleanup).
+
 ## Inspection and setup
 
 | Command | Behavior |
@@ -55,6 +68,8 @@ requested release, but it makes no target changes.
 | `doctor` | Report paths, Python version, available Git state, configuration, and executable availability. |
 | `paths` or `alias` | Inspect canonical casing and lowercase path behavior; menu option 11 |
 | `alias --create` | Enable the local lowercase link; menu option 12 |
+| `setup-guide` | Print the first-time guide; menu option 13 |
+| `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |

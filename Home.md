@@ -14,10 +14,24 @@ wiki explains how to adopt that folder and use it throughout a project's life.
 dot and uppercase letters. An optional local `.systemx -> .SYSTEMX` alias routes
 lowercase access to the same records. See [exact casing and alias setup](Exact-Case-and-Alias).
 
+## Tokens, money, and processing time
+
+Focused current context, scoped worker memory, and a single task ledger can reduce
+repeated input and avoidable searches, planning, and tool calls. Fewer billable
+tokens can lower usage-based API costs; fewer repeated steps can save time. Results
+depend on the model, cache, output, tools, and workflow. There is no fixed savings
+guarantee. The [efficiency guide](Tokens-Cost-and-Time) explains the mechanisms,
+an illustrative calculation, and how to compare accepted outcomes fairly.
+
 ## Choose your starting point
 
 | Your goal | Start here |
 | --- | --- |
+| Learn the purpose, ownership, and design principles | [About .SYSTEMX](About) |
+| Understand internals and lifecycle behavior | [Technical Guide](Technical-Guide) |
+| Choose runtimes and integrate an existing project stack | [Stack Guide](Stack-Guide) |
+| Set up a project for the first time | [First-Time Setup](First-Time-Setup) |
+| Remove, restore, and verify installation cleanup | [Uninstall and Cleanup](Uninstall-and-Cleanup) |
 | Understand canonical records and distribution requirements | [Standard format](Standard-Format) |
 | Adopt SYSTEMX in a project, OS directory, Drive folder, or chat | [Getting started](Getting-Started) |
 | Install, lock a version, or update defaults without replacing local files | [Installation and updates](Installation-and-Updates) |
@@ -56,7 +70,7 @@ that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointer
 and evidence references, while live state
 still needs verification.
 
-These guides describe template **1.4.0**. See [Versions and changelog](Versions-and-Changelog)
+These guides describe template **1.5.0**. See [Versions and changelog](Versions-and-Changelog)
 for release IDs and exact setup URLs. Each managed project selects its own
 default version and update policy without replacing its project records.
 

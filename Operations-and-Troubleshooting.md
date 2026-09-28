@@ -105,3 +105,12 @@ Use `systemx alias --target PATH` or `.SYSTEMX/SYSTEMX.sh paths` to inspect the
 layout. The real folder must be `.SYSTEMX`; independent `.systemx` or mixed-case
 paths are refused without automatic merge or deletion. Preserve every existing
 record and follow [exact-case recovery](Exact-Case-and-Alias) before retrying.
+
+## Installation history and clean removal
+
+Use `systemx audit --target PATH` to inspect the selected project's footprint and
+local operation receipts. A folder that is still installed has `clean: false`;
+that flag describes presence, not an error. Uninstall previews by default, then
+archives the whole `.SYSTEMX` folder with a verified inventory when explicitly
+applied. Keep the external receipt and follow [cleanup and recovery](Uninstall-and-Cleanup)
+for interrupted moves, restore, package removal, and intentional leftovers.

@@ -1,6 +1,6 @@
 # Versions and changelog
 
-**Current managed-install release: 1.4.0** · [GitHub releases](https://github.com/WayneTechLab/dotSYSTEMX/releases)
+**Current managed-install release: 1.5.0** · [GitHub releases](https://github.com/WayneTechLab/dotSYSTEMX/releases)
 
 Template versions, per-project selection, and application versions are separate.
 Managed projects report their selected defaults with `systemx status --target ...`.
@@ -9,27 +9,26 @@ not change when a managed project selects newer defaults.
 
 ## Downloads
 
-- [Folder-only SYSTEMX ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.4.0/SYSTEMX-1.4.0.zip)
-- [Python library wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.4.0/dotsystemx-1.4.0-py3-none-any.whl)
-- [Platform verification](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/36389355930)
+- [Folder-only SYSTEMX ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.5.0/SYSTEMX-1.5.0.zip)
+- [Python library wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.5.0/dotsystemx-1.5.0-py3-none-any.whl)
+- [Platform verification](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/36394919943)
 
-The suite includes 82 tests across Windows, macOS, and Linux with Python 3.9
-and 3.13. Filesystem-specific alias tests run where case-distinct entries are
-supported; other systems exercise native case equivalence. The wheel inventory,
-fresh package install, chat naming rules, preserved records during a 1.3.0 upgrade,
-and the retained older launcher were also checked. These checks cover template/installer
-behavior; Drive cloud synchronization and an external LLM's persistence remain
-properties of those user-selected environments.
+The suite includes 95 tests across Windows, macOS, and Linux with Python 3.9
+and 3.13. Filesystem-specific alias cases run where supported. Lifecycle checks
+cover preview-only behavior, records and host-file preservation, failed operations,
+backup integrity, restore refusal, scoped audits, and read-only guide menus.
+The library's install/uninstall lifecycle is also checked in an isolated environment.
+These checks do not measure an LLM's token savings or certify cloud synchronization.
 
 ## Reproducible setup URLs
 
 | Purpose | URL or command |
 | --- | --- |
 | Stable discovery | [Getting started](Getting-Started) |
-| Exact source release | [v1.4.0](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.4.0) |
-| Exact chat setup | [Chat guide at v1.4.0](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.4.0/.SYSTEMX/profiles/chat.md) |
-| Exact Python package from Git | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.4.0"` |
-| Version selection for an unpinned project | `systemx update --target "/path/to/project" --version 1.4.0` |
+| Exact source release | [v1.5.0](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.5.0) |
+| Exact chat setup | [Chat guide at v1.5.0](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.5.0/.SYSTEMX/profiles/chat.md) |
+| Exact Python package from Git | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.5.0"` |
+| Version selection for an unpinned project | `systemx update --target "/path/to/project" --version 1.5.0` |
 
 The library's initial install uses its bundled release unless an exact version
 or local source is supplied. New installs are pinned and use manual updates.
@@ -40,6 +39,21 @@ records, then reconcile compatibility through [Upgrading](Upgrading).
 
 Release details belong here. The public README remains the product overview and
 adoption entry point; an offline changelog remains inside the portable folder.
+
+## 1.5.0
+
+- Added honest token/cost/time guidance, a measurement approach, and new Technical,
+  Stack, About, First-Time Setup, and Uninstall guides.
+- Added preview-first `first-run` with explicit apply, empty configuration seeding,
+  preservation of existing settings, and clear remaining setup steps.
+- Added local install/update/policy/alias/first-run operation receipts and an
+  offline audit of the selected project's installation footprint.
+- Added reversible uninstall to a new external same-filesystem backup, including
+  user records, file inventories, raw-byte hashes, alias handling, and an external log.
+- Added verified restore with conflict refusal and failure/recovery receipts;
+  package removal and manual integrations have separate logged cleanup instructions.
+- Kept updates additive, new installs pinned/manual, reusable records blank,
+  exact-case path guards active, and all existing host files protected.
 
 ## 1.4.0
 
