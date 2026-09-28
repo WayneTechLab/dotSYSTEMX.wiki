@@ -3,6 +3,8 @@
 This is an alpha project. Review the canonical [contribution guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/CONTRIBUTING.md), [release policy](Release-Policy), and
 [security and support](Security-and-Support). `Alpha1` contains the integrated
 branch history; `main` remains the public default. Released tags are retained.
+Keep feature branches temporary and remove them once their work is included in
+both standing branches and no open pull request or worktree needs them.
 
 Contributions should make `.SYSTEMX` clearer, more reliable, or easier to adopt
 while preserving its stack-neutral scope.

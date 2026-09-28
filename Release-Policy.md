@@ -11,8 +11,12 @@ test your workflows before adopting or updating.
 `main` is the default public template branch. `Alpha1` is the integration branch
 for this alpha series. Both contain the consolidated history of the earlier
 template branches at the first alpha publication. Branches are moving references;
-use an exact release tag for repeatable installation. Earlier branches and tags
-remain available as history.
+use an exact release tag for repeatable installation. Keep only `main` and
+`Alpha1` as standing branches. Feature branches are temporary: after their work
+is included in both standing branches and no open pull request or worktree needs
+them, remove the branch references. Their commits remain in history, and published
+release tags remain available. The merged feature branches were cleaned up on
+2026-09-28.
 
 The first explicitly labeled alpha is **1.6.0-alpha.1**, tagged
 [`v1.6.0-alpha.1`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1).

@@ -44,9 +44,12 @@ entry points, while the portable folder includes an offline changelog.
 ## Branch consolidation
 
 At Alpha1 publication, these earlier branch tips were already ancestors of `main`
-and are included in `Alpha1`. No changes or historical branches were discarded.
+and are included in `Alpha1`. Their commits and changes remain preserved.
+On 2026-09-28, the redundant feature-branch references were removed after
+verifying ancestry, no open pull requests, and no attached worktrees. Only
+`main` and `Alpha1` remain on GitHub and locally; release tags are unchanged.
 
-| Branch | Included tip |
+| Former branch / publication baseline | Included tip |
 | --- | --- |
 | `codex/live-project-workflow` | `d0f62c4` |
 | `codex/multi-project-installer` | `1b62d52` |
