@@ -98,3 +98,10 @@ runner after adoption; use `systemx run --target ... -- ...` to select managed
 defaults. For pins, offline operation, partial snapshots, and stale update locks,
 follow [Installation and updates](Installation-and-Updates). Never delete a local
 project directory or reset its records to make an update pass.
+
+## Duplicate or differently cased folders
+
+Use `systemx alias --target PATH` or `.SYSTEMX/SYSTEMX.sh paths` to inspect the
+layout. The real folder must be `.SYSTEMX`; independent `.systemx` or mixed-case
+paths are refused without automatic merge or deletion. Preserve every existing
+record and follow [exact-case recovery](Exact-Case-and-Alias) before retrying.

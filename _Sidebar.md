@@ -1,4 +1,4 @@
-**dotSYSTEMX**
+**.SYSTEMX**
 
 - [Documentation home](Home)
 - [Getting started](Getting-Started)
@@ -10,6 +10,7 @@
 - [OS directory](Setup-Directory)
 - [Google Drive](Setup-Google-Drive)
 - [LLM chat](Setup-LLM-Chat)
+- [Exact casing and alias](Exact-Case-and-Alias)
 - [Installation and updates](Installation-and-Updates)
 - [Library integration](Library-Integration)
 - [Versions and changelog](Versions-and-Changelog)

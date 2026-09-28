@@ -22,10 +22,13 @@ These commands belong to the `systemx` package CLI, also available through
 | --- | --- |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.3.0` | Install an exact published GitHub release |
+| `install --target PATH --version 1.4.0` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.3.0` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.4.0` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
+| `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
+| `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
+| `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and disable automatic updates |
 | `policy --target PATH --pin none --auto on-start` | Opt into additive same-major updates at startup |
@@ -50,6 +53,8 @@ requested release, but it makes no target changes.
 | `validate` | Check template files, JSON/config structure, local Markdown file links, coordination records, and generated work views. |
 | `validate --template` | Also require reviewed blank records and only distribution files; inspect normally ignored folders for extras. |
 | `doctor` | Report paths, Python version, available Git state, configuration, and executable availability. |
+| `paths` or `alias` | Inspect canonical casing and lowercase path behavior; menu option 11 |
+| `alias --create` | Enable the local lowercase link; menu option 12 |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -63,6 +68,10 @@ check external URLs, heading anchors, application behavior, or the truth of
 recorded evidence. `context` defaults to `agent.0` and labels truncated output.
 Use `--template` only for a pristine distribution. Real project records are
 expected to fail that extra check after adoption; use ordinary `validate` then.
+
+Use exact `.SYSTEMX` paths in every command and prompt. Conflicting case variants
+stop execution before project writes. The [case and alias guide](Exact-Case-and-Alias)
+explains safe recovery, old launchers, and the distinct internal version cache.
 
 ## Select current focus
 

@@ -1,14 +1,18 @@
-# dotSYSTEMX documentation
+# .SYSTEMX documentation
 
 **A portable operating standard for human and AI-assisted projects.**
 
-dotSYSTEMX gives a project one versioned `.SYSTEMX` folder for shared context,
+.SYSTEMX gives a project one versioned `.SYSTEMX` folder for shared context,
 master planning, task tracking, Agent 0 coordination, and durable memory. This
 wiki explains how to adopt that folder and use it throughout a project's life.
 
 [Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate) ·
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [Getting started](Getting-Started) · [Command reference](Command-Reference)
+
+**The directory name is exactly `.SYSTEMX` on every platform.** Keep the leading
+dot and uppercase letters. An optional local `.systemx -> .SYSTEMX` alias routes
+lowercase access to the same records. See [exact casing and alias setup](Exact-Case-and-Alias).
 
 ## Choose your starting point
 
@@ -52,13 +56,13 @@ that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointer
 and evidence references, while live state
 still needs verification.
 
-These guides describe template **1.3.0**. See [Versions and changelog](Versions-and-Changelog)
+These guides describe template **1.4.0**. See [Versions and changelog](Versions-and-Changelog)
 for release IDs and exact setup URLs. Each managed project selects its own
 default version and update policy without replacing its project records.
 
 ## Scope and license
 
-dotSYSTEMX provides project records, standards, and optional command tools. It
+.SYSTEMX provides project records, standards, and optional command tools. It
 does not start agent processes, provide an application framework, or grant
 authority to external services. Project records ship blank, with only the
 `agent.0` coordinator role registered.

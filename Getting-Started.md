@@ -1,80 +1,95 @@
-# Getting started
+# Setup
 
-Use one SYSTEMX format across different working locations. Select a profile,
-choose the project directory, and initialize its own records.
+## Adopt the folder
 
-## 1. Choose a setup profile
+Use the exact stored name `.SYSTEMX` on every platform. Review the
+[case and alias guide](Exact-Case-and-Alias) before copying files. The installer
+option `--lowercase-alias` and menu option 12 provide an optional local alias;
+menu option 11 checks the current layout without changing it.
 
-| Working location | Profile flag | Guide |
-| --- | --- | --- |
-| Repository or VS Code project root | `--profile project` | [Project setup](Setup-Project) |
-| Windows, macOS, or Linux directory | `--profile directory` | [Directory setup](Setup-Directory) |
-| Local Google Drive project folder | `--profile drive` | [Google Drive setup](Setup-Google-Drive) |
-| LLM chat context and handoffs | `--profile chat` | [LLM chat setup](Setup-LLM-Chat) |
+1. Choose [project/VS Code](Setup-Project), [OS directory](Setup-Directory),
+   [Google Drive](Setup-Google-Drive), or [LLM chat](Setup-LLM-Chat).
+   Identify the destination working directory and inspect existing files, including
+   hidden files and local changes.
+2. Use the [additive installer](Installation-and-Updates) for a managed version and pin,
+   or copy the complete `.SYSTEMX` folder for documentation-only use. If one already
+   exists, do not copy over it. Review an installer dry run and preserve existing records.
+   Use a clean template checkout or reviewed release archive; a working project's
+   folder can contain ignored private data that ordinary filesystem copying retains.
+3. Read the [standard](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/STANDARD.md) and inspect the scripts before execution.
+4. Run `bash .SYSTEMX/SYSTEMX.sh validate` and `bash .SYSTEMX/SYSTEMX.sh doctor`.
+   Python 3.9+ is required only for the command tools. Git is optional for
+   documentation use; the doctor uses it if available.
 
-Each profile uses the same template, ledger, memory, and version-management rules.
-A filesystem target is a path on the current computer. A Drive URL or a chat
-conversation does not itself provide writable filesystem access.
+For a managed project, `systemx run --target "/path/to/project" -- validate`
+uses its selected defaults even if an older root launcher was retained. New
+installations are pinned with manual updates; opt-in startup updates are configured
+separately in the installation guide. Existing root default copies remain unchanged.
 
-## 2. Install the tools or use an extracted template
+Before initializing a pristine distribution, `validate --template` additionally
+checks that its project seeds are blank and that only distribution files are
+present. Use ordinary `validate` after adoption. The [format contract](Standard-Format)
+documents these separate modes.
 
-Optional CLI tools need Python 3.9+. Documentation works without Python.
-Use [Library integration](Library-Integration) to install from Git or a release
-wheel into a chosen Python environment. Exact release commands are in
-[Versions and changelog](Versions-and-Changelog).
+## Record project choices
 
-From a reviewed checkout or extracted template:
+Run `bash .SYSTEMX/SYSTEMX.sh init` to create `.SYSTEMX/project.json`. This creates
+only that file and never overwrites existing configuration.
+
+Create `.SYSTEMX/project/` as needed. Copy the [project brief](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/PROJECT-BRIEF.md)
+and [architecture](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/ARCHITECTURE.md) there, and replace prompts with
+project facts. Keep reusable templates blank for the next project. Describe
+unknowns as unknowns rather than making up requirements.
+
+Fill [GLOBAL/CONTEXT.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/GLOBAL/CONTEXT.md) with approved shared context and
+create the accepted milestones in [PLAN/MASTER-PLAN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/PLAN/MASTER-PLAN.md).
+Use [WORK/README.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/WORK/README.md) to create concrete tasks. The coordinator
+is `agent.0`; register other workers only as needed. Begin and end work with the
+[memory protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEMORY/README.md), keeping records specific to this project.
+
+Select the runtime, package manager, build approach, environments, integration
+owners, deployment target, and applicable quality checks. Do not install every
+tool mentioned in the documentation. Pin the selected runtime and dependency
+versions through the host project's normal files and lockfiles.
+
+## Wire commands
+
+Edit `.SYSTEMX/project.json` using the configuration contract in the
+[README](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/README.md). Point each check at a real project command. Order fast
+checks before expensive ones. Add development, build, and deployment commands
+only when the host project supports those operations.
+
+Use checked-in scripts for complex workflows. Do not put credentials in command
+arrays. A docs-only project can use document validation and generation; a library
+may leave deployment unconfigured until its publish process is defined.
 
 ```bash
-bash .SYSTEMX/SYSTEMX.sh validate --template
-bash .SYSTEMX/INSTALL.sh --target "/path/to/project" --profile project --dry-run
-bash .SYSTEMX/INSTALL.sh --target "/path/to/project" --profile project
+bash .SYSTEMX/SYSTEMX.sh doctor
+bash .SYSTEMX/SYSTEMX.sh check --dry-run
+bash .SYSTEMX/SYSTEMX.sh check
 ```
 
-Windows users can call `.SYSTEMX\INSTALL.ps1` with the same flags or use
-`py -3 -B .SYSTEMX\manager.py install`. The target is the containing project
-folder. It may already have SYSTEMX: installation preserves existing files and
-adds missing ones. Inspect the dry run and read [Upgrading](Upgrading) first.
+Read the displayed plan before running unfamiliar commands. `--dry-run` runs
+no project commands, including quality checks. Missing executable names are
+reported by `doctor`; remote authentication and service health are not tested.
 
-## 3. Verify the selected defaults and project records
+## Establish boundaries
 
-With the installed library:
+- Add host-project ignore rules for secrets, dependencies, caches, and artifacts.
+  `.SYSTEMX/.gitignore` protects only paths inside `.SYSTEMX`.
+- Use `.SYSTEMX/local/`, `logs/`, or `state/` for private local runtime artifacts.
+  Git ignore rules are convenience, not secret protection or access control.
+- Keep sanitized project configuration and project records in version control.
+- Configure public output allowlists so `.SYSTEMX` and private material cannot
+  be published accidentally.
+- Put any AI discovery entry point required by your tool at the host repository
+  root and link it to [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md). Merge the supplied
+  [entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/AGENT-ENTRYPOINT.md) with existing instructions.
+  A hidden folder is not automatically discovered by every AI tool.
 
-```bash
-systemx status --target "/path/to/project"
-systemx run --target "/path/to/project" -- validate
-systemx run --target "/path/to/project" -- doctor
-systemx run --target "/path/to/project" -- context --agent agent.0
-```
+## Ready for project work
 
-Without package installation, use `python3 -B .SYSTEMX/manager.py` in place of
-`systemx`. The managed launcher also works from the adopted project root.
-New installs are pinned with manual updates. A zero task count means no work has
-been recorded; it is not project completion. The blank `--template` validation
-mode applies before installation; normal `validate` applies after adoption.
-
-## 4. Record context and configure relevant commands
-
-Fill the outer `.SYSTEMX/GLOBAL/CONTEXT.md`, `PLAN/MASTER-PLAN.md`,
-`MEMORY/PROJECT.md`, and `AGENTS/agent.0/MEMORY.md` with the project's facts.
-Never put active work into the blank records under `.systemx/releases/`.
-
-Run `systemx run --target ... -- init` only if project commands are needed.
-It creates `project.json` without replacing an existing config. See
-[Configuration and quality](Configuration-and-Quality). Create concrete tasks
-through [Task workflow](Task-Workflow), then select existing task IDs with `focus`.
-
-## 5. Connect your assistant and resume consistently
-
-Load the selected defaults' START-HERE and STANDARD, then the outer project's
-current focus, shared records, task ledger, and assigned agent memory. The
-`context` command identifies both locations. Reconcile root discovery instructions
-with the supplied entry-point template instead of overwriting them.
-
-For chats without file access, [export a reviewed packet](Setup-LLM-Chat) and
-retain proposed changes explicitly. For shared Drive folders, use one writer
-and verify synchronization before another computer resumes the project.
-
-Follow [Installation and updates](Installation-and-Updates) to change the version,
-lock it again, or opt into startup updates. Updates preserve your project records
-and all existing local folders.
+Project setup is ready when context is recorded, selected tools are available,
+configured checks pass, and local run/build instructions are reproducible.
+Production acceptance additionally requires the applicable release steps in
+[OPERATIONS.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/OPERATIONS.md). A template validation pass proves neither state.
