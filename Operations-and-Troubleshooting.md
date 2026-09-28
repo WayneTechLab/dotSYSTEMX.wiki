@@ -1,0 +1,87 @@
+# Operations and troubleshooting
+
+## Before a release
+
+Establish the intended repository, source revision, local changes, environment,
+account, release owner, and artifact. Run the relevant checks and inspect the
+actual public output. Exclude `.SYSTEMX`, private records, environment files,
+and credentials from application deployment bundles.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh deploy --dry-run
+```
+
+The plan lists configured checks, build, and deployment commands. Execute
+`deploy` only when the project-specific target and release authority are settled.
+The runner stops on a failed command, but it does not automatically commit,
+push, select an account, provision services, or verify a live release.
+
+After deployment, check the published artifact/release identifier and the
+relevant user journey in the target environment. Keep local test success, Git
+publication, provider deployment, and production acceptance distinct.
+
+## Common messages
+
+| Message or symptom | Meaning and next action |
+| --- | --- |
+| Python is unavailable | Install or select Python 3.9+ for the CLI, or continue using the documents directly. |
+| `No project.json` | Run `init`, then configure actual project commands. |
+| `project.json already exists` | Initialization preserved the existing file; edit that file deliberately. |
+| No project checks configured | Add real checks before `check`, `build`, or `deploy`. |
+| Executable unavailable | Verify the selected runtime, PATH, executable permission, and project-relative script path. |
+| Unknown task owner | Register the worker before assigning its ID. |
+| Milestone not declared | Add the ID to the master-plan table before using `--milestone`. |
+| Depends on unfinished work | Complete the prerequisite or correct an inaccurate dependency before starting the task. |
+| Invalid task transition | Follow the transition table in [Task workflow](Task-Workflow). |
+| Generated work page is stale | Review the canonical ledger, run `refresh-work`, then `validate`. |
+| Context output is truncated | Read the named file or `task-show` record directly. |
+
+## Recover a coordination lock
+
+Task and registry writes use `.SYSTEMX/state/coordination.lock` to serialize
+CLI writers in one checkout. A second writer fails instead of overwriting a
+concurrent update.
+
+If a process exits unexpectedly, the empty lock directory can remain. First
+establish that no writer is still running. Only then remove that stale empty
+directory, inspect the canonical records, regenerate work views, and validate.
+Do not delete task records, agent notes, or unrelated runtime files as recovery.
+
+Atomic replacement protects individual file writes. The ledger and generated
+views are not one distributed transaction; if interruption leaves a stale view,
+`validate` detects it and `refresh-work` rebuilds it from valid records.
+
+## Reconcile a Git merge
+
+Coordinate shared writes through Agent 0. Resolve the canonical task ledger and
+agent registry first, preserving IDs, owners, dependencies, evidence, and coherent
+history. Review agent notes and shared-memory changes by their sources.
+
+Then run:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh refresh-work
+bash .SYSTEMX/SYSTEMX.sh validate
+```
+
+The local coordination lock does not serialize separate machines or independent
+Git worktrees. Use normal review and merge discipline for those environments.
+
+## Upgrade an adopted project
+
+Compare the upstream template version and changelog with the project's copy.
+Merge the relevant standards and tooling while preserving `project.json`, the
+master plan, task history, agent registry, memory, and private runtime data.
+Do not replace an active `.SYSTEMX` wholesale with a blank template.
+
+## Incidents and sensitive information
+
+Use the project's own incident owner, escalation route, and recovery plan.
+Preserve sanitized evidence, contain the issue, verify recovery, and record the
+follow-up work. Rotate exposed secrets; removing a file alone does not revoke
+a credential. Keep private reports and customer data out of public issues and
+memory records.
+
+For more detail, read the checked-in
+[operations guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/OPERATIONS.md)
+and [recovery playbook](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/AI/RECOVERY-PLAYBOOK.md).

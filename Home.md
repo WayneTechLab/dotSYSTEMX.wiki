@@ -1,1 +1,63 @@
-Welcome to the dotSYSTEMX wiki!
+# dotSYSTEMX documentation
+
+**A portable operating standard for human and AI-assisted projects.**
+
+dotSYSTEMX gives a project one versioned `.SYSTEMX` folder for shared context,
+master planning, task tracking, Agent 0 coordination, and durable memory. This
+wiki explains how to adopt that folder and use it throughout a project's life.
+
+[Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate) ·
+[Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
+[Getting started](Getting-Started) · [Command reference](Command-Reference)
+
+## Choose your starting point
+
+| Your goal | Start here |
+| --- | --- |
+| Adopt SYSTEMX in a new or existing project | [Getting started](Getting-Started) |
+| Coordinate a primary agent and scoped workers | [Agent 0 and subagents](Agent-0-and-Subagents) |
+| Organize project context, milestones, and LLM memory | [Planning and memory](Planning-and-Memory) |
+| Track work from TODO to reviewed completion | [Task workflow](Task-Workflow) |
+| Find syntax and flags | [Command reference](Command-Reference) |
+| Connect existing checks, builds, and deployment scripts | [Configuration and quality](Configuration-and-Quality) |
+| Resolve setup issues or prepare a release | [Operations and troubleshooting](Operations-and-Troubleshooting) |
+| Improve the reusable template | [Contributing](Contributing) |
+
+## The operating model
+
+1. **Establish context.** Record purpose, constraints, and authoritative sources.
+2. **Define outcomes.** Connect master-plan milestones to concrete acceptance criteria.
+3. **Assign work.** Agent 0 gives each task an owner, scope, and dependencies.
+4. **Work and verify.** Capture relevant changes, checks, and evidence.
+5. **Review and remember.** Accept completed work and preserve the facts needed
+   for the next session.
+
+The template is stack-neutral. Documentation works without a runtime; optional
+CLI tools require Python 3.9+ and use only the standard library. Your project
+supplies its own development tools and configured commands.
+
+## Sources of truth
+
+The wiki teaches the workflow. The project's checked-in `.SYSTEMX` files hold
+its actual state. Start or resume at
+[START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md).
+Task status belongs in `WORK/TASKS.json`; generated status pages are views of
+that ledger. Memory supplies context and evidence references, while live state
+still needs verification.
+
+These guides describe template **1.1.0**. Consult the
+[version file](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/VERSION)
+and [changelog](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/CHANGELOG.md)
+when working with a different revision.
+
+## Scope and license
+
+dotSYSTEMX provides project records, standards, and optional command tools. It
+does not start agent processes, provide an application framework, or grant
+authority to external services. Project records ship blank, with only the
+`agent.0` coordinator role registered.
+
+Maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab) and distributed
+under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE).
+Its [source provenance](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json)
+records the relationship to the original SFWA-WTL-TEMPLATE operating folder.

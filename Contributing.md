@@ -1,0 +1,63 @@
+# Contributing
+
+Contributions should make `.SYSTEMX` clearer, more reliable, or easier to adopt
+while preserving its stack-neutral scope.
+
+## Useful contributions
+
+- Corrections to instructions, examples, links, or error explanations.
+- Focused fixes supported by a reproducible failure and relevant verification.
+- Improvements to task consistency, context loading, or project portability.
+- Simpler standards and templates that solve a demonstrated project need.
+
+Discuss changes that introduce a new runtime, hosted service, mandatory provider,
+or major coordination model before implementing them. Keep application-specific
+features and individual project records out of the reusable base.
+
+## Development workflow
+
+1. Inspect the current standard, relevant code, and existing tests.
+2. Use a branch or fork for the scoped change.
+3. Keep reusable project records blank. Exercise task and agent workflows in
+   temporary copies rather than adding sample work to the distributed ledger.
+4. Update affected documentation alongside behavior.
+5. Run the relevant verification and explain the result in the pull request.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh validate
+python3 -B -m unittest discover -s .SYSTEMX/tests -v
+git diff --check
+```
+
+For documentation changes, also check the actual links, command examples, and
+rendered GitHub page. Do not add a test merely to repeat static prose.
+
+## Pull requests and bug reports
+
+Describe the concrete problem, resulting behavior, and evidence that the change
+works. Include reproduction steps, the affected template version, operating
+system/runtime where relevant, and sanitized output. Record limitations instead
+of implying broader coverage than the checks provide.
+
+Use the [issue tracker](https://github.com/WayneTechLab/dotSYSTEMX/issues) for
+ordinary bugs and proposals. Keep secrets, credentials, customer data, and
+private security details out of public reports.
+
+## Maintain documentation sources
+
+The root README introduces the distribution. The `.SYSTEMX` documents remain
+self-contained for people copying the operating folder into another project.
+The wiki provides longer guides and links back to canonical files.
+
+GitHub stores wiki content in its own Git repository. Maintainers can edit it
+locally and push changes to its default branch, following
+[GitHub's wiki editing guide](https://docs.github.com/en/communities/documenting-your-project-with-wikis/adding-or-editing-wiki-pages).
+Update related guide pages and navigation together.
+
+## License and provenance
+
+Contributions are made to the independent `WayneTechLab/dotSYSTEMX` repository.
+The original upstream template remains separately maintained. Preserve the
+[MIT license notice](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)
+and keep [SOURCE.json](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json)
+accurate about the original source and extraction scope.
