@@ -31,11 +31,20 @@ Verified source: `7fd3823`. Both [main CI](https://github.com/WayneTechLab/dotSY
 and [Alpha1 CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37235013536)
 passed all six platform jobs (Windows, macOS, and Linux; Python 3.9 and 3.13).
 The local 143-test suite passed with five filesystem-dependent skips. Documentation
-checks covered 44 wiki pages, 86 repository Markdown files, 793 local/wiki links
+checks covered 44 wiki Markdown files (42 content pages plus sidebar/footer),
+86 repository Markdown files, 793 local/wiki links
 and anchors, 124 distinct shell examples parsed against the current commands,
 and all ten embedded Mermaid diagrams. Three current infographic assets were
 rendered and visually inspected. Packaged upgrade, customized-policy preservation,
 child isolation, replay reuse, and reversible uninstall/restore checks passed.
+
+After publication, all 44 wiki Markdown files, the README, three current PNG
+infographics, and four release assets were downloaded without authentication and
+matched the reviewed files. Release checksums passed. The public wheel installed
+successfully in an isolated environment, installed the exact public template
+version with both new portable guides, and passed role activation, structural
+validation, and the 100-question policy check. The verification package and CLI
+were then removed from that temporary environment.
 
 ## Reproducible setup
 
