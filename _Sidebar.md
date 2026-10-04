@@ -1,48 +1,53 @@
-**.SYSTEMX · Alpha**
+**DOT SYSTEMX · User manual**
 
-- [Documentation home](Home)
-- [About .SYSTEMX](About)
-- [Technical Guide](Technical-Guide)
-- [Stack Guide](Stack-Guide)
+- [Manual home](Home)
+
+**1. Start here**
+
+- [Choose a workspace](Getting-Started)
+- [First-time setup](First-Time-Setup)
+- [Daily workflow](Daily-Workflow)
+- [New chat setup prompt](New-Chat-Setup-Prompt)
+- [Prompt cookbook](Prompt-Cookbook)
+
+**2. Work and continuity**
+
+- [Planning and memory](Planning-and-Memory)
+- [Task workflow](Task-Workflow)
+- [Agent 0 and subagents](Agent-0-and-Subagents)
+- [Evidence and acceptance](Evidence-and-Acceptance)
+- [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work)
 - [Tokens, cost, and time](Tokens-Cost-and-Time)
-- [Getting started](Getting-Started)
-- [Standard format](Standard-Format)
 
-**Setup and versions**
+**3. Setup and maintenance**
 
-- [First-Time Setup](First-Time-Setup)
-- [New Chat Setup Prompt](New-Chat-Setup-Prompt)
-- [Uninstall and Cleanup](Uninstall-and-Cleanup)
 - [Project / VS Code](Setup-Project)
 - [OS directory](Setup-Directory)
 - [Google Drive](Setup-Google-Drive)
 - [LLM chat](Setup-LLM-Chat)
 - [Exact casing and alias](Exact-Case-and-Alias)
 - [Installation and updates](Installation-and-Updates)
+- [Upgrading](Upgrading)
+- [Uninstall and cleanup](Uninstall-and-Cleanup)
+
+**4. Advanced reference**
+
+- [Standard format](Standard-Format)
+- [Technical Guide](Technical-Guide)
+- [Stack Guide](Stack-Guide)
 - [Library integration](Library-Integration)
-- [Release policy](Release-Policy)
-- [Versions and changelog](Versions-and-Changelog)
-
-**Project workflow**
-
-- [Agent 0 and subagents](Agent-0-and-Subagents)
-- [Planning and memory](Planning-and-Memory)
-- [Task workflow](Task-Workflow)
-- [Evidence and acceptance](Evidence-and-Acceptance)
-
-**Reference and operations**
-
 - [Command reference](Command-Reference)
 - [Configuration and quality](Configuration-and-Quality)
 - [Operations and troubleshooting](Operations-and-Troubleshooting)
-- [Upgrading](Upgrading)
-- [Contributing](Contributing)
 - [Security and support](Security-and-Support)
 
-**Project links**
+**5. Project information**
 
-- [Repository](https://github.com/WayneTechLab/dotSYSTEMX)
-- [Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate)
-- [Start/resume instructions](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md)
-- [Changelog](Versions-and-Changelog)
-- [MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)
+- [About and founder's note](About)
+- [Release policy](Release-Policy)
+- [Versions and changelog](Versions-and-Changelog)
+- [Contributing](Contributing)
+
+[Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
+[Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate) ·
+[MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE)

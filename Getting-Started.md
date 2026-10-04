@@ -98,3 +98,7 @@ Project setup is ready when context is recorded, selected tools are available,
 configured checks pass, and local run/build instructions are reproducible.
 Production acceptance additionally requires the applicable release steps in
 [OPERATIONS.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/OPERATIONS.md). A template validation pass proves neither state.
+
+Continue with [Daily workflow](Daily-Workflow), then use the
+[Prompt cookbook](Prompt-Cookbook) to ask your assistant to execute, review, or
+checkpoint a task. The [manual home](Home) provides the full reading order.

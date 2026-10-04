@@ -1,99 +1,101 @@
-# .SYSTEMX documentation
+# .SYSTEMX user manual
 
-> **ALPHA — USE AT YOUR OWN RISK.** `.SYSTEMX` is experimental and may change daily.
-> Pin a reviewed release, keep recoverable backups, and validate it in your project.
-> Template checks do not certify production readiness. See [release policy](Release-Policy).
+**DOT SYSTEMX keeps a project's objective, work, evidence, and memory connected.**
+Use this manual to install the folder, complete a first task, and maintain
+continuity across AI chats and agents. Start with the basics below; advanced
+coordination and operational details follow them.
 
-**Current alpha: [1.6.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+> **ALPHA — USE AT YOUR OWN RISK.** Experimental and subject to daily change.
+> Pin reviewed defaults, retain recoverable backups, and validate them in your
+> project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**A portable operating standard for human and AI-assisted projects.**
-
-.SYSTEMX gives a project one versioned `.SYSTEMX` folder for shared context,
-master planning, task tracking, Agent 0 coordination, and durable memory. This
-wiki explains how to adopt that folder and use it throughout a project's life.
-
-[Use this template](https://github.com/WayneTechLab/dotSYSTEMX/generate) ·
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
-[Getting started](Getting-Started) · [Command reference](Command-Reference)
+[First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt)
 
-**The directory name is exactly `.SYSTEMX` on every platform.** Keep the leading
-dot and uppercase letters. An optional local `.systemx -> .SYSTEMX` alias routes
-lowercase access to the same records. See [exact casing and alias setup](Exact-Case-and-Alias).
+## 1. Understand the working model
 
-## Tokens, money, and processing time
+One project has one canonical **`.SYSTEMX`** folder. It holds the project's
+context, Master Plan, tasks, accepted facts, and agent notes. Agent 0 coordinates
+that information and reviews results. Your assistant's app, CLI, or IDE supplies
+the tools and actual running agents.
 
-Focused current context, scoped worker memory, and a single task ledger can reduce
-repeated input and avoidable searches, planning, and tool calls. Fewer billable
-tokens can lower usage-based API costs; fewer repeated steps can save time. Results
-depend on the model, cache, output, tools, and workflow. There is no fixed savings
-guarantee. The [efficiency guide](Tokens-Cost-and-Time) explains the mechanisms,
-an illustrative calculation, and how to compare accepted outcomes fairly.
+The daily loop is **understand → plan → work → verify → review → checkpoint**.
+A new session reads the saved state, checks what has changed, and continues the
+next incomplete step. The same format can support software, research, operations,
+or another process with clear outcomes and evidence.
 
-## Choose your starting point
-
-| Your goal | Start here |
+| Start here | What you will learn |
 | --- | --- |
-| Review alpha maturity, version pins, and migration | [Release policy](Release-Policy) |
-| Get help or report a security issue | [Security and support](Security-and-Support) |
-| Learn the purpose, ownership, and design principles | [About .SYSTEMX](About) |
-| Understand internals and lifecycle behavior | [Technical Guide](Technical-Guide) |
-| Choose runtimes and integrate an existing project stack | [Stack Guide](Stack-Guide) |
-| Set up a project for the first time | [First-Time Setup](First-Time-Setup) |
-| Copy a prompt to set up a new project or resume in another chat | [New Chat Setup Prompt](New-Chat-Setup-Prompt) |
-| Remove, restore, and verify installation cleanup | [Uninstall and Cleanup](Uninstall-and-Cleanup) |
-| Understand canonical records and distribution requirements | [Standard format](Standard-Format) |
-| Adopt SYSTEMX in a project, OS directory, Drive folder, or chat | [Getting started](Getting-Started) |
-| Install, lock a version, or update defaults without replacing local files | [Installation and updates](Installation-and-Updates) |
-| Add SYSTEMX as a CLI or Python library | [Library integration](Library-Integration) |
-| Coordinate a primary agent and scoped workers | [Agent 0 and subagents](Agent-0-and-Subagents) |
-| Organize project context, milestones, and LLM memory | [Planning and memory](Planning-and-Memory) |
-| Track work from TODO to reviewed completion | [Task workflow](Task-Workflow) |
-| Find syntax and flags | [Command reference](Command-Reference) |
-| Connect existing checks, builds, and deployment scripts | [Configuration and quality](Configuration-and-Quality) |
-| Resolve setup issues or prepare a release | [Operations and troubleshooting](Operations-and-Troubleshooting) |
-| Review what each kind of verification actually proves | [Evidence and acceptance](Evidence-and-Acceptance) |
-| Merge an update while preserving active work | [Upgrading](Upgrading) |
-| Improve the reusable template | [Contributing](Contributing) |
+| [Getting started](Getting-Started) | Choose a project, directory, Drive, or chat workspace |
+| [First-time setup](First-Time-Setup) | Preview installation, add project facts, and verify setup |
+| [Daily workflow](Daily-Workflow) | Take a task from an objective to reviewed completion |
+| [New chat setup prompt](New-Chat-Setup-Prompt) | Copy a prompt to adopt the format or resume in another chat |
+| [Prompt cookbook](Prompt-Cookbook) | Ask for solo work, Agent 0 with subagents, review, and recovery |
 
-## The operating model
+## 2. Use the records consistently
 
-1. **Establish context.** Record purpose, constraints, and authoritative sources.
-2. **Define outcomes.** Connect master-plan milestones to concrete acceptance criteria.
-3. **Assign work.** Agent 0 gives each task an owner, scope, and dependencies.
-4. **Work and verify.** Capture relevant changes, checks, and evidence.
-5. **Review and remember.** Accept completed work and preserve the facts needed
-   for the next session.
+| Guide | Responsibility |
+| --- | --- |
+| [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
+| [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
+| [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
+| [Evidence and acceptance](Evidence-and-Acceptance) | Define what each check proves and when work is actually done |
+| [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work) | Sustain direction across many tasks, interruptions, and handoffs |
+| [Tokens, cost, and time](Tokens-Cost-and-Time) | Understand possible savings and measure accepted outcomes fairly |
 
-The template is stack-neutral. Documentation works without a runtime; optional
-CLI tools require Python 3.9+ and use only the standard library. Your project
-supplies its own development tools and configured commands.
+Use `WORK/TASKS.json` as the task-status authority. `WORK/FOCUS.json` selects the
+current objective and task/checkpoint pointers; generated `CURRENT.md` summarizes
+them. Generated TODO, WORKING-ON, BLOCKED, REVIEW, DONE, and CANCELLED pages are
+views of the ledger. “Global” refers to shared context within this project.
 
-## Sources of truth
+Begin each session with the selected defaults' `START-HERE.md`. In managed
+installations, the chosen defaults live in a versioned cache while project
+records remain in the outer `.SYSTEMX` folder. See [Standard format](Standard-Format).
 
-The wiki teaches the workflow. The project's checked-in `.SYSTEMX` files hold
-its actual state. Start or resume at
-[START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/START-HERE.md).
-Task status belongs in `WORK/TASKS.json`; generated status pages are views of
-that ledger. `WORK/FOCUS.json` selects the objective and task/checkpoint pointers;
-`CURRENT.md` is generated from those canonical records. Memory supplies context
-and evidence references, while live state
-still needs verification.
+## 3. Choose and maintain your installation
 
-These guides describe template **1.6.0-alpha.1**. See [Versions and changelog](Versions-and-Changelog)
-for release IDs and exact setup URLs. Each managed project selects its own
-default version and update policy without replacing its project records.
+| Location or operation | Guide |
+| --- | --- |
+| Repository / VS Code project | [Project setup](Setup-Project) |
+| Windows, macOS, or Linux directory | [Directory setup](Setup-Directory) |
+| Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
+| LLM chat with attachments or file tools | [Chat setup](Setup-LLM-Chat) |
+| Exact spelling and optional lowercase alias | [Exact casing and alias](Exact-Case-and-Alias) |
+| Install, pin, select defaults, and opt into startup updates | [Installation and updates](Installation-and-Updates) |
+| Preserve records during migration | [Upgrading](Upgrading) |
+| Inspect logs, remove an install, and restore its backup | [Uninstall and cleanup](Uninstall-and-Cleanup) |
 
-## Scope and license
+Keep the exact name **`.SYSTEMX`**, including the dot and uppercase letters.
+The public distribution contains blank project records and only the `agent.0`
+role. Populate your own project's copy. An empty ledger means no tasks have been
+recorded; it does not mean the project is complete.
 
-.SYSTEMX provides project records, standards, and optional command tools. It
-does not start agent processes, provide an application framework, or grant
-authority to external services. Project records ship blank, with only the
-`agent.0` coordinator role registered.
-SYSTEMX is a project-maintained operating convention, not an external certification.
-Use `validate --template` to check a pristine distribution and `validate` for an
-adopted project. See the [format guide](Standard-Format) for the distinction.
+## 4. Integrate and operate
 
-Maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab) and distributed
-under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE).
-Its [source provenance](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json)
-records the relationship to the original SFWA-WTL-TEMPLATE operating folder.
+| Advanced reference | Use it for |
+| --- | --- |
+| [Technical Guide](Technical-Guide) | File layout, manager internals, boundaries, and extension design |
+| [Stack Guide](Stack-Guide) | Connect an existing application's tools and commands |
+| [Library integration](Library-Integration) | Use the optional Python package and CLI |
+| [Configuration and quality](Configuration-and-Quality) | Register real checks, builds, and authorized delivery commands |
+| [Command reference](Command-Reference) | Find exact syntax and flags |
+| [Operations and troubleshooting](Operations-and-Troubleshooting) | Diagnose conflicts, failures, and interrupted work |
+| [Security and support](Security-and-Support) | Handle private records, report issues, and get help |
+
+Plain documents need no runtime. Optional tools require Python 3.9+ and use its
+standard library. The format supplies neither a model nor a background worker,
+cloud application, or MCP server. Recorded roles and scopes do not grant access
+to external services or authenticate an agent.
+
+## 5. Project background and releases
+
+Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEMX,
+its connection to the larger Firebase/Google Cloud template, and its long-term
+goal. [Contributing](Contributing) explains how to improve this public standard.
+
+This manual describes the **1.6.0-alpha.1** tool and format, with documentation
+clarifications published separately. Exact release IDs, downloads, and changes
+belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
+project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
+maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab). Adoption and
+template validation do not certify a downstream project's production readiness.

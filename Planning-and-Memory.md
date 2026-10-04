@@ -99,3 +99,8 @@ Project files provide persistent context when a later session reads them. They
 do not provide automatic model recall, prove current runtime state, or override
 current instructions. Keep credentials, personal data, and private transcripts
 out of reusable or public memory records.
+
+For projects spanning many sessions, follow [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work).
+It explains bounded batches, stale evidence, interrupted jobs, ledger growth,
+and why checkpointing is part of continuing the same accepted plan. Copy a
+resume or handoff request from [Prompt cookbook](Prompt-Cookbook).

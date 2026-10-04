@@ -63,6 +63,24 @@ tag remains the repeatable reference for that published template snapshot.
 
 ## 1.6.0-alpha.1 — Alpha1
 
+### Manual and homepage update — 2026-10-04
+
+- Added the founder's origin story, DOT SYSTEMX name, and relationship to the
+  larger Firebase/Google Cloud template on the README and About page.
+- Reorganized the wiki as a manual: setup, daily use, prompts, coordination,
+  long-running work, efficiency, and advanced operations.
+- Added Daily Workflow, Prompt Cookbook, and Anti-Drift and Long-Running Work.
+- Expanded harness discovery, task-to-worker routing, logging, review, and
+  recovery guidance. Explained the prompt-requested ceiling of ten subagents.
+- Clarified the 10,000+ event continuity ambition, current file-based scaling
+  limits, and measurement of token/time/cost outcomes.
+
+This is a documentation update. The tool, portable template, package version,
+release tag, and published release assets remain **1.6.0-alpha.1**. New manual
+examples explain existing features; no runtime worker default or scheduler was added.
+
+### Release changes
+
 - Consolidated all existing template branches into `Alpha1`, retaining `main`
   as the default public branch and preserving branch history.
 - Declared alpha maturity, use-at-own-risk status, and possible daily changes

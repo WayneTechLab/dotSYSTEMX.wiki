@@ -1,52 +1,113 @@
 # About .SYSTEMX
 
-> **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
+**DOT SYSTEMX is an open project operating format for people and AI assistants.**
+It keeps purpose, plans, task ownership, evidence, and reusable knowledge in a
+portable `.SYSTEMX` folder. The aim is continuity: make it easier to resume
+useful work without losing the objective or repeatedly reconstructing the past.
 
-`.SYSTEMX` is an open, reusable project operating format for people and AI
-assistants. Its purpose is continuity: keep project context, accepted outcomes,
-current work, evidence, and learned facts available across sessions and tools.
-The name is the exact folder name, including the leading dot and uppercase letters.
+For practical instructions, begin with the [user manual](Home),
+[first-time setup](First-Time-Setup), and [daily workflow](Daily-Workflow).
 
-## Why it exists
+> **Alpha: use at your own risk; may change daily.** See [Release policy](Release-Policy).
 
-Long conversations can bury decisions, split task status across messages, and
-cause new sessions to repeat work. `.SYSTEMX` gives those facts explicit homes:
-Global context for shared project knowledge, a Master Plan for outcomes, a task
-ledger for state and evidence, and scoped memory for the project and its agents.
-Focused handoffs can reduce repeated input and rework; see the
-[token, cost, and time guide](Tokens-Cost-and-Time) for the mechanisms and limitations.
+## A note from the founder
 
-## Principles
+I started `.SYSTEMX` as a way to keep my local scripts and TODO folder in sync
+while working on a project. I wanted one place to see what needed doing, what
+was underway, and what had actually been completed.
 
-- Keep one canonical record for each responsibility and generate status views.
-- Preserve user files, existing decisions, evidence, and task history during updates.
-- Start new projects from blank records rather than inheriting someone else's backlog.
-- Let Agent 0 coordinate review while keeping worker context scoped to assignments.
-- Make version choice explicit, with manual updates and pins by default.
-- Make installation changes inspectable and removal reversible, with local logs.
-- Work across editors, operating systems, cloud folders, and LLMs without choosing
-  a product stack or granting external-service authority.
+Over the last year, that folder has evolved into a reusable standard for
+agentic coding. As more of the work moved through AI assistants, the problem
+became larger than a task list. An assistant needed to retain the project's
+purpose, understand decisions already made, continue from a reliable checkpoint,
+and work with other agents without losing track of ownership or evidence.
 
-The format is a project-maintained convention, not an externally certified
-industry standard. Agent role files do not launch processes, authorize delegation,
-create automatic cross-project memory, or guarantee delivery quality. The project
-must supply requirements, actual checks, and acceptance evidence.
+My main goal is to keep the AI or LLM from drifting, reduce repeated token use,
+and maintain continuity through 10,000 or more task-based events until a
+process, idea, or application reaches its agreed outcome. I want a new session
+to pick up the work with enough context to move forward, while keeping decisions
+and progress inspectable by the person responsible for the project.
 
-## Ownership, license, and provenance
+The system grew within a much larger Firebase and Google Cloud template.
+Extracting `.SYSTEMX` made the operating format usable on its own. You can keep
+your own stack and tools while adopting the same planning, Agent 0 coordination,
+logging, and memory conventions.
 
-Maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab), `.SYSTEMX` is
-published under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE). The standalone format was curated
-from the operating folder in
-[SFWA-WTL-TEMPLATE](https://github.com/WayneTechLab/SFWA-WTL-TEMPLATE).
-[SOURCE.json](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json) records the original scope and revision. The public
-template excludes the original application's content and historical project state.
-Preserve the license and attribution when redistributing it.
+## What the name means
 
-The repository is [WayneTechLab/dotSYSTEMX](https://github.com/WayneTechLab/dotSYSTEMX).
-The Python distribution is `dotsystemx`; its import and command are `systemx`.
-Those identifiers do not change the canonical `.SYSTEMX` folder name.
+“DOT SYSTEMX” is the spoken name of the folder **`.SYSTEMX`**. The dot comes from
+the convention of hiding dot-prefixed names in ordinary Unix-style listings,
+used on macOS and Linux. For example, the [GNU `ls` manual](https://www.gnu.org/software/coreutils/manual/html_node/Which-files-are-listed.html)
+documents omission of leading-dot names by default. Windows has a separate
+[hidden file attribute](https://learn.microsoft.com/windows-server/administration/windows-commands/attrib).
 
-Begin with [first-time setup](First-Time-Setup). Read the [Technical Guide](Technical-Guide)
-for architecture and the [Stack Guide](Stack-Guide) for integration boundaries.
-Release IDs and history live in the
-[Versions and changelog wiki](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Versions-and-Changelog).
+The name is always uppercase `.SYSTEMX` in paths and instructions. On a
+case-sensitive filesystem, a lowercase `.systemx` sibling can hold a separate
+set of records. The optional alias routes lowercase access to the canonical
+folder where supported; it is not a second installation. Follow
+[Exact casing and alias](Exact-Case-and-Alias) before resolving an existing conflict.
+Hiding a folder provides no encryption, access control, or automatic Git exclusion.
+
+## What the long-term goal means today
+
+“10,000+ task-based events” describes the ambition for sustained project
+continuity, not a published performance result or a promise that an unattended
+agent will finish an app. Assignments, status changes, checks, reviews, and
+handoffs are different kinds of progress; an event is not necessarily a task,
+a model turn, or a completed outcome.
+
+Today, `.SYSTEMX` supplies ordinary files and optional local tools. The ledger
+records task history; agents save evidence references and checkpoints. It does
+not automatically record every tool call, run an event queue, schedule future
+work, or provide a model's long-term recall. A later session must load the saved
+records. The [long-running work guide](Anti-Drift-and-Long-Running-Work) explains
+how to use bounded batches and the current implementation's scaling limits.
+
+## Agent 0, workers, and the host environment
+
+Agent 0 is the coordinator role. It maintains the plan, assigns scoped work,
+resolves dependencies, reviews results, and promotes accepted facts into shared
+memory. A worker owns its assignment and returns evidence and a clear handoff.
+The [Agent 0 manual](Agent-0-and-Subagents) covers the full workflow.
+
+The AI harness supplies actual model calls, file tools, agent processes,
+permissions, and runtime limits. A prompt can request up to ten subagents,
+but the harness may allow fewer, and a small task may need none. The template
+neither enforces that number nor authorizes delegation merely by registering a
+role. Use [Prompt cookbook](Prompt-Cookbook) for examples that make the scope clear.
+
+## Design principles
+
+- Give each responsibility one authoritative record and generate status views.
+- Keep the active context small enough to use, with links to the full evidence.
+- Separate verified facts, hypotheses, historical observations, and current state.
+- Make ownership, dependencies, acceptance, and the next action explicit.
+- Review worker results before integration and promotion into shared memory.
+- Preserve local records and earlier defaults during managed updates.
+- Respect the host environment's instructions, access limits, and project approvals.
+- Measure useful outcomes; more tasks, agents, or logs do not establish better work.
+
+These practices can reduce repeated context and avoidable rework. They do not
+guarantee lower bills, faster inference, correct output, or the absence of drift.
+See [Tokens, cost, and time](Tokens-Cost-and-Time) for measurement guidance.
+
+## Scope, provenance, and ownership
+
+The standalone format is stack-neutral. It includes no preconfigured Firebase
+application, Google Cloud deployment, business-specific workflow, or agent
+runtime. Its [source provenance](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json)
+records the extraction from [SFWA-WTL-TEMPLATE](https://github.com/WayneTechLab/SFWA-WTL-TEMPLATE).
+Each adopting project supplies its own facts, commands, infrastructure, and
+acceptance criteria. See [Stack Guide](Stack-Guide).
+
+The CLI and [Python library](Library-Integration) offer current integration
+points. An MCP adapter is a possible future extension; no MCP server ships with
+this release. Any extension needs explicit access controls, concurrency handling,
+and a tested mapping to the canonical records. See [Technical Guide](Technical-Guide).
+
+Maintained by **[Wayne Tech Lab LLC](https://github.com/WayneTechLab)** and released
+under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE).
+“Standard” means this project's reusable operating convention, not an external
+certification or a claim of industry-wide adoption. Retain the license and
+attribution when redistributing it. Keep populated private records out of the
+public template and shared examples.

@@ -4,6 +4,55 @@ Agent 0 is the coordinator recorded as `agent.0`. It can perform all work in a
 solo workflow or coordinate approved workers in an environment that supports
 delegation.
 
+Start with [Daily workflow](Daily-Workflow) for a solo task, or copy the
+[Agent 0 prompt](Prompt-Cookbook#finish-a-task-with-agent-0-and-subagents) to
+explicitly request delegation. The shipped default is a coordinator role and
+blank records; it is not a prestarted agent team.
+
+## Connect the folder to your harness
+
+An AI harness is the app, CLI, or IDE integration that runs the assistant and
+provides tools. `.SYSTEMX` holds the project's operating instructions and saved
+state. Connect the two deliberately:
+
+1. Open the intended project and verify its canonical `.SYSTEMX` directory.
+2. Follow its selected `START-HERE.md`. In a managed installation, read
+   `INSTALLATION.json` to locate the selected cached defaults; keep project
+   records in the outer `.SYSTEMX` directory.
+3. Merge the supplied [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
+   into the host repository's root `AGENTS.md` or the harness's equivalent if
+   needed. Preserve existing instructions and record this manual integration.
+   The installer does not add a root instruction file automatically.
+4. Ask the assistant to identify the instructions, selected version, project
+   record paths, current objective, and next task it actually loaded.
+5. Authorize subagents for the task when useful, and check the harness's actual
+   delegation capability, remaining capacity, and project permissions.
+
+Do not assume `.SYSTEMX/AGENTS.md` alone governs code elsewhere in the project.
+Codex loads project instructions according to its directory and discovery rules;
+see its [official AGENTS.md guide](https://developers.openai.com/codex/guides/agents-md/).
+Other assistants have their own discovery mechanisms.
+
+With subagent support available, Codex can launch workers through its delegation
+tools and display their activity in supported clients. Inspect those live agent
+threads and returned results to establish what actually ran. Client behavior and
+limits depend on the installed version and configuration; consult the
+[official subagent guide](https://developers.openai.com/codex/multi-agent/).
+If delegation is unavailable, Agent 0 can perform the same scoped work serially.
+
+## Interpret “up to 10 subagents”
+
+The [example prompt](Prompt-Cookbook) requests up to ten concurrently active
+subagents across its delegation tree, in addition to Agent 0. This is a ceiling
+chosen by that prompt, not a template setting or a requirement to launch ten.
+Use fewer when appropriate, count nested workers, and obey lower harness limits.
+The ten-task limit in current focus is unrelated to worker concurrency.
+
+Choose independent assignments that justify the coordination cost. Reuse a
+suitable worker when its scope still fits. Dependent steps and contested writes
+need serial ownership. More workers consume additional model and tool resources;
+compare accepted outcomes using [Tokens, cost, and time](Tokens-Cost-and-Time).
+
 ## Responsibilities
 
 | Responsibility | Agent 0 | Subagent |
@@ -18,11 +67,22 @@ The registry is a record of roles. It is not a process supervisor, authenticatio
 system, or permission grant. Your chosen agent tool starts workers, delivers
 instructions, and reports their actual runtime state.
 
+Agent 0 is a role, not a required model name or provider. Each harness may use
+different runtime agent identifiers. Keep a mapping from task ID and `.SYSTEMX`
+agent ID to the live job/thread handle in the coordinator checkpoint, with the
+observed revision, owned resources, status, and next action. Do not add invented
+fields to the canonical JSON schemas to store that mapping.
+
 ## Register a worker
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh agent-add agent.1 --role test
 ```
+
+These shell examples use the folder's launcher. For a managed installation,
+prefer `systemx run --target "/path/to/project" --offline -- COMMAND` to use the
+selected defaults explicitly; for example, replace `COMMAND` with
+`agent-add agent.1 --role test`. Registering the role still does not launch it.
 
 This creates a registry entry and `.SYSTEMX/AGENTS/agent.1/MEMORY.md`. Repeating
 the command for an existing agent fails without overwriting its notes.
@@ -64,6 +124,28 @@ that worker's notes, and a summary of its open tasks. It does not preload other
 workers' memory or the entire session archive. Use `task-show` to read full
 acceptance criteria and dependency IDs, then inspect those dependency records
 as needed.
+
+## Dispatch, routing, and logs
+
+After preparing a packet, Agent 0 sends it through the harness's real delegation
+tool. Record `in_progress` when work actually starts, rather than when a role is
+merely registered. Collect progress and terminal results through the returned
+job handle. In the return report, require the task ID, scope, changed artifacts,
+checks and evidence, limitations, and exact next action.
+
+| Record | How it is maintained | What it proves |
+| --- | --- | --- |
+| Task state and history | Agent 0 uses the ledger commands; status pages regenerate | Recorded assignments, transitions, and review references |
+| Worker memory and reports | Workers save scoped notes and evidence references | What that worker observed and handed off |
+| Project checkpoint and memory | Agent 0 records the handoff and promotes reviewed facts | Accepted project knowledge and a resume point |
+| Harness job/thread state | The host exposes running jobs and results | Observed execution state in that harness |
+| Installation operation receipts | Manager operations write local receipts | Install/update/removal activity, not every development action |
+
+`.SYSTEMX` does not automatically copy every chat, tool call, or worker response
+into memory. The assistant must write relevant records and verify the write.
+Optional message envelopes can help an integration route reports, but the
+template includes no message bus or agent supervisor. Task truth stays in the
+canonical ledger. Keep secrets and unnecessary transcripts out of saved packets.
 
 ## Review and integration
 

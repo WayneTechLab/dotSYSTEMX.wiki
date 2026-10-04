@@ -7,6 +7,20 @@ which model is used, caching, generated output, tool calls, and task difficulty.
 There is no automatic token compressor, billing integration, or measured savings
 claim built into this template.
 
+## A practical example
+
+Imagine resuming a feature after a week away. A transcript may contain several
+abandoned approaches, raw test output, and repeated explanations. A maintained
+handoff can instead point to the accepted requirement, current revision, two
+open tasks, the relevant check result, and the next action. The assistant still
+opens the underlying evidence when needed, but it has a clearer starting point.
+
+The potential saving comes from avoiding unnecessary rediscovery and rework.
+Keeping the original acceptance criteria visible also helps detect drift before
+it becomes another implementation cycle. Follow [Daily workflow](Daily-Workflow)
+and [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work) to create
+those records as part of actual work.
+
 ## Where the benefit comes from
 
 | Mechanism | Potential benefit | Required practice |
@@ -69,3 +83,22 @@ and a focused `.SYSTEMX` handoff. Include the cost of generating and maintaining
 the handoff. Use several runs and report variation, not just the fastest result.
 Accept a smaller packet only if the resulting work still meets the same criteria.
 Store sanitized measurements in the adopted project, never in the blank template.
+
+Compare total usage across Agent 0 and every worker, including failed runs,
+retries, integration, review, and checkpoint maintenance. Parallel work can
+finish sooner while costing more. A requested ten-worker ceiling is a capacity
+limit, not an efficiency target. Start with the workers the task needs.
+
+| Measure | Record for both approaches |
+| --- | --- |
+| Accepted outcome | Same requirement and evidence standard |
+| Context and generation | Provider-reported input, cached input, output, and any separately reported usage |
+| Coordination | Number of workers, packet preparation, reviews, and retries |
+| Tools and time | Tool calls and wall-clock time through accepted completion |
+| Rework and drift | Reopened work, repeated investigation, and unapproved scope changes |
+| Total cost | Applicable usage charges across the complete workflow |
+
+Do not add a separately reported token category twice if the provider already
+includes it in another usage field. Use the provider's current accounting rules.
+Keep comparisons illustrative until you have reproducible measurements from
+your own project. No usage data is collected or uploaded by `.SYSTEMX` itself.

@@ -117,3 +117,12 @@ Save the [uninstall/restore instructions](Uninstall-and-Cleanup) with the handof
 
 Menu option 13 opens this guide. Option 14 opens the removal guide. Selecting
 these guide entries makes no setup or removal changes.
+
+## 6. Complete a first task
+
+Follow [Daily workflow](Daily-Workflow) to create a bounded task, set current
+focus, record actual evidence, review completion, and leave a checkpoint.
+Use [Agent 0 and subagents](Agent-0-and-Subagents#connect-the-folder-to-your-harness)
+to verify instruction discovery and connect the records to your assistant.
+The [Prompt cookbook](Prompt-Cookbook) has requests for solo work, authorized
+subagents, review, and recovery.

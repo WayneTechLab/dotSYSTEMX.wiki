@@ -142,3 +142,11 @@ a clear checkpoint for the next session.
 
 Keep session exports and project records according to that project's privacy and
 retention rules. For removal, use [Uninstall and Cleanup](Uninstall-and-Cleanup).
+
+## After setup
+
+Use [Daily workflow](Daily-Workflow) for the first task and
+[Prompt cookbook](Prompt-Cookbook) for execution, review, and checkpoint prompts.
+To request Agent 0 with up to ten subagents, copy its explicit delegation prompt
+and read [Agent 0 and subagents](Agent-0-and-Subagents). That requested ceiling
+is subject to the harness's available capacity; setup itself starts no workers.

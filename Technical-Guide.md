@@ -92,6 +92,38 @@ No MCP server, daemon, remote agent mesh, OAuth registration, or cloud sync engi
 is currently installed. Extensions must define ownership, authorization, logs,
 and removal behavior rather than implying that the template grants those powers.
 
+### Designing a future adapter
+
+Keep any new harness or MCP adapter behind the existing project boundary:
+
+- Resolve one explicit project and selected default version for each operation.
+- Separate bounded reads, proposed changes, and authorized writes. Honor the
+  host's permissions; role names and reviewer strings are not credentials.
+- Use canonical commands and record formats. Map runtime job IDs in coordination
+  notes instead of creating a competing task database without a migration plan.
+- Serialize writes across the adapter's actual deployment. The current local
+  lock is not a distributed lock across machines, worktrees, or Drive copies.
+- Make retries safe to reconcile: inspect the previous result before repeating
+  a task creation, file write, or external action. Log enough to recover it.
+- Define privacy, retained evidence, version compatibility, and removal of any
+  extra integration files, services, or credentials the adapter installs.
+
+These are extension requirements, not capabilities of a shipped MCP server.
+The current integration surface is the [library and CLI](Library-Integration).
+
+## Task scale and context scale
+
+The task tool reads the JSON ledger as a whole and writes it back while updating
+generated views. Bounded context output limits what an assistant initially sees;
+it does not make storage or validation independent of ledger size. Histories,
+evidence references, and generated status pages grow with recorded work.
+
+The 10,000+ task-event goal concerns project continuity. It is not a throughput
+benchmark, task queue, or automatic archival feature. Measure representative
+large ledgers in the target environment before making capacity claims. Preserve
+IDs, dependencies, and evidence when designing a future storage migration.
+See [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work).
+
 ## Verification and efficiency
 
 `validate --template` checks a pristine public distribution. Ordinary `validate`
