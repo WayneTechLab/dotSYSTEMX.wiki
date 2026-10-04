@@ -14,6 +14,13 @@ coordination and operational details follow them.
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt)
 
+## The complete system at a glance
+
+[![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
+
+[Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
+to see how Agent 0/X/Z, workers, records, tooling, projects, and installation logs connect.
+
 ## 1. Understand the working model
 
 One workspace has one canonical **`.SYSTEMX`** installation. It holds the project's

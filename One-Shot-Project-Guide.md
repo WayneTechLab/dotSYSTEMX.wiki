@@ -17,6 +17,9 @@ one response or permission to deploy, spend money, or access private systems.
 Use a scoped initial request and let Agent 0 continue the accepted plan within
 the actual harness, budget, and authority.
 
+See the [full-system infographic](Visual-Guide#full-system-overview) for one map
+of the folders, agents, logs, toolchain, and project scopes used throughout this guide.
+
 ## 1. Research before building
 
 Useful context includes the audience, problem, workflows, route inventory,

@@ -46,6 +46,17 @@ version with both new portable guides, and passed role activation, structural
 validation, and the 100-question policy check. The verification package and CLI
 were then removed from that temporary environment.
 
+## Full-system artwork update — 2026-10-04
+
+Added the [complete-system infographic](Visual-Guide#full-system-overview) to the
+README, manual home, and visual guide, with a reference from the one-shot guide.
+It covers standard record locations, Agent 0/X/Z, numeric workers, task views,
+event and review logs, the toolchain, child projects, and setup/recovery.
+The native imagegen master is 1672 × 941; a separate 3840 × 2160 upscaled PNG is
+available with its source retained. The exact prompts and a full text equivalent
+are in the repository. This documentation/artwork commit follows the 1.8.1 release;
+the pinned template, runtime, release tag, and published release assets are unchanged.
+
 ## Reproducible setup
 
 | Purpose | URL or command |

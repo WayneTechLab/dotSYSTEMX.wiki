@@ -5,6 +5,42 @@ Agent Z, named `.SYSTEMXP` projects, execution waves, and shared-source handoffs
 The arrows show responsibilities and evidence flow. The folder does not launch
 workers or install a transport when you open a diagram.
 
+## Full-system overview
+
+[![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system-4k.png)
+
+[Download the 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system-4k.png) ·
+[Native PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png) ·
+[Read the complete text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system.md) ·
+[Generation and correction prompts](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system-prompt.md)
+
+The **3840 × 2160** download is an upscale of the **1672 × 941** imagegen
+master. Both are available; the larger canvas does not add native detail.
+
+This single poster brings the standard locations, roles, logs, and toolchain
+together. The current standard roles are **Agent 0, Agent X, and Agent Z**;
+numeric subagents are scoped workers. X/Z records appear after role activation,
+and managed installation metadata appears after installation. The poster is an
+architecture overview; use the linked guides for exact commands and permissions.
+
+| Section | How information moves |
+| --- | --- |
+| Shared context | Read relevant instructions, Global context, Master Plan, reviewed memory, and checkpoints. |
+| Agent 0 and workers | Assign bounded tasks; workers return results and original evidence to the integration owner. |
+| Canonical work | Update `WORK/TASKS.json` and focus; generate current and status views from those records. |
+| Agent X | Record actual events, actor/time/revision/evidence, retry keys, and due items. Scheduling execution stays external. |
+| Agent Z | Assess the fixed 100 questions with evidence; return findings to Agent 0/user for acceptance or a concrete next task. |
+| Toolchain | The harness supplies models, processes, permissions, and application tools; local entry points invoke configured work. |
+| SYSTEMX PROJECTS | Select `Projects/NAME/.SYSTEMXP` explicitly; children share outer tools and keep separate records. |
+| Defaults and recovery | Use selected versions, additive updates, audits, and backup/restore receipts. |
+
+The internal `.SYSTEMX/.systemx/` cache is distinct from an optional sibling
+`.systemx → .SYSTEMX` alias. Cloud/Drive/Git transport requires actual authorized
+access and verified snapshots; a URL alone neither grants access nor synchronizes
+records. Review scores do not authorize work or launch an automatic rebuild loop.
+See [technical details](Technical-Guide), [commands](Command-Reference),
+[Agent X](Agent-X), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
+
 ## Shared context, work, time, and review
 
 ![A researched brief and Global/Master Plan context guide Agent 0 and authorized work. Agent X records time and evidence, Agent Z reviews 100 fixed questions, and acceptance produces a saved next action or a finished handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png)
@@ -118,14 +154,16 @@ automatically reopens tasks, executes jobs, or repeats the pipeline.
 
 The brand is the standalone **`.SYSTEMX`** wordmark. Maintainer attribution stays
 separate in project information. The original imagegen logo remains current.
-The three current workflow infographics are rendered from editable Mermaid
-sources, with PNG previews and SVG exports in the repository's
+The comprehensive full-system poster is generated raster artwork with a saved
+prompt and text equivalent. Three focused workflow diagrams are rendered from
+editable Mermaid sources, with PNG previews and SVG exports in the repository's
 [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
 The earlier six-step raster illustration is retained only as a legacy asset;
 current instructions use the Agent 0/X/Z graphics above.
 
 | Diagram | Editable source | Vector | Raster |
 | --- | --- | --- | --- |
+| Full-system overview | [Imagegen prompt](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system-prompt.md) | Raster artwork | [Native PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png) · [4K upscale](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system-4k.png) |
 | Shared-context coordination | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png) |
 | Project waves | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png) |
 | Shared workspace | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png) |
