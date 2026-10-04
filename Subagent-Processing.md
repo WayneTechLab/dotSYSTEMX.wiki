@@ -188,3 +188,14 @@ Cross-project dependencies need explicit outer coordination and original proof.
 The session's shared worker/resource limit applies across children; opening a new
 project does not grant another automatic allowance. Do not load sibling history
 or write another project's ledger because its role IDs look familiar.
+
+## Event and peer-review handoff
+
+When enabled, [Agent X](Agent-X) records meaningful observations with separate
+occurrence and recording times, actor IDs, source revisions, and original evidence.
+[Agent Z](Agent-Z) reviews a task at `needs_review` using the fixed 100 questions.
+Agent 0 reviews its gaps and evidence against the original acceptance criteria
+before accepting completion. A score is not a permission grant or proof of a live
+service. Reuse a matching scorecard; new review work needs changed code, evidence,
+policy, or a documented correction to a prior judgment. Role registration does
+not start an extra process, increase worker limits, or schedule a job.

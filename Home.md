@@ -48,6 +48,9 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | [SYSTEMX PROJECTS](SYSTEMX-Projects) | Set up separate `.SYSTEMXP` records for multiple projects or channels |
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
+| [Agent X](Agent-X) | Track human/bot/automation events, observation time, and due items |
+| [Agent Z](Agent-Z) | Use the fixed 100-question peer review and compare evidence/revision deltas |
+| [100 review questions](Agent-Z-Questions) | Read the complete standard rubric |
 | [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
 | [Subagent processing](Subagent-Processing) | Follow a worker through dispatch, execution, evidence, review, and recovery |
 | [Advanced use cases](Advanced-Use-Cases) | Apply the format to features, incidents, research, shared folders, and multiple projects |
@@ -106,7 +109,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.7.0-alpha.1** tool and format, with documentation
+This manual describes the **1.8.0-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

@@ -135,3 +135,26 @@ flowchart TD
 No child contains another `.SYSTEMX`. Each branch of this diagram is a record
 scope, not a process tree. Shared version pins live in the outer installation.
 Follow [SYSTEMX PROJECTS](SYSTEMX-Projects) for setup and execution boundaries.
+
+## Agent 0, Agent X, and Agent Z
+
+```mermaid
+flowchart TD
+    Objective["Accepted idea and objective"] --> A0["Agent 0: scope and next bounded action"]
+    A0 --> Work["Authorized work and relevant checks"]
+    Work --> AX["Agent X: event time, revision, actor, evidence"]
+    Work --> Boundary["Completion boundary or requested review"]
+    Boundary --> Changed{"Source, evidence, or policy changed?"}
+    Changed -->|No| Reuse["Reuse existing scorecard"]
+    Changed -->|Yes| AZ["Agent Z: same 100 versioned questions"]
+    AX --> AZ
+    AZ --> Score["Scorecard, unknowns, evidence, delta"]
+    Score --> Decision["Agent 0 or user: acceptance decision"]
+    Reuse --> Decision
+    Decision -->|Criteria met| Stop["Accept and checkpoint"]
+    Decision -->|Concrete remaining gap| Next["Define the next bounded action"]
+```
+
+The final gap node is a decision point, not an automatic execution loop. Scores
+and due items never launch jobs or reopen tasks. See [Agent X](Agent-X) and
+[Agent Z](Agent-Z) for record semantics and authority boundaries.

@@ -16,6 +16,9 @@
 - [SYSTEMX PROJECTS](SYSTEMX-Projects)
 - [Planning and memory](Planning-and-Memory)
 - [Task workflow](Task-Workflow)
+- [Agent X: events and time](Agent-X)
+- [Agent Z: fixed review](Agent-Z)
+- [100 review questions](Agent-Z-Questions)
 - [Agent 0 and subagents](Agent-0-and-Subagents)
 - [Subagent processing](Subagent-Processing)
 - [Advanced use cases](Advanced-Use-Cases)
@@ -44,6 +47,7 @@
 - [Configuration and quality](Configuration-and-Quality)
 - [Operations and troubleshooting](Operations-and-Troubleshooting)
 - [Security and support](Security-and-Support)
+- [Code review and readiness](Code-Review-and-Readiness)
 
 **5. Project information**
 

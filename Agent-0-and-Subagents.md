@@ -178,3 +178,25 @@ Only `agent.0` or `user` can be recorded by the CLI as a completion reviewer.
 That convention checks record consistency; it does not authenticate the person
 or process entering the value. External-action and release authority remain
 governed by the project's actual policies.
+
+## Standard specialist roles: Agent X and Agent Z
+
+[Agent X](Agent-X), ID `agent.x`, owns event/time tracking and due-item
+bookkeeping. [Agent Z](Agent-Z), ID `agent.z`, owns a repeatable
+100-question evidence review. They support the coordinator and never become a
+second source of task state or external authority.
+
+Preview `roles-init`, then use `roles-init --apply` in the selected root or child
+scope. The operation registers the reserved `event-time` and `review` roles and
+creates blank memory/records without replacing existing files. The public seed
+registry remains Agent 0 only for compatibility with older managed launchers.
+X/Z are named standard roles, not numeric subagent slots or automatic workers.
+
+With these roles enabled, use Agent X for meaningful observed events and due
+items. At a task's `needs_review` boundary, use Agent Z once against its original
+acceptance and exact source/evidence revision; reuse a matching report. An initial
+prompt or intermediate artifact can be reviewed on request. Questions remain
+fixed for the policy version, even when some are unknown or justified N/A.
+Agent 0 reviews the scorecard, resolves required gaps, and records acceptance.
+Further work or repeated checks need changed inputs or a concrete unresolved
+concern. A score difference alone does not authorize another build/test loop.

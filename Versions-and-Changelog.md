@@ -1,37 +1,45 @@
 # Versions and changelog
 
-**Current alpha: 1.7.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1)
+**Current alpha: 1.8.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact version pins, channels, migration, and compatibility limits.
-Python package metadata spells this release `1.7.0a1`. Template versions,
+Python package metadata spells this release `1.8.0a1`. Template versions,
 per-project selection, and application versions remain separate. `systemx --version`
 reports the external tool; `systemx status --target ...` reports project defaults.
 The original outer `VERSION` and existing files remain preserved during updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/dotsystemx-1.7.0a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SHA256SUMS-1.7.0-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/PUBLIC-REVIEW-1.7.0-alpha.1.json)
-[Platform checks](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37229136029) passed on Linux, macOS, and Windows with Python 3.9 and 3.13. The suite contains 120 tests; platform-dependent skips are reported by the runner. An isolated wheel test also verified a 1.6-to-1.7 upgrade through the preserved launcher, selected export, backup/restore, and package removal.
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/dotsystemx-1.8.0a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SHA256SUMS-1.8.0-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/PUBLIC-REVIEW-1.8.0-alpha.1.json)
 
-Verification covers root/child isolation, exact selection, blank creation,
-status snapshots, configured command working directories, selected chat export,
-version-change preservation, and whole-tree uninstall/restore. The release report
-records the actual checks and their limitations. These checks do not certify
-production readiness, cloud sync, or any fixed LLM token saving.
+This release adds standard Agent X/Z records and fixes issues found in the
+full runtime, installer, path, packaging, and workflow review. See the attached
+verification report for the completed checks, platform results, and remaining
+limits. A passing template review is not a downstream production certification.
+
+Source commit [`82324bb`](https://github.com/WayneTechLab/dotSYSTEMX/commit/82324bb99fe163b5ed4b5eb2e274f613a53c4c31)
+passed all six platform checks (Linux, macOS, Windows; Python 3.9 and 3.13) on
+both [main](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232779154) and
+[Alpha1](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232778862).
+The local run discovered 143 tests (138 passed, five filesystem-dependent skips).
+The 126-file distribution and wheel, preserved upgrade from 1.7 through its old
+launcher, scoped X/Z workflow, uninstall/restore, and isolated package removal
+were also verified. Read the [review and readiness report](Code-Review-and-Readiness)
+for findings addressed and practical limits.
 
 ## Reproducible setup
 
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.7.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.7.0-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.7.0-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.7.0-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.7.0-alpha.1` |
+| Exact source | [v1.8.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.0-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.0-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.0-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.0-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -57,6 +65,25 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 `main` remains the default branch, and `Alpha1` is kept in sync with it.
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
+
+## 1.8.0-alpha.1 — Agent X and Agent Z
+
+- Added explicit standard-role activation with preserved registries and setup receipts.
+- Added Agent X event/time tracking, stable retry keys, bounded event views,
+  due-item bookkeeping, and clear external-scheduler boundaries.
+- Added Agent Z's fixed 100-question/10-category policy, evidence-backed answer
+  records, advisory scorecards, frozen policy versions, and comparable deltas.
+- Reused unchanged review inputs; kept task acceptance and execution with the
+  coordinator/user rather than automatic score-driven work loops.
+- Hardened workspace argument selection, malformed/ambiguous JSON handling,
+  root record link boundaries, and child-configuration error reporting.
+- Removed repeated sibling-directory scans from child record guards and exported
+  the documented `run` library entry point.
+- Added regression checks and updated public guides, upgrade/rollback boundaries,
+  and generic activation templates. No scheduler, cloud service, or agent runtime
+  is installed; public work/event/review histories remain empty.
+
+Read [Agent X](Agent-X), [Agent Z](Agent-Z), and the [100 questions](Agent-Z-Questions).
 
 ## 1.7.0-alpha.1 — SYSTEMX PROJECTS
 

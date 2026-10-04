@@ -166,3 +166,25 @@ memory. Request cross-project changes through the outer coordinator.
 See [SYSTEMX PROJECTS](SYSTEMX-Projects) for creation, commands, and an authorized
 subagent workflow. Add delegation instructions only when you intend to authorize
 subagents in the current harness.
+
+## Agent 0, Agent X, and Agent Z together
+
+```text
+Use the selected .SYSTEMX or .SYSTEMXP scope. Agent 0 coordinates this objective
+and any authorized subagents. If standard roles are not activated, preview
+roles-init and apply it within this requested scope while preserving records.
+Use Agent X to record meaningful events and due items with actual timestamps,
+source revisions, actor IDs, and original evidence. Do not create external jobs
+or notifications merely because a schedule reference exists.
+At the acceptance boundary, use Agent Z's existing versioned 100-question policy.
+Record pass/partial/fail/unknown or justified N/A with evidence, save the scorecard,
+and compare only matching subjects/policies. Reuse unchanged reviews and evidence.
+Agent 0 resolves required gaps and accepts the task. Do not turn a score into an
+automatic rebuild, re-review, or deployment loop.
+```
+
+For an initial prompt, ask: **“Use Agent Z to review this saved prompt at its
+current revision before implementation. Use the same 100 questions, distinguish
+unknowns from failures, and return the scorecard and concrete ambiguities. Do not
+execute the proposed work or rewrite the task scope as part of the review.”**
+See [Agent X](Agent-X), [Agent Z](Agent-Z), and the [full rubric](Agent-Z-Questions).

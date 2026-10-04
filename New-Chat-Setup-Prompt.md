@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.7.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> published `1.8.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
 > release identifies the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
@@ -19,8 +19,8 @@ files and includes a separate path for a chat without writable tools.
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.7.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.8.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1) |
 
 The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
@@ -40,11 +40,11 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.7.0-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1
+Pinned release: 1.8.0-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip
 
 Setup guidance:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -170,3 +170,19 @@ For chat-only handoff, export with `systemx export-chat --target WORKSPACE_PATH
 --project Project-A --output NEW_PACKET.md`, review it, then attach it. The packet
 contains selected records and shared guidance; an upload or URL alone does not
 grant persistent filesystem access.
+
+## Standard event and review roles
+
+To include Agent X and Agent Z, add this to the setup request:
+
+```text
+Preview roles-init in the selected scope, then activate the standard Agent X
+(event-time) and Agent Z (review) records as part of this setup. Preserve existing
+files and adopted policies. Keep the fixed 100-question rubric and version it
+explicitly for company/project changes. Use X for actual event/due facts and Z
+for one completion review or an explicitly requested prompt review. Reuse
+unchanged reports; neither role should start a scheduler or a reprocessing loop.
+```
+
+Activation requires compatible selected defaults. Older tools cannot read the
+new named role IDs; preserve a backup before activation and review [Upgrading](Upgrading).

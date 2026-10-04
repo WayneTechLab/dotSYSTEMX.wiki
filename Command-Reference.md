@@ -33,9 +33,9 @@ These commands belong to the `systemx` package CLI, also available through
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.7.0-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.8.0-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.7.0-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.8.0-alpha.1` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
@@ -223,3 +223,26 @@ or `--root` under `projects`. Execution commands are `check`, `dev`, `build`, an
 `research`, `operations`, and `channel`. `validate` without a selector explicitly
 checks every registered scope. No implicit project, source fetch, or agent launch
 occurs. See [SYSTEMX PROJECTS](SYSTEMX-Projects) for the complete contract.
+
+## Agent X and Agent Z
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh roles-init
+bash .SYSTEMX/SYSTEMX.sh roles-init --apply
+bash .SYSTEMX/SYSTEMX.sh agent-x list --limit 25
+bash .SYSTEMX/SYSTEMX.sh agent-x due --as-of 2026-10-05T00:00:00Z
+bash .SYSTEMX/SYSTEMX.sh agent-z policy
+bash .SYSTEMX/SYSTEMX.sh agent-z prepare --kind prompt --subject initial-prompt \
+  --revision PROMPT_HASH --evidence-revision CONTEXT_HASH --stage planned --apply
+bash .SYSTEMX/SYSTEMX.sh agent-z score R_RETURNED_ID --apply
+bash .SYSTEMX/SYSTEMX.sh agent-z compare Z_PREVIOUS_ID Z_CURRENT_ID
+```
+
+Use the complete returned record IDs instead of placeholders. Preparation and
+scoring preview by default; `--apply` persists a request/report. Fill all 100
+answers in the saved request before interpreting its score; unknowns are zero
+points, not automatic passes. Each child command uses
+`projects agent-x COMMAND --project NAME` or
+`projects agent-z COMMAND --project NAME`. `projects roles-init` also requires a
+scope selector. See [Agent X](Agent-X) for event/schedule flags and [Agent Z](Agent-Z)
+for fixed-policy review, validation, report preservation, and delta rules.

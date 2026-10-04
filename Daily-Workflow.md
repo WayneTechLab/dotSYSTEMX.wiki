@@ -119,3 +119,12 @@ limits; avoid rerunning the entire project history without a relevant reason.
 
 **Next:** [Agent 0 and subagents](Agent-0-and-Subagents) ·
 [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work)
+
+## Keep time and review bounded
+
+If X/Z roles are enabled, record meaningful work/check/delivery observations with
+[Agent X](Agent-X), then use [Agent Z](Agent-Z) once at the acceptance boundary.
+Track the remaining difference between the idea, implemented change, checked
+revision, delivered artifact, and observed live behavior. Use original evidence
+and reuse unchanged reports. Agent 0 chooses the next bounded action or accepts
+the task; the scorecard and schedule ledger never do this automatically.
