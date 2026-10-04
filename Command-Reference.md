@@ -33,9 +33,9 @@ These commands belong to the `systemx` package CLI, also available through
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.8.1-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.8.2-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.8.1-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.8.2-alpha.1` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |

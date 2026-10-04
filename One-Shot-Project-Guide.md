@@ -313,3 +313,8 @@ work and the precise resumption step; do not claim an unsaved or unverified resu
 
 The standard is the same: retain intent, assign bounded work, record time and
 proof, review the remaining delta, and stop when the accepted outcome is met.
+
+## Choose the execution environment
+
+Use the [four environment cards](Use-Case-Infographics) to adapt this project
+flow to ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, or a local CLI.

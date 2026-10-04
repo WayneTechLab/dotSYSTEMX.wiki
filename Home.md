@@ -21,6 +21,9 @@ coordination and operational details follow them.
 [Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
 to see how Agent 0/X/Z, workers, records, tooling, projects, and installation logs connect.
 
+[Choose one of four use-case cards](Use-Case-Infographics) for ChatGPT + Drive,
+Codex + GitHub, Dots / Codex Cloud, or a local CLI, with separate 4K downloads.
+
 ## 1. Understand the working model
 
 One workspace has one canonical **`.SYSTEMX`** installation. It holds the project's
@@ -118,7 +121,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.1-alpha.1** tool and format, with documentation
+This manual describes the **1.8.2-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

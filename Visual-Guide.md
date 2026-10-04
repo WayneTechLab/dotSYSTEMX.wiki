@@ -5,6 +5,12 @@ Agent Z, named `.SYSTEMXP` projects, execution waves, and shared-source handoffs
 The arrows show responsibilities and evidence flow. The folder does not launch
 workers or install a transport when you open a diagram.
 
+## Four environment cards
+
+[Use-case infographics](Use-Case-Infographics) provides separate 4K cards and
+step-by-step text for ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, and
+Codex / Copilot CLI on a local drive. The source assets travel in `.SYSTEMX/MEDIA`.
+
 ## Full-system overview
 
 [![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system-4k.png)

@@ -277,3 +277,8 @@ uninstall archives the entire local `.SYSTEMX`, including child code stored unde
 `Projects`. It does not delete cloud snapshots, revoke OAuth, stop external bots,
 or uninstall schedulers. Record and remove those separately through the tools
 that created them, with receipts. [Uninstall and cleanup](Uninstall-and-Cleanup).
+
+## Use-case cards
+
+See the [four environment infographics](Use-Case-Infographics) for visual
+walkthroughs, 4K downloads, accessible text and copyable prompts.
