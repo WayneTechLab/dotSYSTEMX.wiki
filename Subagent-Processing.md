@@ -41,31 +41,31 @@ has no built-in agent scheduler or automatic queue.
 sequenceDiagram
     participant U as Project owner
     participant A as Agent 0
-    participant R as Project records
+    participant R as Records
     participant H as AI harness
     participant W as Scoped worker
-    U->>A: Objective, boundaries, and delegation authority
-    A->>R: Read selected instructions, plan, focus, tasks, and memory
-    A->>A: Verify dependencies, live state, scopes, and capacity
-    A->>R: Register needed role and record bounded task
-    A->>H: Start or reuse an authorized worker with its packet
-    H-->>A: Actual worker or job handle
-    H->>W: Deliver assignment and available tools
-    W-->>A: Confirm scope and that work has started
-    A->>R: Record in_progress and runtime mapping
-    W->>W: Perform scoped work and relevant checks
-    W->>R: Save own memory and evidence references
-    W-->>H: Result, changed artifacts, checks, limits, next action
-    H-->>A: Return worker result and observed runtime state
+    U->>A: Objective, scope, authority
+    A->>R: Load current project state
+    A->>A: Verify readiness and scope
+    A->>R: Record role and task
+    A->>H: Dispatch bounded packet
+    H-->>A: Live worker handle
+    H->>W: Assignment and tools
+    W-->>A: Scope confirmed; work started
+    A->>R: Record in_progress
+    W->>W: Scoped work and checks
+    W->>R: Save own notes and evidence
+    W-->>H: Result, evidence, limits
+    H-->>A: Report and observed state
     A->>R: Record needs_review with evidence
-    A->>A: Review scope, integrate changes, run relevant combined checks
+    A->>A: Integrate and verify
     alt Acceptance is satisfied
-        A->>R: Record done with reviewer and evidence
-        A->>R: Promote verified facts and save next focus/checkpoint
-        A-->>U: Accepted outcome and evidence scope
+        A->>R: done, evidence, reviewer
+        A->>R: Save memory and checkpoint
+        A-->>U: Accepted outcome
     else Repair or missing prerequisite
-        A->>R: Return to in_progress or record blocked with reason
-        A-->>U: Remaining issue and precise next action
+        A->>R: in_progress or blocked
+        A-->>U: Exact next action
     end
 ```
 
