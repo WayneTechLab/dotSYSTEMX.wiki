@@ -54,6 +54,7 @@
 
 **5. Project information**
 
+- [White paper](White-Paper)
 - [About and founder's note](About)
 - [Release policy](Release-Policy)
 - [Versions and changelog](Versions-and-Changelog)

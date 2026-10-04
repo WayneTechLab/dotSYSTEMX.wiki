@@ -1,27 +1,27 @@
 # Versions and changelog
 
-**Current alpha: 1.8.2-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.2-alpha.1)
+**Current alpha: 1.8.3-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.3-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels and compatibility limits. Python package
-metadata spells this release `1.8.2a1`. `systemx --version` reports the external
+metadata spells this release `1.8.3a1`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports project defaults. Existing root files
 and version pins remain preserved through additive updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.2-alpha.1/SYSTEMX-1.8.2-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.2-alpha.1/dotsystemx-1.8.2a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.2-alpha.1/SHA256SUMS-1.8.2-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.2-alpha.1/PUBLIC-REVIEW-1.8.2-alpha.1.json)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.3-alpha.1/SYSTEMX-1.8.3-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.3-alpha.1/dotsystemx-1.8.3a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.3-alpha.1/SHA256SUMS-1.8.3-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.3-alpha.1/PUBLIC-REVIEW-1.8.3-alpha.1.json)
 
-This patch adds the portable `.SYSTEMX/MEDIA` library, four use-case cards, native
-PNG masters, 3840 × 2160 resized JPEG exports, accessible guides, exact prompts
-and raw-byte hashes. The [gallery](Use-Case-Infographics) covers ChatGPT + Google
-Drive, Codex + GitHub/main, Dots / Codex Cloud, and local Codex / Copilot CLI.
-The folder archive and Python wheel include the assets within the existing
-installer size limits. Runtime behavior and project-record schemas are unchanged.
-See the release report for the exact source revision and completed checks.
+This documentation patch adds the [17-page white paper](White-Paper), editable
+Markdown, document metadata/checksums and a repository PDF builder. It describes
+the implemented architecture and Agent 0/X/Z workflow, multi-project coordination,
+lifecycle, efficiency hypotheses, evidence limits and an illustrative web-app plan.
+The PDF uses vector diagrams and clickable references. Both document formats are
+included in the folder archive and Python wheel. Runtime behavior and record
+schemas are unchanged. The release report identifies the exact source and checks.
 
 ## Earlier release verification — 1.8.1-alpha.1
 
@@ -71,10 +71,10 @@ the pinned template, runtime, release tag, and published release assets are unch
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.2-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.2-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.2-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.2-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.2-alpha.1` |
+| Exact source | [v1.8.3-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.3-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.3-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.3-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.3-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -100,6 +100,18 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 `main` remains the default branch, and `Alpha1` is kept in sync with it.
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
+
+## 1.8.3-alpha.1 — Public white paper
+
+- Added a 17-page white paper and editable Markdown in `.SYSTEMX/MEDIA`, with
+  document provenance, raw-byte checksums and a repository PDF builder.
+- Described architecture, Agent 0/X/Z, scoring, project isolation, execution
+  environments, additive lifecycle, efficiency hypotheses and an evaluation method.
+- Included a worked web-app plan, an adoption prompt, pinned implementation
+  references and external primary sources; distinguished implemented features,
+  illustrative examples and future directions.
+- Added public README/wiki discovery and included the paper in folder/wheel
+  distributions. Runtime behavior and record schemas are unchanged.
 
 ## 1.8.2-alpha.1 — Portable use-case media library
 

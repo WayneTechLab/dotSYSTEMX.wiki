@@ -12,7 +12,8 @@ coordination and operational details follow them.
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
-[First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt)
+[First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
+[Read the white paper](White-Paper)
 
 ## The complete system at a glance
 
@@ -121,7 +122,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.2-alpha.1** tool and format, with documentation
+This manual describes the **1.8.3-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
