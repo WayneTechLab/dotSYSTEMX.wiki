@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.8.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> published `1.8.1-alpha.1` snapshot. A branch or wiki URL can change; an exact
 > release identifies the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
@@ -19,8 +19,8 @@ files and includes a separate path for a chat without writable tools.
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.8.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.8.1-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/SYSTEMX-1.8.1-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.1-alpha.1) |
 
 The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
@@ -40,11 +40,11 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.8.0-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1
+Pinned release: 1.8.1-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.1-alpha.1
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/SYSTEMX-1.8.1-alpha.1.zip
 
 Setup guidance:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -186,3 +186,15 @@ unchanged reports; neither role should start a scheduler or a reprocessing loop.
 
 Activation requires compatible selected defaults. Older tools cannot read the
 new named role IDs; preserve a backup before activation and review [Upgrading](Upgrading).
+
+## Starting a larger project or joining shared work
+
+For an idea that needs research and implementation, begin with the
+[one-shot project guide](One-Shot-Project-Guide). Its research prompt creates the
+brief/source index; its execution prompt connects the accepted brief to phases,
+milestones, tasks, waves, X event records, and Z review. One comprehensive brief
+can support many turns without restarting the plan in each new chat.
+
+For an existing shared project, use the [connection request](Shared-Workspaces-Cloud-and-Bots#give-multiple-chats-the-same-project-reference).
+Include the canonical URL/path, named child if any, expected revision, coordinator,
+and this chat's read/write scope. Verify access and freshness before changes.

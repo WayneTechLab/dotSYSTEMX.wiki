@@ -1,5 +1,16 @@
 # Code review and readiness
 
+## Current documentation patch
+
+Version 1.8.1-alpha.1 adds the [complete-project guide](One-Shot-Project-Guide),
+[shared workspace guide](Shared-Workspaces-Cloud-and-Bots), current role diagrams,
+and README/manual consistency corrections. It changes no runtime behavior,
+project-record schema, or review-policy questions. The release verification report
+on [Versions and changelog](Versions-and-Changelog) records the current artifact
+checks. The runtime review below remains tied to its original 1.8.0 source/tests.
+
+## Runtime review: 1.8.0-alpha.1
+
 The 1.8.0-alpha.1 review covered the portable command runner, task/agent records,
 project routing, installer and update manager, path handling, uninstall/restore,
 version parsing, shell and PowerShell launchers, Python packaging, tests, and

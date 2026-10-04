@@ -32,7 +32,8 @@ review, or handoff. Several events may belong to one task. Event count is not
 a measure of completed features, model turns, or product quality.
 
 The current release has a file-based task ledger, status history, evidence
-references, and Markdown checkpoints. It is not an event-processing service,
+references, Markdown checkpoints, and optional Agent X event/due records plus
+Agent Z fixed-policy review scorecards. It is not an event-processing service,
 and it does not capture every model/tool event automatically. There is no
 published 10,000-event performance benchmark or guarantee of unattended execution.
 Actual work remains subject to the harness's session, context, tool, budget,
@@ -136,3 +137,13 @@ context size, tool calls, elapsed time, and usage where available. Include the
 cost of keeping records and coordinating agents. Smaller packets and more
 workers only help when the resulting work meets the same acceptance criteria.
 See [Tokens, cost, and time](Tokens-Cost-and-Time).
+
+## A shared-brain workflow with a stopping rule
+
+The founder's “simulated AGI brain” metaphor refers to persistent shared context
+and coordinated specialized roles. The files do not create general intelligence
+or guarantee improvement each turn. Useful knowledge grows only when original
+evidence and corrections are reviewed, retained, and retrieved in the right scope.
+Follow [the turn protocol](One-Shot-Project-Guide#6-keep-each-meaningful-turn-connected):
+read relevant changes, perform a bounded action, record time and proof, update
+canonical tasks, review at a meaningful boundary, and save the next step or stop.

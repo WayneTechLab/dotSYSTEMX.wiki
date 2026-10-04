@@ -104,3 +104,18 @@ For projects spanning many sessions, follow [Anti-drift and long-running work](A
 It explains bounded batches, stale evidence, interrupted jobs, ledger growth,
 and why checkpointing is part of continuing the same accepted plan. Copy a
 resume or handoff request from [Prompt cookbook](Prompt-Cookbook).
+
+## Phases, waves, and knowledge across turns
+
+Phases group kinds of work; milestones define measurable gates; tasks hold
+canonical status; waves select ready, non-conflicting tasks for one execution
+batch. Phases/waves are Master Plan conventions, not new JSON fields or CLI
+commands. Current focus references selected existing tasks. Keep detailed source
+research indexed and load the evidence needed for the active task.
+
+Agent 0 connects this plan to each meaningful work turn, Agent X records the
+time and observed evidence, and Agent Z reviews at an acceptance boundary or
+on request. Accepted corrections improve shared project knowledge; they do not
+retrain the model or guarantee that every turn is an improvement. The
+[one-shot guide](One-Shot-Project-Guide#6-keep-each-meaningful-turn-connected)
+explains the founder's shared-brain metaphor and its practical limits.

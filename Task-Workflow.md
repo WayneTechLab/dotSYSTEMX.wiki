@@ -118,3 +118,11 @@ bash .SYSTEMX/SYSTEMX.sh validate
 Preserve coherent transition history when editing records manually. Do not edit
 the six generated status views or `CURRENT.md` independently. See
 [Operations and troubleshooting](Operations-and-Troubleshooting) for lock recovery.
+
+## Task state, event history, and review are different records
+
+When enabled, Agent X records meaningful occurrences and due items, while Agent Z
+assesses the fixed policy at a completion boundary or on request. Their records
+support the canonical task ledger; they do not change statuses automatically.
+Agent 0/user still reviews before `done`. Use [Daily workflow](Daily-Workflow)
+for a task and [the one-shot guide](One-Shot-Project-Guide) for phased projects.

@@ -33,9 +33,9 @@ These commands belong to the `systemx` package CLI, also available through
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.8.0-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.8.1-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.8.0-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.8.1-alpha.1` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
@@ -50,7 +50,9 @@ These commands belong to the `systemx` package CLI, also available through
 
 Manager `status` describes the installation. Project `run ... -- status`
 describes the task ledger. New installs are pinned and manual. Omitting the
-version on an unpinned update selects the latest stable release. Read
+version on an unpinned update uses the current selection's channel: final-version
+projects discover final releases; alpha projects can discover alpha and final
+releases according to the release policy. Read
 [Installation and updates](Installation-and-Updates) for retention, startup timing,
 major-version boundaries, and recovery. A dry run can download and verify a
 requested release, but it makes no target changes.
@@ -74,6 +76,9 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `alias --create` | Enable the local lowercase link; menu option 12 |
 | `setup-guide` | Print the first-time guide; menu option 13 |
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
+| Menu option 15 | Print the SYSTEMX PROJECTS guide |
+| Menu option 16 | List registered projects |
+| Menu option 17 | Print Agent X and Agent Z setup/review guides |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -246,3 +251,11 @@ points, not automatic passes. Each child command uses
 `projects agent-z COMMAND --project NAME`. `projects roles-init` also requires a
 scope selector. See [Agent X](Agent-X) for event/schedule flags and [Agent Z](Agent-Z)
 for fixed-policy review, validation, report preservation, and delta rules.
+
+## Workflow concepts and transport boundaries
+
+Phases and waves are planning conventions in the Master Plan; no `phase`, `wave`,
+`cloud-sync`, bot launcher, or automatic review-loop command is shipped. Use the
+existing task, focus, role, and project commands with an explicit scope. The
+[one-shot guide](One-Shot-Project-Guide) and [shared workspace guide](Shared-Workspaces-Cloud-and-Bots)
+show how an authorized harness or external adapter supplies execution/transport.

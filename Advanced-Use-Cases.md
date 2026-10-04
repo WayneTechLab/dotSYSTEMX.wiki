@@ -168,3 +168,12 @@ Replace the bracketed choice before sending; a pattern description alone does
 not authorize delegation. Measure total usage and time through accepted results,
 including coordination and rework. See [Prompt cookbook](Prompt-Cookbook) and
 [Tokens, cost, and time](Tokens-Cost-and-Time).
+
+## Shared chats, cloud references, and bots
+
+The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,
+portfolio, and hybrid ownership; Drive URLs and connectors; cloud snapshots;
+local/VM bot memory; and explicit handoffs between chats. Every child needs the
+named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
+verify write/readback and transport, and keep workers scoped to the selected project.
+For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).

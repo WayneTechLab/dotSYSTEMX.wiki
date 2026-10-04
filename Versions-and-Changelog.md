@@ -1,45 +1,51 @@
 # Versions and changelog
 
-**Current alpha: 1.8.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1)
+**Current alpha: 1.8.1-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.1-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact version pins, channels, migration, and compatibility limits.
-Python package metadata spells this release `1.8.0a1`. Template versions,
+Python package metadata spells this release `1.8.1a1`. Template versions,
 per-project selection, and application versions remain separate. `systemx --version`
 reports the external tool; `systemx status --target ...` reports project defaults.
 The original outer `VERSION` and existing files remain preserved during updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SYSTEMX-1.8.0-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/dotsystemx-1.8.0a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/SHA256SUMS-1.8.0-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.0-alpha.1/PUBLIC-REVIEW-1.8.0-alpha.1.json)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/SYSTEMX-1.8.1-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/dotsystemx-1.8.1a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/SHA256SUMS-1.8.1-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.1-alpha.1/PUBLIC-REVIEW-1.8.1-alpha.1.json)
 
-This release adds standard Agent X/Z records and fixes issues found in the
-full runtime, installer, path, packaging, and workflow review. See the attached
-verification report for the completed checks, platform results, and remaining
-limits. A passing template review is not a downstream production certification.
+This patch documents the Agent X/Z workflow, complete-project execution, and
+shared-source coordination, with updated public diagrams and portable guides.
+See the attached verification report for completed documentation, package, and
+platform checks. A passing review is not a downstream production certification.
 
-Source commit [`82324bb`](https://github.com/WayneTechLab/dotSYSTEMX/commit/82324bb99fe163b5ed4b5eb2e274f613a53c4c31)
-passed all six platform checks (Linux, macOS, Windows; Python 3.9 and 3.13) on
-both [main](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232779154) and
-[Alpha1](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232778862).
-The local run discovered 143 tests (138 passed, five filesystem-dependent skips).
-The 126-file distribution and wheel, preserved upgrade from 1.7 through its old
-launcher, scoped X/Z workflow, uninstall/restore, and isolated package removal
-were also verified. Read the [review and readiness report](Code-Review-and-Readiness)
-for findings addressed and practical limits.
+The current patch updates the complete-project and shared-workspace manual and
+portable guides. Runtime behavior and record schemas remain those introduced in
+1.8.0-alpha.1. The attached verification report identifies the exact current
+commit and completed checks; the [readiness page](Code-Review-and-Readiness)
+retains the prior runtime review and its evidence.
+
+Verified source: `7fd3823`. Both [main CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37235013883)
+and [Alpha1 CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37235013536)
+passed all six platform jobs (Windows, macOS, and Linux; Python 3.9 and 3.13).
+The local 143-test suite passed with five filesystem-dependent skips. Documentation
+checks covered 44 wiki pages, 86 repository Markdown files, 793 local/wiki links
+and anchors, 124 distinct shell examples parsed against the current commands,
+and all ten embedded Mermaid diagrams. Three current infographic assets were
+rendered and visually inspected. Packaged upgrade, customized-policy preservation,
+child isolation, replay reuse, and reversible uninstall/restore checks passed.
 
 ## Reproducible setup
 
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.0-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.0-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.0-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.0-alpha.1` |
+| Exact source | [v1.8.1-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.1-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.1-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.1-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.1-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -66,6 +72,19 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
 
+## 1.8.1-alpha.1 — Complete-project and shared-workspace manual
+
+- Added a deep-research-to-completion guide with a 20-page web app matrix,
+  toolchain mapping, phases/milestones/tasks/waves, and reusable super prompts.
+- Added repository/portfolio/hybrid, Drive, cloud snapshot, multi-chat, bot,
+  physical-machine, and VM patterns with explicit record authority and persistence.
+- Updated the public README, portable entry instructions, manual navigation,
+  Agent 0/X/Z feedback explanations, and current editable infographics.
+- Corrected the command reference's unpinned alpha discovery description and
+  documented all existing menu guide entries and transport boundaries.
+- No runtime behavior, project-record schema, or adopted review-policy change.
+  Existing project files and selected pins remain preserved.
+
 ## 1.8.0-alpha.1 — Agent X and Agent Z
 
 - Added explicit standard-role activation with preserved registries and setup receipts.
@@ -84,6 +103,10 @@ tag remains the repeatable reference for that published template snapshot.
   is installed; public work/event/review histories remain empty.
 
 Read [Agent X](Agent-X), [Agent Z](Agent-Z), and the [100 questions](Agent-Z-Questions).
+The original runtime release remains [v1.8.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1)
+at source `82324bb`, with its successful [main CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232779154)
+and [Alpha1 CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232778862).
+Its published artifacts and verification report remain unchanged.
 
 ## 1.7.0-alpha.1 — SYSTEMX PROJECTS
 

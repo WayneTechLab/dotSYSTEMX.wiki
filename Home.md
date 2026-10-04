@@ -30,6 +30,8 @@ or another process with clear outcomes and evidence.
 | --- | --- |
 | [Getting started](Getting-Started) | Choose a project, directory, Drive, or chat workspace |
 | [First-time setup](First-Time-Setup) | Preview installation, add project facts, and verify setup |
+| [One-shot project guide](One-Shot-Project-Guide) | Take a researched brief through a complete 20-page app or other deliverable |
+| [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots) | Coordinate authorized chats and workers against explicit record ownership |
 | [Daily workflow](Daily-Workflow) | Take a task from an objective to reviewed completion |
 | [Visual Guide](Visual-Guide) | See the project loop, folder tree, and record flow |
 | [New chat setup prompt](New-Chat-Setup-Prompt) | Copy a prompt to adopt the format or resume in another chat |
@@ -109,9 +111,18 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.0-alpha.1** tool and format, with documentation
+This manual describes the **1.8.1-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
 maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab). Adoption and
 template validation do not certify a downstream project's production readiness.
+
+## Complete projects and connect shared work
+
+- [One-shot project guide](One-Shot-Project-Guide): start with a deep-research brief, map a 20-page web app, organize phases/milestones/tasks/waves, coordinate workers, and finish with evidence.
+- [Shared workspaces, clouds, chats, and bots](Shared-Workspaces-Cloud-and-Bots): choose repository, portfolio, or hybrid ownership; connect authorized Drive/cloud/local context; reconcile multi-chat and bot handoffs.
+
+Both guides explain the shared-context feedback model and provide copyable prompts.
+Verified project knowledge can accumulate across turns; persistence and review
+remain explicit rather than automatic model training or a guarantee of AGI.

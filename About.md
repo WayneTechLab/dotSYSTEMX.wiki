@@ -116,3 +116,17 @@ under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LIC
 certification or a claim of industry-wide adoption. Retain the license and
 attribution when redistributing it. Keep populated private records out of the
 public template and shared examples.
+
+## The shared-brain idea
+
+I want `.SYSTEMX` to make a long project feel coherent even as work passes among
+people, assistants, bots, and specialized agents. Global context and the Master
+Plan preserve intent; Agent 0 coordinates; Agent X preserves the timeline; Agent Z
+provides the same repeatable review. Verified facts and corrections can make the
+next turn better informed while the current task views stay synchronized.
+
+“Simulated AGI brain” is a metaphor for that organized collaboration, not a claim
+that the format creates AGI, retrains models, or guarantees self-improvement.
+The proposed standard is inspectable project memory and evidence-based work.
+See [one brief to a finished project](One-Shot-Project-Guide) and
+[shared work across clouds and bots](Shared-Workspaces-Cloud-and-Bots).

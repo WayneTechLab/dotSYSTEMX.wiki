@@ -41,7 +41,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.0-alpha.1"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.1-alpha.1"
 "$HOME/.venvs/dotsystemx/bin/systemx" --help
 ```
 
@@ -49,7 +49,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.0-alpha.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.1-alpha.1"
 & "$HOME\.venvs\dotsystemx\Scripts\systemx.exe" --help
 ```
 
@@ -147,3 +147,10 @@ project-owned event/schedule ledgers, a review policy, and X/Z memory. Use the
 scoped variant for a child. This activation is separate from installing defaults
 and starts no worker or scheduler. Follow [Agent X](Agent-X) and
 [Agent Z](Agent-Z); existing projects remain unchanged until activation.
+
+## Choose the next workflow
+
+Use [the one-shot project guide](One-Shot-Project-Guide) for a researched brief
+through a complete app or report. Use [shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots)
+when several chats or runtimes need the same scoped records. Confirm the canonical
+writer, actual access, selected version, and persistence before the first task.

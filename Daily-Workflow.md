@@ -128,3 +128,10 @@ Track the remaining difference between the idea, implemented change, checked
 revision, delivered artifact, and observed live behavior. Use original evidence
 and reuse unchanged reports. Agent 0 chooses the next bounded action or accepts
 the task; the scorecard and schedule ledger never do this automatically.
+
+## Scale a task into a complete project
+
+Use the [one-shot project guide](One-Shot-Project-Guide) for researched briefs,
+phases, milestone gates, task dependencies, worker waves, and final delivery.
+With several chats or bots, follow [the shared workspace handoff](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions)
+so every turn resumes the same scope and verified snapshot.

@@ -289,3 +289,12 @@ bash .SYSTEMX/SYSTEMX.sh projects agent-z policy --project Project-A
 record IDs are scoped; do not compare reports from different projects. Outer
 updates preserve each child's adopted policy and history. Merely adding new
 defaults does not activate roles or rewrite a child's registry.
+
+## Shared chats, cloud references, and bots
+
+The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,
+portfolio, and hybrid ownership; Drive URLs and connectors; cloud snapshots;
+local/VM bot memory; and explicit handoffs between chats. Every child needs the
+named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
+verify write/readback and transport, and keep workers scoped to the selected project.
+For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).

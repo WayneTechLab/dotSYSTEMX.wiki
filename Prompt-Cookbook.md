@@ -188,3 +188,16 @@ current revision before implementation. Use the same 100 questions, distinguish
 unknowns from failures, and return the scorecard and concrete ambiguities. Do not
 execute the proposed work or rewrite the task scope as part of the review.”**
 See [Agent X](Agent-X), [Agent Z](Agent-Z), and the [full rubric](Agent-Z-Questions).
+
+## Start from a deep-research super prompt
+
+Use the complete [research prompt](One-Shot-Project-Guide#1-research-before-building)
+to assemble an evidence-backed brief before implementation. Then use the
+[execution super prompt](One-Shot-Project-Guide#copy-the-execution-super-prompt)
+to carry that accepted brief through phases, milestones, tasks, and bounded waves.
+The guide includes a 20-page app matrix and examples for research, bots, and migrations.
+
+For multiple chats, supply the [shared-project connection request](Shared-Workspaces-Cloud-and-Bots#give-multiple-chats-the-same-project-reference)
+with scope, snapshot, permissions, and canonical writer. A folder URL alone
+cannot establish writable memory. Use the [bot-run prompt](Shared-Workspaces-Cloud-and-Bots#bots-codex-sessionsdots-and-grok-based-workers)
+only for an already authorized run; scheduling remains a separate host capability.

@@ -200,3 +200,15 @@ fixed for the policy version, even when some are unknown or justified N/A.
 Agent 0 reviews the scorecard, resolves required gaps, and records acceptance.
 Further work or repeated checks need changed inputs or a concrete unresolved
 concern. A score difference alone does not authorize another build/test loop.
+
+## Coordinate phases and multiple threads
+
+The [one-shot project guide](One-Shot-Project-Guide) shows how a researched brief
+becomes milestones, task dependencies, and bounded execution waves. Agent X
+records time/evidence and Agent Z performs a fixed-policy review at a boundary;
+these roles may be performed by the same assistant and do not require permanent
+extra processes. Registering roles does not expand the session's worker limit.
+
+Multiple threads and worktrees need a shared base revision, disjoint write scopes,
+and one canonical integration owner. Follow [shared workspace convergence](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions);
+separate copies of `.SYSTEMX` do not synchronize themselves.

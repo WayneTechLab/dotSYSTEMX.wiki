@@ -121,3 +121,17 @@ context packet. A scorecard does consume review effort and model context if an
 LLM evaluates it. Group work into meaningful acceptance boundaries, retain valid
 evidence, and repeat checks only for changed inputs or unresolved concerns.
 No fixed savings or automatic 10,000-event throughput is promised.
+
+## Research quality and coordinated turns
+
+A deep-research brief can reduce guessing and later rework when it provides
+relevant verified facts, source references, constraints, and acceptance criteria.
+Keep the full evidence index, but load only the context required by the selected
+task. More raw information is not automatically better: unrelated, stale, or
+contradictory input consumes attention and tokens. Record uncertainty explicitly.
+
+Phases and waves give the coordinator useful checkpoints; bounded workers return
+reviewable summaries; X timestamps and Z scorecards preserve meaningful evidence.
+This can make later turns better informed without retraining the model. Measure
+research, coordination, integration, and review costs together. Compare accepted
+outcomes, not agent count or prompt length. See [the one-shot guide](One-Shot-Project-Guide).

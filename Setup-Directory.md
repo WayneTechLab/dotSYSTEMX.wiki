@@ -35,3 +35,12 @@ does not install Python, elevate privileges, change execution policy, add login
 items, or create OS schedulers. In Bash, set `SYSTEMX_PYTHON` to the intended
 Python executable if your terminal uses a different environment. Read [installation](Installation-and-Updates)
 for update policy and [the library guide](Library-Integration) for Git-based setup.
+
+## Shared chats, cloud references, and bots
+
+The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,
+portfolio, and hybrid ownership; Drive URLs and connectors; cloud snapshots;
+local/VM bot memory; and explicit handoffs between chats. Every child needs the
+named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
+verify write/readback and transport, and keep workers scoped to the selected project.
+For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).

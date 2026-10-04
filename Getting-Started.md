@@ -109,3 +109,12 @@ Keep one outer installation and create child record folders through
 [SYSTEMX PROJECTS](SYSTEMX-Projects). Each `.SYSTEMXP` has its own context, plan,
 work ledger, status, sources, and agent memory. This is optional; existing root
 work remains valid. Never install `.SYSTEMX` inside `.SYSTEMX`.
+
+## Complete projects and connect shared work
+
+- [One-shot project guide](One-Shot-Project-Guide): start with a deep-research brief, map a 20-page web app, organize phases/milestones/tasks/waves, coordinate workers, and finish with evidence.
+- [Shared workspaces, clouds, chats, and bots](Shared-Workspaces-Cloud-and-Bots): choose repository, portfolio, or hybrid ownership; connect authorized Drive/cloud/local context; reconcile multi-chat and bot handoffs.
+
+Both guides explain the shared-context feedback model and provide copyable prompts.
+Verified project knowledge can accumulate across turns; persistence and review
+remain explicit rather than automatic model training or a guarantee of AGI.

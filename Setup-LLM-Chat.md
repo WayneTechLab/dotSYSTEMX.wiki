@@ -40,3 +40,12 @@ manual. The latest public guide is a discovery URL; choose a release-tag URL
 for a reproducible standard. Profiles do not select an LLM vendor, model, agent
 count, or orchestration runtime. A future MCP adapter can use the same library
 and format; this release does not install an MCP server.
+
+## Shared chats, cloud references, and bots
+
+The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,
+portfolio, and hybrid ownership; Drive URLs and connectors; cloud snapshots;
+local/VM bot memory; and explicit handoffs between chats. Every child needs the
+named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
+verify write/readback and transport, and keep workers scoped to the selected project.
+For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).

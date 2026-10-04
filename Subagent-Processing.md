@@ -199,3 +199,15 @@ before accepting completion. A score is not a permission grant or proof of a liv
 service. Reuse a matching scorecard; new review work needs changed code, evidence,
 policy, or a documented correction to a prior judgment. Role registration does
 not start an extra process, increase worker limits, or schedule a job.
+
+## Coordinate phases and multiple threads
+
+The [one-shot project guide](One-Shot-Project-Guide) shows how a researched brief
+becomes milestones, task dependencies, and bounded execution waves. Agent X
+records time/evidence and Agent Z performs a fixed-policy review at a boundary;
+these roles may be performed by the same assistant and do not require permanent
+extra processes. Registering roles does not expand the session's worker limit.
+
+Multiple threads and worktrees need a shared base revision, disjoint write scopes,
+and one canonical integration owner. Follow [shared workspace convergence](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions);
+separate copies of `.SYSTEMX` do not synchronize themselves.

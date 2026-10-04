@@ -18,7 +18,9 @@ Host project
 └── .SYSTEMX                       exact stored directory name
     ├── GLOBAL, PLAN, MEMORY       project context, outcomes, durable facts
     ├── WORK                       canonical tasks and current focus
-    ├── AGENTS                     Agent 0 role and scoped worker memory
+    ├── AGENTS                     Agent 0, optional X/Z, and scoped worker memory
+    ├── EVENTS                     event and due ledgers after activation
+    ├── REVIEWS                    policy, requests, scorecards after activation
     ├── Projects/REGISTRY.json      explicit child identities
     ├── Projects/NAME/.SYSTEMXP     isolated child records; no nested installation
     ├── project.json               explicit project command arguments
@@ -43,6 +45,9 @@ folder. It is different from the nested manager cache. Follow the
 | `scripts/systemx.py` | Configuration validation, menu, doctor, explicitly configured commands |
 | `scripts/project_memory.py` | Task ledger, focus, generated views, agent records, bounded context |
 | `scripts/project_workspaces.py` | Explicit child scope routing, blank creation, scoped commands, local snapshots |
+| `scripts/agent_standards.py` | Explicit X/Z setup, safe records, common scope dispatch |
+| `scripts/agent_x.py` | Event occurrence/recording time and due-item tracking |
+| `scripts/agent_z.py` | Fixed 100-question policy, request/report validation, score math and deltas |
 | `config/distribution.json` | Explicit public file inventory with release fingerprints |
 | `config/template-records.json` | Reviewed blank seed fingerprints |
 
@@ -165,3 +170,11 @@ The release's seed registry remains Agent 0 only for older bootstrap-manager
 compatibility. Activating named X/Z roles is an explicit record-format adoption;
 older selected tools cannot interpret those new role IDs. Shared updates keep
 project-owned question policies and past reports unchanged.
+
+## Toolchain and shared context
+
+Read the [toolchain map](One-Shot-Project-Guide#2-prepare-the-toolchain-and-selected-scope)
+for the boundary between model/harness, records, app tools, verification, and
+delivery. The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers
+cloud snapshot requirements, multi-chat writer ownership, and bot startup context.
+These are integration patterns over the current CLI/library, not new cloud services.

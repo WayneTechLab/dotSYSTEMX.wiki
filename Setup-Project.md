@@ -25,3 +25,12 @@ Use [the root instruction template](https://github.com/WayneTechLab/dotSYSTEMX/b
 reconciling it with any existing instructions. See [installation](Installation-and-Updates).
 
 Reference: [VS Code multi-root workspaces](https://code.visualstudio.com/docs/editing/workspaces/multi-root-workspaces).
+
+## Shared chats, cloud references, and bots
+
+The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,
+portfolio, and hybrid ownership; Drive URLs and connectors; cloud snapshots;
+local/VM bot memory; and explicit handoffs between chats. Every child needs the
+named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
+verify write/readback and transport, and keep workers scoped to the selected project.
+For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).

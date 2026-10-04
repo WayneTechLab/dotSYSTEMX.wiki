@@ -114,3 +114,11 @@ that flag describes presence, not an error. Uninstall previews by default, then
 archives the whole `.SYSTEMX` folder with a verified inventory when explicitly
 applied. Keep the external receipt and follow [cleanup and recovery](Uninstall-and-Cleanup)
 for interrupted moves, restore, package removal, and intentional leftovers.
+
+## Shared-source and bot recovery
+
+A cloud URL that cannot be read is not connected project memory. A successful
+local write is not proof that another computer received it. Inspect source
+identity, revision, permissions, sync state, conflicts, and the actual job handle
+before retrying. Follow [shared workspace recovery](Shared-Workspaces-Cloud-and-Bots#recovery-privacy-and-removal).
+Keep canonical writer ownership explicit across machines and worktrees.
