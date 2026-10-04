@@ -131,11 +131,16 @@ memory as persisted until a write and readback actually happen. Use
 
 ## Example: coordinate more than one project
 
-Keep each project's `.SYSTEMX` records in its own workspace. “Global” remains
-local to that project. Select one coordination record for cross-project outcomes,
-and link to the other projects' records and verified revisions using the owner's
-existing conventions. The format does not create a portfolio scheduler or
-synchronize memory across repositories.
+Within one workspace, use [SYSTEMX PROJECTS](SYSTEMX-Projects):
+`.SYSTEMX/Projects/Project-A/.SYSTEMXP` and `Project-B/.SYSTEMXP`. Keep the
+workspace-wide Global context and Master Plan in the outer records; each child
+owns its context, plan, ledger, status, decisions, and agent memory. Use explicit
+`--project NAME` selection and keep code beside the child's marker or reference
+external locations. Never nest another `.SYSTEMX` installation.
+
+Separate existing repository installations can remain independent. Link their
+verified revisions and handoffs deliberately; there is no automatic migration,
+portfolio scheduler, or synchronization between repositories.
 
 Before dispatching a worker, identify its target project, checkout, instruction
 set, task ID, and shared-resource boundaries. A coordinator can reference another

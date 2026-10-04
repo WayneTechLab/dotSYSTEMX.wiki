@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.6.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> published `1.7.0-alpha.1` snapshot. A branch or wiki URL can change; an exact
 > release identifies the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
@@ -19,8 +19,8 @@ files and includes a separate path for a chat without writable tools.
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.6.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.7.0-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1) |
 
 The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
@@ -40,11 +40,11 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.6.0-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1
+Pinned release: 1.7.0-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip
 
 Setup guidance:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -150,3 +150,23 @@ Use [Daily workflow](Daily-Workflow) for the first task and
 To request Agent 0 with up to ten subagents, copy its explicit delegation prompt
 and read [Agent 0 and subagents](Agent-0-and-Subagents). That requested ceiling
 is subject to the harness's available capacity; setup itself starts no workers.
+
+## An existing multi-project workspace
+
+Do not run the installer inside `.SYSTEMX`. Set up the outer installation once,
+then follow [SYSTEMX PROJECTS](SYSTEMX-Projects) to create a blank child.
+
+```text
+Use the existing outer .SYSTEMX at [WORKSPACE PATH]. Select [Project-A] from
+Projects/REGISTRY.json and load projects context --project Project-A --agent agent.0.
+Read Projects/Project-A/.SYSTEMXP/START-HERE.md and continue that child's accepted
+objective. Preserve exact case, existing files, task IDs, evidence, and memory.
+Use the selected outer defaults. Do not create a nested .SYSTEMX or switch projects
+implicitly. If this is a new child, preview projects add Project-A first and apply
+only within the requested setup scope; never replace an existing destination.
+```
+
+For chat-only handoff, export with `systemx export-chat --target WORKSPACE_PATH
+--project Project-A --output NEW_PACKET.md`, review it, then attach it. The packet
+contains selected records and shared guidance; an upload or URL alone does not
+grant persistent filesystem access.

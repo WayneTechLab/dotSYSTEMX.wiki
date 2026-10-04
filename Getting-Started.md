@@ -102,3 +102,10 @@ Production acceptance additionally requires the applicable release steps in
 Continue with [Daily workflow](Daily-Workflow), then use the
 [Prompt cookbook](Prompt-Cookbook) to ask your assistant to execute, review, or
 checkpoint a task. The [manual home](Home) provides the full reading order.
+
+## More than one project or channel
+
+Keep one outer installation and create child record folders through
+[SYSTEMX PROJECTS](SYSTEMX-Projects). Each `.SYSTEMXP` has its own context, plan,
+work ledger, status, sources, and agent memory. This is optional; existing root
+work remains valid. Never install `.SYSTEMX` inside `.SYSTEMX`.

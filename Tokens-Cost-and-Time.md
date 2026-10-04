@@ -102,3 +102,12 @@ Do not add a separately reported token category twice if the provider already
 includes it in another usage field. Use the provider's current accounting rules.
 Keep comparisons illustrative until you have reproducible measurements from
 your own project. No usage data is collected or uploaded by `.SYSTEMX` itself.
+
+## Select only the relevant project
+
+[SYSTEMX PROJECTS](SYSTEMX-Projects) lets a session load one child's `.SYSTEMXP`
+context instead of combining every project's backlog and history. This can reduce
+irrelevant input and accidental drift across channels. Root status lists identities
+without importing child memory. Selected-ledger validation may still read the
+full local ledger; compact model output is not a guarantee of constant processing
+time. Measure actual tokens, latency, accepted outcomes, and rework for your workflow.

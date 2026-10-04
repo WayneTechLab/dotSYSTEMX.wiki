@@ -33,9 +33,9 @@ These commands belong to the `systemx` package CLI, also available through
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.6.0-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.7.0-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.6.0-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.7.0-alpha.1` | Select an exact release after unlocking; preserve existing project files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
@@ -197,3 +197,29 @@ before further editing.
 
 The interactive menu reports an action's failure and returns to the menu. For
 automation that needs a reliable action exit status, invoke the command directly.
+
+## SYSTEMX PROJECTS
+
+Run from the outer workspace root, or pass the same arguments through
+`systemx run --target WORKSPACE -- projects ...`:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh projects list
+bash .SYSTEMX/SYSTEMX.sh projects add Project-A --kind software
+bash .SYSTEMX/SYSTEMX.sh projects add Project-A --kind software --apply
+bash .SYSTEMX/SYSTEMX.sh projects context --project Project-A --agent agent.0
+bash .SYSTEMX/SYSTEMX.sh projects status --root
+bash .SYSTEMX/SYSTEMX.sh projects refresh-status --project Project-A --apply
+bash .SYSTEMX/SYSTEMX.sh projects validate --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects validate
+bash .SYSTEMX/SYSTEMX.sh projects check --project Project-A --dry-run
+systemx export-chat --target WORKSPACE --project Project-A --output NEW_PACKET.md
+```
+
+`task-add`, `task-set`, `task-show`, `task-ready`, `task-packet`, `focus`,
+`agent-add`, and `refresh-work` accept their existing flags with `--project NAME`
+or `--root` under `projects`. Execution commands are `check`, `dev`, `build`, and
+`deploy`, with `--dry-run` available. Creation kinds are `general`, `software`,
+`research`, `operations`, and `channel`. `validate` without a selector explicitly
+checks every registered scope. No implicit project, source fetch, or agent launch
+occurs. See [SYSTEMX PROJECTS](SYSTEMX-Projects) for the complete contract.

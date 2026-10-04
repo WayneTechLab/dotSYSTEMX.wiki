@@ -13,6 +13,7 @@
 
 **2. Work and continuity**
 
+- [SYSTEMX PROJECTS](SYSTEMX-Projects)
 - [Planning and memory](Planning-and-Memory)
 - [Task workflow](Task-Workflow)
 - [Agent 0 and subagents](Agent-0-and-Subagents)

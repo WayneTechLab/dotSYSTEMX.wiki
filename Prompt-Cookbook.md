@@ -150,3 +150,19 @@ Use [Tokens, cost, and time](Tokens-Cost-and-Time) to measure outcomes and
 [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work) to plan
 multiple sessions. None of these prompts installs a scheduler or promises
 execution after the host session ends.
+
+## Resume one project within a shared workspace
+
+```text
+Use SYSTEMX PROJECTS and explicitly select [Project-A] from the outer
+.SYSTEMX/Projects/REGISTRY.json. Use its .SYSTEMXP records and the outer
+installation's selected standards/tools. Read the child's START-HERE.md,
+Master Plan, task ledger, current focus, and Agent 0 memory. Resume the next
+accepted step. Keep task IDs, assignments, evidence, decisions, and checkpoints
+scoped to this child. Do not create nested .SYSTEMX folders or import sibling
+memory. Request cross-project changes through the outer coordinator.
+```
+
+See [SYSTEMX PROJECTS](SYSTEMX-Projects) for creation, commands, and an authorized
+subagent workflow. Add delegation instructions only when you intend to authorize
+subagents in the current harness.

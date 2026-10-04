@@ -165,3 +165,26 @@ may reduce elapsed time while increasing token usage. See
 [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work).
 
 **Next:** [Advanced use cases](Advanced-Use-Cases) · [Visual Guide](Visual-Guide)
+
+## Route workers to an explicit project
+
+When using [SYSTEMX PROJECTS](SYSTEMX-Projects), the assignment includes the exact
+registry name, for example `Project-A`, and its records path
+`.SYSTEMX/Projects/Project-A/.SYSTEMXP`. Parent Agent 0 owns cross-project scope;
+child Agent 0 owns that child's task review, integration, and memory. The same
+`agent.1` or `TASK-001` in Project B is a different scoped record.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh projects agent-add agent.1 --role "Reviewer" --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects task-packet TASK-001 --project Project-A --base OBSERVED_REVISION
+bash .SYSTEMX/SYSTEMX.sh projects context --project Project-A --agent agent.1
+```
+
+Create/assign the task with acceptance criteria before requesting its packet.
+The commands register roles and print records; the harness launches workers only
+within the user's authorization. Route reports as `Project-A:TASK-001`, preserve
+evidence scope, and promote accepted facts only into that child's memory.
+Cross-project dependencies need explicit outer coordination and original proof.
+The session's shared worker/resource limit applies across children; opening a new
+project does not grant another automatic allowance. Do not load sibling history
+or write another project's ledger because its role IDs look familiar.

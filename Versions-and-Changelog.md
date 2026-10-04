@@ -1,40 +1,37 @@
 # Versions and changelog
 
-**Current alpha: 1.6.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1)
+**Current alpha: 1.7.0-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.7.0-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact version pins, channels, migration, and compatibility limits.
-Python package metadata spells this release `1.6.0a1`. Template versions,
+Python package metadata spells this release `1.7.0a1`. Template versions,
 per-project selection, and application versions remain separate. `systemx --version`
 reports the external tool; `systemx status --target ...` reports project defaults.
 The original outer `VERSION` and existing files remain preserved during updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SYSTEMX-1.6.0-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/dotsystemx-1.6.0a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/SHA256SUMS-1.6.0-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.6.0-alpha.1/PUBLIC-REVIEW-1.6.0-alpha.1.json)
-- [Platform checks](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/36397677027)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SYSTEMX-1.7.0-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/dotsystemx-1.7.0a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/SHA256SUMS-1.7.0-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.7.0-alpha.1/PUBLIC-REVIEW-1.7.0-alpha.1.json)
+[Platform checks](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37229136029) passed on Linux, macOS, and Windows with Python 3.9 and 3.13. The suite contains 120 tests; platform-dependent skips are reported by the runner. An isolated wheel test also verified a 1.6-to-1.7 upgrade through the preserved launcher, selected export, backup/restore, and package removal.
 
-The suite includes 108 tests across Windows, macOS, and Linux with Python 3.9 and
-3.13. Case-sensitive alias checks run where supported. Checks cover task records,
-additive preservation, exact casing, alpha ordering/discovery, channel separation,
-pins, lifecycle receipts, reversible removal, and restore conflicts. The release
-wheel is inspected and exercised in an isolated environment, including package
-uninstall. Upgrade checks from 1.3.0, 1.4.0, and 1.5.0 verify prior files and
-snapshots remain. These checks do not certify production readiness, cloud sync,
-or a particular LLM token saving.
+Verification covers root/child isolation, exact selection, blank creation,
+status snapshots, configured command working directories, selected chat export,
+version-change preservation, and whole-tree uninstall/restore. The release report
+records the actual checks and their limitations. These checks do not certify
+production readiness, cloud sync, or any fixed LLM token saving.
 
 ## Reproducible setup
 
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.6.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.6.0-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.6.0-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.6.0-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.6.0-alpha.1` |
+| Exact source | [v1.7.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.7.0-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.7.0-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.7.0-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.7.0-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -60,6 +57,22 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 `main` remains the default branch, and `Alpha1` is kept in sync with it.
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
+
+## 1.7.0-alpha.1 — SYSTEMX PROJECTS
+
+- Added generic `Projects/NAME/.SYSTEMXP` child records with a blank project
+  registry, per-project context/plan/tasks/focus, sources, decisions, and Agent 0 memory.
+- Added preview-first creation receipts, explicit scope selection, scoped task and
+  agent commands, local status snapshots, and project working-directory execution.
+- Reused ledger validation and acceptance rules while keeping root and siblings
+  isolated; rejected case conflicts, linked records, and nested installations.
+- Added a library routing function and selected-project chat export.
+- Preserved child records/code through shared version updates and reversible
+  uninstall/restore; documented explicit migration of custom registries.
+- Expanded README, portable guides, and wiki with generic setup and subagent examples.
+  The public template still ships no adopted projects or private project history.
+
+See [SYSTEMX PROJECTS](SYSTEMX-Projects) for the full manual and migration boundaries.
 
 ## 1.6.0-alpha.1 — Alpha1
 

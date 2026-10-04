@@ -117,3 +117,21 @@ GitHub supports Mermaid in Markdown files and wikis; see
 [GitHub's diagram guide](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 Text equivalents accompany the diagrams for readers or tools that do not render
 them. When updating a diagram, update its explanation and verify rendering.
+
+## SYSTEMX PROJECTS scope tree
+
+```mermaid
+flowchart TD
+    Root[".SYSTEMX: shared tools and standards"] --> Plan["Workspace Global, Master Plan, Agent 0"]
+    Root --> Registry["Projects/REGISTRY.json: explicit selection"]
+    Registry --> A["Project-A/.SYSTEMXP"]
+    Registry --> B["Project-B/.SYSTEMXP"]
+    A --> AWork["A: context, plan, ledger, focus"]
+    A --> AMemory["A: Agent 0, workers, memory, decisions"]
+    B --> BWork["B: context, plan, ledger, focus"]
+    B --> BMemory["B: Agent 0, workers, memory, decisions"]
+```
+
+No child contains another `.SYSTEMX`. Each branch of this diagram is a record
+scope, not a process tree. Shared version pins live in the outer installation.
+Follow [SYSTEMX PROJECTS](SYSTEMX-Projects) for setup and execution boundaries.

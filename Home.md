@@ -16,7 +16,7 @@ coordination and operational details follow them.
 
 ## 1. Understand the working model
 
-One project has one canonical **`.SYSTEMX`** folder. It holds the project's
+One workspace has one canonical **`.SYSTEMX`** installation. It holds the project's
 context, Master Plan, tasks, accepted facts, and agent notes. Agent 0 coordinates
 that information and reviews results. Your assistant's app, CLI, or IDE supplies
 the tools and actual running agents.
@@ -35,10 +35,17 @@ or another process with clear outcomes and evidence.
 | [New chat setup prompt](New-Chat-Setup-Prompt) | Copy a prompt to adopt the format or resume in another chat |
 | [Prompt cookbook](Prompt-Cookbook) | Ask for solo work, Agent 0 with subagents, review, and recovery |
 
+For multiple projects or channels, use **SYSTEMX PROJECTS**:
+`.SYSTEMX/Projects/Project-A/.SYSTEMXP`. Each child keeps separate context,
+plans, work, status, sources, decisions, and agent memory. Never install another
+`.SYSTEMX` inside the outer folder. The public registry starts empty.
+[Create and select a child project](SYSTEMX-Projects).
+
 ## 2. Use the records consistently
 
 | Guide | Responsibility |
 | --- | --- |
+| [SYSTEMX PROJECTS](SYSTEMX-Projects) | Set up separate `.SYSTEMXP` records for multiple projects or channels |
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
 | [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
@@ -51,11 +58,12 @@ or another process with clear outcomes and evidence.
 Use `WORK/TASKS.json` as the task-status authority. `WORK/FOCUS.json` selects the
 current objective and task/checkpoint pointers; generated `CURRENT.md` summarizes
 them. Generated TODO, WORKING-ON, BLOCKED, REVIEW, DONE, and CANCELLED pages are
-views of the ledger. “Global” refers to shared context within this project.
+views of the selected ledger. “Global” refers to shared context within that scope;
+the outer Global context holds explicitly shared workspace constraints.
 
 Begin each session with the selected defaults' `START-HERE.md`. In managed
 installations, the chosen defaults live in a versioned cache while project
-records remain in the outer `.SYSTEMX` folder. See [Standard format](Standard-Format).
+records remain in the outer `.SYSTEMX` or the explicitly selected child `.SYSTEMXP`. See [Standard format](Standard-Format).
 
 ## 3. Choose and maintain your installation
 
@@ -98,7 +106,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.6.0-alpha.1** tool and format, with documentation
+This manual describes the **1.7.0-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
