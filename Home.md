@@ -1,5 +1,7 @@
 # .SYSTEMX user manual
 
+<img src="https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-logo.png" alt=".SYSTEMX logo" width="420">
+
 **DOT SYSTEMX keeps a project's objective, work, evidence, and memory connected.**
 Use this manual to install the folder, complete a first task, and maintain
 continuity across AI chats and agents. Start with the basics below; advanced
@@ -29,6 +31,7 @@ or another process with clear outcomes and evidence.
 | [Getting started](Getting-Started) | Choose a project, directory, Drive, or chat workspace |
 | [First-time setup](First-Time-Setup) | Preview installation, add project facts, and verify setup |
 | [Daily workflow](Daily-Workflow) | Take a task from an objective to reviewed completion |
+| [Visual Guide](Visual-Guide) | See the project loop, folder tree, and record flow |
 | [New chat setup prompt](New-Chat-Setup-Prompt) | Copy a prompt to adopt the format or resume in another chat |
 | [Prompt cookbook](Prompt-Cookbook) | Ask for solo work, Agent 0 with subagents, review, and recovery |
 
@@ -39,6 +42,8 @@ or another process with clear outcomes and evidence.
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
 | [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
+| [Subagent processing](Subagent-Processing) | Follow a worker through dispatch, execution, evidence, review, and recovery |
+| [Advanced use cases](Advanced-Use-Cases) | Apply the format to features, incidents, research, shared folders, and multiple projects |
 | [Evidence and acceptance](Evidence-and-Acceptance) | Define what each check proves and when work is actually done |
 | [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work) | Sustain direction across many tasks, interruptions, and handoffs |
 | [Tokens, cost, and time](Tokens-Cost-and-Time) | Understand possible savings and measure accepted outcomes fairly |

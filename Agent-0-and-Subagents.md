@@ -9,6 +9,10 @@ Start with [Daily workflow](Daily-Workflow) for a solo task, or copy the
 explicitly request delegation. The shipped default is a coordinator role and
 blank records; it is not a prestarted agent team.
 
+For an illustrated walkthrough, use [Subagent processing](Subagent-Processing).
+It traces the actual harness calls, record ownership, review gates, and recovery
+paths. [Advanced use cases](Advanced-Use-Cases) shows when to use that workflow.
+
 ## Connect the folder to your harness
 
 An AI harness is the app, CLI, or IDE integration that runs the assistant and

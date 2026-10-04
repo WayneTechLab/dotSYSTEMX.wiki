@@ -63,6 +63,21 @@ tag remains the repeatable reference for that published template snapshot.
 
 ## 1.6.0-alpha.1 — Alpha1
 
+### Visual manual update — 2026-10-04
+
+- Added a standalone `.SYSTEMX` logo and a six-step workflow infographic.
+  Maintainer attribution stays in page text, separate from the visual brand.
+- Added Mermaid record trees, information-flow and delegation diagrams, a
+  subagent sequence, and a worked feature-dependency graph with text equivalents.
+- Added Visual Guide, Subagent Processing, and Advanced Use Cases chapters and
+  linked them from the homepage, manual index, sidebar, and relevant guides.
+- Covered scoped execution, result processing, shared-resource ownership,
+  interrupted jobs, research, incidents, migrations, Drive/chat handoffs, and
+  cross-project coordination limits.
+
+This is a documentation and artwork update. The portable `.SYSTEMX` files,
+blank seeds, runtime behavior, version, release tag, and release assets are unchanged.
+
 ### Manual and homepage update — 2026-10-04
 
 - Added the founder's origin story, DOT SYSTEMX name, and relationship to the

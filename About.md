@@ -35,6 +35,11 @@ logging, and memory conventions.
 
 ## What the name means
 
+The visual brand is **`.SYSTEMX`**. The repository's logo and workflow graphic
+use that name alone. Wayne Tech Lab's maintainer attribution is separate from
+the artwork, in project information and the wiki footer. See the
+[Visual Guide](Visual-Guide) for the graphics and operating diagrams.
+
 “DOT SYSTEMX” is the spoken name of the folder **`.SYSTEMX`**. The dot comes from
 the convention of hiding dot-prefixed names in ordinary Unix-style listings,
 used on macOS and Linux. For example, the [GNU `ls` manual](https://www.gnu.org/software/coreutils/manual/html_node/Which-files-are-listed.html)

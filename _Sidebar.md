@@ -7,6 +7,7 @@
 - [Choose a workspace](Getting-Started)
 - [First-time setup](First-Time-Setup)
 - [Daily workflow](Daily-Workflow)
+- [Visual Guide](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)
 - [Prompt cookbook](Prompt-Cookbook)
 
@@ -15,6 +16,8 @@
 - [Planning and memory](Planning-and-Memory)
 - [Task workflow](Task-Workflow)
 - [Agent 0 and subagents](Agent-0-and-Subagents)
+- [Subagent processing](Subagent-Processing)
+- [Advanced use cases](Advanced-Use-Cases)
 - [Evidence and acceptance](Evidence-and-Acceptance)
 - [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work)
 - [Tokens, cost, and time](Tokens-Cost-and-Time)

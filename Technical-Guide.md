@@ -9,6 +9,10 @@ service that automatically reads every project or starts agents.
 
 ## Architecture
 
+The [Visual Guide](Visual-Guide) provides Mermaid trees and record-flow diagrams.
+The [subagent sequence](Subagent-Processing) separates runtime messages from saved
+project state; neither diagram adds an execution service to this file format.
+
 ```text
 Host project
 └── .SYSTEMX                       exact stored directory name
