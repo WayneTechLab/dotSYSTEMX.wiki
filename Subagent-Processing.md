@@ -51,7 +51,7 @@ sequenceDiagram
     A->>H: Dispatch bounded packet
     H-->>A: Live worker handle
     H->>W: Assignment and tools
-    W-->>A: Scope confirmed; work started
+    W-->>A: Scope confirmed, work started
     A->>R: Record in_progress
     W->>W: Scoped work and checks
     W->>R: Save own notes and evidence
