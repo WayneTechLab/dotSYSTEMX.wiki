@@ -19,7 +19,13 @@ Read [release policy](Release-Policy) before upgrading an older manager to alpha
 The tool version and each project's selected defaults version are independent.
 
 These commands belong to the `systemx` package CLI, also available through
-`python3 -B .SYSTEMX/manager.py`. All targets are explicit local project roots.
+`python3 -I -B .SYSTEMX/manager.py`. All targets are explicit local project roots.
+The direct manager, runner, and release scripts enter Python isolated mode
+before imports. When calling them directly, include `-I` as shown in the
+examples; the script entry points also enforce that boundary. The installed
+`systemx` console command resolves its package first, then restarts isolated
+before manager import; use a reviewed virtual environment's Python with
+`-I -B -m systemx` for isolation from the initial import.
 
 | Command | Behavior |
 | --- | --- |
@@ -33,9 +39,12 @@ These commands belong to the `systemx` package CLI, also available through
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.8.6-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.8.7-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.8.6-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.8.7-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
+| `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
+| `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
 | `install` or `update` with `--dry-run` | Print additions, preserved paths, and conflicts without writing the target |
 | `install --target PATH --lowercase-alias` | Opt in to a local relative lowercase link; case-insensitive paths need no link |
 | `alias --target PATH` | Inspect exact stored casing and alias without writing or contacting the network |
@@ -44,7 +53,7 @@ These commands belong to the `systemx` package CLI, also available through
 | `policy --target PATH --pin current` | Lock the current selection and disable automatic updates |
 | `policy --target PATH --pin none --auto on-start` | Opt into additive same-major updates at startup |
 | `policy --target PATH --auto manual` | Disable automatic checks without changing the version selection |
-| `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, and retained versions; no network |
+| `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
 | `export-chat --target PATH --output NEW_FILE` | Write a new local chat packet; no upload or overwrite |
 
@@ -56,6 +65,35 @@ releases according to the release policy. Read
 [Installation and updates](Installation-and-Updates) for retention, startup timing,
 major-version boundaries, and recovery. A dry run can download and verify a
 requested release, but it makes no target changes.
+`--archive-sha256` requires an exact remote `--version` and cannot be used with
+`--source` or unversioned discovery. See the
+[independent archive pin](Installation-and-Updates#independent-archive-pin)
+for the digest's exact byte stream and trust boundary.
+
+Run `bootstrap-refresh` from the reviewed **new** tool, such as a separate
+checkout or newly installed package, before `update` when it reports that the
+root bootstrap differs. The command previews `add`, `replace`, and `conflicts` by default. It checks
+`manager.py`, `lifecycle.py`, `versions.py`, `systemx_paths.py`, `SYSTEMX.sh`,
+`SYSTEMX.ps1`, `INSTALL.sh`, and `INSTALL.ps1` against the new distribution and
+every intact retained release; customized or unrecognized files block the
+operation. A missing file is added only if no intact retained release ever
+contained it, such as `versions.py` in a genuine historical v1.5.0 install.
+A file that was present in a retained release but is missing now is a conflict.
+`--apply` saves byte-for-byte copies of **replaced** files under
+`.SYSTEMX/.systemx/history/` and records an operation log. An add-only refresh
+has no original file to back up.
+The target must already be a managed installation. With a remote source, provide
+an exact `--version`; `--archive-sha256` can independently pin that ZIP.
+Refreshed managed shell and PowerShell launchers invoke Python with `-I -B`.
+When invoking a reviewed external manager directly, use
+`python3 -I -B /reviewed/new/.SYSTEMX/manager.py`.
+First installation or adoption also rejects conflicting preexisting `.py`,
+`.sh`, and `.ps1` defaults instead of treating them as trusted stock code.
+This manager installs and newly selects only releases **1.8.7-alpha.1 or newer**.
+It can run an already selected, verified older snapshot through an isolated
+compatibility shim; its code and record behavior remain historical. Recovering
+an earlier release for selection requires a separately reviewed backup or legacy
+path, not a `bootstrap-refresh` rollback.
 
 Removal and restore require the external library or a separate reviewed checkout,
 not a manager or current directory inside the folder being moved. The backup must

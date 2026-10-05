@@ -1,12 +1,12 @@
 # Code review and readiness
 
-## Current documentation patch
+## Historical documentation patch: 1.8.1-alpha.1
 
 Version 1.8.1-alpha.1 adds the [complete-project guide](One-Shot-Project-Guide),
 [shared workspace guide](Shared-Workspaces-Cloud-and-Bots), current role diagrams,
 and README/manual consistency corrections. It changes no runtime behavior,
 project-record schema, or review-policy questions. The release verification report
-on [Versions and changelog](Versions-and-Changelog) records the current artifact
+on [Versions and changelog](Versions-and-Changelog) records that release's artifact
 checks. The runtime review below remains tied to its original 1.8.0 source/tests.
 
 ## Runtime review: 1.8.0-alpha.1
@@ -53,7 +53,7 @@ hashes, child code, role histories, and an empty user directory; the external
 receipt recorded successful restoration.
 
 See [Versions and changelog](Versions-and-Changelog) and its machine-readable
-release verification report for exact source revisions, completed platform CI,
+historical release verification report for exact source revisions, completed platform CI,
 download checksums, and publication verification. Tests use disposable fixtures;
 the distributed project/task registry stays blank and only Agent 0 is registered
 until an owner explicitly activates additional roles.
@@ -61,8 +61,8 @@ until an owner explicitly activates additional roles.
 To repeat source checks:
 
 ```bash
-python3 -B .SYSTEMX/scripts/release.py --check
-python3 -B -m unittest discover -s .SYSTEMX/tests -v
+python3 -I -B .SYSTEMX/scripts/release.py --check
+python3 -I -B -m unittest discover -s .SYSTEMX/tests -v
 ```
 
 ## Readiness limits

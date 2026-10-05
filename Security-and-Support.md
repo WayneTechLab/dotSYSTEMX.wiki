@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.8.6-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.6-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.8.7-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 
 .SYSTEMX is alpha: use at your own risk, expect possible daily changes, and pin a
@@ -49,7 +49,39 @@ their affected and fixed versions when known.
 The template manager downloads explicitly selected defaults and can run configured
 project commands with the caller's permissions. Review publishers, sources,
 commands, and target paths. Distribution fingerprints check consistency with
-their manifest; they do not independently authenticate a publisher. Avoid
+their manifest; they do not independently authenticate a publisher. The selected
+release cache is checked for unexpected files, links, and directories before its
+Python runner executes. For an exact remote tag, an independently obtained
+`--archive-sha256` digest can pin the downloaded codeload ZIP before parsing;
+opted-in startup discovery has no such independent pin. See
+[installation and updates](Installation-and-Updates#independent-archive-pin).
+Direct manager, runner, and release-script entry points enter Python `-I` mode
+before imports. Named local helpers load from their source bytes, blocking
+unlisted local modules and substituted `.pyc` files in those direct paths. The
+installed `systemx` console entry point resolves its package using the initial
+Python import paths before restarting in isolated mode. If `PYTHONPATH` or the
+working directory is untrusted, start a reviewed virtual environment's Python
+with `-I -B -m systemx` so the first import is isolated. Library imports inherit
+the host application's Python trust environment. These guards do not
+authenticate those named source files, a publisher, or the host Python
+installation. Use a trusted interpreter and package installation. The optional
+white-paper tools also start isolated, accept only HTTPS and internal PDF links,
+and reject linked figure roots. On POSIX systems, they anchor output writes to
+an opened directory and reject linked final outputs; the legacy PDF builder
+also rejects hardlinked outputs. Native Windows publication fails closed until
+equivalent directory-descriptor protection is available. A published paper
+edition is preserved in place; build a separate draft before publishing a new
+edition. See the [research paper format](Research-Paper-Format).
+Fresh setup refuses conflicting executable defaults;
+updating an older managed installation may require an explicit, backed-up
+[bootstrap refresh](Installation-and-Updates#select-lock-or-update-a-version).
+That refresh handles eight recognized stock bootstrap and launcher files; it
+can add a genuinely absent historical stock file, while backing up only files
+it replaces. The current manager newly selects releases 1.8.7-alpha.1 or newer.
+An already selected verified older snapshot can run through a compatibility shim
+while a reviewed migration is prepared; its old code retains historical limits.
+GitHub's immutable-release setting protects releases published after it was
+enabled on 2026-10-05; earlier releases are not retroactively protected. Avoid
 administrator privileges, protect project data and operation logs, coordinate
 writers, and keep recoverable backups.
 

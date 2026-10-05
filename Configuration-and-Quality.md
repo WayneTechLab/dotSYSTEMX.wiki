@@ -82,7 +82,7 @@ instead of adding a broad test list that does not establish the requested behavi
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh validate
-python3 -B -m unittest discover -s .SYSTEMX/tests -v
+python3 -I -B -m unittest discover -s .SYSTEMX/tests -v
 ```
 
 These validate the template and its command behavior in isolated fixtures.

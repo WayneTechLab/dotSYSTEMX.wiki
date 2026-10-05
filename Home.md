@@ -77,7 +77,9 @@ them. Generated TODO, WORKING-ON, BLOCKED, REVIEW, DONE, and CANCELLED pages are
 views of the selected ledger. “Global” refers to shared context within that scope;
 the outer Global context holds explicitly shared workspace constraints.
 
-Begin each session with the selected defaults' `START-HERE.md`. In managed
+Begin each session with `START-HERE.md` in the selected defaults; use that
+release's `docs/FIRST-RUN.md` for setup. These versioned files are authoritative
+for their release, while this wiki is a reference that can change. In managed
 installations, the chosen defaults live in a versioned cache while project
 records remain in the outer `.SYSTEMX` or the explicitly selected child `.SYSTEMXP`. See [Standard format](Standard-Format).
 
@@ -95,6 +97,10 @@ records remain in the outer `.SYSTEMX` or the explicitly selected child `.SYSTEM
 | Inspect logs, remove an install, and restore its backup | [Uninstall and cleanup](Uninstall-and-Cleanup) |
 
 Keep the exact name **`.SYSTEMX`**, including the dot and uppercase letters.
+For an existing managed installation, preview the backed-up
+[`bootstrap-refresh` migration](Installation-and-Updates#select-lock-or-update-a-version)
+with the new external tool before selecting new defaults. Fresh setup stops on a
+conflicting preexisting executable default for review.
 The public distribution contains blank project records and only the `agent.0`
 role. Populate your own project's copy. An empty ledger means no tasks have been
 recorded; it does not mean the project is complete.
@@ -122,7 +128,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.6-alpha.1** tool and format, with documentation
+This manual describes the **1.8.7-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

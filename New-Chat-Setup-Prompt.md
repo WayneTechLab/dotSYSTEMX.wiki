@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.8.6-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> published `1.8.7-alpha.1` snapshot. A branch or wiki URL can change; an exact
 > release identifies the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
@@ -14,18 +14,27 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Add the folder to a project | [First-Time Setup](First-Time-Setup) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.7-alpha.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.7-alpha.1/.SYSTEMX/docs/FIRST-RUN.md) |
+| Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.8.6-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SYSTEMX-1.8.6-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.6-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.8.7-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/SYSTEMX-1.8.7-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1) |
+
+For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
+`9669d7f49fdb8282821bbd63123138bf49bdf52bfbe1a7cb010111ded1065225`.
+That is different from the folder-only download's checksum. Verify the digest
+through a channel you trust before treating it as an independent pin.
 
 The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
 is the containing project directory, such as `C:\Projects\Example` or
 `/home/me/projects/example`, rather than the `.SYSTEMX` directory or an OS root.
+The wiki can change between releases. Use the selected release's versioned
+`.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` as the setup
+instructions when this page or a README summary differs from them.
 
 ## Copy into a new chat
 
@@ -40,19 +49,26 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.8.6-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.6-alpha.1
+Pinned release: 1.8.7-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1
+
+Remote manager codeload ZIP SHA-256 for this exact release:
+9669d7f49fdb8282821bbd63123138bf49bdf52bfbe1a7cb010111ded1065225
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SYSTEMX-1.8.6-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/SYSTEMX-1.8.7-alpha.1.zip
 
-Setup guidance:
+Authoritative release instructions:
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.7-alpha.1/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.7-alpha.1/.SYSTEMX/docs/FIRST-RUN.md
+
+Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
 
 1. Determine whether you have filesystem access, authorized workspace
    tools, or only chat access. Ask for the project location if it is
-   missing and required. If you cannot read the setup URL, request the
-   release ZIP or the relevant extracted files instead of guessing.
+   missing and required. If you cannot read the versioned release instructions,
+   request the release ZIP or the relevant extracted files instead of guessing.
 
 2. Treat dotSYSTEMX as the reusable public source template. Install its
    .SYSTEMX content into MY project. Keep my project facts, tasks, and
@@ -64,17 +80,27 @@ https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
    disabled unless I request it. If conflicting folders already exist,
    preserve them and explain the conflict before making changes.
 
-4. With local filesystem access, read the selected release's first-run
-   instructions and use its manager to preview setup, then apply it if
+4. With local filesystem access, read the selected release's
+   .SYSTEMX/START-HERE.md and .SYSTEMX/docs/FIRST-RUN.md, then use its manager
+   to preview setup and apply it if
    there are no conflicts. Choose the appropriate project, directory,
    or locally synchronized Drive profile. Preserve existing files,
    project records, Git settings, and repository instructions.
    Keep new installations pinned with manual updates. An already managed
    project retains its selected version and policy; explain any mismatch
    with the requested release and follow the documented update workflow
-   rather than overwriting its installation state.
+   rather than overwriting its installation state. If an independently trusted
+   SHA-256 of the exact GitHub codeload tag ZIP is trusted, use the manager's
+   `--archive-sha256` option with this explicit version and report its receipt.
+   For a managed update, use the new external tool to preview `bootstrap-refresh`
+   and inspect its `add`, `replace`, and `conflicts` fields. Apply only recognized
+   stock bootstrap/launcher changes; back up replaced files, and add a missing
+   stock file only if no retained release ever contained it. Stop on customized
+   files. The current manager newly selects only releases 1.8.7-alpha.1 or newer;
+   historical recovery needs a separately reviewed backup or legacy path. A
+   fresh install must stop on conflicting executable defaults.
 
-5. Read START-HERE.md from the selected defaults. Initialize this
+5. Follow START-HERE.md from the selected defaults. Initialize this
    project's Global context, Master Plan, project memory, current focus,
    and task ledger using only facts and objectives established here.
    Record unknowns instead of inventing requirements. Do not import

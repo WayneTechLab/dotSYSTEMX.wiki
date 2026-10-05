@@ -12,9 +12,9 @@ From the public Git repository:
 ```bash
 python3 -m venv .venv
 # Activate this environment using your platform's normal command, then:
-python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"
-systemx setup --profile project
-systemx install --target "/path/to/project" --profile project
+python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"
+python -I -B -m systemx setup --profile project
+python -I -B -m systemx install --target "/path/to/project" --profile project
 ```
 
 On Windows use `py -3 -m venv .venv` and `.\.venv\Scripts\Activate.ps1` if
@@ -29,16 +29,26 @@ Upgrading the Python package only updates that tool environment. Each project's
 default version and pin remain independent. `systemx update --target ...` selects
 project defaults under the [preservation contract](Installation-and-Updates).
 
-The public release ID `1.8.6-alpha.1` is spelled `1.8.6a1` in Python package
+The public release ID `1.8.7-alpha.1` is spelled `1.8.7a1` in Python package
 metadata and wheel filenames (PEP 440). They identify the same release.
 `systemx --version` shows both; `status --target ...` shows project defaults.
 The library and CLI are alpha APIs; review [release policy](Release-Policy)
 before upgrading integrations.
 
+The installed `systemx` console entry point resolves its package through the
+launching interpreter's import paths before it can restart in isolated mode and
+import the manager. It assumes those initial paths are trusted. If `PYTHONPATH`
+or the working directory is untrusted, invoke a reviewed virtual environment's
+Python as `python -I -B -m systemx ...` from the initial start. Isolation hides
+user site-packages, so install into that virtual environment, rather than with
+`pip install --user`. Calling `from systemx import ...` inside an application
+inherits that application's interpreter, import paths, and installed-package
+trust environment.
+
 ## Python API
 
 ```python
-from systemx import install, update, status, set_policy, export_chat, alias
+from systemx import install, update, bootstrap_refresh, status, set_policy, export_chat, alias
 
 # Plan without touching the target, using a local reviewed distribution:
 plan = install("/path/to/project", source="/path/to/template/.SYSTEMX",
@@ -57,8 +67,10 @@ export_chat("/path/to/project", "/path/to/new-session.md", agent="agent.0")
 ```
 
 Management functions return structured dictionaries. `run` and `projects` return
-`subprocess.CompletedProcess`; inspect `returncode`, `stdout`, and `stderr`. Importing the library performs no
-filesystem or network actions. The CLI renders management results as JSON and
+`subprocess.CompletedProcess`; inspect `returncode`, `stdout`, and `stderr`.
+Importing the library executes the installed package in the host interpreter;
+it does not initialize or modify a project or contact the network. The CLI
+renders management results as JSON and
 uses exit status 2 for a rejected operation. Project command execution preserves
 the underlying command's exit status. Use `systemx run --target ... -- <command>`
 to invoke the selected defaults against that project's canonical records.
@@ -68,7 +80,39 @@ specific GitHub release, or `source` for offline installation. `update` uses the
 installation's selected repository unless given a local source. Downloaded files
 are bounded, path-checked, and fingerprint-verified; archives are never blindly
 extracted into a project. Existing root files are opened only for inspection or
-left alone, and missing files are created exclusively.
+left alone, and missing files are created exclusively. A fresh install refuses
+preexisting `.py`, `.sh`, or `.ps1` defaults whose content differs from the chosen
+distribution. An existing managed installation must explicitly refresh recognized
+stock root bootstrap files, with backups, before an update that needs them:
+
+```python
+from systemx import bootstrap_refresh
+
+preview = bootstrap_refresh("/path/to/project", source="/reviewed/new/.SYSTEMX")
+if not preview["conflicts"] and (preview["add"] or preview["replace"]):
+    bootstrap_refresh("/path/to/project", source="/reviewed/new/.SYSTEMX", apply=True)
+```
+
+The eight stock bootstrap and launcher files are `manager.py`, `lifecycle.py`,
+`versions.py`, `systemx_paths.py`, `SYSTEMX.sh`, `SYSTEMX.ps1`, `INSTALL.sh`, and
+`INSTALL.ps1`. A truly absent stock file can be added only when no intact
+retained release contained it. A file missing from the root despite appearing
+in a retained release, or customized or unrecognized content, blocks refresh.
+Only replaced files receive byte-for-byte backups; an add-only refresh has no
+original to back up. Review the preview and operation receipt; see
+[installation migration](Installation-and-Updates#select-lock-or-update-a-version).
+
+The current library installs and newly selects only releases **1.8.7-alpha.1 or
+newer**. It can run an already selected, verified older snapshot through an
+isolated compatibility shim, but the old runner retains historical behavior.
+Historical reselection needs a separately reviewed backup or legacy path.
+
+For an exact remote tag, `install`, `update`, and `first_run` accept
+`archive_sha256="<64-hex digest>"`; the CLI spells this `--archive-sha256`.
+Use the SHA-256 of the exact GitHub codeload tag ZIP obtained from an independent
+trusted record, not a separately built release archive or wheel. The selected
+release cache must have exactly its manifest-listed inventory before execution.
+See [installation and updates](Installation-and-Updates#independent-archive-pin).
 
 These functions are a possible future adapter boundary for MCP or other tools.
 Such an adapter would still need explicit target selection, access controls,

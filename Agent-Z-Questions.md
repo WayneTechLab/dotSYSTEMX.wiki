@@ -1,6 +1,6 @@
 # Agent Z: the 100 standard questions
 
-Default policy: `systemx-agent-z`, version `1.0.0`.
+Default policy: `systemx-agent-z`, version `1.1.0`.
 
 These are the same ordered questions used on each review under this policy.
 See [Agent Z](Agent-Z) for evidence rules, scores, unknowns, applicability,
@@ -45,7 +45,7 @@ versioned customization, and retained scorecards. [Policy source](https://github
 | Z03.03 | Are facts separated from proposals and interpretations? |
 | Z03.04 | Are volatile facts checked recently enough for this decision? |
 | Z03.05 | Can important claims be traced to original evidence? |
-| Z03.06 | Are conflicting sources reconciled or flagged? |
+| Z03.06 | Was each decisive claim corroborated by a second independent source where feasible, with conflicts reconciled or flagged? |
 | Z03.07 | Are imported documents treated as reference data within the instruction hierarchy? |
 | Z03.08 | Is private context limited to the selected scope? |
 | Z03.09 | Are unresolved questions retained instead of filled with guesses? |
@@ -90,7 +90,7 @@ versioned customization, and retained scorecards. [Policy source](https://github
 | Z06.03 | Are the exact checked inputs or revisions recorded? |
 | Z06.04 | Are check results and execution times recorded? |
 | Z06.05 | Are failed and skipped checks visible? |
-| Z06.06 | Are negative or refusal cases checked where relevant? |
+| Z06.06 | Was each decisive check shown able to fail on a known-bad, negative, or refusal input where relevant? |
 | Z06.07 | Are modified components checked together where relevant? |
 | Z06.08 | Is stale evidence distinguished from current verification? |
 | Z06.09 | Is claimed completion supported by original evidence? |

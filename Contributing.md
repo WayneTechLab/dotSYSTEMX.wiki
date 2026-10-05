@@ -30,10 +30,10 @@ features and individual project records out of the reusable base.
 5. Run the relevant verification and explain the result in the pull request.
 
 ```bash
-python3 -B .SYSTEMX/scripts/release.py
+python3 -I -B .SYSTEMX/scripts/release.py
 bash .SYSTEMX/SYSTEMX.sh validate
-python3 -B .SYSTEMX/scripts/release.py --check
-python3 -B -m unittest discover -s .SYSTEMX/tests -v
+python3 -I -B .SYSTEMX/scripts/release.py --check
+python3 -I -B -m unittest discover -s .SYSTEMX/tests -v
 git diff --check
 ```
 
@@ -45,11 +45,16 @@ populated project records. Validate the extracted, tracked-file export before
 publication so ignored runtime artifacts are not shipped.
 
 Rebuild the distribution manifest after intentional source edits, then review it.
-Keep the blank-seed fingerprint review separate. The CI matrix checks Python on
-Windows, macOS, and Linux. Validate wheel contents and test a real installation
+Keep the blank-seed fingerprint review separate. GitHub Actions is disabled;
+maintainers run release checks locally and retain the evidence. Check applicable
+Python and operating-system combinations, validate wheel contents, and test a real installation
 from the built package before publishing a tagged release. Put release IDs and
 change history in [Versions and changelog](Versions-and-Changelog), leaving the
 README focused on public adoption and the current alpha notice.
+The publication builders anchor outputs to an opened POSIX directory and reject
+linked final paths. Build a separate draft; a published same-edition PDF cannot
+be replaced in place. Run the [publication security tests](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/tests/test_publication_security.py)
+when changing the white-paper tools.
 
 ## Pull requests and bug reports
 

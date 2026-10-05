@@ -1,25 +1,53 @@
 # Versions and changelog
 
-**Current alpha: 1.8.6-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.6-alpha.1)
+**Current alpha: 1.8.7-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels and compatibility limits. Python package
-metadata spells this release `1.8.6a1`. `systemx --version` reports the external
+metadata spells this release `1.8.7a1`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports project defaults. Existing root files
 and version pins remain preserved through additive updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SYSTEMX-1.8.6-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/dotsystemx-1.8.6a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SHA256SUMS-1.8.6-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/PUBLIC-REVIEW-1.8.6-alpha.1.json)
+Use the [1.8.7-alpha.1 release page](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1)
+for the exact folder archive, wheel, checksums, and validation evidence attached
+to that release. Check asset names and digests there before installing. A
+`SHA256SUMS` entry for a separately built release asset is not the SHA-256 of
+the GitHub **codeload tag ZIP** fetched by the managed remote installer; see
+[installation and updates](Installation-and-Updates#independent-archive-pin).
 
-This packaging patch organizes `.SYSTEMX/MEDIA` into `White-Paper`,
-`Infographics` and `Reference`. The active library carries only the latest paper
-and four 4K workflow images. Previous PDFs and native PNGs remain in historic
-releases. The PDF and 4K image bytes are unchanged. Fresh installations use the
-clean layout; additive upgrades retain every existing local file and directory.
+| Published asset | Purpose |
+| --- | --- |
+| [SYSTEMX-1.8.7-alpha.1.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/SYSTEMX-1.8.7-alpha.1.zip) | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.8.7a1-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/dotsystemx-1.8.7a1-py3-none-any.whl) | Optional Python library and CLI |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/SHA256SUMS) | Asset hashes plus separately labeled codeload digest |
+| [PUBLIC-REVIEW-1.8.7-alpha.1.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.7-alpha.1/PUBLIC-REVIEW-1.8.7-alpha.1.json) | Exact commit, local validation, and limits |
+
+The remote manager's raw **codeload tag ZIP** SHA-256 is
+`9669d7f49fdb8282821bbd63123138bf49bdf52bfbe1a7cb010111ded1065225`.
+Use it with `--version 1.8.7-alpha.1 --archive-sha256` after verifying the
+checksum through a channel you trust. The published tag, `main`, and `Alpha1`
+name commit `da38bd75e4383443acc4a2f904a958cb9e467f23`.
+
+Local checks passed: 171 template tests on Python 3.9 and 3.14, with five
+filesystem-dependent skips on each; seven publication security tests on macOS;
+143 portable files and 87 Markdown documents validated. The published wheel and
+folder ZIP installed in disposable projects. The ZIP completed preview,
+uninstall, restore, and post-restore validation with a user file preserved.
+An exact published remote install recorded `explicit-pin` for the codeload SHA.
+The final remediation-code diff scan found zero new findings. Native
+Linux/Windows publication and exhaustive passive PDF/image review remain open.
+
+The 1.8.7 alpha hardens the manager's selected-release verification and Python
+entry points, exact archive pinning, Agent X time/lock records, and Agent Z
+comparisons. The final review also closed five findings in optional white-paper
+maintenance: pre-isolation imports, linked figure roots, output-directory swaps,
+linked output aliases, and unapproved PDF URI schemes. Project JSON rejects
+duplicate keys and activated Agent X/Z roles require their records during
+validation. The published edition 1.2 PDF bytes are unchanged. These are
+bounded code and local-test results, not a certification of every host or PDF
+viewer. See [security and support](Security-and-Support).
 
 ## Earlier release verification — 1.8.1-alpha.1
 
@@ -69,10 +97,10 @@ the pinned template, runtime, release tag, and published release assets are unch
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.6-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.6-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.6-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.6-alpha.1` |
+| Exact source | [v1.8.7-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.7-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.7-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.7-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -98,6 +126,57 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 `main` remains the default branch, and `Alpha1` is kept in sync with it.
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
+
+## 1.8.7-alpha.1 — Release integrity and coordination
+
+- The manager refuses a selected release cache containing unlisted Python code,
+  links, files, or directories, even when every manifest-listed file matches.
+  Interrupted partial snapshots can still be retried; the manager does not
+  delete or replace project-owned files.
+- Fresh installs refuse conflicting preexisting executable defaults. Existing
+  managed installs can preview and explicitly refresh eight recognized stock root
+  bootstrap/launcher files with byte-for-byte backups; `update` blocks until an
+  old root bootstrap is compatible. Refreshed wrappers invoke Python with `-I -B`.
+- Direct manager, runner, and release scripts enter `-I` before imports; named
+  local helpers load from source bytes to block unlisted modules and substituted
+  `.pyc` files. The installed console command restarts isolated after an initial
+  package import; a reviewed virtual environment's `python -I -B -m systemx`
+  isolates from the first import. Library imports inherit the host Python trust
+  environment.
+- A genuinely absent historical stock file, such as `versions.py` in v1.5.0,
+  can be added if no retained release ever contained it; only replacements need
+  backups.
+- The current manager installs and newly selects releases 1.8.7-alpha.1 or newer.
+  It can run an already selected verified older snapshot through an isolated
+  compatibility shim during migration. The historical runner keeps its old
+  behavior; older reselection needs separately reviewed recovery.
+- An exact remote `install`, `update`, or `first-run` can use
+  `--version VERSION --archive-sha256 DIGEST` to check the raw codeload ZIP
+  **before parsing it**. `INSTALLATION.json` retains `explicit-pin` or
+  `observed-only` digest provenance; older receipts cannot prove a past pin.
+  Opted-in automatic startup discovery has no independent archive pin.
+- Agent X rejects future occurrence times for non-`planned` events, including
+  when reading an existing event ledger. Timestamp spelling is consistent on
+  the supported Python versions.
+- Coordination locks record process, host, and creation time and allow a short
+  local wait. A stale lock requires human inspection; it is never silently
+  removed after a crash.
+- The default Agent Z policy moves to **1.1.0**. It asks for independent
+  corroboration of decisive claims and evidence that decisive checks can fail.
+  Comparisons reject reversed report time and evidence-stage regressions. Equal
+  timestamps on distinct reports return `order-unverified`; any per-question
+  applicability change is labeled `scope-changed` when ordering is verified.
+- GitHub Actions is disabled and the workflow removed. Maintainers run and
+  retain local validation/release evidence. Immutable GitHub releases protect
+  subsequently published releases, not historical tags retroactively.
+- Optional publication tools isolate imports, allow only HTTPS/internal PDF
+  links, reject linked figure roots, and anchor output replacement to an opened
+  POSIX directory. Text outputs do not follow final links or overwrite their
+  hardlinked sources. Existing published PDF editions cannot be rebuilt in
+  place; use a separate draft output.
+
+See [release policy](Release-Policy), [installation](Installation-and-Updates),
+[Agent X](Agent-X), and [Agent Z](Agent-Z) for exact behavior and limits.
 
 ## 1.8.6-alpha.1 - Organized media library
 

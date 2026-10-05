@@ -52,6 +52,13 @@ A new published edition must use a new filename. Keep only the latest paper and 
 Preserve older editions and source artwork in immutable releases; update raw-byte
 checksums and the distribution inventory. The builder
 optimizes image representations inside the PDF without changing source images.
+The existing published PDF is protected from same-edition rebuilds because PDF
+creation metadata may change its checksum. Use a private draft directory and
+explicit output filename, as shown in the [publishing guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/README.md).
+The media tools require POSIX directory-descriptor operations for safe output
+replacement; they fail closed on native Windows. Run the local publishing
+security tests before a new edition. These restrictions apply to publication
+maintenance, not to adopting the portable template.
 Inspect every rendered page and validate internal/external links, text bounds,
 question parity and package limits. This PDF is selectable and linked, but is not
 a tagged PDF/UA export; the Markdown remains available as editable text.

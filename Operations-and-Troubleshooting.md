@@ -35,18 +35,24 @@ publication, provider deployment, and production acceptance distinct.
 | Invalid task transition | Follow the transition table in [Task workflow](Task-Workflow). |
 | Generated work page is stale | Review the canonical ledger, run `refresh-work`, then `validate`. |
 | Public-template check fails on an adopted project | Use ordinary `validate`; `--template` intentionally requires blank records. |
+| Fresh setup reports an existing executable default differs | Inspect the named `.py`, `.sh`, or `.ps1` file. Preserve custom work and resolve the conflict; setup will not silently trust it. |
+| Managed update says root bootstrap differs | Use the reviewed new external tool to preview `bootstrap-refresh`; inspect `add`, `replace`, and `conflicts`. Apply only recognized stock changes; only replacements have backups. Then retry. See [installation](Installation-and-Updates#select-lock-or-update-a-version). |
 | Checkpoint pointer no longer exists | Preserve/reconcile the original file, then replace the focus pointer or use `focus --clear`. |
 | Context output is truncated | Read the named file or `task-show` record directly. |
 
 ## Recover a coordination lock
 
 Task, registry, and focus writes use `.SYSTEMX/state/coordination.lock` to serialize
-CLI writers in one checkout. A second writer fails instead of overwriting a
-concurrent update.
+CLI writers in one checkout. Writers wait up to one second for a short competing
+write, then fail instead of overwriting a concurrent update. The lock's
+`owner.json` records a process ID, host, creation time, and ownership token.
 
-If a process exits unexpectedly, the empty lock directory can remain. First
-establish that no writer is still running. Only then remove that stale empty
-directory, inspect the canonical records, regenerate work views, and validate.
+If a process exits unexpectedly, the lock directory and owner record can remain.
+Read that record and establish that its writer is no longer running on the named
+host. A PID alone is insufficient across machines or after process reuse; inspect
+the actual process and shared-folder state. Only after confirming the lock is
+stale, remove that lock directory, inspect canonical records, regenerate work
+views, and validate. SYSTEMX never removes a suspected stale lock automatically.
 Do not delete task records, agent notes, or unrelated runtime files as recovery.
 
 Atomic replacement protects individual file writes. The ledger and generated
@@ -95,7 +101,11 @@ and [recovery playbook](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SY
 Use `systemx status --target ...` to distinguish the active defaults from the
 preserved outer VERSION file. An older root launcher may still run its old
 runner after adoption; use `systemx run --target ... -- ...` to select managed
-defaults. For pins, offline operation, partial snapshots, and stale update locks,
+defaults. The current manager may run an **already selected**, verified release
+older than 1.8.7-alpha.1 through an isolated compatibility shim. It cannot newly
+select that historical release; recovery below the floor needs a separately
+reviewed backup or legacy path. For pins, offline operation, partial snapshots,
+and stale update locks,
 follow [Installation and updates](Installation-and-Updates). Never delete a local
 project directory or reset its records to make an update pass.
 

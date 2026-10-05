@@ -11,7 +11,20 @@ or configure automatic updates in other projects.
 Install the new external CLI before selecting an alpha version; managers from
 1.5.0 and earlier only accept numeric final IDs. Follow the exact commands in
 [release policy](Release-Policy). Existing schema-1 project records and manager
-state remain supported. Alpha does not grant permission to reset or overwrite them.
+state remain supported. A later manager state write upgrades installation state
+to schema 2 with archive-digest receipts; historical releases get `null` receipts.
+Task and role record schemas stay unchanged. Alpha does not grant permission to
+reset or overwrite them.
+
+The current manager can inspect an older selected installation with `status`, run
+its verified retained snapshot through an isolated compatibility shim, and
+perform the external bootstrap/update migration below. It cannot install or
+newly select a release older than **1.8.7-alpha.1**, the first native isolated
+runner release. `bootstrap-refresh` also requires a target at or above that
+floor. The shim keeps the already selected old runner available if a refresh
+succeeds but an update fails; that runner keeps its historical behavior and
+record limits. Historical reselection below the floor requires a separately
+reviewed backup or legacy path.
 
 ## Managed installs and preserved files
 
@@ -22,13 +35,63 @@ version independently for each project. New installs are pinned with manual
 updates. The root VERSION remains the initial seed version; installation state
 identifies the currently selected defaults.
 
-An older project's launcher is preserved, too. During adoption use the installed
-`systemx run --target ... -- ...` command or the added `manager.py run` interface
-to select new defaults. Existing old shell scripts cannot be silently replaced.
+An older project's launchers are preserved by ordinary updates. During adoption
+use a reviewed new external `systemx` command or `manager.py` from outside the
+target to select new defaults. Existing old shell and PowerShell scripts are not
+silently replaced and may not expose new commands. The eight stock root
+bootstrap and launcher files have a narrow explicit refresh path below.
 Review any custom root guidance against the selected release, and use `validate`
 to check the existing records before continuing. Adoption does not migrate or
 clear incompatible legacy ledgers, rewrite old generated views, or assert
 application readiness. Perform any needed record reconciliation explicitly.
+
+## Refresh the root bootstrap before a changed release
+
+An ordinary changed-release `update`, including its dry run, refuses a target
+whose root `manager.py`, `lifecycle.py`, `versions.py`, `systemx_paths.py`,
+`SYSTEMX.sh`, `SYSTEMX.ps1`, `INSTALL.sh`, or `INSTALL.ps1` differs from the
+intended release. Use a **reviewed new tool outside the target** to preview and,
+if appropriate, refresh those eight stock files. For an offline reviewed
+checkout, replace both paths in this sequence:
+
+```bash
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" bootstrap-refresh \
+  --target "/path/to/project" --source "/path/to/reviewed-template/.SYSTEMX"
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" bootstrap-refresh \
+  --target "/path/to/project" --source "/path/to/reviewed-template/.SYSTEMX" --apply
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" policy \
+  --target "/path/to/project" --pin none --auto manual
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" update \
+  --target "/path/to/project" --source "/path/to/reviewed-template/.SYSTEMX" --dry-run
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" update \
+  --target "/path/to/project" --source "/path/to/reviewed-template/.SYSTEMX"
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" policy \
+  --target "/path/to/project" --pin current
+python3 -I -B "/path/to/reviewed-template/.SYSTEMX/manager.py" run \
+  --target "/path/to/project" --offline -- validate
+```
+
+On Windows, use `py -3 -I -B` with the same external manager path. Review the
+preview's `add`, `replace`, and `conflicts` fields before applying it.
+`bootstrap-refresh` accepts existing root bytes only if they match the target
+release or an intact retained release. It may add a stock bootstrap file only
+when that path is absent and the file was absent from every intact retained
+historical release. For example, a genuine v1.5.0 installation can gain the
+later `versions.py`. A file that existed in any retained release but is now
+missing, or whose contents are customized or unrecognized, blocks refresh for
+manual review. Applying creates only absent `add` files and backs up only
+`replace` originals under `.SYSTEMX/.systemx/history/bootstrap-.../`. An
+add-only refresh has no original to back up. The refreshed stock wrappers invoke
+the manager with Python `-I -B`. The operation leaves project records, version
+selection, and the pin untouched. Keep the reported backup path as evidence.
+
+The later `update` remains additive and selects the new defaults snapshot.
+`bootstrap-refresh` refuses a target release below 1.8.7-alpha.1 or earlier
+than the current selected version; it is not a rollback operation. A later
+selection inside the supported range works only when the stock bootstrap files
+already match and project records remain compatible. An exact remote
+`--version` can be paired with an independently obtained `--archive-sha256` for
+refresh and update. Never run the old root manager to perform this migration.
 
 ## Existing 1.1.0 projects
 
@@ -112,7 +175,8 @@ version pinned. Preview `roles-init` in each intended scope before applying it.
 An update alone preserves registries and does not activate roles. The public seed
 registry remains Agent 0 only so existing managed launchers can verify upgraded
 defaults. Once `agent.x` or `agent.z` is registered, older tool versions cannot
-interpret those IDs: review migration or restore a pre-activation backup before
-rolling back. Never delete events or review records to make a downgrade appear
+interpret those IDs: keep a compatible selected release. Historical recovery
+requires a reviewed backup or legacy path and a record compatibility check.
+Never delete events or review records to make a downgrade appear
 successful. Project `REVIEWS/POLICY.json` is preserved; adopt later default
 questions only through an explicit versioned policy edit.

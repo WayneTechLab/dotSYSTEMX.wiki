@@ -24,7 +24,11 @@ It follows the existing 1.5.0 history without reusing or rewriting old versions.
 The Python package spells that same version **1.6.0a1**. Subsequent alpha snapshots
 increment the alpha number, or start a new base version when appropriate.
 Published tags and assets are not intentionally replaced; corrections get a new
-version. Daily development does not mean an automatic release every day.
+version. GitHub's immutable-release setting was enabled for this repository on
+2026-10-05. It protects subsequently published releases, not older tags or
+releases retroactively. A tag alone is not a cryptographic release identity:
+maintainers should publish checksums for artifacts and verify the tag still names
+the reviewed commit. Daily development does not mean an automatic release every day.
 
 Prior numeric versions and GitHub release labels are retained for compatibility.
 Those historical labels are not a production-readiness certification. The current
@@ -45,11 +49,19 @@ Changes should document migrations and preserve project-owned data.
   major version, and checks at most daily after a successful check. Alpha releases
   can still change interfaces within that major version. Keep manual updates when
   a review is needed before every change.
-- Discovery never silently downgrades a project. Explicit `--version` or a local
-  `--source` can select an older version after unpinning and compatibility review.
+- Discovery never silently downgrades a project. This manager can install and
+  newly select only releases **1.8.7-alpha.1 or newer**; `bootstrap-refresh`
+  targets that same range. It can still run an already selected, verified older
+  snapshot through an isolated compatibility shim; the old runner retains its
+  historical behavior. An explicit older selection within the supported range
+  needs unpinning, unchanged stock bootstrap/launcher files, and compatibility
+  review. Bootstrap refresh will not roll those files backward. Earlier releases
+  need a separately reviewed backup or legacy recovery path.
 
 The channel is derived from `activeVersion`; no new setting is inserted into user
-records or the compatible schema-1 installation state. Alpha discovery inspects
+task or policy records. Schema-1 `INSTALLATION.json` is read compatibly and gains
+schema-2 archive-digest receipts on a later manager state write. A `null` receipt
+for an older installed release cannot retroactively prove a remote pin. Alpha discovery inspects
 up to 1,000 GitHub releases and fails with exact-version guidance if that bound is
 exhausted. Drafts, unsupported version forms, and inconsistently labeled releases
 are excluded. Failed startup checks retain verified installed defaults.
@@ -61,27 +73,41 @@ tool environment first, from outside the project's `.SYSTEMX` folder. Use the
 interpreter belonging to that environment; the example assumes it is activated:
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"
+python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"
 systemx --version
 systemx status --target "/path/to/project"
+systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
+systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.8.6-alpha.1 --dry-run
-systemx update --target "/path/to/project" --version 1.8.6-alpha.1
+systemx update --target "/path/to/project" --version 1.8.7-alpha.1 --dry-run
+systemx update --target "/path/to/project" --version 1.8.7-alpha.1
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
 ```
 
-Review the preview before applying. A reviewed checkout's new `manager.py` offers
-the same commands without a package install. Old root launchers and `VERSION`
-are preserved, so use the new external `systemx` command to select and run cached
-defaults. Do not reinstall the old tool to operate a project still selecting an
-alpha version. Roll back its selected defaults with the new manager first, and
-check record/schema compatibility before invoking older tools.
+Review the bootstrap preview before applying; use a reviewed source whose
+bootstrap matches the intended release. The new external manager backs up
+recognized stock root bootstrap and launcher files that it replaces. It may add
+a genuinely absent stock file, such as `versions.py` on an intact historical
+v1.5.0 install, only if no retained release ever contained that file. A file
+missing from the root despite appearing in a retained release, or customized or
+unrecognized content, remains a conflict. If it reports neither additions nor
+replacements, skip `--apply`. `update` blocks when the
+root bootstrap still differs, preventing new state metadata behind an old
+launcher. A reviewed checkout's new `manager.py` offers the same commands
+without a package install. The root `VERSION` and project records are preserved.
+Do not reinstall the old tool to operate a project still selecting an alpha
+version. Historical reselection below 1.8.7-alpha.1 needs a separately reviewed
+backup or legacy path and record/schema compatibility check. See the
+[installation migration steps](Installation-and-Updates#select-lock-or-update-a-version).
 
 Updates add snapshots and missing files. They never remove or replace existing
 project files or directories; only manager-owned selection/history metadata is
-updated. Existing project records remain schema 1. A future record migration must
+updated. The separately requested `bootstrap-refresh` is an explicit, backed-up
+exception for stock root bootstrap code. Fresh adoption refuses preexisting
+executable defaults with different content rather than retaining incompatible
+scripts. Existing project records remain schema 1. A future record migration must
 be explicit and preserve source records and evidence. For removal, use the logged
 [uninstall and restore workflow](Uninstall-and-Cleanup).
 
@@ -93,9 +119,38 @@ service, telemetry collector, or MCP server is deployed by this release. Network
 use is for requested release retrieval and opted-in startup discovery; configured
 project commands can have their own effects and must be reviewed separately.
 
-The release includes SHA-256 checksums and validation evidence. Hashes detect
-inconsistent files; they are not an independent signature or security audit.
-Windows, macOS, and Linux are covered by CI on Python 3.9 and 3.13. Python 3.9 is
+For remote `install`, `update`, and `first-run`, an explicit `--version` can be
+paired with `--archive-sha256`. Supply the independently obtained digest of the
+**exact codeload tag ZIP** fetched by the manager. A wheel or separately built
+archive entry in the release's `SHA256SUMS` is a different byte stream. The manager
+checks the pin before ZIP parsing and records whether the digest was explicitly
+pinned or merely observed. The distribution manifest checks internal consistency;
+neither it nor a checksum fetched from that same movable tag independently
+authenticates the publisher. Opted-in startup discovery has no advance pin for an
+unknown next release, so use manual updates when each selection requires one.
+
+GitHub Actions is disabled for this repository and the workflow is removed.
+Maintainers run release checks locally and attach resulting evidence to releases:
+
+```bash
+python3 -I -B .SYSTEMX/scripts/release.py --check
+python3 -I -B -m unittest discover -s .SYSTEMX/tests -v
+bash .SYSTEMX/SYSTEMX.sh validate --template
+```
+
+The direct manager, runner, and release scripts enter Python `-I` before
+imports, and named local helpers load from source bytes rather than unlisted
+modules or substituted `.pyc` files. The installed console command resolves its
+package through initial import paths before restarting isolated for manager
+import. Use a reviewed virtual environment's Python with `-I -B -m systemx`
+when those paths are untrusted. The importable library inherits its host Python
+trust environment.
+Publication builders reject symbolic links at their final output paths before
+writing release artifacts.
+
+Repeat applicable checks on supported operating systems and Python versions
+before claiming cross-platform coverage. Historical CI links in the changelog
+refer to earlier releases, not current automation. Python 3.9 is
 the compatibility floor; prefer a currently maintained interpreter. Drive requires
 locally available regular files and coordinated writers. Chat requires an export
 or authorized writable tools; saving a chat alone does not persist project files.

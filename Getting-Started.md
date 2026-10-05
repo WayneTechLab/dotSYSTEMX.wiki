@@ -21,7 +21,10 @@ menu option 11 checks the current layout without changing it.
    exists, do not copy over it. Review an installer dry run and preserve existing records.
    Use a clean template checkout or reviewed release archive; a working project's
    folder can contain ignored private data that ordinary filesystem copying retains.
-3. Read the [standard](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/STANDARD.md) and inspect the scripts before execution.
+3. Read the selected release's `.SYSTEMX/START-HERE.md`,
+   `.SYSTEMX/docs/FIRST-RUN.md`, and standard;
+   inspect the scripts before execution. Those versioned files govern setup;
+   this wiki is a changeable reference.
 4. Run `bash .SYSTEMX/SYSTEMX.sh validate` and `bash .SYSTEMX/SYSTEMX.sh doctor`.
    Python 3.9+ is required only for the command tools. Git is optional for
    documentation use; the doctor uses it if available.

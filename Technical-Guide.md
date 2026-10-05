@@ -24,7 +24,7 @@ Host project
     ├── Projects/REGISTRY.json      explicit child identities
     ├── Projects/NAME/.SYSTEMXP     isolated child records; no nested installation
     ├── project.json               explicit project command arguments
-    ├── INSTALLATION.json          selected defaults and update policy
+    ├── INSTALLATION.json          selected defaults, update policy, archive receipts
     └── .systemx                   internal manager storage
         ├── releases/<version>     retained, fingerprinted default snapshots
         ├── history                previous installation metadata
@@ -39,7 +39,7 @@ folder. It is different from the nested manager cache. Follow the
 
 | Component | Responsibility |
 | --- | --- |
-| `manager.py` | Install/update, release checks, pins, profiles, first run, audit, uninstall, restore, chat export |
+| `manager.py` | Install/update, release checks, bootstrap refresh, pins, profiles, first run, audit, uninstall, restore, chat export |
 | `systemx_paths.py` | Exact stored spelling, project boundaries, case-conflict and alias checks |
 | `lifecycle.py` | File inventories, raw-byte hashes, atomic JSON receipts, backup boundaries |
 | `scripts/systemx.py` | Configuration validation, menu, doctor, explicitly configured commands |
@@ -52,8 +52,13 @@ folder. It is different from the nested manager cache. Follow the
 | `config/template-records.json` | Reviewed blank seed fingerprints |
 
 The library and CLI use the same manager functions. A managed run verifies its
-selected default snapshot and invokes its runner with `--root` pointing to the
-outer project records. Old root defaults are preserved. Task state is stored once
+selected default snapshot and invokes its runner with Python `-I -B` and
+`--root` pointing to the outer project records. An already selected, verified
+snapshot older than 1.8.7-alpha.1 runs through an isolated compatibility shim;
+the historical runner keeps its old behavior and record limits. The current
+manager can inspect such an installation, but cannot install or newly select a
+release below 1.8.7-alpha.1. Historical reselection needs a separately reviewed
+backup or legacy path. Old root defaults are preserved. Task state is stored once
 in `WORK/TASKS.json`; CURRENT and status pages are derived views. The
 [format contract](Standard-Format) defines record fields and transitions.
 
@@ -63,12 +68,55 @@ First run previews by default. Applying it installs or adopts the canonical
 folder, pins a new installation, and creates an empty `project.json` only when
 absent. It executes no project checks or app setup commands. Existing managed
 versions and policies remain selected. Follow [first-time setup](First-Time-Setup).
+During a first install or adoption, a preexisting distribution `.py`, `.sh`, or
+`.ps1` file with different content is a conflict. Inspect it rather than silently
+adopting executable code that the reviewed release did not supply.
 
 Updates add snapshots and missing root files. They do not replace project records
 or remove upstream-deleted files. Manual updates remain the default; startup
 checks are opt-in and major upgrades require review. Distribution hashes normalize
 CRLF to LF for portable text checkouts. They check consistency with the manifest;
-they are not independent release signatures.
+they are not independent release signatures. A selected release cache must also
+have exactly the expected files and parent directories: unlisted modules,
+packages, links, special entries, and unexpected directories are rejected before
+the cached runner executes. Partial snapshots can be resumed only when every
+present entry matches the reviewed distribution.
+
+The direct `manager.py`, `scripts/systemx.py`, and `scripts/release.py` entry
+points enter Python isolated mode (`-I`) before importing application or
+standard-library modules. The manager and runner load named local helpers from
+their local source bytes under private module names, rather than accepting an
+unlisted module or a substituted bytecode cache. This blocks the direct-script
+routes for root module shadowing and poisoned `.pyc` files; it does not
+authenticate the named source files, the publisher, or code in the host Python
+installation.
+Refreshed managed shell and PowerShell launchers invoke the manager with
+`-I -B`; use `python3 -I -B /reviewed/new/.SYSTEMX/manager.py` for a reviewed
+external manager invocation. The installed `systemx` console entry point first
+resolves its package through the launching interpreter's import paths, then
+restarts in isolated mode before importing the manager. For isolation from the
+initial import, invoke a reviewed virtual environment's Python with
+`-I -B -m systemx`. Importing `systemx` as a library inherits the calling
+application's Python trust environment.
+Existing managed projects may retain an older root manager. If its eight stock
+bootstrap files differ from the selected new release, `update` stops before
+selection. They are `manager.py`, `lifecycle.py`, `versions.py`,
+`systemx_paths.py`, `SYSTEMX.sh`, `SYSTEMX.ps1`, `INSTALL.sh`, and
+`INSTALL.ps1`. Run `bootstrap-refresh` from a separately reviewed new tool or
+checkout, first as a preview and then with `--apply`. It accepts only bootstrap
+bytes found in the new distribution or intact retained releases. A genuinely
+absent stock file can be added if no intact retained release ever contained it;
+this includes historical installations that predate `versions.py`. A file that
+once existed but is now missing, customized, or unrecognized blocks the refresh.
+Only replaced files have byte-for-byte backups under `.SYSTEMX/.systemx/history/`;
+an add-only refresh has no old file to back up. The operation is logged. See
+[installation and updates](Installation-and-Updates).
+
+An exact remote tag ZIP can have a separately trusted raw SHA-256 pin checked
+before archive parsing. `INSTALLATION.json` records `explicit-pin`,
+`observed-only`, or no remote digest for each selected release. Startup discovery
+does not have an independent digest pin. Neither the manifest nor an observed
+digest makes a movable tag immutable. See [installation](Installation-and-Updates).
 
 Uninstall is a separate explicit operation: it inventories the complete folder,
 moves it to an external backup on the same filesystem, removes a valid local alias,
@@ -79,9 +127,13 @@ against that receipt and refuses an occupied destination. See
 
 ## Concurrency, integrity, and logs
 
-Install/update and removal use an exclusive local writer lock. Operation receipts
-record started, completed, or failed work; an abrupt process termination can leave
-a started receipt and stale lock. Check the owner before recovery. Installation
+Install/update and removal use an exclusive local writer lock. Task, Agent X, and
+Agent Z command writes use a separate per-scope coordination lock. Cooperating
+coordination writers wait up to one second; the lock records a token, PID, host,
+and creation time. On a crash it remains for manual inspection and is never
+automatically removed as "stale." Operation receipts record started, completed,
+or failed work; an abrupt process termination can leave a started receipt and
+stale lock. Check the owner before recovery. Installation
 state and lifecycle receipts are written through temporary files and atomic
 replacement. Earlier state is retained. No local lock is a distributed Drive lock,
 and no tool can guarantee a consistent snapshot against an uncooperative writer.

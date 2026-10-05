@@ -5,6 +5,9 @@
 This guide takes a new user from choosing a workspace to a project with a pinned
 `.SYSTEMX` installation, empty command configuration, and a clear next step.
 It does not install a product stack, fill in invented requirements, or start agents.
+It is a wiki walkthrough; for an exact installation, follow the selected
+release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
+wiki or README summary differs.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -22,7 +25,8 @@ existing hidden files before adoption; do not copy over existing records.
 | `drive` | A locally available regular-file Drive project folder |
 | `chat` | A local project used to prepare a reviewable LLM chat packet |
 
-Use `systemx setup --profile project` for the corresponding setup URL. Cloud
+Once you define the isolated shorthand in step 3, run
+`systemx setup --profile project` for the corresponding setup URL. Cloud
 URLs are not local filesystem targets. Browser-only Drive and chats follow the
 profile guides and explicit upload/readback workflows.
 
@@ -41,31 +45,49 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"
-"$HOME/.venvs/dotsystemx/bin/systemx" --help
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"
+"$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
 Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"
-& "$HOME\.venvs\dotsystemx\Scripts\systemx.exe" --help
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
-Calling the environment's executable directly avoids changing activation policy
+Calling the environment's Python directly avoids changing activation policy
 or global PATH. Git-based installation requires Git. The release wheel can be
 installed through the same pip command by supplying its downloaded path instead
 of the Git URL; no PyPI publication is implied.
 
-Alternatively, use `python3 -B /path/to/reviewed-template/.SYSTEMX/manager.py`
-(Windows: `py -3 -B ...`) in place of `systemx` below. Keep that reviewed checkout
+Alternatively, use `python3 -I -B /path/to/reviewed-template/.SYSTEMX/manager.py`
+(Windows: `py -3 -I -B ...`) for the commands below. Keep that reviewed checkout
 outside the target project, especially for later uninstall/restore.
 
 ## 3. Preview and apply first run
 
-In the following commands, `systemx` means the executable in the environment you
-selected above, or the separate reviewed manager entry point.
+In the following examples, `systemx` is shorthand for the isolated command.
+Define it in each shell session using the virtual environment from step 2:
+
+```bash
+systemx() { "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx "$@"; }
+```
+
+```powershell
+function systemx { & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx @args }
+```
+
+If you chose the separate reviewed manager script, replace the function body
+with its `python3 -I -B .../manager.py` invocation. The installed `systemx`
+console entry point remains available on supported platforms, including
+Windows, when its initial Python import paths are trusted. It resolves the
+package before restarting in isolated mode. If `PYTHONPATH` or the working
+directory is untrusted, starting a reviewed virtual environment's Python with
+`-I -B -m systemx` isolates that initial import too. Isolation hides user
+site-packages, so `pip install --user` is not a substitute for the virtual
+environment here.
 
 ```bash
 systemx first-run --target "/path/to/project" --profile project
@@ -80,6 +102,13 @@ same preview behavior. Applying first run:
 2. Pins a new installation to its selected release and uses manual updates.
 3. Creates an empty `project.json` only when absent.
 4. Records local installation/first-run operations and prints the remaining steps.
+
+Fresh setup refuses an existing `.py`, `.sh`, or `.ps1` default if its content
+differs from the selected distribution. Inspect that conflict before retrying;
+the installer does not silently keep an incompatible executable in a new
+managed installation. For an existing managed project, use the
+[bootstrap migration steps](Installation-and-Updates#select-lock-or-update-a-version)
+before selecting new defaults when prompted.
 
 Add `--lowercase-alias` to opt into the local `.systemx -> .SYSTEMX` link if the
 filesystem needs one. Case-insensitive filesystems need no link. Conflicting case

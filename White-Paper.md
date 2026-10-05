@@ -67,6 +67,9 @@ It does not claim measured savings, AGI, vendor endorsement or certification.
 
 The current media folder shows only edition 1.2. Earlier papers and the edition
 1.1 audio remain available through [Versions and changelog](Versions-and-Changelog).
+Publication tools in the 1.8.7 alpha require an explicit draft output when the
+same-edition PDF is already published. The archived PDF remains unchanged.
+See [research paper format](Research-Paper-Format) for build and security checks.
 
 For hands-on adoption, use [First-time setup](First-Time-Setup) and the
 [New-chat setup prompt](New-Chat-Setup-Prompt). For visual workflow cards, open
