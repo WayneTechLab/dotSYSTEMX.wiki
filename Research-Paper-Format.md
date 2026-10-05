@@ -48,8 +48,9 @@ for identity, edition, URLs and typography; maintain the Markdown and bibliograp
 entries together. Build with optional ReportLab and Pillow dependencies. These
 are publishing tools and are not required by the portable .SYSTEMX runtime.
 
-A new published edition must use a new filename. Preserve old editions and original
-artwork; update raw-byte checksums and the distribution inventory. The builder
+A new published edition must use a new filename. Keep only the latest paper and the selected 4K outputs in the active media tree.
+Preserve older editions and source artwork in immutable releases; update raw-byte
+checksums and the distribution inventory. The builder
 optimizes image representations inside the PDF without changing source images.
 Inspect every rendered page and validate internal/external links, text bounds,
 question parity and package limits. This PDF is selectable and linked, but is not

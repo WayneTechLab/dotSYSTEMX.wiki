@@ -5,15 +5,15 @@ Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
 same context → work → evidence → review → checkpoint pattern to a different
 execution environment. Pick the card matching where the tools actually run.
 
-The 3840 × 2160 downloads are resized JPEG exports. Native PNG masters are
-retained; upscaling does not add source detail. [Media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
+The 3840 × 2160 downloads are resized JPEG exports. Only the 4K outputs appear in the current media library. Original PNG sources
+remain in the historical release; upscaling does not add source detail. [Media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
 includes dimensions, checksums, exact prompts and offline text guides.
 
 ## ChatGPT + Google Drive
 
-[![ChatGPT + Google Drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/chatgpt-google-drive.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/chatgpt-google-drive-4k.jpg)
+[![ChatGPT + Google Drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/chatgpt-google-drive-4k.jpg) · [Original PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/chatgpt-google-drive.png)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
 
 ### Workflow
 
@@ -58,9 +58,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex + GitHub / main project
 
-[![Codex + GitHub / main project: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-github-main.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-github-main-4k.jpg)
+[![Codex + GitHub / main project: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-github-main-4k.jpg) · [Original PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-github-main.png)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
 
 ### Workflow
 
@@ -105,9 +105,9 @@ not a built-in integration or third-party endorsement.
 
 ## Dots / Codex Cloud
 
-[![Dots / Codex Cloud: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/dots-codex-cloud.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/dots-codex-cloud-4k.jpg)
+[![Dots / Codex Cloud: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/dots-codex-cloud-4k.jpg) · [Original PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/dots-codex-cloud.png)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
 
 ### Workflow
 
@@ -152,9 +152,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex / Copilot CLI + local drive
 
-[![Codex / Copilot CLI + local drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-copilot-cli-local.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-copilot-cli-local-4k.jpg)
+[![Codex / Copilot CLI + local drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-copilot-cli-local-4k.jpg) · [Original PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/codex-copilot-cli-local.png)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
 
 ### Workflow
 

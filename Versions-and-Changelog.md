@@ -1,26 +1,25 @@
 # Versions and changelog
 
-**Current alpha: 1.8.5-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.5-alpha.1)
+**Current alpha: 1.8.6-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.6-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels and compatibility limits. Python package
-metadata spells this release `1.8.5a1`. `systemx --version` reports the external
+metadata spells this release `1.8.6a1`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports project defaults. Existing root files
 and version pins remain preserved through additive updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/SYSTEMX-1.8.5-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/dotsystemx-1.8.5a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/SHA256SUMS-1.8.5-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/PUBLIC-REVIEW-1.8.5-alpha.1.json)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SYSTEMX-1.8.6-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/dotsystemx-1.8.6a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/SHA256SUMS-1.8.6-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.6-alpha.1/PUBLIC-REVIEW-1.8.6-alpha.1.json)
 
-This documentation patch publishes the [96-page illustrated research paper](White-Paper)
-and reusable [publication format](Research-Paper-Format): company/author credits,
-MLA-style body and citations, professional navigation, six numbered figures and
-32 Works Cited entries. All prior editions and original artwork remain unchanged.
-The existing audio remains explicitly labeled edition 1.1. Runtime behavior and
-record schemas are unchanged. The release report records the checks performed.
+This packaging patch organizes `.SYSTEMX/MEDIA` into `White-Paper`,
+`Infographics` and `Reference`. The active library carries only the latest paper
+and four 4K workflow images. Previous PDFs and native PNGs remain in historic
+releases. The PDF and 4K image bytes are unchanged. Fresh installations use the
+clean layout; additive upgrades retain every existing local file and directory.
 
 ## Earlier release verification — 1.8.1-alpha.1
 
@@ -70,10 +69,10 @@ the pinned template, runtime, release tag, and published release assets are unch
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.5-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.5-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.5-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.5-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.5-alpha.1` |
+| Exact source | [v1.8.6-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.6-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.6-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.6-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.6-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -100,6 +99,17 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
 
+## 1.8.6-alpha.1 - Organized media library
+
+- Moved the latest paper into `MEDIA/White-Paper`, four 4K JPEGs into
+  `MEDIA/Infographics`, and guides/provenance into `MEDIA/Reference`.
+- Removed superseded papers and duplicate PNGs from the active tree and packages.
+  The [previous release media](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.5-alpha.1/.SYSTEMX/MEDIA) preserves them.
+- Updated galleries, current download links, publication tooling and wheel data.
+  The existing clickable PDF and 4K images are preserved byte for byte.
+- Kept additive updates: existing users' files, including old media paths, remain
+  untouched. The selected release snapshot and fresh installs use the new layout.
+
 ## 1.8.5-alpha.1 - Illustrated MLA-style research publication
 
 - Added edition 1.2: 96 pages, full implementation text, six numbered figures,
@@ -111,6 +121,10 @@ tag remains the repeatable reference for that published template snapshot.
   blank template records. Runtime behavior and schemas are unchanged.
 
 ## 1.8.4-alpha.1 - Expanded white paper and audio companion
+
+[Archived edition 1.1 PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.4-alpha.1/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.pdf) ·
+[Edition 1.1 synthetic audio](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.m4a) ·
+[Audio transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.txt)
 
 - Added edition 1.1 as a 50-page implementation reference with 29 chapters,
   exact record contracts, the complete 100-question policy, command families,

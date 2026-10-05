@@ -6,9 +6,9 @@ paper** for founders, engineering teams and AI tooling practitioners.
 **Lucas (SatoshiUNO)** · **A product of Wayne Tech Lab LLC**
 **Edition 1.2 | 4 October 2026 | 29 chapters, reference appendices and visual atlas**
 
-[Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.pdf) ·
-[Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.md) ·
-[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.json)
+[Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.pdf) ·
+[Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.md) ·
+[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json)
 
 [Portfolio: Networks.Chat](https://Networks.Chat) ·
 [Business: WayneTechLab.com](https://WayneTechLab.com) ·
@@ -20,18 +20,6 @@ The four infographic cards explain ChatGPT + Drive, Codex + GitHub/main,
 Dots / Codex Cloud, and local Codex / Copilot CLI workflows. Company attribution
 is separate from the .SYSTEMX product mark. The [format guide](Research-Paper-Format)
 explains the reusable template and MLA adaptations.
-
-## Listen to the earlier edition 1.1
-
-[Download or play the full audio reading](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.m4a) ·
-[Spoken-text transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.txt)
-
-This is the **edition 1.1** synthetic voice reading. It does not narrate the
-new edition 1.2 front matter, citation formatting or visual atlas. It retains the prose, questions, code and file
-inventory, converts tables into header/value sentences and diagrams into ordered
-labels, and omits long web addresses, Markdown markup and inline reference
-numbers. The PDF and Markdown preserve exact spelling and formatting for commands
-and paths. Audio is a separate release asset, outside the portable install bundle.
 
 ## Reading routes
 
@@ -77,12 +65,8 @@ unchanged. The paper distinguishes implementation, tested local examples,
 illustrative planning, efficiency hypotheses and proposed future extensions.
 It does not claim measured savings, AGI, vendor endorsement or certification.
 
-The previous [50-page edition 1.1](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.pdf) remains unchanged.
-
-The original 17-page edition 1.0 remains unchanged:
-[PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.0.pdf) ·
-[Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.0.md).
-Its technical baseline is v1.8.2-alpha.1.
+The current media folder shows only edition 1.2. Earlier papers and the edition
+1.1 audio remain available through [Versions and changelog](Versions-and-Changelog).
 
 For hands-on adoption, use [First-time setup](First-Time-Setup) and the
 [New-chat setup prompt](New-Chat-Setup-Prompt). For visual workflow cards, open
