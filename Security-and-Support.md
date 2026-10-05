@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.8.4-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.4-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.8.5-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.5-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 
 .SYSTEMX is alpha: use at your own risk, expect possible daily changes, and pin a

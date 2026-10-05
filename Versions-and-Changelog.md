@@ -1,27 +1,26 @@
 # Versions and changelog
 
-**Current alpha: 1.8.4-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.4-alpha.1)
+**Current alpha: 1.8.5-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.5-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels and compatibility limits. Python package
-metadata spells this release `1.8.4a1`. `systemx --version` reports the external
+metadata spells this release `1.8.5a1`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports project defaults. Existing root files
 and version pins remain preserved through additive updates.
 
 ## Downloads and evidence
 
-- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-1.8.4-alpha.1.zip)
-- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/dotsystemx-1.8.4a1-py3-none-any.whl)
-- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SHA256SUMS-1.8.4-alpha.1.txt)
-- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/PUBLIC-REVIEW-1.8.4-alpha.1.json)
+- [Folder-only ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/SYSTEMX-1.8.5-alpha.1.zip)
+- [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/dotsystemx-1.8.5a1-py3-none-any.whl)
+- [SHA-256 checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/SHA256SUMS-1.8.5-alpha.1.txt)
+- [Release verification report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.5-alpha.1/PUBLIC-REVIEW-1.8.5-alpha.1.json)
 
-This documentation patch publishes the [50-page expanded white paper](White-Paper),
-its editable source and provenance, a synthetic audio reading and transcript, and
-an executable disposable coordination walkthrough. The expanded edition covers
-exact record contracts, task transitions, Agent 0/X/Z mechanics, recovery, command
-execution, lifecycle, all 100 review questions and the baseline file inventory.
-The original edition remains unchanged. Runtime behavior and record schemas are
-unchanged. The release verification report records the actual checks performed.
+This documentation patch publishes the [96-page illustrated research paper](White-Paper)
+and reusable [publication format](Research-Paper-Format): company/author credits,
+MLA-style body and citations, professional navigation, six numbered figures and
+32 Works Cited entries. All prior editions and original artwork remain unchanged.
+The existing audio remains explicitly labeled edition 1.1. Runtime behavior and
+record schemas are unchanged. The release report records the checks performed.
 
 ## Earlier release verification — 1.8.1-alpha.1
 
@@ -71,10 +70,10 @@ the pinned template, runtime, release tag, and published release assets are unch
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.4-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.4-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.4-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.4-alpha.1"` |
-| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.4-alpha.1` |
+| Exact source | [v1.8.5-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.5-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.5-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.5-alpha.1"` |
+| Default selection after upgrading the tool and unpinning | `systemx update --target "/path/to/project" --version 1.8.5-alpha.1` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).
@@ -100,6 +99,16 @@ verifying ancestry, no open pull requests, and no attached worktrees. Only
 `main` remains the default branch, and `Alpha1` is kept in sync with it.
 Documentation-only commits can advance these branches after a release; the exact
 tag remains the repeatable reference for that published template snapshot.
+
+## 1.8.5-alpha.1 - Illustrated MLA-style research publication
+
+- Added edition 1.2: 96 pages, full implementation text, six numbered figures,
+  a linked atlas, 32 Works Cited entries and professional public branding.
+- Added the author/portfolio, company/business, repository and wiki links to the
+  PDF, with clickable contents, citations, figure destinations and footer navigation.
+- Added a reusable publication configuration and a documented MLA adaptation.
+- Preserved earlier editions, all 100 policy questions, exact code examples and
+  blank template records. Runtime behavior and schemas are unchanged.
 
 ## 1.8.4-alpha.1 - Expanded white paper and audio companion
 

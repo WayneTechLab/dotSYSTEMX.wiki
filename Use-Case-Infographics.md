@@ -196,9 +196,9 @@ Platform references checked 2026-10-04. Availability and permissions depend on
 the account, host and configuration. The workflow is a .SYSTEMX usage pattern,
 not a built-in integration or third-party endorsement.
 
-## Read the expanded white paper
+## Read the illustrated research paper
 
-The [50-page expanded white paper](White-Paper) explains the architecture, review model,
+The [96-page illustrated research paper](White-Paper) explains the architecture, review model,
 efficiency hypotheses and adoption tradeoffs behind these cards.
 
 ## Continue in the manual

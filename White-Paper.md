@@ -1,21 +1,33 @@
 # .SYSTEMX white paper
 
-**Portable project memory for agentic work** is now a **50-page expanded
-implementation reference**, covering the complete coordination format and its
-operating boundaries for founders, engineering teams and AI tooling practitioners.
+**Portable Project Memory for Agentic Work** is a **96-page illustrated research
+paper** for founders, engineering teams and AI tooling practitioners.
 
-**Edition 1.1 | 4 October 2026 | 29 chapters plus reference appendices**
+**Lucas (SatoshiUNO)** · **A product of Wayne Tech Lab LLC**
+**Edition 1.2 | 4 October 2026 | 29 chapters, reference appendices and visual atlas**
 
-[Download the expanded PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.pdf) ·
-[Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.md) ·
-[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.json)
+[Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.pdf) ·
+[Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.md) ·
+[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.2.json)
 
-## Listen to the paper
+[Portfolio: Networks.Chat](https://Networks.Chat) ·
+[Business: WayneTechLab.com](https://WayneTechLab.com) ·
+[GitHub source](https://github.com/WayneTechLab/dotSYSTEMX) · [Wiki home](Home)
+
+The new edition adds a branded cover, professional header/footer, MLA-style
+research body and Works Cited, complete navigation and six numbered figures.
+The four infographic cards explain ChatGPT + Drive, Codex + GitHub/main,
+Dots / Codex Cloud, and local Codex / Copilot CLI workflows. Company attribution
+is separate from the .SYSTEMX product mark. The [format guide](Research-Paper-Format)
+explains the reusable template and MLA adaptations.
+
+## Listen to the earlier edition 1.1
 
 [Download or play the full audio reading](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.m4a) ·
 [Spoken-text transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.4-alpha.1/SYSTEMX-White-Paper-v1.1-reading.txt)
 
-This is a synthetic voice reading. It retains the prose, questions, code and file
+This is the **edition 1.1** synthetic voice reading. It does not narrate the
+new edition 1.2 front matter, citation formatting or visual atlas. It retains the prose, questions, code and file
 inventory, converts tables into header/value sentences and diagrams into ordered
 labels, and omits long web addresses, Markdown markup and inline reference
 numbers. The PDF and Markdown preserve exact spelling and formatting for commands
@@ -35,7 +47,7 @@ and paths. Audio is a separate release asset, outside the portable install bundl
 | Assess efficiency, evidence and practical limits | 11-14, 29 |
 | Find every baseline file and component | Appendices D/E |
 
-## What expanded
+## Implementation coverage
 
 The new edition adds field-level task, focus, event, schedule, review and policy
 contracts; every permitted task transition; dependency and reopening rules;
@@ -51,18 +63,21 @@ reports, verifies task acceptance and closes a tracked due item. It checks repla
 behavior and refusal paths. It starts no subagent runtime or external job and
 makes no browser, hosting or production-readiness claim.
 
-The PDF includes numbered contents, bookmarks, selectable text, two vector
-diagrams and clickable references. It is not a tagged PDF/UA export; Markdown is
-available for accessible reading and editing. Optional publishing tools are in
-[docs/media](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/media).
+The new PDF includes selectable text, two vector coordination diagrams, four
+existing use-case infographics, linked contents and figure list, bookmarks,
+MLA-style linked citations and a 32-entry Works Cited. It is not a tagged PDF/UA
+export; Markdown remains available. The reusable format is documented in
+[Research paper format](Research-Paper-Format).
 
 ## Editions and interpretation
 
-Edition 1.1 examines the **v1.8.3-alpha.1** implementation and ships with the
-**v1.8.4-alpha.1** documentation patch. Runtime behavior and record schemas are
+Edition 1.2 examines the **v1.8.3-alpha.1** implementation and ships with the
+**v1.8.5-alpha.1** documentation patch. Runtime behavior and record schemas are
 unchanged. The paper distinguishes implementation, tested local examples,
 illustrative planning, efficiency hypotheses and proposed future extensions.
 It does not claim measured savings, AGI, vendor endorsement or certification.
+
+The previous [50-page edition 1.1](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.1.pdf) remains unchanged.
 
 The original 17-page edition 1.0 remains unchanged:
 [PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/SYSTEMX-White-Paper-v1.0.pdf) ·
