@@ -143,17 +143,25 @@ Extract the archive and run `validate --template` there before sharing it. The
 MIT license and source attribution remain part of every copy. Follow the
 [upgrade guide](Upgrading) when merging into an active project.
 
-## Managed installation contract, schema version 1
+## Managed installation contract, schema version 2
 
 The optional `INSTALLATION.json` contains exactly `schemaVersion`, `profile`,
 `repository`, `activeVersion`, `pinnedVersion`, `autoUpdate`, `installedAt`,
-`updatedAt`, and `releases`. Profiles are `project`, `directory`, `drive`, or `chat`.
+`updatedAt`, `releases`, and `archiveDigests`. Existing schema-1 state is read
+compatibly and converted to schema 2 on its next manager-owned state write;
+older releases receive a `null` archive receipt. Profiles are `project`,
+`directory`, `drive`, or `chat`.
 Repository is a GitHub `OWNER/REPO`. Version IDs are exact `X.Y.Z` final releases
 or `X.Y.Z-alpha.N` prereleases, with no leading zeroes and alpha N starting at 1.
 The selected ID determines the discovery channel; see [release policy](Release-Policy).
-`pinnedVersion` is either null or the active version; a pin requires
-`autoUpdate: "manual"`. The other policy is explicit opt-in `"on-start"`.
+`pinnedVersion` is either null or the active version. In the 1.8.8
+manager, a pinned version may use either `autoUpdate: "manual"` or the opt-in
+`"on-start"` release notice. The notice never selects a release. Older root
+managers may retain automatic startup selection until explicitly refreshed.
 `releases` maps retained version IDs to their distribution-manifest SHA-256 values.
+`archiveDigests` maps the same IDs to `null` or a receipt with `sha256` and
+`verifiedBy` (`explicit-pin` or `observed-only`). A receipt is not a publisher
+signature.
 
 An update appends a verified default snapshot and creates missing root files.
 It never replaces or deletes an existing project file, folder, or release snapshot.

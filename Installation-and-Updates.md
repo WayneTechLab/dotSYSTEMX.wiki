@@ -81,8 +81,8 @@ preserve their original files. See [alpha migration and release policy](Release-
 reports that project's selected defaults and derived `releaseChannel`.
 
 New installations are pinned to the installed release and use manual updates.
-For an **existing managed installation**, first use a reviewed 1.8.7 manager
-outside the project to preview its root bootstrap migration:
+For an **existing managed installation**, use a reviewed manager from the
+intended release outside the project to preview its root bootstrap migration:
 
 ```bash
 systemx bootstrap-refresh --target "/path/to/project" \
@@ -124,8 +124,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1 --dry-run
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4 --dry-run
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -169,10 +171,10 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1 \
-  --archive-sha256 "9669d7f49fdb8282821bbd63123138bf49bdf52bfbe1a7cb010111ded1065225" --dry-run
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1 \
-  --archive-sha256 "9669d7f49fdb8282821bbd63123138bf49bdf52bfbe1a7cb010111ded1065225"
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 "a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4" --dry-run
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 "a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4"
 ```
 
 Replace the version and digest together, and unlock the current selection before
@@ -190,28 +192,65 @@ consistency evidence, not a publisher signature or a security audit.
 repository's exact release tag; an explicit repository override is a trusted
 source choice for that installation.
 
-## Optional startup updates
+## Optional startup release notices
+
+Release `1.8.8-alpha.1` changes `on-start` to a check-only policy. An older
+preserved root manager can still perform the earlier startup-selection behavior.
+Keep its policy at `manual` until you have reviewed and refreshed the stock
+root manager and launcher to this release.
 
 ```bash
-systemx policy --target "/path/to/project" --pin none --auto on-start
+# With the reviewed check-only manager and refreshed stock root bootstrap:
+systemx policy --target "/path/to/project" --auto on-start
 systemx run --target "/path/to/project" -- status
 
-# Stop automatic updates and lock the currently selected release:
+# Stop startup checks; keep the selected release and any version pin:
+systemx policy --target "/path/to/project" --auto manual
+```
+
+In the check-only manager, the launcher reads release metadata at startup at
+most once per 24 hours after a successful check and **reports** a newer release.
+It never downloads the release archive or changes selected defaults, the pin,
+project-owned files, or the release cache during that check. A pinned project
+can enable notices without unpinning. An alpha project checks for alpha or
+final releases; a stable project checks only final releases. A new major version
+is reported for separate review. No process runs when SYSTEMX is closed. There
+are no OS scheduler, login, or Git hooks.
+
+After a notice, review the release and obtain its **exact codeload tag ZIP**
+SHA-256 through a channel you trust. Unpin only if changing the selected
+version. Then preview and apply an explicit update using both the release ID
+and digest, verify the selected defaults, and pin the current version again if
+desired. For a changed stock root bootstrap or launcher, use the external
+reviewed `bootstrap-refresh` procedure first. Replace both placeholders below
+with the published release ID and independently verified digest:
+
+```bash
+systemx policy --target "/path/to/project" --pin none --auto manual
+systemx bootstrap-refresh --target "/path/to/project" \
+  --version RELEASE_VERSION --archive-sha256 CODELOAD_ZIP_SHA256
+systemx bootstrap-refresh --target "/path/to/project" \
+  --version RELEASE_VERSION --archive-sha256 CODELOAD_ZIP_SHA256 --apply
+systemx update --target "/path/to/project" --version RELEASE_VERSION \
+  --archive-sha256 CODELOAD_ZIP_SHA256 --dry-run
+systemx update --target "/path/to/project" --version RELEASE_VERSION \
+  --archive-sha256 CODELOAD_ZIP_SHA256
+systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin current
 ```
 
-With this opt-in policy, the managed launcher checks at startup, at most once per
-24 hours after a successful check, and selects a newer release in the same
-major version and the selected channel using the additive rules. An alpha project
-follows alpha or final releases; a stable project never opts into alpha automatically. A new major version requires manual review.
-No process runs when SYSTEMX is closed. There are no OS scheduler, login, or Git hooks.
-Automatic startup discovery has no independently supplied archive pin for the
-unknown next release. Keep manual updates if every selection must use one;
-enabling `on-start` accepts the repository's current tag and observed digest.
+If the bootstrap preview has no additions or replacements, skip its `--apply`
+step. Inspect any conflicts before proceeding; do not overwrite custom root
+files. The checksum must cover the codeload tag ZIP downloaded by these commands,
+not the separately built portable folder ZIP or wheel. The manager rejects a
+mismatched digest **before** ZIP parsing. Setting `--pin current` resets the
+startup policy to manual; opt back into `--auto on-start` separately if wanted.
+
 An unavailable check leaves the verified installed release usable. A failed check
 can be retried at the next startup. Use `systemx run --offline --target ... -- ...`
 to skip network checks for that invocation. Inspection via manager `status` and
-`export-chat` is always offline. A version pin prevents automatic update selection.
+`export-chat` is always offline. The notice records only local manager-owned
+metadata under `.SYSTEMX/.systemx/last-check.json`.
 
 ## Existing installations and recovery
 

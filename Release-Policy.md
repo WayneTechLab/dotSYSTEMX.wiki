@@ -45,10 +45,15 @@ Changes should document migrations and preserve project-owned data.
 - Unpinned alpha projects discover published alpha and final releases, ordered
   numerically: `alpha.2 < alpha.10 < final` for the same base version. A final
   selected version returns the project to final-only discovery.
-- Startup selection still requires `--auto on-start`, stays within the current
-  major version, and checks at most daily after a successful check. Alpha releases
-  can still change interfaces within that major version. Keep manual updates when
-  a review is needed before every change.
+- In the 1.8.8 check-only manager, opt-in `--auto on-start` checks
+  release metadata at most once per 24 hours after a successful check and reports
+  a newer version. It works while a project remains pinned. Startup never
+  downloads or selects a release. Alpha releases can change interfaces within a
+  major version, so review each version before manually selecting it.
+- An explicit manual selection that changes stock root bootstrap or launcher
+  files requires an external reviewed tool and a backed-up `bootstrap-refresh`
+  before retrying the update. A startup notice changes neither those files nor
+  the selected version.
 - Discovery never silently downgrades a project. This manager can install and
   newly select only releases **1.8.7-alpha.1 or newer**; `bootstrap-refresh`
   targets that same range. It can still run an already selected, verified older
@@ -58,29 +63,40 @@ Changes should document migrations and preserve project-owned data.
   review. Bootstrap refresh will not roll those files backward. Earlier releases
   need a separately reviewed backup or legacy recovery path.
 
-The channel is derived from `activeVersion`; no new setting is inserted into user
-task or policy records. Schema-1 `INSTALLATION.json` is read compatibly and gains
+The channel is derived from `activeVersion`; a startup notice does not change it.
+No new setting is inserted into user task or policy records. Schema-1
+`INSTALLATION.json` is read compatibly and gains
 schema-2 archive-digest receipts on a later manager state write. A `null` receipt
 for an older installed release cannot retroactively prove a remote pin. Alpha discovery inspects
 up to 1,000 GitHub releases and fails with exact-version guidance if that bound is
 exhausted. Drafts, unsupported version forms, and inconsistently labeled releases
 are excluded. Failed startup checks retain verified installed defaults.
 
+Until the project's preserved root manager has been refreshed to 1.8.8,
+an existing `on-start` installation can still select an update under its earlier
+startup behavior. Keep `--auto manual` (or run the reviewed external manager
+with `--offline`) during that migration.
+
 ## Upgrade an existing project to alpha
 
 Managers from 1.5.0 and earlier cannot parse alpha IDs. Upgrade the external
 tool environment first, from outside the project's `.SYSTEMX` folder. Use the
-interpreter belonging to that environment; the example assumes it is activated:
+interpreter belonging to that environment. The example below uses the
+published 1.8.8 release and assumes it is activated. Verify the release and
+obtain its codeload ZIP digest through a channel you trust before the
+[manual update steps](Installation-and-Updates#optional-startup-release-notices).
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.7-alpha.1"
+python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"
 systemx --version
 systemx status --target "/path/to/project"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1 --dry-run
-systemx update --target "/path/to/project" --version 1.8.7-alpha.1
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4 --dry-run
+systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
+  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
@@ -126,8 +142,10 @@ archive entry in the release's `SHA256SUMS` is a different byte stream. The mana
 checks the pin before ZIP parsing and records whether the digest was explicitly
 pinned or merely observed. The distribution manifest checks internal consistency;
 neither it nor a checksum fetched from that same movable tag independently
-authenticates the publisher. Opted-in startup discovery has no advance pin for an
-unknown next release, so use manual updates when each selection requires one.
+authenticates the publisher. In the 1.8.8 manager, opted-in startup
+discovery reads only release metadata and never downloads or selects an archive.
+After reviewing the notice, perform an explicit update with a separately trusted
+digest when the release is published.
 
 GitHub Actions is disabled for this repository and the workflow is removed.
 Maintainers run release checks locally and attach resulting evidence to releases:

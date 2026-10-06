@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.8.7-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.7-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.8.8-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 
 .SYSTEMX is alpha: use at your own risk, expect possible daily changes, and pin a
@@ -52,8 +52,11 @@ commands, and target paths. Distribution fingerprints check consistency with
 their manifest; they do not independently authenticate a publisher. The selected
 release cache is checked for unexpected files, links, and directories before its
 Python runner executes. For an exact remote tag, an independently obtained
-`--archive-sha256` digest can pin the downloaded codeload ZIP before parsing;
-opted-in startup discovery has no such independent pin. See
+`--archive-sha256` digest can pin the downloaded codeload ZIP before parsing.
+In the 1.8.8 check-only manager, opted-in startup discovery reads
+release metadata and cannot download or select the unpinned archive. Older
+preserved root managers may still select at startup; refresh them before
+enabling `on-start`. See
 [installation and updates](Installation-and-Updates#independent-archive-pin).
 Direct manager, runner, and release-script entry points enter Python `-I` mode
 before imports. Named local helpers load from their source bytes, blocking

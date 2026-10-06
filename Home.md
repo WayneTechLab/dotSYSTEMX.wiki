@@ -92,7 +92,7 @@ records remain in the outer `.SYSTEMX` or the explicitly selected child `.SYSTEM
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or file tools | [Chat setup](Setup-LLM-Chat) |
 | Exact spelling and optional lowercase alias | [Exact casing and alias](Exact-Case-and-Alias) |
-| Install, pin, select defaults, and opt into startup updates | [Installation and updates](Installation-and-Updates) |
+| Install, pin, select defaults, and opt into check-only startup notices | [Installation and updates](Installation-and-Updates) |
 | Preserve records during migration | [Upgrading](Upgrading) |
 | Inspect logs, remove an install, and restore its backup | [Uninstall and cleanup](Uninstall-and-Cleanup) |
 
@@ -128,7 +128,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.7-alpha.1** tool and format, with documentation
+This manual describes the **1.8.8-alpha.1** tool and format, with documentation
 clarifications published separately. Exact release IDs, downloads, and changes
 belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

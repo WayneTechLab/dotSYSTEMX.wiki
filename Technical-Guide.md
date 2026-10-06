@@ -73,8 +73,9 @@ During a first install or adoption, a preexisting distribution `.py`, `.sh`, or
 adopting executable code that the reviewed release did not supply.
 
 Updates add snapshots and missing root files. They do not replace project records
-or remove upstream-deleted files. Manual updates remain the default; startup
-checks are opt-in and major upgrades require review. Distribution hashes normalize
+or remove upstream-deleted files. Manual updates remain the default; in the
+1.8.8 manager, startup checks are opt-in notices and never select an
+update. Major upgrades require review. Distribution hashes normalize
 CRLF to LF for portable text checkouts. They check consistency with the manifest;
 they are not independent release signatures. A selected release cache must also
 have exactly the expected files and parent directories: unlisted modules,
@@ -114,9 +115,10 @@ an add-only refresh has no old file to back up. The operation is logged. See
 
 An exact remote tag ZIP can have a separately trusted raw SHA-256 pin checked
 before archive parsing. `INSTALLATION.json` records `explicit-pin`,
-`observed-only`, or no remote digest for each selected release. Startup discovery
-does not have an independent digest pin. Neither the manifest nor an observed
-digest makes a movable tag immutable. See [installation](Installation-and-Updates).
+`observed-only`, or no remote digest for each selected release. In the
+1.8.8 manager, startup discovery reads metadata only; a later manual download
+can use an independently obtained digest pin. Neither the manifest nor an
+observed digest makes a movable tag immutable. See [installation](Installation-and-Updates).
 
 Uninstall is a separate explicit operation: it inventories the complete folder,
 moves it to an external backup on the same filesystem, removes a valid local alias,
