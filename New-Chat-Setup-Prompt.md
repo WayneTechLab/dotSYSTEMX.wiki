@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.8.8-alpha.1` snapshot. A branch or wiki URL can change; an exact
+> published `1.8.9-alpha.1` snapshot. A branch or wiki URL can change; an exact
 > release identifies the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
@@ -14,17 +14,17 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.8-alpha.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.8-alpha.1/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.8.8-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.8-alpha.1/SYSTEMX-1.8.8-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.8.9-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SYSTEMX-1.8.9-alpha.1.zip) |
+| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
-`a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4`.
+`db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98`.
 That is different from the folder-only download's checksum. Verify the digest
 through a channel you trust before treating it as an independent pin.
 
@@ -49,18 +49,18 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.8.8-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1
+Pinned release: 1.8.9-alpha.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1
 
 Remote manager codeload ZIP SHA-256 for this exact release:
-a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4
+db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.8-alpha.1/SYSTEMX-1.8.8-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SYSTEMX-1.8.9-alpha.1.zip
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.8-alpha.1/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.8-alpha.1/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup

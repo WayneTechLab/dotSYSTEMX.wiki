@@ -39,9 +39,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.8.8-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.8.9-alpha.1` | Install an exact published GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.8.8-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.8.9-alpha.1` | Select an exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -51,7 +51,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.8.8 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.8.9 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -65,7 +65,7 @@ releases according to the release policy. Read
 [Installation and updates](Installation-and-Updates) for retention, startup timing,
 major-version boundaries, and recovery. A dry run can download and verify a
 requested release, but it makes no target changes.
-The 1.8.8 `on-start` policy reads release metadata and prints a notice;
+The 1.8.9 `on-start` policy reads release metadata and prints a notice;
 it does not download or select the discovered archive. New selections require a
 separate explicit `update`, ideally with `--version` and an independently obtained
 `--archive-sha256`. The older preserved root manager can retain its prior

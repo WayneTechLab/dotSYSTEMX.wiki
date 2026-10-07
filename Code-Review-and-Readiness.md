@@ -1,5 +1,55 @@
 # Code review and readiness
 
+## Current release evidence: 1.8.9-alpha.1
+
+The exact [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
+and its [public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/PUBLIC-REVIEW-1.8.9-alpha.1.json)
+identify the source, artifacts, checks, and limitations. The annotated tag
+peels to `f28c172496e28692d42024d1abdff9ece38ff02e`. See
+[Versions and changelog](Versions-and-Changelog#downloads-and-evidence) for
+separate release-asset checksums and the raw codeload tag ZIP digest.
+
+| Boundary | Recorded result and limit |
+| --- | --- |
+| Exact source and distribution | 148 portable files and 92 Markdown documents validated. The ZIP and wheel each matched all 148 source files byte for byte. |
+| Local behavior | Each macOS run discovered 182 tests on Python 3.9.6 and 3.14.5: 177 passed and five case-sensitive-filesystem tests skipped. Ten optional media-publication tests passed. |
+| Package and migration | A disposable wheel install, offline validation, uninstall/restore, and a 1.8.8-to-1.8.9 upgrade preserved custom project files. A digest-pinned remote install succeeded and a wrong digest was rejected before installation. |
+| Startup notice | One live opt-in check returned successfully in 0.594 seconds, retained the selected 1.8.9 defaults, and saved check metadata. The code limits the caller to a five-second wait; a timed-out metadata request may continue on its daemon thread. |
+| Repository controls | Secret scanning, push protection, and Dependabot vulnerability alerts were enabled at publication. GitHub Actions and automatic Dependabot security updates were disabled. The `main`/`Alpha1` ruleset blocks deletion and non-fast-forward pushes only. These settings do not transfer to generated repositories. |
+| Still open | Native Linux and Windows runtime tests were not run. The Codex Security Deep Scan did not start because the host lacked its required managed filesystem permission profile; no plugin scan result is claimed. |
+
+The attached review record was prepared before the release was made public, so
+its `publication.status` still says release pending. The live release is
+published and marked immutable. Template validation and source checks do not
+certify an adopting project's build, permissions, deployment, or live behavior.
+Record that project's real actors and sources in the [Access Matrix](Access-Matrix)
+and [System MAP](System-MAP), and apply [Evidence and acceptance](Evidence-and-Acceptance)
+at the actual target. An Agent Z score cannot grant authority or replace evidence.
+
+## Previous release evidence: 1.8.8-alpha.1
+
+The exact [1.8.8-alpha.1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1)
+and its [public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.8-alpha.1/PUBLIC-REVIEW-1.8.8-alpha.1.json)
+identify the reviewed source, artifacts, checks, and limitations. See
+[the 1.8.8 artifact record](Versions-and-Changelog#previous-release-assets-and-validation) for the
+raw codeload ZIP digest and separate release-asset checksums. This evidence is
+about the template release; an adopting project's stack, access controls,
+build, deployment, and live operation need their own checks.
+
+| Boundary | Recorded result and limit |
+| --- | --- |
+| Exact source and distribution | The reviewed `v1.8.8-alpha.1` tag peels to `bef5e54bc237d0e0b0e5a3de40897bbfcfc8261f`; 143 portable files and 87 Markdown documents were inventoried. |
+| Source behavior | 175 tests passed on local Python 3.9.6 and 3.14.5 runs, with five filesystem-dependent skips on each. These were not native Windows/Linux runs. |
+| Artifact and installation | Attached folder ZIP and wheel checksums were read back; a disposable digest-pinned remote installation and wrong-digest rejection were checked. |
+| Startup notice | The new opt-in path reads release metadata without selecting a new version. A live check encountered a GitHub API rate limit and left installed defaults intact; notice delivery depends on metadata availability. |
+| Still open | Native Windows/Linux installation and exhaustive passive PDF/image review were not established for this release. No downstream production acceptance is implied. |
+
+For an adopted project, record its real source, environment, actor permissions,
+and evidence routes in the [System MAP](System-MAP) and
+[Access Matrix](Access-Matrix). Review applicable boundaries under
+[Evidence and acceptance](Evidence-and-Acceptance). A blank template check or
+an Agent Z score cannot replace those observations.
+
 ## Historical documentation patch: 1.8.1-alpha.1
 
 Version 1.8.1-alpha.1 adds the [complete-project guide](One-Shot-Project-Guide),

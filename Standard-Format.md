@@ -29,7 +29,9 @@ and generated views described here; it does not execute an agent runtime.
 | Canonical file | Owns | Derived or supporting files |
 | --- | --- | --- |
 | `GLOBAL/CONTEXT.md` | Project identity, constraints, accepted sources | Project brief and architecture references |
+| `GLOBAL/ACCESS-MATRIX.md` | Project-owned description of actors, scoped actions, actual authority sources, and review freshness | [Access Matrix](Access-Matrix); no host permission grant |
 | `PLAN/MASTER-PLAN.md` | Outcomes, milestones, acceptance, sequencing rationale | Task ID references |
+| `PLAN/MAP.md` | Project-owned pointers to source locations, system interfaces, trust boundaries, and evidence routes | [System MAP](System-MAP); accepted source hierarchy stays in Global context |
 | `WORK/TASKS.json` | Task ownership, state, dependencies, evidence, history | Six generated work views |
 | `WORK/FOCUS.json` | Selected objective, existing task IDs, checkpoint pointer | Generated `CURRENT.md` |
 | `AGENTS/REGISTRY.json` | Stable role IDs and memory paths | Each role's scoped memory |
@@ -40,6 +42,11 @@ and generated views described here; it does not execute an agent runtime.
 Keep raw/private runtime artifacts in ignored local storage. A role is not a
 running process; a report is not an authorization grant; a generated view is
 not a second editable ledger. Preserve original evidence when superseding it.
+The access matrix and map are blank Markdown records until adoption, not new
+canonical JSON schemas. A child `.SYSTEMXP` keeps its own blank copies at
+`GLOBAL/ACCESS-MATRIX.md` and `PLAN/MAP.md`; existing populated child files are
+never reset to match a newer seed. Neither document duplicates `WORK/TASKS.json`
+or `WORK/FOCUS.json`.
 
 ## Task ledger, schema version 1
 
@@ -154,7 +161,7 @@ older releases receive a `null` archive receipt. Profiles are `project`,
 Repository is a GitHub `OWNER/REPO`. Version IDs are exact `X.Y.Z` final releases
 or `X.Y.Z-alpha.N` prereleases, with no leading zeroes and alpha N starting at 1.
 The selected ID determines the discovery channel; see [release policy](Release-Policy).
-`pinnedVersion` is either null or the active version. In the 1.8.8
+`pinnedVersion` is either null or the active version. In the current 1.8.9
 manager, a pinned version may use either `autoUpdate: "manual"` or the opt-in
 `"on-start"` release notice. The notice never selects a release. Older root
 managers may retain automatic startup selection until explicitly refreshed.

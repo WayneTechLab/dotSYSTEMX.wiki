@@ -12,7 +12,7 @@ From the public Git repository:
 ```bash
 python3 -m venv .venv
 # Activate this environment using your platform's normal command, then:
-python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"
+python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
 python -I -B -m systemx setup --profile project
 python -I -B -m systemx install --target "/path/to/project" --profile project
 ```
@@ -29,7 +29,7 @@ Upgrading the Python package only updates that tool environment. Each project's
 default version and pin remain independent. `systemx update --target ...` selects
 project defaults under the [preservation contract](Installation-and-Updates).
 
-The public release ID `1.8.8-alpha.1` is spelled `1.8.8a1` in Python package
+The public release ID `1.8.9-alpha.1` is spelled `1.8.9a1` in Python package
 metadata and wheel filenames (PEP 440). They identify the same release.
 `systemx --version` shows both; `status --target ...` shows project defaults.
 The library and CLI are alpha APIs; review [release policy](Release-Policy)
@@ -194,6 +194,6 @@ Arguments must be an explicit string array; they cannot override the chosen
 workspace's global `--root`. Scoped `projects ... --root` remains valid.
 Role commands perform local record operations; they do not schedule external
 jobs, call a model, run checks, or upload evidence. Use `offline=True` to suppress
-an independently enabled startup release check. In the 1.8.8 manager,
+an independently enabled startup release check. In the 1.8.9 manager,
 that check reports an available version without selecting it. See
 [Agent X](Agent-X) and [Agent Z](Agent-Z).

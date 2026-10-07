@@ -11,6 +11,10 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
+**Current published alpha: [1.8.9-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1).**
+Use its exact versioned instructions for an installation; the wiki is a
+changeable manual.
+
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
 [Read the illustrated research paper](White-Paper)
@@ -60,6 +64,8 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | --- | --- |
 | [SYSTEMX PROJECTS](SYSTEMX-Projects) | Set up separate `.SYSTEMXP` records for multiple projects or channels |
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
+| [System MAP](System-MAP) | Trace sources, record scopes, toolchain, environments, and evidence routes |
+| [Access Matrix](Access-Matrix) | Record project-specific actors, action boundaries, approval sources, and freshness |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
 | [Agent X](Agent-X) | Track human/bot/automation events, observation time, and due items |
 | [Agent Z](Agent-Z) | Use the fixed 100-question peer review and compare evidence/revision deltas |
@@ -116,6 +122,7 @@ recorded; it does not mean the project is complete.
 | [Command reference](Command-Reference) | Find exact syntax and flags |
 | [Operations and troubleshooting](Operations-and-Troubleshooting) | Diagnose conflicts, failures, and interrupted work |
 | [Security and support](Security-and-Support) | Handle private records, report issues, and get help |
+| [Code review and readiness](Code-Review-and-Readiness) | See current release evidence, historical reviews, and limits |
 
 Plain documents need no runtime. Optional tools require Python 3.9+ and use its
 standard library. The format supplies neither a model nor a background worker,
@@ -128,9 +135,11 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the **1.8.8-alpha.1** tool and format, with documentation
-clarifications published separately. Exact release IDs, downloads, and changes
-belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
+This manual describes the published **1.8.9-alpha.1** tool and format. It adds
+blank Access Matrix and System MAP records and local safety changes while
+preserving existing project-owned files. Exact release IDs, downloads,
+validation evidence, and changes belong in
+[Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
 maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab). Adoption and
 template validation do not certify a downstream project's production readiness.

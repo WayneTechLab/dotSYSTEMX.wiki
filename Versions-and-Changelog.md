@@ -1,14 +1,103 @@
 # Versions and changelog
 
-**Current alpha: 1.8.8-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1)
+**Current alpha: 1.8.9-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
-for maturity, exact pins, channels and compatibility limits. Python package
-metadata spells this release `1.8.8a1`. `systemx --version` reports the external
-tool; `systemx status --target ...` reports project defaults. Existing root files
-and version pins remain preserved through additive updates.
+for maturity, exact pins, channels, and compatibility limits. Python package
+metadata spells this release `1.8.9a1`. `systemx --version` reports the external
+tool; `systemx status --target ...` reports the project's selected defaults.
+Additive updates preserve existing project-owned files and earlier snapshots.
 
 ## Downloads and evidence
+
+The [1.8.9-alpha.1 immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
+provides the exact folder archive, wheel, checksums, and
+[public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/PUBLIC-REVIEW-1.8.9-alpha.1.json).
+Check the artifact and digest before installing. A `SHA256SUMS` entry for a
+separately built release asset is **not** the SHA-256 of the GitHub codeload tag
+ZIP fetched by the managed remote installer; see
+[installation and updates](Installation-and-Updates#independent-archive-pin).
+
+| Published asset | SHA-256 | Purpose |
+| --- | --- | --- |
+| [SYSTEMX-1.8.9-alpha.1.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SYSTEMX-1.8.9-alpha.1.zip) | `b26848d8c202a0fe554e99440fe5c262b76c18b87c3bb8515b8a1936a2127916` | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.8.9a1-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/dotsystemx-1.8.9a1-py3-none-any.whl) | `1e249e3aabaf656d1b009b178253a36eaddbacdc64e093ba78237250f9dce9ff` | Optional Python library and CLI |
+| [PUBLIC-REVIEW-1.8.9-alpha.1.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/PUBLIC-REVIEW-1.8.9-alpha.1.json) | `ec6e2534787ce7b9daab73124139562d498a3fc151a30b00d20c6e603fd675ad` | Exact source, validation, and limits |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SHA256SUMS) | `451c88aaac49a7ca14558648778382919a03be1ee78c04fb9c3dbdf438e8fcef` | Asset checksums and a separately labeled codeload digest |
+
+The manager's raw **codeload tag ZIP** SHA-256 is
+`db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98`.
+Use it with `--version 1.8.9-alpha.1 --archive-sha256` after verifying it
+through a channel you trust. A checksum fetched from the same source is not
+independent publisher authentication. The annotated tag peels to
+`f28c172496e28692d42024d1abdff9ece38ff02e`; `main` and `Alpha1` matched
+that commit at publication.
+
+Local macOS checks passed: **182 tests on Python 3.9.6 and 182 on Python 3.14.5**,
+with five case-sensitive-filesystem skips on each; template validation covered
+**148 portable files and 92 Markdown documents**. Ten media-publication tests
+passed. The ZIP and wheel each matched all 148 source files byte for byte.
+Disposable wheel install, offline validation, uninstall/restore, and a real
+1.8.8-to-1.8.9 upgrade preserved custom project files. An exact remote install
+accepted the pinned raw digest and rejected a wrong digest before installation.
+One live opt-in startup notice check against this published release returned
+success in 0.594 seconds, retained the selected 1.8.9 defaults, and wrote its
+metadata cache; it is one observation, not a network-latency guarantee.
+
+The attached review record was prepared before release publication, so its
+`publication.status` says release pending. The live release is now published
+and marked immutable. Native Linux and Windows runtime tests were **not** run
+for this release. The requested Codex Security Deep Scan did **not start**
+because the host lacked that tool's managed filesystem permission profile; no
+plugin scan result is claimed. Template checks do not certify an adopted
+project for production.
+
+## 1.8.9-alpha.1 — Template records and local safety
+
+This release adds blank, project-owned `GLOBAL/ACCESS-MATRIX.md` and
+`PLAN/MAP.md` to the outer template and new `.SYSTEMXP` child seeds. The
+[Access Matrix](Access-Matrix) records reviewed actor/resource/action decisions
+and gaps; the [System MAP](System-MAP) points to real source locations,
+interfaces, data flows, and boundaries. Neither grants host or cloud access,
+discovers a live system, nor duplicates the canonical task ledger and focus.
+An update preserves existing project-owned files.
+
+The manager rejects empty explicit targets or `--source` values and requires
+bounded regular files for distribution inputs, installation state, operation
+logs, and restore receipts. The advisory startup metadata check waits at most
+five seconds before the local runner continues with installed defaults. A
+timed-out metadata request may still finish on its daemon thread, but it
+cannot select or download a release. Optional publication tools tighten HTTPS
+link validation and output-path handling. The existing white paper and media
+assets are unchanged. The public README now starts with a shorter,
+preview-first setup path and links to this manual for the full procedure.
+
+As verified on 2026-10-07, the upstream repository has GitHub secret scanning,
+secret-scanning push protection, and Dependabot vulnerability alerts enabled.
+Automated Dependabot security updates and GitHub Actions are disabled. An
+active ruleset protects `main` and `Alpha1` against deletion and non-fast-forward
+pushes. It does not require pull requests, reviews, or CI, and these settings
+do not transfer automatically to projects created from the template. See
+[Security and support](Security-and-Support#repository-protection-scope).
+
+## 1.8.8-alpha.1 — Check-only startup release notices
+
+This release changes the opt-in `on-start` policy from automatic selection to
+an availability notice. A startup check reads published release metadata at most
+once per 24 hours after a successful check and reports a newer release. It does
+not download the archive or alter the selected version, pin, release cache, or
+project-owned records. A pinned project can enable notices. An exact update
+remains a separate manual action and can use an independently obtained
+`--archive-sha256` for the codeload tag ZIP before parsing it.
+
+An ordinary update preserves an older root manager and launcher. They may retain
+the earlier automatic startup-selection behavior. Before enabling check-only
+notices on an existing installation, use a reviewed new external manager to
+preview and explicitly apply a backed-up `bootstrap-refresh`, then select the
+new release. Keep `--auto manual` while migrating. See
+[installation and updates](Installation-and-Updates#optional-startup-release-notices).
+
+### Previous release assets and validation
 
 Use the [1.8.8-alpha.1 release page](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1)
 for the exact folder archive, wheel, checksums, and validation evidence attached
@@ -27,8 +116,8 @@ the GitHub **codeload tag ZIP** fetched by the managed remote installer; see
 The remote manager's raw **codeload tag ZIP** SHA-256 is
 `a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4`.
 Use it with `--version 1.8.8-alpha.1 --archive-sha256` after verifying the
-checksum through a channel you trust. The published tag, `main`, and `Alpha1`
-name commit `bef5e54bc237d0e0b0e5a3de40897bbfcfc8261f`.
+checksum through a channel you trust. At its publication, the tag, `main`, and `Alpha1`
+named commit `bef5e54bc237d0e0b0e5a3de40897bbfcfc8261f`.
 
 Local source checks passed: 175 template tests on Python 3.9.6 and 3.14.5,
 with five filesystem-dependent skips on each; 143 portable files and 87 Markdown
@@ -43,23 +132,6 @@ that earlier stage. Its disposable wheel and digest-pinned remote install checks
 passed; a live opt-in availability check met a GitHub API rate limit and left the
 verified installed defaults intact. Native Windows/Linux installation and
 exhaustive passive PDF/image review remain open.
-
-## 1.8.8-alpha.1 — Check-only startup release notices
-
-This release changes the opt-in `on-start` policy from automatic selection to
-an availability notice. A startup check reads published release metadata at most
-once per 24 hours after a successful check and reports a newer release. It does
-not download the archive or alter the selected version, pin, release cache, or
-project-owned records. A pinned project can enable notices. An exact update
-remains a separate manual action and can use an independently obtained
-`--archive-sha256` for the codeload tag ZIP before parsing it.
-
-An ordinary update preserves an older root manager and launcher. They may retain
-the earlier automatic startup-selection behavior. Before enabling check-only
-notices on an existing installation, use a reviewed new external manager to
-preview and explicitly apply a backed-up `bootstrap-refresh`, then select the
-new release. Keep `--auto manual` while migrating. See
-[installation and updates](Installation-and-Updates#optional-startup-release-notices).
 
 ## Earlier release verification — 1.8.1-alpha.1
 
@@ -109,10 +181,10 @@ the pinned template, runtime, release tag, and published release assets are unch
 | Purpose | URL or command |
 | --- | --- |
 | Current documentation | [Getting started](Getting-Started) |
-| Exact source | [v1.8.8-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.8-alpha.1) |
-| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.8-alpha.1/.SYSTEMX/profiles/chat.md) |
-| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"` |
-| Manual selection after any required bootstrap refresh and unpinning | `systemx update --target "/path/to/project" --version 1.8.8-alpha.1 --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4` |
+| Exact source | [v1.8.9-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.8.9-alpha.1) |
+| Exact chat setup | [Chat guide](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.8.9-alpha.1/.SYSTEMX/profiles/chat.md) |
+| Exact Python tool | `python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"` |
+| Manual selection after any required bootstrap refresh and unpinning | `systemx update --target "/path/to/project" --version 1.8.9-alpha.1 --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98` |
 
 New installs are pinned/manual. Older managers need the external tool upgrade
 before they can parse alpha IDs; follow [alpha migration](Release-Policy).

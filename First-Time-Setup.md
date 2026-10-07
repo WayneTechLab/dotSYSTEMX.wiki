@@ -45,7 +45,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -53,7 +53,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -122,7 +122,15 @@ folder without configuration initialization. Both workflows use the same default
 
 - Fill `.SYSTEMX/GLOBAL/CONTEXT.md` with purpose, constraints, accepted sources,
   terminology, and privacy boundaries for this project.
+- Fill the blank [Access Matrix](Access-Matrix) in
+  `.SYSTEMX/GLOBAL/ACCESS-MATRIX.md` with verified actor, target, operation,
+  approval, and permission-source facts. Unknown access remains unknown;
+  writing this document does not grant permissions.
 - Define outcomes, milestones, and acceptance in `.SYSTEMX/PLAN/MASTER-PLAN.md`.
+- Fill the blank [System MAP](System-MAP) in `.SYSTEMX/PLAN/MAP.md` with the
+  actual source hierarchy, record scope, toolchain, environments, and evidence
+  route. Keep task statuses in `WORK/TASKS.json` and current selection in
+  `WORK/FOCUS.json`, not in the map.
 - Add only known commands to `.SYSTEMX/project.json`; keep unsupported operations
   empty. Check the selected [stack](Stack-Guide).
 - Merge the optional root [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
@@ -162,6 +170,8 @@ After outer setup, use [SYSTEMX PROJECTS](SYSTEMX-Projects) to preview and creat
 `Projects/NAME/.SYSTEMXP` records. Choose a project explicitly for every scoped
 command. Each new project starts blank with Agent 0 only; existing folders are
 never replaced. Do not run a second installer inside `.SYSTEMX`.
+Use the child's own `GLOBAL/ACCESS-MATRIX.md` and `PLAN/MAP.md` for its
+project-specific boundaries. Do not infer its access from the outer records.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh projects add Project-A --kind software

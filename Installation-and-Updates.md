@@ -124,10 +124,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4 --dry-run
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98 --dry-run
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -171,10 +171,10 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 "a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4" --dry-run
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 "a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4"
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 "db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98" --dry-run
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 "db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98"
 ```
 
 Replace the version and digest together, and unlock the current selection before
@@ -251,6 +251,13 @@ can be retried at the next startup. Use `systemx run --offline --target ... -- .
 to skip network checks for that invocation. Inspection via manager `status` and
 `export-chat` is always offline. The notice records only local manager-owned
 metadata under `.SYSTEMX/.systemx/last-check.json`.
+
+The published 1.8.9 manager caps the caller's wait for this advisory
+release-metadata discovery at five seconds. If it times out, the selected local
+runner continues and the check reports unavailable; the underlying daemon
+request may still finish later. The check cannot fetch or select a release.
+The exact 1.8.9 source and artifact evidence is in
+[Versions and changelog](Versions-and-Changelog).
 
 ## Existing installations and recovery
 

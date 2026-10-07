@@ -4,6 +4,8 @@
 
 New users should start with [First-Time Setup](First-Time-Setup), including preview,
 local installation logs, first project facts, verification, and removal planning.
+Once installed, record the project's actual routes in the [System MAP](System-MAP)
+and verified action boundaries in the [Access Matrix](Access-Matrix).
 
 ## Adopt the folder
 

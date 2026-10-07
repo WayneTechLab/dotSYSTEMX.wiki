@@ -40,9 +40,9 @@ use a reviewed new external `systemx` command or `manager.py` from outside the
 target to select new defaults. Existing old shell and PowerShell scripts are not
 silently replaced and may not expose new commands. The eight stock root
 bootstrap and launcher files have a narrow explicit refresh path below.
-This matters for the 1.8.8 check-only startup policy: a preserved old
+This matters for the 1.8.8-and-later check-only startup policy: a preserved old
 root manager can still select a release at startup. Keep `--auto manual` until
-the reviewed external 1.8.8 manager refreshes the stock root bootstrap and the
+the reviewed external 1.8.9 manager refreshes the stock root bootstrap and the
 new release is selected. After that, a pinned installation may opt into
 `--auto on-start` notices without unlocking; selection stays manual.
 Review any custom root guidance against the selected release, and use `validate`

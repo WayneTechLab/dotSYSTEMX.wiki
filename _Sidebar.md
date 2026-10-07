@@ -18,6 +18,8 @@
 
 - [SYSTEMX PROJECTS](SYSTEMX-Projects)
 - [Planning and memory](Planning-and-Memory)
+- [System MAP](System-MAP)
+- [Access Matrix](Access-Matrix)
 - [Task workflow](Task-Workflow)
 - [Agent X: events and time](Agent-X)
 - [Agent Z: fixed review](Agent-Z)

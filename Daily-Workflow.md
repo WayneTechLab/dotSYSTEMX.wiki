@@ -17,7 +17,7 @@ systemx run --target "/path/to/project" --offline -- context --agent agent.0
 
 The explicit offline flag keeps this example from checking for updates. Omit it
 when you want the project's configured startup release check to apply. In the
-1.8.8 manager, a notice does not select an update. Read full
+1.8.9 manager, a notice does not select an update. Read full
 source records whenever the packet is truncated or the task needs more detail.
 
 Recheck facts that may have changed: local edits, branch or source revision,

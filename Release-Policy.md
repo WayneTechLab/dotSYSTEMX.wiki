@@ -45,7 +45,7 @@ Changes should document migrations and preserve project-owned data.
 - Unpinned alpha projects discover published alpha and final releases, ordered
   numerically: `alpha.2 < alpha.10 < final` for the same base version. A final
   selected version returns the project to final-only discovery.
-- In the 1.8.8 check-only manager, opt-in `--auto on-start` checks
+- In the current 1.8.9 manager, opt-in `--auto on-start` checks
   release metadata at most once per 24 hours after a successful check and reports
   a newer version. It works while a project remains pinned. Startup never
   downloads or selects a release. Alpha releases can change interfaces within a
@@ -72,31 +72,51 @@ up to 1,000 GitHub releases and fails with exact-version guidance if that bound 
 exhausted. Drafts, unsupported version forms, and inconsistently labeled releases
 are excluded. Failed startup checks retain verified installed defaults.
 
-Until the project's preserved root manager has been refreshed to 1.8.8,
+Until the project's preserved root manager has been refreshed to 1.8.8 or later,
 an existing `on-start` installation can still select an update under its earlier
 startup behavior. Keep `--auto manual` (or run the reviewed external manager
 with `--offline`) during that migration.
+
+The published 1.8.9 manager bounds advisory release discovery to a
+five-second wait before the local runner continues with installed defaults.
+That wait is a caller limit, not proof that the underlying network request was
+cancelled. It remains a metadata-only check; selection and archive retrieval
+stay manual. This release also rejects empty explicit target/source paths
+and bounds local management-file reads. Use its exact versioned documentation
+when adopting these changes.
+
+## Repository protection scope
+
+As verified on 2026-10-07, the upstream GitHub repository has secret scanning,
+secret-scanning push protection, and Dependabot vulnerability alerts enabled.
+Automated Dependabot security updates remain disabled. An active branch
+ruleset blocks deletion and non-fast-forward pushes for `main` and `Alpha1`;
+it has no pull-request, review, or status-check requirement. GitHub Actions
+remains disabled, so maintainers must run and retain applicable local release
+checks. These settings reduce selected publication risks; they do not scan every
+secret, authenticate a publisher, or certify the template. A project created
+from this template must configure its own repository protections and checks.
 
 ## Upgrade an existing project to alpha
 
 Managers from 1.5.0 and earlier cannot parse alpha IDs. Upgrade the external
 tool environment first, from outside the project's `.SYSTEMX` folder. Use the
 interpreter belonging to that environment. The example below uses the
-published 1.8.8 release and assumes it is activated. Verify the release and
+published 1.8.9 release and assumes it is activated. Verify the release and
 obtain its codeload ZIP digest through a channel you trust before the
 [manual update steps](Installation-and-Updates#optional-startup-release-notices).
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.8-alpha.1"
+python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
 systemx --version
 systemx status --target "/path/to/project"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4 --dry-run
-systemx update --target "/path/to/project" --version 1.8.8-alpha.1 \
-  --archive-sha256 a23662671bab125174a6fed47582720ac923cd0d35194972c6e963fd70dc8ca4
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98 --dry-run
+systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
+  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
@@ -142,7 +162,7 @@ archive entry in the release's `SHA256SUMS` is a different byte stream. The mana
 checks the pin before ZIP parsing and records whether the digest was explicitly
 pinned or merely observed. The distribution manifest checks internal consistency;
 neither it nor a checksum fetched from that same movable tag independently
-authenticates the publisher. In the 1.8.8 manager, opted-in startup
+authenticates the publisher. In the current 1.8.9 manager, opted-in startup
 discovery reads only release metadata and never downloads or selects an archive.
 After reviewing the notice, perform an explicit update with a separately trusted
 digest when the release is published.
