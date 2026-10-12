@@ -103,7 +103,9 @@ pointers are rejected. Selection replaces the whole focus; it never changes task
 
 `AGENTS/REGISTRY.json` contains exactly `schemaVersion` and `agents`. Each agent
 has `id`, `role`, and `memory`. IDs are unique `agent.0`, `agent.1`, etc., without
-leading zeroes, plus `agent.x` (`event-time`) and `agent.z` (`review`) after explicit activation with compatible tools. Agent 0 must have role `coordinator`; other roles are nonempty
+leading zeroes, plus `agent.x` (`event-time`), `agent.y` (`cli-worker`), and
+`agent.z` (`review`) after explicit activation with compatible tools. Agent 0
+must have role `coordinator`; other roles are nonempty
 descriptions. Memory must exist at `AGENTS/<id>/MEMORY.md`, without symlinks.
 
 ## Commands and optional messages
@@ -161,8 +163,8 @@ older releases receive a `null` archive receipt. Profiles are `project`,
 Repository is a GitHub `OWNER/REPO`. Version IDs are exact `X.Y.Z` final releases
 or `X.Y.Z-alpha.N` prereleases, with no leading zeroes and alpha N starting at 1.
 The selected ID determines the discovery channel; see [release policy](Release-Policy).
-`pinnedVersion` is either null or the active version. In the current 1.8.9
-manager, a pinned version may use either `autoUpdate: "manual"` or the opt-in
+`pinnedVersion` is either null or the active version. In the 1.8.9 and
+1.9.0-alpha.2 managers, a pinned version may use either `autoUpdate: "manual"` or the opt-in
 `"on-start"` release notice. The notice never selects a release. Older root
 managers may retain automatic startup selection until explicitly refreshed.
 `releases` maps retained version IDs to their distribution-manifest SHA-256 values.
@@ -207,12 +209,16 @@ There are no nested `.SYSTEMX` installs, implicit current project, automatic
 source transport, or recursive child workspaces. Unknown custom registries need
 reviewed migration; the tools reject them without replacing their files.
 
-## Agent X and Agent Z records
+## Agent X, Agent Y, and Agent Z records
+
+This section includes the 1.9.0-alpha.2 Agent Y extension. In the older
+1.8.9-alpha.1 release, `roles-init --apply` activates
+X/Z only and has no Agent Y job ledger.
 
 The public registry remains Agent 0 only. `roles-init --apply` explicitly adds
 standard role entries and project-owned records while preserving existing bytes.
-Activated `agent.x`/`agent.z` IDs require tools that support them; older readers
-are not compatible with those added IDs. Record schema version 1 is otherwise
+Activated `agent.x`/`agent.y`/`agent.z` IDs require tools that support them;
+older readers are not compatible with those added IDs. Record schema version 1 is otherwise
 unchanged. A downgrade after activation requires a reviewed migration or backup.
 
 `EVENTS/EVENTS.json` contains `schemaVersion: 1` and `events`. Each event has `id`,
@@ -221,6 +227,23 @@ unchanged. A downgrade after activation requires a reviewed migration or backup.
 record and conflicting facts are refused. `EVENTS/SCHEDULE.json` contains
 `schemaVersion: 1` and `items`, with one due occurrence per item and explicit
 open/complete/cancelled bookkeeping. See [Agent X](Agent-X).
+
+`AGENTS/agent.y/JOBS.json` is a scoped, portable Agent Y handoff ledger created
+only after role activation, with top-level `schemaVersion: 1` and `jobs`. Each
+job refers to one existing `agent.y`-owned task, one selected provider, a
+repository identity and observed base revision, allowed file scope, execution
+result, and optional owned GitHub branch/PR lifecycle. It records identities,
+revisions, and evidence references rather than raw prompts, full transcripts,
+absolute host paths, or configured adapter arguments. An ignored, owner-only
+`state/agent-y/Y-<id>.json` sidecar in the selected scope holds local repo,
+prompt, and worktree paths plus configured arguments. Do not publish or sync that
+host-local state; a portable job alone cannot resume execution on a different
+machine. A whole-folder copy may include ignored files, so inspect backup scope.
+The job does not replace task status, authenticate the provider, or install its
+CLI. A draft PR is opt-in after a successful run; ready, abandoned close, and
+verified cleanup after merged/accepted state are separately gated. Cancelled
+unmerged work is retained. Agent Y has no merge
+command. See [Agent Y](Agent-Y) for commands and authority boundaries.
 
 `REVIEWS/POLICY.json` contains `schemaVersion: 1`, `policyId`, `version`, and
 exactly ten `categories`, each with `id`, `name`, and exactly ten `questions`
@@ -231,7 +254,7 @@ policy snapshot/hash, and all 100 answers. Reports preserve answers, derived
 scores, source fingerprints, and time. See [Agent Z](Agent-Z) for the
 answer contract, scoring, comparison, and immutable-report behavior.
 
-Normal validation checks current optional event/schedule ledgers and review
-policy when present. Historical review requests/reports have explicit selected-ID
+Normal validation checks current optional event/schedule ledgers, Agent Y jobs,
+and review policy when present. Historical review requests/reports have explicit selected-ID
 validation; they are not all loaded into context. None of these records replaces
 `WORK/TASKS.json`, authenticates a worker, or proves evidence independently.

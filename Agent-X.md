@@ -3,9 +3,14 @@
 Agent X is the standard **event-time** role (`agent.x`). It connects observed
 human, agent, bot, and automation activity to the selected project's work without
 becoming another task coordinator. Agent 0 still routes work and accepts results.
+Agent Y can manage an external CLI/PR channel; Agent X records its meaningful
+actual occurrences rather than inferring them from a planned branch or job.
 A role record does not launch a process or grant external authority.
 
 ## Activate once in the selected scope
+
+Agent Y joins this activation in 1.9.0-alpha.2. The older
+1.8.9-alpha.1 runner activates X/Z only.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh roles-init
@@ -14,12 +19,13 @@ bash .SYSTEMX/SYSTEMX.sh roles-init --apply
 bash .SYSTEMX/SYSTEMX.sh projects roles-init --project Project-A --apply
 ```
 
-Setup previews first. Applying it registers Agent X and Agent Z, creates their
-blank memory and records, and logs the operation. It preserves all existing files
+Setup previews first. Applying it registers Agent X, Agent Y, and Agent Z,
+creates their blank memory and records, and logs the operation. It preserves
+existing files
 and role identities, and is idempotent. New definitions travel with the public
 template; only Agent 0 is registered in its blank distribution so older managed
-launchers can still verify a new release. Activate X/Z only with selected defaults
-that support them. Older runners cannot read activated X/Z role IDs. Keep the
+launchers can still verify a new release. Activate X/Y/Z only with selected defaults
+that support them. Older runners cannot read activated X/Y/Z role IDs. Keep the
 selected defaults on a compatible release; historical recovery requires a
 separately reviewed backup or legacy path and a record-compatibility check.
 Updates alone do not activate
@@ -126,6 +132,12 @@ keeps its scope and original revision. Agent Z can cite these records when
 reviewing the remaining delta. Neither role automatically rebuilds or repeatedly
 reviews unchanged work. See [Agent Z](Agent-Z), [evidence](Evidence-and-Acceptance), and
 [SYSTEMX PROJECTS](SYSTEMX-Projects).
+
+For an [Agent Y](Agent-Y) channel, record observed CLI start/finish, branch push,
+draft/ready/closed PR transitions, and later merged or live state only when
+independently observed. Include the actual actor, occurrence time, repository
+revision, and original evidence reference. A prepared job is a plan, not an
+event that it ran; a draft PR is not a deployed result.
 
 Use one cooperating writer per scope. CLI writes wait up to one second for the
 local coordination lock, then report the recorded owner process ID, host, and

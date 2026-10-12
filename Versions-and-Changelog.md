@@ -1,14 +1,66 @@
 # Versions and changelog
 
-**Current alpha: 1.8.9-alpha.1 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
+**Current alpha: 1.9.0-alpha.2 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.8.9a1`. `systemx --version` reports the external
+metadata spells this release `1.9.0a2`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
-## Downloads and evidence
+**Withdrawn tag:** `v1.9.0-alpha.1` failed an exact pinned remote install
+because the distribution manifest did not match
+`tests/test_agent_y.py` after a last-minute whitespace change. Do not install
+or select alpha.1. The tag is not being re-pointed; alpha.2 supersedes it.
+
+## 1.9.0-alpha.2 — Agent Y CLI channels
+
+This release adds optional `agent.y` CLI-channel records and commands for one
+existing task at a time. Agent 0 chooses an installed Codex, Copilot, or
+configured CLI per task and owns the canonical ledger and acceptance. Agent Y
+uses an isolated Git worktree, bounded allowed paths, and an opt-in draft
+GitHub PR after a zero CLI exit and scoped controller commit. Agent X records
+observed time/events and Agent Z reviews evidence. A draft PR, ready transition,
+external merge, cancelled close, and verified merged-branch cleanup are
+separate steps; Agent Y does not merge. See [Agent Y](Agent-Y).
+
+The corrected alpha.2 source was checked on macOS with **205 tests on Python
+3.14.5 and 205 on Python 3.9.6**, with zero failures and five
+case-sensitive-filesystem skips in each run. A disposable wheel install,
+uninstall, and restore roundtrip preserved custom user data and passed clean
+audits. A digest-pinned remote first-run preview and apply passed in a
+disposable project, while an incorrect digest was rejected before install.
+These results do not certify an adopted project or a live
+provider/GitHub integration. Real Codex/Copilot execution and GitHub write
+paths were not tested end to end for this alpha. A partially successful push or
+PR action requires manual reconciliation. Native Windows Agent Y
+`run --apply` refuses before provider/worktree mutation because descendant
+process termination is not yet verified; core record and installer workflows
+remain separate.
+
+The `v1.9.0-alpha.2` tag names reviewed source commit
+`764af8df6fd5bb960776dc09567ebb00ef602bdc`. The manager's raw **GitHub
+codeload tag ZIP** SHA-256 is
+`6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0`;
+use it with `--version 1.9.0-alpha.2 --archive-sha256` after verifying the
+digest through a channel you trust. It is distinct from the folder-only ZIP.
+The GitHub prerelease is published, marked immutable, and the four downloaded
+assets matched the uploaded copies byte for byte. Its `SHA256SUMS` verifies the
+asset files. The GitHub release is a prerelease, not a production certification.
+
+| Release asset | SHA-256 | Purpose |
+| --- | --- | --- |
+| [SYSTEMX-1.9.0-alpha.2.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/SYSTEMX-1.9.0-alpha.2.zip) | `8af6c746c506d449702b2edbe66460b8e7bddffb3cc0394875e3475ed3f69aa7` | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.9.0a2-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/dotsystemx-1.9.0a2-py3-none-any.whl) | `cb0f7b9d56b53514ffaa5565b030c70f7604fa77331d7f25938c622d6577858b` | Optional Python library and CLI |
+| [PUBLIC-REVIEW-1.9.0-alpha.2.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/PUBLIC-REVIEW-1.9.0-alpha.2.json) | `71d0fa7797482eebfd3bf942f4e51a9c8769547857113f79a5101b6d6959fc8c` | Source, validation, and stated limits |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/SHA256SUMS) | `900b7ad8980dd49ae2dadf0c5dd4194ab22decbb62fa22ddae9d263f0272b076` | Release-asset checksums and separately labeled raw codeload digest |
+
+A checksum fetched from the same source is not independent publisher
+authentication.
+
+## 1.8.9-alpha.1 — Template records and local safety
+
+### Downloads and evidence for 1.8.9
 
 The [1.8.9-alpha.1 immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
 provides the exact folder archive, wheel, checksums, and
@@ -52,7 +104,7 @@ because the host lacked that tool's managed filesystem permission profile; no
 plugin scan result is claimed. Template checks do not certify an adopted
 project for production.
 
-## 1.8.9-alpha.1 — Template records and local safety
+### Changes in 1.8.9-alpha.1
 
 This release adds blank, project-owned `GLOBAL/ACCESS-MATRIX.md` and
 `PLAN/MAP.md` to the outer template and new `.SYSTEMXP` child seeds. The
@@ -176,7 +228,7 @@ available with its source retained. The exact prompts and a full text equivalent
 are in the repository. This documentation/artwork commit follows the 1.8.1 release;
 the pinned template, runtime, release tag, and published release assets are unchanged.
 
-## Reproducible setup
+## Historical reproducible setup: 1.8.9-alpha.1
 
 | Purpose | URL or command |
 | --- | --- |

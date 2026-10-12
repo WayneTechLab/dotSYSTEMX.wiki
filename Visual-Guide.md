@@ -1,7 +1,10 @@
 # Visual Guide
 
-These diagrams explain the current `.SYSTEMX` format, including Agent 0, Agent X,
+These diagrams explain the `.SYSTEMX` format, including Agent 0, Agent X,
 Agent Z, named `.SYSTEMXP` projects, execution waves, and shared-source handoffs.
+The existing raster poster predates Agent Y; use the current
+[Agent Y diagram and text equivalent](Agent-Y#lifecycle-and-authority-gates)
+for the external CLI and pull-request channel.
 The arrows show responsibilities and evidence flow. The folder does not launch
 workers or install a transport when you open a diagram.
 
@@ -23,11 +26,11 @@ Codex / Copilot CLI on a local drive. The source assets travel in `.SYSTEMX/MEDI
 The **3840 × 2160** download is an upscale of the **1672 × 941** imagegen
 master. Both are available; the larger canvas does not add native detail.
 
-This single poster brings the standard locations, roles, logs, and toolchain
-together. The current standard roles are **Agent 0, Agent X, and Agent Z**;
-numeric subagents are scoped workers. X/Z records appear after role activation,
-and managed installation metadata appears after installation. The poster is an
-architecture overview; use the linked guides for exact commands and permissions.
+This poster brings the original standard locations, roles, logs, and toolchain
+together. It depicts Agent 0/X/Z; the current format also defines Agent Y in
+the linked CLI/PR diagram. Numeric subagents are scoped workers. X/Y/Z records
+appear after role activation, and managed installation metadata appears after
+installation. Use the linked guides for exact commands and permissions.
 
 | Section | How information moves |
 | --- | --- |
@@ -35,6 +38,7 @@ architecture overview; use the linked guides for exact commands and permissions.
 | Agent 0 and workers | Assign bounded tasks; workers return results and original evidence to the integration owner. |
 | Canonical work | Update `WORK/TASKS.json` and focus; generate current and status views from those records. |
 | Agent X | Record actual events, actor/time/revision/evidence, retry keys, and due items. Scheduling execution stays external. |
+| Agent Y | Delegate an authorized task to one selected installed CLI in an isolated worktree; return changed paths/commit and an opt-in draft PR. Agent 0 runs/cites independent project checks. |
 | Agent Z | Assess the fixed 100 questions with evidence; return findings to Agent 0/user for acceptance or a concrete next task. |
 | Toolchain | The harness supplies models, processes, permissions, and application tools; local entry points invoke configured work. |
 | SYSTEMX PROJECTS | Select `Projects/NAME/.SYSTEMXP` explicitly; children share outer tools and keep separate records. |
@@ -45,7 +49,7 @@ The internal `.SYSTEMX/.systemx/` cache is distinct from an optional sibling
 access and verified snapshots; a URL alone neither grants access nor synchronizes
 records. Review scores do not authorize work or launch an automatic rebuild loop.
 See [technical details](Technical-Guide), [commands](Command-Reference),
-[Agent X](Agent-X), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
+[Agent X](Agent-X), [Agent Y](Agent-Y), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
 
 ## Shared context, work, time, and review
 
@@ -97,8 +101,9 @@ flowchart LR
     Root --> Work["WORK / canonical tasks and focus"]
     Work --> Views["Generated CURRENT and six status views"]
     Root --> Memory["MEMORY / accepted facts and checkpoints"]
-    Root --> Agents["AGENTS / 0, optional X/Z, registered workers"]
+    Root --> Agents["AGENTS / 0, optional X/Y/Z, registered workers"]
     Root -. role activation .-> Events["EVENTS / occurrence time and due items"]
+    Root -. role activation .-> Jobs["AGENTS/agent.y/JOBS.json / external CLI channels"]
     Root -. role activation .-> Reviews["REVIEWS / policy, requests, scorecards"]
     Root --> Config["project.json / explicit command arrays"]
     Root -. managed install .-> Selected["INSTALLATION.json / selected defaults"]
@@ -107,8 +112,8 @@ flowchart LR
 
 **Text equivalent:** Global and Plan preserve purpose; Work owns task state and
 focus; Memory holds reviewed knowledge; Agents holds scoped role notes. Activated
-X/Z records add event/due ledgers and fixed-policy review records. Configuration
-selects explicit commands. Managed metadata selects versioned defaults. The
+X/Y/Z records add event/due ledgers, CLI job channels, and fixed-policy review
+records. Configuration selects explicit commands. Managed metadata selects versioned defaults. The
 internal `.SYSTEMX/.systemx/` cache differs from the optional sibling alias.
 
 The public distribution stays blank with only Agent 0 registered. New role
@@ -125,13 +130,13 @@ flowchart TD
     Registry --> App["WebApp/.SYSTEMXP"]
     Registry --> Research["Research/.SYSTEMXP"]
     Registry --> Bot["BotOps/.SYSTEMXP"]
-    App --> AppRecords["App context, tasks, memory; optional X/Z"]
-    Research --> ResearchRecords["Research context, tasks, memory; optional X/Z"]
-    Bot --> BotRecords["Operations context, tasks, memory; optional X/Z"]
+    App --> AppRecords["App context, tasks, memory; optional X/Y/Z"]
+    Research --> ResearchRecords["Research context, tasks, memory; optional X/Y/Z"]
+    Bot --> BotRecords["Operations context, tasks, memory; optional X/Y/Z"]
 ```
 
 **Text equivalent:** one outer installation provides defaults, while each named
-child owns separate context, plans, tasks, and memory. X/Z activation is scoped.
+child owns separate context, plans, tasks, and memory. X/Y/Z activation is scoped.
 The supported path is `.SYSTEMX/Projects/NAME/.SYSTEMXP`; a nameless
 `Projects/.SYSTEMXP` and nested `.SYSTEMX` installations are unsupported. No scope
 or role is a process tree or an authentication boundary. [SYSTEMX PROJECTS](SYSTEMX-Projects).
@@ -165,7 +170,9 @@ prompt and text equivalent. Three focused workflow diagrams are rendered from
 editable Mermaid sources, with PNG previews and SVG exports in the repository's
 [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
 The earlier six-step raster illustration is retained only as a legacy asset;
-current instructions use the Agent 0/X/Z graphics above.
+current instructions use the diagrams above plus the
+[Agent Y CLI/PR workflow](Agent-Y#lifecycle-and-authority-gates). The older
+raster artwork has not been redrawn to include Agent Y.
 
 | Diagram | Editable source | Vector | Raster |
 | --- | --- | --- | --- |

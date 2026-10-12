@@ -6,6 +6,12 @@ paper** for founders, engineering teams and AI tooling practitioners.
 **Lucas (SatoshiUNO)** · **A product of Wayne Tech Lab LLC**
 **Edition 1.2 | 4 October 2026 | 29 chapters, reference appendices and visual atlas**
 
+Edition 1.2 is a **historical Agent 0/X/Z baseline**. It predates Agent Y and
+does not document the optional external-CLI/PR channel added in 1.9.0-alpha.2.
+For current use, read the [Agent Y manual](Agent-Y) and
+[Versions and changelog](Versions-and-Changelog) alongside the paper. The
+published PDF is preserved as its original edition.
+
 [Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.pdf) ·
 [Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.md) ·
 [Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json)

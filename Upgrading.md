@@ -173,15 +173,21 @@ schemas and occupied destinations without replacing them. Preserve the original
 records, IDs, evidence, and private source references. Do not copy real project
 records into the public template or blank creation seeds.
 
-## Agent X/Z adoption
+## Agent X/Y/Z adoption
 
 Update the selected defaults to a compatible release, verify it, and keep the
 version pinned. Preview `roles-init` in each intended scope before applying it.
 An update alone preserves registries and does not activate roles. The public seed
 registry remains Agent 0 only so existing managed launchers can verify upgraded
-defaults. Once `agent.x` or `agent.z` is registered, older tool versions cannot
+defaults. Once `agent.x`, `agent.y`, or `agent.z` is registered, older tool versions cannot
 interpret those IDs: keep a compatible selected release. Historical recovery
 requires a reviewed backup or legacy path and a record compatibility check.
 Never delete events or review records to make a downgrade appear
 successful. Project `REVIEWS/POLICY.json` is preserved; adopt later default
 questions only through an explicit versioned policy edit.
+Agent Y's project-owned portable jobs and memory are preserved by an update;
+a new default does not launch the configured provider or resume an interrupted
+run. Its ignored `state/agent-y/` sidecars contain host-local execution paths
+and configured arguments; preserve them for same-host recovery, but do not
+publish them or assume they work after moving the project to another host.
+Inspect the selected repo, process, branch, and PR state before retrying.

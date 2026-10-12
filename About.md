@@ -81,6 +81,11 @@ but the harness may allow fewer, and a small task may need none. The template
 neither enforces that number nor authorizes delegation merely by registering a
 role. Use [Prompt cookbook](Prompt-Cookbook) for examples that make the scope clear.
 
+When separately authorized, [Agent Y](Agent-Y) can carry one task to a selected
+installed CLI provider and return an isolated Git/draft-PR handoff. Its run and
+app-native subagents share the same project budget; neither gains the other's
+private runtime memory automatically.
+
 ## Design principles
 
 - Give each responsibility one authoritative record and generate status views.
@@ -121,9 +126,10 @@ public template and shared examples.
 
 I want `.SYSTEMX` to make a long project feel coherent even as work passes among
 people, assistants, bots, and specialized agents. Global context and the Master
-Plan preserve intent; Agent 0 coordinates; Agent X preserves the timeline; Agent Z
-provides the same repeatable review. Verified facts and corrections can make the
-next turn better informed while the current task views stay synchronized.
+Plan preserve intent; Agent 0 coordinates; Agent X preserves the timeline;
+Agent Y can route an external CLI/PR channel; Agent Z provides the same
+repeatable review. Verified facts and corrections can make the next turn
+better informed while the current task views stay synchronized.
 
 “Simulated AGI brain” is a metaphor for that organized collaboration, not a claim
 that the format creates AGI, retrains models, or guarantees self-improvement.

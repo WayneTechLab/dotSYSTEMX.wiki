@@ -17,6 +17,9 @@ selects the intended release even when an older root launcher is retained.
 
 Read [release policy](Release-Policy) before upgrading an older manager to alpha.
 The tool version and each project's selected defaults version are independent.
+The current installation version is **1.9.0-alpha.2**. Alpha.1 was withdrawn and
+must not be installed. Review the [alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
 `python3 -I -B .SYSTEMX/manager.py`. All targets are explicit local project roots.
@@ -39,9 +42,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.8.9-alpha.1` | Install an exact published GitHub release |
+| `install --target PATH --version 1.9.0-alpha.2` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.8.9-alpha.1` | Select an exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.9.0-alpha.2` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -51,7 +54,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.8.9 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.9.0-alpha.2 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -65,7 +68,7 @@ releases according to the release policy. Read
 [Installation and updates](Installation-and-Updates) for retention, startup timing,
 major-version boundaries, and recovery. A dry run can download and verify a
 requested release, but it makes no target changes.
-The 1.8.9 `on-start` policy reads release metadata and prints a notice;
+The check-only `on-start` policy reads release metadata and prints a notice;
 it does not download or select the discovered archive. New selections require a
 separate explicit `update`, ideally with `--version` and an independently obtained
 `--archive-sha256`. The older preserved root manager can retain its prior
@@ -121,7 +124,7 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X and Agent Z setup/review guides |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.9.0-alpha.2 |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -272,13 +275,19 @@ or `--root` under `projects`. Execution commands are `check`, `dev`, `build`, an
 checks every registered scope. No implicit project, source fetch, or agent launch
 occurs. See [SYSTEMX PROJECTS](SYSTEMX-Projects) for the complete contract.
 
-## Agent X and Agent Z
+## Agent X, Agent Y, and Agent Z
+
+The 1.9.0-alpha.2 release includes Agent X, Agent Y, Agent Z, and explicit
+three-role activation. Confirm the project's selected defaults are compatible
+before using these commands. Historical 1.8.9-alpha.1 installations have only
+the Agent X/Z interface.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh roles-init
 bash .SYSTEMX/SYSTEMX.sh roles-init --apply
 bash .SYSTEMX/SYSTEMX.sh agent-x list --limit 25
 bash .SYSTEMX/SYSTEMX.sh agent-x due --as-of 2026-10-05T00:00:00Z
+bash .SYSTEMX/SYSTEMX.sh agent-y providers
 bash .SYSTEMX/SYSTEMX.sh agent-z policy
 bash .SYSTEMX/SYSTEMX.sh agent-z prepare --kind prompt --subject initial-prompt \
   --revision PROMPT_HASH --evidence-revision CONTEXT_HASH --stage planned --apply
@@ -290,10 +299,91 @@ Use the complete returned record IDs instead of placeholders. Preparation and
 scoring preview by default; `--apply` persists a request/report. Fill all 100
 answers in the saved request before interpreting its score; unknowns are zero
 points, not automatic passes. Each child command uses
-`projects agent-x COMMAND --project NAME` or
+`projects agent-x COMMAND --project NAME`,
+`projects agent-y COMMAND --project NAME`, or
 `projects agent-z COMMAND --project NAME`. `projects roles-init` also requires a
-scope selector. See [Agent X](Agent-X) for event/schedule flags and [Agent Z](Agent-Z)
-for fixed-policy review, validation, report preservation, and delta rules.
+scope selector. See [Agent X](Agent-X) for event/schedule flags, [Agent Y](Agent-Y)
+for CLI/PR channels, and [Agent Z](Agent-Z) for fixed-policy review, validation,
+report preservation, and delta rules.
+
+`roles-init` previews by default; `--apply` registers X/Y/Z and creates blank
+project-owned records. The distribution's registry still starts with only
+Agent 0. Role activation does not launch a model or provider process.
+
+### Agent Y CLI and pull-request channel
+
+The task must already exist, be assigned to `agent.y`, and be `in_progress`.
+Verify the provider, local Git repo, actual account, base revision, allowed
+paths, and authority before applying. `prepare` previews without creating a
+worktree, running a CLI, pushing, or opening a PR. Repeat with `--apply` to save
+the channel and receive the returned `Y-...` ID.
+On native Windows, `agent-y run ID --apply` fails closed before provider or
+worktree mutation in this alpha; core installer/record commands and Agent Y
+read-only inspection are separate from that execution limit.
+`--branch NAME` is optional; inspect the generated branch name in the preview
+if omitted. Repeat `--allow-path REL` for each permitted repository path.
+The example assumes an ignored `.SYSTEMX/local/` directory inside the selected
+repository; keep the prompt file outside allowed code paths and ensure the
+target Git worktree is clean before preparing.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh agent-y prepare \
+  --task TASK-001 --provider codex --repo /path/to/project \
+  --base OBSERVED_REMOTE_BASE_BRANCH \
+  --prompt-file /path/to/project/.SYSTEMX/local/agent-y/approved-task.md \
+  --allow-path src/
+bash .SYSTEMX/SYSTEMX.sh agent-y prepare \
+  --task TASK-001 --provider codex --repo /path/to/project \
+  --base OBSERVED_REMOTE_BASE_BRANCH \
+  --prompt-file /path/to/project/.SYSTEMX/local/agent-y/approved-task.md \
+  --allow-path src/ --apply
+bash .SYSTEMX/SYSTEMX.sh agent-y run Y_RETURNED_ID --apply
+bash .SYSTEMX/SYSTEMX.sh agent-y list
+bash .SYSTEMX/SYSTEMX.sh agent-y show Y_RETURNED_ID
+bash .SYSTEMX/SYSTEMX.sh agent-y validate
+```
+
+For a stranded `running` job after a controller crash, `agent-y recover
+Y_RETURNED_ID` previews a same-host dead-owner check; `--apply` marks that
+job failed only when the owner process is gone. It preserves its worktree and
+remote state for inspection. It does not kill, retry, or clean up a provider.
+
+This example keeps the handoff local. For an explicitly authorized PR task, add
+`--open-draft-pr` to **both** the preview and applied `prepare` commands instead
+of creating a second job. It opts into a push and **draft** PR only after a
+successful bounded CLI run. The PR can trigger Actions,
+webhooks, or spending rules in the **target** repository even though this
+template's GitHub Actions are disabled; inspect that repository before opting
+in. A CLI exit status and PR URL still require review of the actual diff/checks.
+Controller scope/Git checks do not replace configured project tests or prove
+application behavior.
+For a configured adapter, `prepare --provider configured` needs a reviewed
+`--command ABSOLUTE_EXE`; `run Y_ID --apply` requires `--command ABSOLUTE_EXE`
+again and supports repeatable `--arg VALUE`. Those local arguments stay in
+ignored host-local state; do not include credentials.
+
+After Agent 0 or the user accepts the task and it is recorded `done`, a
+separately authorized `pr-ready Y_ID --apply` can mark the owned draft ready
+for review. This accepts the reviewed candidate change; when the original
+objective requires merge or live verification, keep those outcomes in dependent
+delivery tasks until observed. Agent Y has no merge command. After an externally
+authorized merge, `pr-cleanup Y_ID --apply` verifies the merged PR, accepted
+task, and exact owned branch/head. Its applied form creates and verifies a
+private local Git bundle under ignored `state/agent-y/archives/`, records its
+digest, then deletes only the unchanged owned branch/worktree. Retain the bundle
+separately before uninstall or host migration.
+For a cancelled task, `pr-close Y_ID --reason TEXT --apply` closes its abandoned
+owned PR without deleting the branch or worktree. Agent Y does not
+automatically delete unmerged cancelled work in this alpha interface.
+Re-read GitHub after each action. When no owned PR exists, none of these PR
+commands applies; unpublished local work retains its branch/worktree for
+reviewed manual handling.
+If a push, PR create, ready, or close succeeds remotely but readback or the
+local job write fails, stop. Preserve the worktree and inspect the exact
+repository owner, base, branch, head SHA, PR identity, and state with read-only
+Git/GitHub queries. Reconcile the job and task manually before any retry; this
+alpha provides no `agent-y reconcile` command.
+No command infers acceptance from an Agent Z score.
 
 ## Workflow concepts and transport boundaries
 

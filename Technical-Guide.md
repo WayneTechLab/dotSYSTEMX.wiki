@@ -2,6 +2,9 @@
 
 > **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
 
+Agent Y details on this page describe 1.9.0-alpha.2 tooling. The older
+1.8.9-alpha.1 release includes Agent X/Z only.
+
 `.SYSTEMX` is a file-based project operating format with optional Python tools.
 It supplies records, local validation, bounded context, version selection, and
 reversible installation lifecycle operations. It is not a model runtime or a
@@ -18,7 +21,7 @@ Host project
 └── .SYSTEMX                       exact stored directory name
     ├── GLOBAL, PLAN, MEMORY       project context, outcomes, durable facts
     ├── WORK                       canonical tasks and current focus
-    ├── AGENTS                     Agent 0, optional X/Z, and scoped worker memory
+    ├── AGENTS                     Agent 0, optional X/Y/Z, and scoped worker memory/jobs
     ├── EVENTS                     event and due ledgers after activation
     ├── REVIEWS                    policy, requests, scorecards after activation
     ├── Projects/REGISTRY.json      explicit child identities
@@ -45,8 +48,9 @@ folder. It is different from the nested manager cache. Follow the
 | `scripts/systemx.py` | Configuration validation, menu, doctor, explicitly configured commands |
 | `scripts/project_memory.py` | Task ledger, focus, generated views, agent records, bounded context |
 | `scripts/project_workspaces.py` | Explicit child scope routing, blank creation, scoped commands, local snapshots |
-| `scripts/agent_standards.py` | Explicit X/Z setup, safe records, common scope dispatch |
+| `scripts/agent_standards.py` | Explicit X/Y/Z setup, safe records, common scope dispatch |
 | `scripts/agent_x.py` | Event occurrence/recording time and due-item tracking |
+| `scripts/agent_y.py` | Bounded external CLI job records, worktree handoff, and guarded GitHub PR transitions |
 | `scripts/agent_z.py` | Fixed 100-question policy, request/report validation, score math and deltas |
 | `config/distribution.json` | Explicit public file inventory with release fingerprints |
 | `config/template-records.json` | Reviewed blank seed fingerprints |
@@ -74,7 +78,7 @@ adopting executable code that the reviewed release did not supply.
 
 Updates add snapshots and missing root files. They do not replace project records
 or remove upstream-deleted files. Manual updates remain the default; in the
-current 1.8.9 manager, startup checks are opt-in notices and never select an
+1.8.9 and 1.9.0-alpha.2 managers, startup checks are opt-in notices and never select an
 update. Major upgrades require review. Distribution hashes normalize
 CRLF to LF for portable text checkouts. They check consistency with the manifest;
 they are not independent release signatures. A selected release cache must also
@@ -116,7 +120,7 @@ an add-only refresh has no old file to back up. The operation is logged. See
 An exact remote tag ZIP can have a separately trusted raw SHA-256 pin checked
 before archive parsing. `INSTALLATION.json` records `explicit-pin`,
 `observed-only`, or no remote digest for each selected release. In the
-current 1.8.9 manager, startup discovery reads metadata only and waits at most
+1.8.9 and 1.9.0-alpha.2 managers, startup discovery reads metadata only and waits at most
 five seconds before continuing with installed defaults; a later manual download
 can use an independently obtained digest pin. Neither the manifest nor an
 observed digest makes a movable tag immutable. See [installation](Installation-and-Updates).
@@ -130,8 +134,8 @@ against that receipt and refuses an occupied destination. See
 
 ## Concurrency, integrity, and logs
 
-Install/update and removal use an exclusive local writer lock. Task, Agent X, and
-Agent Z command writes use a separate per-scope coordination lock. Cooperating
+Install/update and removal use an exclusive local writer lock. Task, Agent X,
+Agent Y, and Agent Z command writes use a separate per-scope coordination lock. Cooperating
 coordination writers wait up to one second; the lock records a token, PID, host,
 and creation time. On a crash it remains for manual inspection and is never
 automatically removed as "stale." Operation receipts record started, completed,
@@ -214,17 +218,37 @@ outer installation. A scope selector is not an OS sandbox or distributed lock.
 
 `agent_standards.py` supplies explicit setup, exact-case contained paths, strict
 JSON reads, stable fingerprints, and common scope dispatch. `agent_x.py` owns
-append-by-command events and due-item bookkeeping. `agent_z.py` owns the fixed
+append-by-command events and due-item bookkeeping. `agent_y.py` owns bounded
+external CLI job records and verified Git branch/draft-PR handoffs; it needs the
+user's installed provider, Git, GitHub access, and explicit task authority to
+perform external actions. `agent_z.py` owns the fixed
 policy, review requests, deterministic scoring arithmetic, immutable scorecards,
-and comparable deltas. All are Python standard-library modules with no runtime
-model, scheduler, cloud, or database dependency. Agent judgment and original
+and comparable deltas. The record tools use the Python standard library; Agent Y
+invokes external installed tools only for a requested job. Agent judgment and original
 proof remain external inputs; arithmetic and hashes do not establish their truth.
 
 `roles-init` preserves the existing registry and creates missing records only.
 The release's seed registry remains Agent 0 only for older bootstrap-manager
-compatibility. Activating named X/Z roles is an explicit record-format adoption;
+compatibility. Activating named X/Y/Z roles is an explicit record-format adoption;
 older selected tools cannot interpret those new role IDs. Shared updates keep
 project-owned question policies and past reports unchanged.
+
+Agent Y's portable `AGENTS/agent.y/JOBS.json` belongs to the selected root or
+child scope. Each job references one existing task, chosen provider, repository
+identity and observed base, allowed paths, task branch, result, and optional PR
+identity. Local absolute repo/prompt/worktree paths and configured executable
+arguments belong in the ignored, owner-only `state/agent-y/Y-<id>.json` sidecar.
+This local state is needed to run or resume on that host; do not publish it or
+assume that copying the portable job alone transfers an executable channel.
+It is a coordination/evidence record, not a second task ledger or an
+authentication token. Preparing a job does not start a CLI. Running it must
+verify the actual provider and checkout; draft-PR creation is opt-in after a
+successful run.
+Ready, cancelled-close, and cleanup after merged/accepted state recheck the
+canonical task and remote PR state. Cancelled unmerged work is retained.
+There is no Agent Y merge
+command or background PR
+watcher. See [Agent Y](Agent-Y) for the workflow and authority gates.
 
 ## Toolchain and shared context
 

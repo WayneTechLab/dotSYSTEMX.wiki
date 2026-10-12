@@ -142,14 +142,27 @@ are not removed or disconnected. No automatic individual-project deletion is
 provided; archive one child only with an explicit backup and reviewed registry
 edit. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
 
-## Agent X/Z records
+## Agent X/Y/Z records
 
-Event/schedule ledgers, role memory, adopted review policy, frozen questions,
+Event/schedule ledgers, Agent Y CLI job records, role memory, adopted review policy, frozen questions,
 requests, and scorecards are part of the selected `.SYSTEMX` or child `.SYSTEMXP`
 tree and survive whole-installation backup/restore. These roles install no daemon,
 cron job, cloud schedule, model service, or notification integration. References
 to an external scheduler are metadata; deleting or cancelling a local record does
 not uninstall or cancel that external integration.
+Stop or reconcile every Agent Y CLI run before uninstalling. Check ignored
+`state/agent-y/` sidecars, the associated temporary worktrees, and whether
+your backup or sync includes those local paths and arguments. A machine backup
+that includes temporary worktrees may also capture a Copilot
+`.agent-y-packet.md` left by an interrupted run;
+inspect retained worktrees for this task content. A local backup
+does not close a GitHub PR, delete a branch/worktree in another checkout, revoke
+CLI credentials, or cancel target-repository automation. Record those external
+resources and use their own authorized cleanup procedures.
+If `pr-cleanup` removed a verified merged branch, preserve its ignored,
+private `state/agent-y/archives/Y-<id>.bundle` and recorded SHA-256 separately
+before deleting or moving the installation. The ordinary portable job record
+contains the archive digest, not the bundle bytes.
 
 ## External sync and bot resources
 

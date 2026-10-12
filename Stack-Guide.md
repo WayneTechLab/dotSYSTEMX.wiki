@@ -18,6 +18,7 @@ your project chooses its languages, frameworks, data stores, and deployment tool
 | VS Code | Optional editor | No extension or global settings changes |
 | Google Drive profile | Locally available regular files, or explicit browser uploads | No Drive client, OAuth, or account setup |
 | LLM chat | Explicit attachments or authorized file tools | No model subscription or API calls |
+| Optional Agent Y GitHub channel | Python tools, a chosen installed CLI provider, Git repository, and GitHub CLI/account access for PR operations | No provider CLI, Git credentials, GitHub account, or PR is installed/created by setup |
 
 There are no third-party Python runtime dependencies, database requirements,
 Node.js requirements, background daemons, system services, login jobs, or automatic
@@ -65,5 +66,29 @@ to connect a researched brief to real app and verification tools. Codex-based
 sessions/dots, Grok-based bots, or other harnesses can use the same records through
 an authorized local CLI or explicit adapter. Follow [shared workspace patterns](Shared-Workspaces-Cloud-and-Bots)
 for persistent VM/local storage, Drive, cloud snapshots, and removal ownership.
-No provider adapter, scheduler, model API client, or synchronization daemon is
-added to the standard installation by those examples.
+Those examples add no provider CLI installation, scheduler, model API client, or
+synchronization daemon. The optional Agent Y channel below invokes a provider
+that the user has already installed and authorized.
+
+## App subagents and external CLI providers
+
+The optional Agent Y adapter described here is included in 1.9.0-alpha.2.
+Older 1.8.9-alpha.1 installations have Agent X/Z tooling only.
+On native Windows in this alpha, Agent Y applied CLI runs fail closed before
+provider/worktree mutation because safe descendant-process termination is
+unverified. The core Windows installer and record tools are a separate path.
+
+[Agent Y](Agent-Y) is an optional task channel when Agent 0 in Codex App,
+VS Code, or another harness delegates a bounded job to an installed **Codex
+CLI**, **Copilot CLI**, or a configured provider. Select the provider per task
+after checking its installed command, authentication, allowed paths, and cost.
+The CLI runs in an isolated Git worktree; it does not inherit the app's hidden
+conversation memory. Share only the explicit task packet and reviewed evidence.
+
+With explicit opt-in, a successful run can push its owned branch and open a
+draft GitHub PR. Agent 0 still owns review and task acceptance. Ready-for-review,
+external merge, abandoned close, and verified cleanup have separate
+authority and remote-state checks. The optional CLI channel adds external
+tool requirements and token/compute costs to the same project budget as any
+app-native subagents. See [security](Security-and-Support) and the
+[command reference](Command-Reference) before enabling PR actions.

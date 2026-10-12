@@ -76,6 +76,13 @@ resources and canonical ledger writes. If work is blocked, record the concrete
 blocker and the condition needed to proceed rather than repeatedly retrying an
 unchanged failure. See [Task workflow](Task-Workflow) for status syntax.
 
+For a separate installed CLI provider, [Agent Y](Agent-Y) can take one assigned
+task through an isolated worktree and optional draft-PR handoff. Select the
+provider, exact repo/base, allowed files, prompt, and PR opt-in for that task.
+Count the CLI run and any app-native subagents against one project concurrency,
+token, and resource budget. Read the actual job and GitHub state back before
+recording a result; a prepared job does not imply execution.
+
 ## 5. Submit the result and review it
 
 After saving real evidence, replace the example reference below with its actual
@@ -123,8 +130,9 @@ limits; avoid rerunning the entire project history without a relevant reason.
 
 ## Keep time and review bounded
 
-If X/Z roles are enabled, record meaningful work/check/delivery observations with
-[Agent X](Agent-X), then use [Agent Z](Agent-Z) once at the acceptance boundary.
+If X/Y/Z roles are enabled, record meaningful work/check/delivery observations with
+[Agent X](Agent-X), use [Agent Y](Agent-Y) only for an authorized CLI channel,
+then use [Agent Z](Agent-Z) once at the acceptance boundary.
 Track the remaining difference between the idea, implemented change, checked
 revision, delivered artifact, and observed live behavior. Use original evidence
 and reuse unchanged reports. Agent 0 chooses the next bounded action or accepts

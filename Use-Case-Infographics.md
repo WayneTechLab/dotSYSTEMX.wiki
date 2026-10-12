@@ -4,6 +4,9 @@ Four standalone .SYSTEMX cards cover ChatGPT with Google Drive, Codex with GitHu
 Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
 same context → work → evidence → review → checkpoint pattern to a different
 execution environment. Pick the card matching where the tools actually run.
+These raster cards predate Agent Y and are not evidence of a CLI/PR run. The
+[Agent Y diagram](Agent-Y#lifecycle-and-authority-gates) explains its optional
+task-selected external CLI channel and authority gates added in 1.9.0-alpha.2.
 
 The 3840 × 2160 downloads are resized JPEG exports. Only the 4K outputs appear in the current media library. Original PNG sources
 remain in the historical release; upscaling does not add source detail. [Media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
@@ -28,10 +31,11 @@ includes dimensions, checksums, exact prompts and offline text guides.
 
 - **Agent 0:** scope, tasks, handoffs and acceptance within user authority.
 - **Agent X:** events, timestamps and due items; the host executes schedules.
+- **Agent Y:** optional task-selected installed CLI and Git/PR channel where local tools and authority exist.
 - **Agent Z:** the fixed review policy with 10 categories and 100 questions.
 
 These are roles implemented through the available toolchain. The public template
-starts with Agent 0 only; [activate Agent X/Z](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/AGENT-X.md) explicitly in
+starts with Agent 0 only; [activate Agent X/Y/Z](Agent-Y#command-sequence) explicitly in
 the selected scope. A review score is advisory and does not approve external actions.
 
 Use `Project/.SYSTEMX/` as the selected source. Read `START-HERE.md`,
@@ -75,10 +79,11 @@ not a built-in integration or third-party endorsement.
 
 - **Agent 0:** scope, tasks, handoffs and acceptance within user authority.
 - **Agent X:** events, timestamps and due items; the host executes schedules.
+- **Agent Y:** optional task-selected installed CLI and Git/PR channel where local tools and authority exist.
 - **Agent Z:** the fixed review policy with 10 categories and 100 questions.
 
 These are roles implemented through the available toolchain. The public template
-starts with Agent 0 only; [activate Agent X/Z](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/AGENT-X.md) explicitly in
+starts with Agent 0 only; [activate Agent X/Y/Z](Agent-Y#command-sequence) explicitly in
 the selected scope. A review score is advisory and does not approve external actions.
 
 Keep `.SYSTEMX/` beside the host project code and tests. `main` is a Git branch,
@@ -122,10 +127,11 @@ not a built-in integration or third-party endorsement.
 
 - **Agent 0:** scope, tasks, handoffs and acceptance within user authority.
 - **Agent X:** events, timestamps and due items; the host executes schedules.
+- **Agent Y:** optional task-selected installed CLI and Git/PR channel where local tools and authority exist.
 - **Agent Z:** the fixed review policy with 10 categories and 100 questions.
 
 These are roles implemented through the available toolchain. The public template
-starts with Agent 0 only; [activate Agent X/Z](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/AGENT-X.md) explicitly in
+starts with Agent 0 only; [activate Agent X/Y/Z](Agent-Y#command-sequence) explicitly in
 the selected scope. A review score is advisory and does not approve external actions.
 
 Treat the dot and its selected coding environment as distinct runtimes. Carry
@@ -169,10 +175,11 @@ not a built-in integration or third-party endorsement.
 
 - **Agent 0:** scope, tasks, handoffs and acceptance within user authority.
 - **Agent X:** events, timestamps and due items; the host executes schedules.
+- **Agent Y:** optional task-selected installed CLI and Git/PR channel where local tools and authority exist.
 - **Agent Z:** the fixed review policy with 10 categories and 100 questions.
 
 These are roles implemented through the available toolchain. The public template
-starts with Agent 0 only; [activate Agent X/Z](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/AGENT-X.md) explicitly in
+starts with Agent 0 only; [activate Agent X/Y/Z](Agent-Y#command-sequence) explicitly in
 the selected scope. A review score is advisory and does not approve external actions.
 
 Example locations are `/path/to/project/.SYSTEMX/` and

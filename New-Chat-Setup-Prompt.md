@@ -5,28 +5,29 @@ into another chat. Copy the prompt below, replace the three project fields, and
 paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
-> **Alpha: use at your own risk; may change daily.** The prompt selects the
-> published `1.8.9-alpha.1` snapshot. A branch or wiki URL can change; an exact
-> release identifies the defaults you chose. See [release policy](Release-Policy).
+> **Alpha: use at your own risk; may change daily.** This prompt targets
+> `1.9.0-alpha.2`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
+> manifest mismatch; do not install or select it. An exact release identifies
+> the defaults you chose. See [release policy](Release-Policy).
 
 ## Setup URLs
 
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.2/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.2/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.8.9-alpha.1` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SYSTEMX-1.8.9-alpha.1.zip) |
-| Exact release and checksums | [Alpha1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1) |
+| Download only the operating folder | [`.SYSTEMX 1.9.0-alpha.2` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/SYSTEMX-1.9.0-alpha.2.zip) |
+| Exact release and checksums | [Alpha2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
-`db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98`.
-That is different from the folder-only download's checksum. Verify the digest
-through a channel you trust before treating it as an independent pin.
+`6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0`.
+That digest differs from the folder-only ZIP's checksum. Verify it through a
+channel you trust before treating it as an independent pin.
 
 The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
@@ -49,18 +50,20 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.8.9-alpha.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1
+Pinned release: 1.9.0-alpha.2
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2
+
+The 1.9.0-alpha.1 tag is withdrawn; do not install it as a fallback.
 
 Remote manager codeload ZIP SHA-256 for this exact release:
-db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
+6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/SYSTEMX-1.8.9-alpha.1.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.2/SYSTEMX-1.9.0-alpha.2.zip
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.9-alpha.1/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.2/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.2/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -197,21 +200,27 @@ For chat-only handoff, export with `systemx export-chat --target WORKSPACE_PATH
 contains selected records and shared guidance; an upload or URL alone does not
 grant persistent filesystem access.
 
-## Standard event and review roles
+## Standard event, CLI, and review roles
 
-To include Agent X and Agent Z, add this to the setup request:
+With selected 1.9.0-alpha.2 defaults, add this to the setup request. For an
+existing managed project, check its selected version first: 1.8.9-alpha.1
+supports only X/Z and requires an explicit update before Agent Y activation.
 
 ```text
-Preview roles-init in the selected scope, then activate the standard Agent X
-(event-time) and Agent Z (review) records as part of this setup. Preserve existing
-files and adopted policies. Keep the fixed 100-question rubric and version it
-explicitly for company/project changes. Use X for actual event/due facts and Z
-for one completion review or an explicitly requested prompt review. Reuse
-unchanged reports; neither role should start a scheduler or a reprocessing loop.
+Preview roles-init in the selected scope, then activate Agent X (event-time),
+Agent Y (external CLI channel), and Agent Z (review) records as part of this
+setup. Preserve existing files and adopted policies. Activation alone launches
+no provider or PR. Keep the fixed 100-question rubric and version it explicitly
+for company/project changes. Use X for actual event/due facts; use Y only for
+a separately authorized existing task, selected installed provider, explicit
+repo/base and allowed paths, with draft-PR opt-in if requested; use Z for one
+completion review or an explicitly requested prompt review. Reuse unchanged
+reports. No role should start a scheduler or a reprocessing loop.
 ```
 
 Activation requires compatible selected defaults. Older tools cannot read the
 new named role IDs; preserve a backup before activation and review [Upgrading](Upgrading).
+See [Agent Y](Agent-Y) for CLI/PR authority gates and a task-specific prompt.
 
 ## Starting a larger project or joining shared work
 

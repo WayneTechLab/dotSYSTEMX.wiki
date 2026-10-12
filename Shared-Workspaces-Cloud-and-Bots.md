@@ -45,7 +45,7 @@ Workspace/
 **Use `.SYSTEMX/Projects/NAME/.SYSTEMXP`, not `.SYSTEMX/Projects/.SYSTEMXP`.**
 Even one child needs its registered name. Never install a second `.SYSTEMX`
 inside the outer one. `.SYSTEMXP` has scoped context, plan, tasks, focus, memory,
-agent records, sources, decisions, and optional X/Z records; it uses the outer
+agent records, sources, decisions, and optional X/Y/Z records; it uses the outer
 installation's selected tools, defaults, version pin, and update policy.
 
 A hybrid example: `Portfolio:WebApp` owns the launch milestone and external

@@ -22,6 +22,7 @@
 - [Access Matrix](Access-Matrix)
 - [Task workflow](Task-Workflow)
 - [Agent X: events and time](Agent-X)
+- [Agent Y: CLI and PR channels](Agent-Y)
 - [Agent Z: fixed review](Agent-Z)
 - [100 review questions](Agent-Z-Questions)
 - [Agent 0 and subagents](Agent-0-and-Subagents)

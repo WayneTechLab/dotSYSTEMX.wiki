@@ -121,8 +121,10 @@ the six generated status views or `CURRENT.md` independently. See
 
 ## Task state, event history, and review are different records
 
-When enabled, Agent X records meaningful occurrences and due items, while Agent Z
-assesses the fixed policy at a completion boundary or on request. Their records
+When enabled, Agent X records meaningful occurrences and due items, Agent Y
+tracks one task's external CLI/GitHub handoff, and Agent Z assesses the fixed
+policy at a completion boundary or on request. Their records
 support the canonical task ledger; they do not change statuses automatically.
+An Agent Y job or draft PR does not make a task `done` or authorize merge.
 Agent 0/user still reviews before `done`. Use [Daily workflow](Daily-Workflow)
 for a task and [the one-shot guide](One-Shot-Project-Guide) for phased projects.

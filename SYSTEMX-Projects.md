@@ -276,16 +276,22 @@ selected ledger and retain original evidence.
 
 ## Standard roles within a child
 
-Use `projects roles-init --project Project-A` to preview Agent X/Z activation,
+Agent Y child commands and three-role activation require 1.9.0-alpha.2 or a
+compatible later release. Older 1.8.9-alpha.1 tools support X/Z only.
+
+Use `projects roles-init --project Project-A` to preview Agent X/Y/Z activation,
 then add `--apply`. Their records stay in the selected `.SYSTEMXP`. Examples:
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh projects agent-x due --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects agent-y providers --project Project-A
 bash .SYSTEMX/SYSTEMX.sh projects agent-z policy --project Project-A
 ```
 
-[Agent X](Agent-X) tracks event/time/schedule facts, while
-[Agent Z](Agent-Z) uses the fixed 100-question review policy. Role IDs and
+[Agent X](Agent-X) tracks event/time/schedule facts. [Agent Y](Agent-Y) can
+associate one child task with an authorized external CLI/GitHub channel; its
+repository and PR must be checked against that child's `SOURCES.json` and
+[System MAP](System-MAP). [Agent Z](Agent-Z) uses the fixed 100-question review policy. Role IDs and
 record IDs are scoped; do not compare reports from different projects. Outer
 updates preserve each child's adopted policy and history. Merely adding new
 defaults does not activate roles or rewrite a child's registry.

@@ -20,6 +20,8 @@ flowchart LR
     G --> P[PLAN/MASTER-PLAN.md]
     P --> T[WORK/TASKS.json]
     T --> W[Authorized tools and workers]
+    T --> Y[Agent Y selected CLI and PR channel, if activated]
+    Y --> W
     W --> E[Evidence and Agent X events, if activated]
     E --> Z[Agent Z review, if activated]
     Z --> A[Agent 0 or owner acceptance]
@@ -32,8 +34,8 @@ flowchart LR
 `WORK/TASKS.json` owns task status, dependencies, and completion history.
 `WORK/FOCUS.json` selects the current objective and task/checkpoint pointers.
 TODO, WORKING-ON, BLOCKED, REVIEW, DONE, CANCELLED, and `CURRENT.md` are
-generated views. Agent X events and Agent Z reports add observations and
-review; neither becomes a second task-status authority. The host IDE, CLI,
+generated views. Agent X events, Agent Y CLI/PR jobs, and Agent Z reports add
+observations, handoff, and review; none becomes a second task-status authority. The host IDE, CLI,
 chat, or bot supplies actual execution and permissions. See
 [Task workflow](Task-Workflow) and [Evidence and acceptance](Evidence-and-Acceptance).
 
@@ -48,6 +50,7 @@ In the adopted MAP, make a small table for each applicable category:
 | Product and stack | Which components, interfaces, dependencies, data stores, and user paths exist? Where is the project architecture documented? |
 | Environments and artifacts | Which local, test, staging, release, and live targets actually exist? What identifies an observed artifact or deployment? |
 | Toolchain and ownership | Which harness or command performs each action? Who owns shared files, build resources, and active jobs? |
+| CLI and PR channel | If Agent Y is used, which installed provider, repository/base, worktree/branch, and PR owner correspond to the task? Which remote actions are authorized? |
 | Evidence route | Which checks prove source, integration, package, deployment, function, operation, or publication claims? Where are their original receipts? |
 | Decision route | Which actions require a human or service approval, and where is the current [Access Matrix](Access-Matrix) or policy? |
 

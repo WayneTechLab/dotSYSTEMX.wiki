@@ -11,9 +11,11 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current published alpha: [1.8.9-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1).**
+**Current alpha: [1.9.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
+The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
+do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
@@ -25,6 +27,10 @@ changeable manual.
 
 [Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
 to see how Agent 0/X/Z, workers, records, tooling, projects, and installation logs connect.
+The [Agent Y guide](Agent-Y) explains the optional external-CLI and pull-request
+channel introduced in **1.9.0-alpha.2**, with a text-equivalent workflow diagram.
+Older 1.8.9-alpha.1 installations do not include Agent Y. See
+[Versions and changelog](Versions-and-Changelog).
 
 [Choose one of four use-case cards](Use-Case-Infographics) for ChatGPT + Drive,
 Codex + GitHub, Dots / Codex Cloud, or a local CLI, with separate 4K downloads.
@@ -68,6 +74,7 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | [Access Matrix](Access-Matrix) | Record project-specific actors, action boundaries, approval sources, and freshness |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
 | [Agent X](Agent-X) | Track human/bot/automation events, observation time, and due items |
+| [Agent Y](Agent-Y) | Route an authorized task through a selected CLI provider, isolated branch, and draft-PR handoff |
 | [Agent Z](Agent-Z) | Use the fixed 100-question peer review and compare evidence/revision deltas |
 | [100 review questions](Agent-Z-Questions) | Read the complete standard rubric |
 | [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
@@ -108,7 +115,8 @@ For an existing managed installation, preview the backed-up
 with the new external tool before selecting new defaults. Fresh setup stops on a
 conflicting preexisting executable default for review.
 The public distribution contains blank project records and only the `agent.0`
-role. Populate your own project's copy. An empty ledger means no tasks have been
+role. Activate optional X/Y/Z records in a compatible selected version and
+populate your own project's copy. An empty ledger means no tasks have been
 recorded; it does not mean the project is complete.
 
 ## 4. Integrate and operate
@@ -135,9 +143,9 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-This manual describes the published **1.8.9-alpha.1** tool and format. It adds
-blank Access Matrix and System MAP records and local safety changes while
-preserving existing project-owned files. Exact release IDs, downloads,
+The current alpha tool is **1.9.0-alpha.2**. It adds Agent Y's optional CLI
+channel while preserving project-owned files and the earlier Access Matrix and
+System MAP records. Exact release IDs, downloads,
 validation evidence, and changes belong in
 [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

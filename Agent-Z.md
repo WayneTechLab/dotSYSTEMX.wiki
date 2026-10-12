@@ -2,7 +2,8 @@
 
 Agent Z is the standard **review** role (`agent.z`). It is a structured peer
 review of a prompt, task, change, or project. Agent 0 coordinates work; Agent X
-tracks time and events; Agent Z reports evidence, gaps, and changes. Agent 0 or
+tracks time and events; Agent Y can return an external CLI task and draft-PR
+handoff; Agent Z reports evidence, gaps, and changes. Agent 0 or
 the user retains acceptance authority. A high score is not production readiness,
 a deployment permission, or a reason to mark a task complete automatically.
 
@@ -177,6 +178,8 @@ without filesystem tools, the same fixed questions can be used as a document;
 save the complete scorecard yourself and reattach it when continuing. Never claim
 that an unsaved chat review is persistent project memory.
 
-[Agent X](Agent-X) supplies timestamped event references.
+[Agent X](Agent-X) supplies timestamped event references. [Agent Y](Agent-Y)
+supplies a bounded CLI/PR channel's actual result and revision references; a
+draft PR is a review surface, not proof that the task is accepted or merged.
 [Evidence and acceptance](Evidence-and-Acceptance) defines verification scope.
 [SYSTEMX PROJECTS](SYSTEMX-Projects) defines project selection and preservation.

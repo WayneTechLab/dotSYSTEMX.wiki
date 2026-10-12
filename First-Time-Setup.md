@@ -8,6 +8,8 @@ It does not install a product stack, fill in invented requirements, or start age
 It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
+The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
+do not install or select that version. The commands below target `1.9.0-alpha.2`.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -45,7 +47,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.2"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -53,7 +55,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.2"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -179,13 +181,19 @@ bash .SYSTEMX/SYSTEMX.sh projects add Project-A --kind software --apply
 bash .SYSTEMX/SYSTEMX.sh projects context --project Project-A --agent agent.0
 ```
 
-## Optional: activate standard Agent X and Agent Z roles
+## Optional: activate standard Agent X, Agent Y, and Agent Z roles
+
+The three-role setup requires selected 1.9.0-alpha.2 defaults or a later
+compatible release. Check the selected version before activation; a project
+still pinned to 1.8.9-alpha.1 has only the X/Z role format.
 
 Preview `bash .SYSTEMX/SYSTEMX.sh roles-init`, then add `--apply` to create
-project-owned event/schedule ledgers, a review policy, and X/Z memory. Use the
-scoped variant for a child. This activation is separate from installing defaults
-and starts no worker or scheduler. Follow [Agent X](Agent-X) and
-[Agent Z](Agent-Z); existing projects remain unchanged until activation.
+project-owned event/schedule ledgers, blank Agent Y CLI jobs, a review policy,
+and X/Y/Z memory. Use the scoped variant for a child. This activation is
+separate from installing defaults and starts no worker, provider CLI, or
+scheduler. Follow [Agent X](Agent-X),
+[Agent Y](Agent-Y), and [Agent Z](Agent-Z); existing projects remain unchanged
+until activation.
 
 ## Choose the next workflow
 

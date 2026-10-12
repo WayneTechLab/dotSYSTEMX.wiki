@@ -179,18 +179,20 @@ That convention checks record consistency; it does not authenticate the person
 or process entering the value. External-action and release authority remain
 governed by the project's actual policies.
 
-## Standard specialist roles: Agent X and Agent Z
+## Standard specialist roles: Agent X, Agent Y, and Agent Z
 
 [Agent X](Agent-X), ID `agent.x`, owns event/time tracking and due-item
-bookkeeping. [Agent Z](Agent-Z), ID `agent.z`, owns a repeatable
-100-question evidence review. They support the coordinator and never become a
-second source of task state or external authority.
+bookkeeping. [Agent Y](Agent-Y), ID `agent.y`, owns an optional, bounded external
+CLI task channel and its Git branch/draft-PR handoff. [Agent Z](Agent-Z), ID
+`agent.z`, owns a repeatable 100-question evidence review. They support the
+coordinator and never become a second source of task state or external authority.
 
 Preview `roles-init`, then use `roles-init --apply` in the selected root or child
-scope. The operation registers the reserved `event-time` and `review` roles and
-creates blank memory/records without replacing existing files. The public seed
+scope. The operation registers the reserved `event-time`, `cli-worker`, and
+`review` roles. It creates blank memory and records without replacing existing
+files. The public seed
 registry remains Agent 0 only for compatibility with older managed launchers.
-X/Z are named standard roles, not numeric subagent slots or automatic workers.
+X/Y/Z are named standard roles, not numeric subagent slots or automatic workers.
 
 With these roles enabled, use Agent X for meaningful observed events and due
 items. At a task's `needs_review` boundary, use Agent Z once against its original
@@ -201,13 +203,22 @@ Agent 0 reviews the scorecard, resolves required gaps, and records acceptance.
 Further work or repeated checks need changed inputs or a concrete unresolved
 concern. A score difference alone does not authorize another build/test loop.
 
+When Agent 0 delegates to an external CLI, select the provider for that task and
+give Agent Y the exact repo, base revision, permitted files, task packet, and PR
+authority. The app's own subagents and Agent Y's CLI channel are separate
+execution paths. Agent Y can open a **draft** PR only after a successful run and
+explicit opt-in; Agent 0 still reviews the returned evidence and decides task
+acceptance. Making a draft PR ready, closing an abandoned PR, merging, and branch
+cleanup have different effects and must not be inferred from a score or CLI
+exit code. See [Agent Y](Agent-Y) for the full lifecycle.
+
 ## Coordinate phases and multiple threads
 
 The [one-shot project guide](One-Shot-Project-Guide) shows how a researched brief
 becomes milestones, task dependencies, and bounded execution waves. Agent X
-records time/evidence and Agent Z performs a fixed-policy review at a boundary;
-these roles may be performed by the same assistant and do not require permanent
-extra processes. Registering roles does not expand the session's worker limit.
+records time/evidence, Agent Y can route a bounded task through an authorized
+external CLI/PR channel, and Agent Z performs a fixed-policy review at a
+boundary. Registering roles does not expand the session's worker limit.
 
 Multiple threads and worktrees need a shared base revision, disjoint write scopes,
 and one canonical integration owner. Follow [shared workspace convergence](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions);

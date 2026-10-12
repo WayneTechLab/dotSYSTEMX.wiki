@@ -51,6 +51,9 @@ an access gap to `WORK/TASKS.json`.
 3. Give workers bounded assignments and one owner for shared writes. Record
    task state in `WORK/TASKS.json`, not in the matrix. Track live job handles
    and observations separately from permission claims.
+   For Agent Y, distinguish permission to run an installed CLI, push a task
+   branch, open a draft PR, mark it ready, close an abandoned PR, merge through
+   another authorized process, and delete a verified owned branch.
 4. At review, cite the relevant authority check and action evidence. Agent Z
    can flag missing scope or approval evidence, but its score never grants an
    operation or changes task state.

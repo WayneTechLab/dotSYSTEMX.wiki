@@ -18,6 +18,12 @@ them, remove the branch references. Their commits remain in history, and publish
 release tags remain available. The merged feature branches were cleaned up on
 2026-09-28.
 
+The current installation version is **1.9.0-alpha.2**, tagged
+[`v1.9.0-alpha.2`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+from reviewed commit `764af8df6fd5bb960776dc09567ebb00ef602bdc`. The
+`v1.9.0-alpha.1` tag was withdrawn after a distribution mismatch; do not
+install it or use it as a fallback.
+
 The first explicitly labeled alpha is **1.6.0-alpha.1**, tagged
 [`v1.6.0-alpha.1`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.6.0-alpha.1).
 It follows the existing 1.5.0 history without reusing or rewriting old versions.
@@ -45,7 +51,7 @@ Changes should document migrations and preserve project-owned data.
 - Unpinned alpha projects discover published alpha and final releases, ordered
   numerically: `alpha.2 < alpha.10 < final` for the same base version. A final
   selected version returns the project to final-only discovery.
-- In the current 1.8.9 manager, opt-in `--auto on-start` checks
+- The check-only manager introduced in 1.8.8 uses opt-in `--auto on-start` to check
   release metadata at most once per 24 hours after a successful check and reports
   a newer version. It works while a project remains pinned. Startup never
   downloads or selects a release. Alpha releases can change interfaces within a
@@ -77,13 +83,13 @@ an existing `on-start` installation can still select an update under its earlier
 startup behavior. Keep `--auto manual` (or run the reviewed external manager
 with `--offline`) during that migration.
 
-The published 1.8.9 manager bounds advisory release discovery to a
+Since 1.8.9, the manager bounds advisory release discovery to a
 five-second wait before the local runner continues with installed defaults.
 That wait is a caller limit, not proof that the underlying network request was
 cancelled. It remains a metadata-only check; selection and archive retrieval
-stay manual. This release also rejects empty explicit target/source paths
-and bounds local management-file reads. Use its exact versioned documentation
-when adopting these changes.
+stay manual. The same manager also rejects empty explicit target/source paths
+and bounds local management-file reads. Use the selected release's exact
+versioned documentation when adopting these changes.
 
 ## Repository protection scope
 
@@ -101,22 +107,22 @@ from this template must configure its own repository protections and checks.
 
 Managers from 1.5.0 and earlier cannot parse alpha IDs. Upgrade the external
 tool environment first, from outside the project's `.SYSTEMX` folder. Use the
-interpreter belonging to that environment. The example below uses the
-published 1.8.9 release and assumes it is activated. Verify the release and
-obtain its codeload ZIP digest through a channel you trust before the
-[manual update steps](Installation-and-Updates#optional-startup-release-notices).
+interpreter belonging to that environment. The example below targets
+1.9.0-alpha.2. Verify the tag and the exact codeload ZIP digest through a
+channel you trust before the
+[manual update steps](Installation-and-Updates#select-lock-or-update-a-version).
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.8.9-alpha.1"
+python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.2"
 systemx --version
 systemx status --target "/path/to/project"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98 --dry-run
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0 --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
@@ -150,8 +156,10 @@ be explicit and preserve source records and evidence. For removal, use the logge
 ## Public distribution and support
 
 GitHub hosts the source, template, wiki, versioned folder archive, and Python wheel.
-The library is not currently published to PyPI. No hosted application, background
-service, telemetry collector, or MCP server is deployed by this release. Network
+The [alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+lists its files and checksums. The library is not currently
+published to PyPI. No hosted application, background service, telemetry collector,
+or MCP server is deployed by the source distribution. Network
 use is for requested release retrieval and opted-in startup discovery; configured
 project commands can have their own effects and must be reviewed separately.
 
@@ -162,10 +170,10 @@ archive entry in the release's `SHA256SUMS` is a different byte stream. The mana
 checks the pin before ZIP parsing and records whether the digest was explicitly
 pinned or merely observed. The distribution manifest checks internal consistency;
 neither it nor a checksum fetched from that same movable tag independently
-authenticates the publisher. In the current 1.8.9 manager, opted-in startup
+authenticates the publisher. In the check-only manager, opted-in startup
 discovery reads only release metadata and never downloads or selects an archive.
 After reviewing the notice, perform an explicit update with a separately trusted
-digest when the release is published.
+digest.
 
 GitHub Actions is disabled for this repository and the workflow is removed.
 Maintainers run release checks locally and attach resulting evidence to releases:

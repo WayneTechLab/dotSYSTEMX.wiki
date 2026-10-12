@@ -6,6 +6,11 @@ and [LLM chats](Setup-LLM-Chat). A profile describes location and persistence;
 it does not fork the task format, configure a stack, or start an agent runtime.
 Use `systemx setup --profile project` to print its setup URL and capabilities.
 
+The current installation version is **1.9.0-alpha.2**. The 1.9.0-alpha.1 tag
+was withdrawn after a distribution mismatch and must not be installed. Review
+the [alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+and its exact codeload tag ZIP digest before using the pinned remote examples below.
+
 For a guided first adoption, use [first-time setup](First-Time-Setup). The `first-run`
 command previews by default, then installs/adopts and creates empty configuration
 only when explicitly applied.
@@ -124,10 +129,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98 --dry-run
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0 --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -137,7 +142,11 @@ an incompatible old root manager. Refresh the stock bootstrap first, then retry
 the update. If a file is customized, preserve it and resolve that customization
 deliberately; do not overwrite it to make the update pass.
 
-Use the desired published version in place of the example. Omitting `--version`
+For a reviewed local source, use
+`systemx update --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"`
+after the bootstrap preview and explicit policy unlock shown above; preview it
+with `--dry-run` first, then pin the selected version again. Verify that this
+source's `.SYSTEMX/VERSION` is `1.9.0-alpha.2`. Omitting `--version`
 on an unpinned update discovers the selected version's channel: stable versions
 select only final releases; alpha versions select newer published alpha or final
 releases. Discovery cannot silently downgrade a project. `--source` selects
@@ -171,14 +180,15 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 "db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98" --dry-run
-systemx update --target "/path/to/project" --version 1.8.9-alpha.1 \
-  --archive-sha256 "db352a37972489fff6590103f0535721ec570cce2f3c2ec668ffbd66081f6e98"
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 "6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0" --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
+  --archive-sha256 "6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0"
 ```
 
-Replace the version and digest together, and unlock the current selection before
-changing versions. Obtain the digest from a separately trusted record. A checksum
+For any later version, replace the version and digest together, and unlock the
+current selection before changing versions. Obtain the digest from a separately
+trusted record. A checksum
 fetched from the same movable tag does not establish independent trust, and a
 `SHA256SUMS` entry for a separately built release archive or wheel is **not** the
 digest of the codeload ZIP. The manager checks the raw ZIP digest before parsing
@@ -252,11 +262,11 @@ to skip network checks for that invocation. Inspection via manager `status` and
 `export-chat` is always offline. The notice records only local manager-owned
 metadata under `.SYSTEMX/.systemx/last-check.json`.
 
-The published 1.8.9 manager caps the caller's wait for this advisory
-release-metadata discovery at five seconds. If it times out, the selected local
+The 1.8.9 manager introduced a five-second cap on the caller's wait for advisory
+release-metadata discovery. If it times out, the selected local
 runner continues and the check reports unavailable; the underlying daemon
 request may still finish later. The check cannot fetch or select a release.
-The exact 1.8.9 source and artifact evidence is in
+The exact historical 1.8.9 source and artifact evidence is in
 [Versions and changelog](Versions-and-Changelog).
 
 ## Existing installations and recovery

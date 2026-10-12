@@ -1,12 +1,39 @@
 # Code review and readiness
 
-## Current release evidence: 1.8.9-alpha.1
+## Current alpha review: 1.9.0-alpha.2
+
+The 1.9.0-alpha.2 source adds optional Agent Y CLI channels and guarded draft
+PR handoffs. The corrected source commit is
+`764af8df6fd5bb960776dc09567ebb00ef602bdc`. Full local macOS suites
+ran **205 tests on Python 3.9.6 and 205 on Python 3.14.5**, with zero failures
+and five case-sensitive-filesystem skips in each run. The disposable wheel
+install, uninstall, and restore roundtrip preserved custom user data and passed
+clean audits. A digest-pinned remote first-run preview and apply passed in a
+disposable project; an incorrect digest was rejected before install. See
+[Versions and changelog](Versions-and-Changelog) for the exact tag, raw
+codeload ZIP digest, and published release-asset digests. GitHub reports this
+prerelease immutable; all four downloaded assets matched their uploaded copies
+byte for byte and `SHA256SUMS` verified them.
+
+The earlier `v1.9.0-alpha.1` tag is withdrawn: an exact pinned remote install
+found a distribution-manifest mismatch in `tests/test_agent_y.py`. Do not
+install it or treat its tag as the corrected release.
+
+Offline controller checks do not establish real Codex/Copilot execution,
+GitHub write behavior, or production readiness. Those external paths were not
+tested end to end for this alpha. A partially successful remote action needs
+manual reconciliation; Agent Y will not retry it blindly. Native Windows
+`agent-y run --apply` fails before provider/worktree mutation because safe
+descendant-process termination remains unverified. The core Windows
+installer/record tools are separate from that optional execution path.
+
+## Previous release evidence: 1.8.9-alpha.1
 
 The exact [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)
 and its [public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.9-alpha.1/PUBLIC-REVIEW-1.8.9-alpha.1.json)
 identify the source, artifacts, checks, and limitations. The annotated tag
 peels to `f28c172496e28692d42024d1abdff9ece38ff02e`. See
-[Versions and changelog](Versions-and-Changelog#downloads-and-evidence) for
+[Versions and changelog](Versions-and-Changelog#downloads-and-evidence-for-189) for
 separate release-asset checksums and the raw codeload tag ZIP digest.
 
 | Boundary | Recorded result and limit |
@@ -26,7 +53,7 @@ Record that project's real actors and sources in the [Access Matrix](Access-Matr
 and [System MAP](System-MAP), and apply [Evidence and acceptance](Evidence-and-Acceptance)
 at the actual target. An Agent Z score cannot grant authority or replace evidence.
 
-## Previous release evidence: 1.8.8-alpha.1
+## Earlier release evidence: 1.8.8-alpha.1
 
 The exact [1.8.8-alpha.1 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.8-alpha.1)
 and its [public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.8.8-alpha.1/PUBLIC-REVIEW-1.8.8-alpha.1.json)

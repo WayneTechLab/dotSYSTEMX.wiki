@@ -94,7 +94,9 @@ bash .SYSTEMX/SYSTEMX.sh context --agent agent.0
 
 Register only workers you plan to use. Registration creates records; the harness
 must separately launch any authorized processes. Agent X/Z responsibilities can
-be performed by the current assistant; they do not require two permanent workers.
+be performed by the current assistant; they do not require permanent workers.
+Agent Y can additionally route a bounded task through a selected installed CLI
+when explicitly authorized, with an isolated worktree and optional draft PR.
 Use explicit command argument arrays in `project.json`. Leave unimplemented
 checks empty and record that gap. `.SYSTEMX` does not install an application
 framework or turn placeholder commands into verification.
@@ -190,7 +192,8 @@ routing, dependency manifests, schema changes, and integration. These assignment
 are examples: choose fewer workers when independence or capacity is limited.
 
 Use up to 10 subagents only when authorized and supported, subject to lower host
-limits. X/Z role records do not increase that allowance. Multiple chat threads
+limits. X/Y/Z role records do not increase that allowance. App subagents and
+Agent Y CLI runs share the project's concurrency and cost budget. Multiple chat threads
 must name the same canonical scope and revision; they are not automatically
 synchronized because they have similar titles. Worktrees isolate code edits but
 do not merge task ledgers. Workers return evidence-backed reports for the owner
@@ -287,8 +290,11 @@ Give each worker a precise scope, base revision, acceptance criteria, resource
 owner, and report contract. Record actual dispatch/results in the available
 harness; role registration alone is not execution. Keep one integration owner.
 
-Activate Agent X/Z records in this scope if needed after inspecting the preview.
-Use Agent X for meaningful event/due facts and original evidence. Use Agent Z's
+Activate Agent X/Y/Z records in this scope if needed after inspecting the preview.
+Use Agent X for meaningful event/due facts and original evidence. For a distinct
+CLI workstream, explicitly select [Agent Y](Agent-Y)'s provider, task, repo,
+base, allowed paths, and PR opt-in; its draft PR remains a review handoff.
+Use Agent Z's
 versioned 100-question policy for requested prompt review and acceptance boundaries.
 Reuse unchanged reviews; scores do not create a rebuild or deployment loop.
 Keep canonical tasks and generated views in sync, promote only reviewed facts,

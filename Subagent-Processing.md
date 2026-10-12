@@ -200,6 +200,25 @@ service. Reuse a matching scorecard; new review work needs changed code, evidenc
 policy, or a documented correction to a prior judgment. Role registration does
 not start an extra process, increase worker limits, or schedule a job.
 
+## External CLI lane with Agent Y
+
+An app-native subagent and an external CLI provider are separate execution
+contexts. [Agent Y](Agent-Y) gives a task owned by `agent.y` one explicitly
+selected provider, local Git repository/base, isolated worktree, allowed paths,
+and optional draft-PR policy. Preparing its `Y-...` job does not run the CLI;
+the applied run supplies the actual process result. Agent 0 retains task-ledger
+ownership, checks the changed paths and commit, and runs/cites the project's
+required checks independently. Agent Y does not retain provider stdout or test
+output. Agent X may record the
+observed run and PR transitions; Agent Z reviews the actual result at the
+chosen boundary. A draft PR is a handoff, not completed work or a merge.
+
+Count simultaneous CLI runs and app workers together for the project's
+concurrency, token, time, and shared-resource budget. The CLI does not inherit
+the app's private chat memory. Provide a bounded packet and promote only
+reviewed results to project memory. A failed or unknown external operation
+requires process/GitHub readback before a retry or conflicting replacement.
+
 ## Coordinate phases and multiple threads
 
 The [one-shot project guide](One-Shot-Project-Guide) shows how a researched brief

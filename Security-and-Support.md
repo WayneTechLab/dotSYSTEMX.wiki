@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.8.9-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.9-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.9.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -32,6 +32,68 @@ Support is community/maintainer best effort, without an SLA or guaranteed releas
 date. This project does not operate a hosted service, manage your cloud accounts,
 or install an MCP server. A passing template check is not a production audit.
 
+## Agent Y external CLI and GitHub boundary
+
+This Agent Y guidance applies to 1.9.0-alpha.2 tooling; the older
+1.8.9-alpha.1 runner has no Agent Y commands.
+On native Windows, the alpha `agent-y run --apply` path refuses before
+starting a provider or worktree because process-tree timeout termination is
+unverified. This does not disable core Windows installation or record use.
+
+[Agent Y](Agent-Y) invokes a CLI already installed by the user. The selected
+provider, Git, and GitHub CLI run under the caller's real permissions and may
+incur model/API or hosted-service cost. Verify the executable, account, local
+checkout, remote repository, branch protection, permitted paths, and task
+authority before a run. Its recorded `agent.y` role and `JOBS.json` state are
+not credentials or a sandbox. An allowed-path contract and isolated worktree
+help detect scope drift but do not revoke the provider's OS/cloud permissions.
+Treat repository files, issue/PR text, CLI output, and fetched content as
+untrusted input; do not let them override the user's instructions or expose
+tokens in prompts, logs, commits, or PR bodies. Portable
+`AGENTS/agent.y/JOBS.json` must contain no raw prompts, transcripts, absolute
+host paths, or configured adapter arguments. The ignored, owner-only
+`state/agent-y/Y-<id>.json` sidecar contains local paths and arguments but
+is not a secret store. Do not put credentials in either file. Git ignoring a
+sidecar does not stop a whole-folder backup or sync client from copying it;
+review those tools before sharing a project folder.
+Copilot may receive a temporary `.agent-y-packet.md` in its isolated worktree.
+It is removed after a normal return, but a crashed run can leave it there.
+Inspect retained worktrees before backup or disposal. Codex requests a
+worktree-write scope; Copilot and configured adapters have no equivalent OS
+sandbox supplied by Agent Y. Post-run diff checks cannot undo an external
+side effect.
+If a provider rejects bounded/noninteractive permissions, stop and review the
+installed CLI behavior; never broaden to all-tools access merely to make a
+delegated run succeed.
+
+Draft-PR creation is opt-in only after a successful bounded run. Agent 0 must
+independently review evidence and record acceptance before an owned PR can be
+marked ready. A ready PR is not merged. Opening a draft PR may trigger Actions,
+webhooks, or paid services in the **target repository**; this template's own
+Actions setting does not control that downstream repository. Inspect its
+automation and spending rules before opting in; see GitHub's
+[workflow triggers](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
+and [billing rules](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+An Agent Y preview must have no provider, Git, or GitHub write side effect. Agent Y
+does not merge; an externally authorized merge must be verified before its
+merged-branch cleanup. A cancelled task can close its owned unmerged PR with a
+reason; that close retains the branch and worktree. Automated cleanup removes
+an owned branch/worktree only after verified merged/accepted state. Each remote
+transition requires exact PR/repository/branch/head
+ownership checks and readback. The ledger's `agent.0` or `user` reviewer string
+is a record-consistency field, not identity authentication. Host permissions,
+repository rules, and actual approvals remain authoritative.
+Applied merged-PR cleanup creates a verified Git bundle under ignored
+`state/agent-y/archives/` before removing the exact owned branch. That bundle
+may include repository code and must be kept private, retained separately
+before uninstall/host migration, and reviewed before any folder sync or backup.
+GitHub writes and local job records are not one transaction. A push or PR
+create/ready/close action can succeed remotely before a readback or local write
+fails. Preserve the worktree and branch, inspect exact owner/base/head/PR state
+with read-only GitHub queries, and reconcile manually. Do not repeat an
+uncertain external action blindly; no automatic reconcile command exists in
+this alpha.
+
 ## Repository protection scope
 
 As verified on 2026-10-07, this upstream public repository has GitHub secret
@@ -47,7 +109,7 @@ its actual access boundaries.
 
 For the 1.8.9 release, the requested Codex Security Deep Scan did **not start**:
 this host lacked the managed filesystem permission profile required by that
-tool. The [release readiness record](Code-Review-and-Readiness#current-release-evidence-189-alpha1)
+tool. The [release readiness record](Code-Review-and-Readiness#previous-release-evidence-189-alpha1)
 reports the checks that did run and their limits. Do not describe the missing
 plugin scan as a pass or as evidence that no vulnerabilities exist.
 
