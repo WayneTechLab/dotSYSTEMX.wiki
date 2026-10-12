@@ -11,7 +11,8 @@ Additive updates preserve existing project-owned files and earlier snapshots.
 **Withdrawn tag:** `v1.9.0-alpha.1` failed an exact pinned remote install
 because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
-or select alpha.1. The tag is not being re-pointed; alpha.2 supersedes it.
+or select alpha.1. The tag is not being re-pointed; later corrected releases
+supersede it.
 
 ## 1.9.0-alpha.3 — Distribution and coordination hardening
 
