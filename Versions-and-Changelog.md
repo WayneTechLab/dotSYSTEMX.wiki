@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.9.0-alpha.2 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+**Current alpha: 1.9.0-alpha.3 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.9.0a2`. `systemx --version` reports the external
+metadata spells this release `1.9.0a3`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -12,6 +12,84 @@ Additive updates preserve existing project-owned files and earlier snapshots.
 because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; alpha.2 supersedes it.
+
+## 1.9.0-alpha.3 — Distribution and coordination hardening
+
+This release retains the Agent 0/X/Y/Z format and the optional Agent Y CLI/PR
+channel. It closes defects found during a template and production-boundary sweep:
+
+- Distribution manifest schema 2 hashes binary media and unknown file types by
+  their **exact bytes**. Only reviewed UTF-8 text formats tolerate CRLF/LF
+  checkout differences. The manager continues to read historical schema-1
+  snapshots, while alpha.3 and later distributions must use schema 2.
+- A 1.9 distribution missing the Agent Y core files is rejected even if its
+  remaining manifest is self-consistent. A trusted external manager also refuses
+  `run` against an unmanaged target before running that target's Python; inspect
+  unfamiliar checkouts with `audit` or an install preview first.
+- Agent X refuses a completed/cancelled schedule closure more than five minutes
+  ahead of the validating machine's UTC clock. A future planned due time remains
+  valid; existing closed records receive the same validation.
+- Agent Y merged-PR cleanup checks ignored as well as tracked/untracked worktree
+  files, preserving local caches and outputs. It refuses PR readiness if the
+  remote base SHA moved from the prepared handoff. Git-backed `.SYSTEMX` state
+  must keep local Agent Y sidecars and archives ignored and untracked.
+- Agent Y binds the selected CLI executable's canonical absolute path, SHA-256,
+  and file identity at preparation, then checks it before launch. An older
+  unrun handoff without that binding cannot execute; `agent-y abandon` retires
+  a genuinely unrun prepared job so Agent 0 can reprepare it. Already-run older
+  jobs remain readable for their gated PR lifecycle.
+- Public documentation now labels the original template provenance as private,
+  adds Windows first-run examples, and links a separate erratum for a broken
+  release-report citation in the frozen white-paper edition 1.2. The paper
+  PDF and media bytes remain unchanged.
+
+The external provider still runs with its host account's access; Agent Y's
+allowed paths and PR rules do not form an OS sandbox. Use a separate OS identity
+or container without controller credentials and `.SYSTEMX` write access when a
+provider or prompt is untrusted. Remote code selection without an independently
+obtained `--archive-sha256` remains an observed-only trust decision. Startup
+notices do not select code. The source-level review and local checks do not
+certify a downstream project's live stack or provider behavior. The requested
+Codex Security Deep Scan could not start because this host lacked its managed
+filesystem permission profile; no plugin-scan result is claimed. The separate
+manual review is identified as such in [Code review and readiness](Code-Review-and-Readiness).
+
+The `v1.9.0-alpha.3` annotated tag peels to source commit
+`d43eab15397329512069f1e606eb4626d9a480d0`. The manager's exact raw
+**GitHub codeload tag ZIP** SHA-256 is
+`9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87`;
+use it with `--version 1.9.0-alpha.3 --archive-sha256` after verifying the
+digest through a channel you trust. This raw codeload ZIP is a different byte
+stream from the separately built folder-only release archive.
+
+| Release asset | SHA-256 | Purpose |
+| --- | --- | --- |
+| [SYSTEMX-1.9.0-alpha.3.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/SYSTEMX-1.9.0-alpha.3.zip) | `24ecd3522a0b475898bcf957b25b5ee68bf91c1b6568c302c1c423c332a8179b` | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.9.0a3-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/dotsystemx-1.9.0a3-py3-none-any.whl) | `4854a649b9fd4ee977fedbfdde1eb815a3b411a7fd6afb0547dd33abea98deed` | Optional Python library and CLI |
+| [PUBLIC-REVIEW-1.9.0-alpha.3.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/PUBLIC-REVIEW-1.9.0-alpha.3.json) | `24c9a8e077cff9c98a8f4b1f00776bcff370b3c5364252a2ddc6e8d9f411d876` | Source, validation, and stated limits |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/SHA256SUMS) | `d2c8a63fba261ec25f07c9002d55c8364a18c89cdf9ec94ad79fc136b8cdf9c7` | Asset checksums and a separately labeled raw codeload digest |
+
+The GitHub prerelease is published and marked immutable. All four downloaded
+assets matched the uploaded bytes and their published SHA-256 digests;
+`SHA256SUMS` includes the release assets and separately labels the raw
+codeload digest. A checksum fetched from the same source is not independent
+publisher authentication.
+
+The reviewed macOS source passed **223 tests on Python 3.14.5 and 223 on
+Python 3.9.6**, with zero failures and five expected case-sensitive-filesystem
+skips in each run. Template validation covered **154 portable files, 153
+schema-2 manifest entries, 96 Markdown documents, and 12/12 blank-record
+hashes**. The folder ZIP and wheel each contained all 154 source files byte
+for byte with no unexpected portable files. Ten local media-publication
+security tests passed. A disposable exact-wheel first run, offline validation,
+uninstall, restore, and audit preserved user files. A published alpha.2 to
+alpha.3 upgrade required one backed-up stock-manager bootstrap refresh, then
+preserved user and host files while retaining both release schemas. The exact
+public codeload ZIP installed in a disposable project with the independently
+specified digest; a wrong digest was refused before installation. Native
+Linux/Windows runtime suites, real provider execution, and live Agent Y PR
+writes were not tested end to end. The separate Codex Security plugin scan
+did not start, as stated above.
 
 ## 1.9.0-alpha.2 — Agent Y CLI channels
 

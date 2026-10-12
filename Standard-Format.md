@@ -163,8 +163,8 @@ older releases receive a `null` archive receipt. Profiles are `project`,
 Repository is a GitHub `OWNER/REPO`. Version IDs are exact `X.Y.Z` final releases
 or `X.Y.Z-alpha.N` prereleases, with no leading zeroes and alpha N starting at 1.
 The selected ID determines the discovery channel; see [release policy](Release-Policy).
-`pinnedVersion` is either null or the active version. In the 1.8.9 and
-1.9.0-alpha.2 managers, a pinned version may use either `autoUpdate: "manual"` or the opt-in
+`pinnedVersion` is either null or the active version. In the 1.8.9 and later
+check-only managers, a pinned version may use either `autoUpdate: "manual"` or the opt-in
 `"on-start"` release notice. The notice never selects a release. Older root
 managers may retain automatic startup selection until explicitly refreshed.
 `releases` maps retained version IDs to their distribution-manifest SHA-256 values.

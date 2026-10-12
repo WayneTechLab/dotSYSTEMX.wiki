@@ -14,7 +14,14 @@ published PDF is preserved as its original edition.
 
 [Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.pdf) ·
 [Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.md) ·
-[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json)
+[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json) ·
+[Edition 1.2 errata](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/ERRATA.md)
+
+The frozen edition's Works Cited entry for the `v1.8.3-alpha.1` public review
+report points to a release asset with the wrong `1.8.2-alpha.1` filename and
+returns 404. The [errata page](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/ERRATA.md)
+links the correct attached report. The PDF and Markdown are preserved with
+their original checksums; the correction is recorded outside the edition.
 
 [Portfolio: Networks.Chat](https://Networks.Chat) ·
 [Business: WayneTechLab.com](https://WayneTechLab.com) ·

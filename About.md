@@ -107,6 +107,11 @@ The standalone format is stack-neutral. It includes no preconfigured Firebase
 application, Google Cloud deployment, business-specific workflow, or agent
 runtime. Its [source provenance](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/SOURCE.json)
 records the extraction from [SFWA-WTL-TEMPLATE](https://github.com/WayneTechLab/SFWA-WTL-TEMPLATE).
+That origin repository is private; an anonymous reader may receive a 404.
+The public dotSYSTEMX repository, release artifacts, and this wiki are the
+distribution and documentation sources for this standalone template. The
+provenance link does not imply that the private application template or its
+project data is published here.
 Each adopting project supplies its own facts, commands, infrastructure, and
 acceptance criteria. See [Stack Guide](Stack-Guide).
 

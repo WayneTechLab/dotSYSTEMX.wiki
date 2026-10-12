@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.9.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2).**
+**Current alpha: [1.9.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -143,9 +143,9 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.9.0-alpha.2**. It adds Agent Y's optional CLI
-channel while preserving project-owned files and the earlier Access Matrix and
-System MAP records. Exact release IDs, downloads,
+The current alpha tool is **1.9.0-alpha.3**. It retains Agent Y's optional CLI
+channel and strengthens the distribution and task handoff checks while preserving
+project-owned files, the Access Matrix, and System MAP records. Exact release IDs, downloads,
 validation evidence, and changes belong in
 [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

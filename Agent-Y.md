@@ -1,6 +1,6 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.9.0-alpha.2
+> **Release status:** Agent Y is included in the current 1.9.0-alpha.3
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
@@ -35,6 +35,17 @@ The controller has offline checks, but real Codex/Copilot provider execution
 and GitHub write paths have not been exercised end to end for this alpha.
 Treat the first authorized run in a project as a controlled trial with
 independent checks and remote-state readback.
+
+At `prepare`, the controller resolves the selected CLI to a canonical absolute
+regular executable and records its SHA-256, device, inode, and size in the
+ignored owner-only local sidecar. Built-in `codex` or `copilot` can be found
+through `PATH` at preparation; `run` uses the pinned absolute target even if
+`PATH` changes. A configured adapter needs the same reviewed absolute,
+unlinked `--command` at both `prepare` and `run`. If the executable has changed,
+`run` refuses before provider start, with a final identity check immediately
+before launch. Review the new binary and prepare a new handoff. This binds the
+selected CLI file, not its interpreter, dependencies, or authentication. It
+does not remove the same-user check/launch race or create an OS sandbox.
 
 **Native Windows alpha limit:** `agent-y run Y-ID --apply` refuses before
 starting a provider or creating a worktree because descendant-process
@@ -110,7 +121,15 @@ has no merge command. A merged PR with an accepted task can use a separate
 applied form first creates and verifies a private local Git bundle under
 `state/agent-y/archives/`, records its digest, then conditionally deletes the
 unchanged owned branch and worktree. Retain that bundle separately before
-uninstalling or moving hosts. Closing
+uninstalling or moving hosts. Cleanup checks tracked, untracked, and **ignored**
+worktree files before removal and again after a remote branch deletion. It
+refuses to remove a worktree containing provider caches or any other local
+material, even when ordinary `git status` looks clean. Inspect and preserve
+that material before manually discarding only expendable files. A refusal before
+remote deletion can be retried after review; a refusal afterward may leave the
+archive and remote deletion complete with the local worktree still present.
+Reconcile the exact branch, PR, worktree, and archive in that case; do not remove
+the archive merely to force a retry. Closing
 an abandoned PR leaves its commits unmerged and is allowed only for a
 cancelled task with an explicit reason; Agent Y retains its branch and worktree.
 Agent Y must
@@ -120,6 +139,14 @@ the specific action and verify the remote result afterward.
 GitHub documents [ready](https://cli.github.com/manual/gh_pr_ready),
 [close](https://cli.github.com/manual/gh_pr_close), and
 [merge](https://cli.github.com/manual/gh_pr_merge) as distinct operations.
+
+Before `pr-ready`, Agent Y compares the live remote base branch SHA with the
+immutable `baseOid` recorded for the prepared handoff. It checks in preview,
+immediately before calling GitHub under the coordination lock, and before saving
+the ready state. If the base moved, the draft stays draft: review the new base,
+reconcile the work, and prepare a new bounded handoff. A base update during the
+GitHub call is not atomic with marking the PR ready; inspect the actual remote
+PR state if that race occurs.
 
 If the CLI task fails, times out, or stops with partial work, inspect the actual
 process and files before retrying. Preserve the channel identity and evidence;
@@ -175,6 +202,23 @@ worktree paths and any configured executable arguments. Treat this sidecar as
 private host-local execution state: do not put credentials in it, publish it,
 or assume a synced `JOBS.json` can resume a run on another host. Whole-folder
 backups or sync clients may still copy ignored files, so inspect their scope.
+For a Git-backed `.SYSTEMX`, Agent Y checks before writing that local sidecars
+and cleanup bundles are ignored and that no file under `state/agent-y/` is
+already tracked. A customized preserved `.gitignore` without `/state/` makes
+`prepare --apply` refuse before creating the job; add an appropriate rule,
+verify it with `git check-ignore`, and investigate any prior commit containing
+private state. The same check applies when reading existing sidecars, so later
+ignore removal blocks further actions. A Git ignore rule cannot undo Git
+history, stop a force-add, or stop whole-folder backup and external sync.
+An older prepared Agent Y job without pinned executable identity fails closed
+under this runner. Agent 0 can inspect its job and sidecar, then preview and
+apply `agent-y abandon Y_RETURNED_ID --reason "Reprepare with reviewed CLI"`
+while it remains `prepared` with no branch or worktree. That retires the
+unrun handoff without deleting an external artifact. Reconcile the task ledger
+and clean checkout, then prepare a new branch and job. Already-run older jobs
+remain readable for PR readiness, closure, cleanup, and recovery under their
+normal gates. Do not copy another host's private sidecar to bypass identity
+checks.
 `copilot` also receives a temporary `.agent-y-packet.md` inside its isolated
 worktree. The controller removes it after a normal return, but a crashed run
 may leave that task packet behind; inspect retained worktrees before recovery,
@@ -206,6 +250,16 @@ bash .SYSTEMX/SYSTEMX.sh agent-y validate
 # Only for a stranded running job after checking its owner process:
 # bash .SYSTEMX/SYSTEMX.sh agent-y recover Y_RETURNED_ID
 # bash .SYSTEMX/SYSTEMX.sh agent-y recover Y_RETURNED_ID --apply
+```
+
+For a legacy job that remains `prepared` without pinned executable identity,
+retire only that unrun handoff after inspection:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh agent-y abandon Y_RETURNED_ID \
+  --reason "Reprepare with reviewed CLI"
+bash .SYSTEMX/SYSTEMX.sh agent-y abandon Y_RETURNED_ID \
+  --reason "Reprepare with reviewed CLI" --apply
 ```
 
 Select `codex` or `copilot` only after `agent-y providers` shows the CLI installed

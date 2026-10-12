@@ -6,9 +6,9 @@ and [LLM chats](Setup-LLM-Chat). A profile describes location and persistence;
 it does not fork the task format, configure a stack, or start an agent runtime.
 Use `systemx setup --profile project` to print its setup URL and capabilities.
 
-The current installation version is **1.9.0-alpha.2**. The 1.9.0-alpha.1 tag
+The current installation version is **1.9.0-alpha.3**. The 1.9.0-alpha.1 tag
 was withdrawn after a distribution mismatch and must not be installed. Review
-the [alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+the [alpha.3 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
 and its exact codeload tag ZIP digest before using the pinned remote examples below.
 
 For a guided first adoption, use [first-time setup](First-Time-Setup). The `first-run`
@@ -77,6 +77,14 @@ bootstrap/launcher files to match the destination release. The managed runner
 always reads/writes project records from the outer `.SYSTEMX`, never the blank
 seeds in a release snapshot.
 
+`systemx run --target ...` requires a selected managed installation. A trusted
+external manager refuses an unmanaged target rather than executing that target's
+`.SYSTEMX/scripts/systemx.py`. To inspect an untrusted checkout, use the
+trusted manager's read-only `audit` or an install preview. Do not run its local
+wrappers or scripts until you trust the checkout and project configuration.
+Target-owned installation metadata is not independent proof of origin; assess
+the source before choosing to execute its retained defaults.
+
 ## Select, lock, or update a version
 
 **Before moving from 1.5.0 or earlier to alpha, upgrade the external CLI/library
@@ -129,10 +137,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0 --dry-run
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87 --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -146,7 +154,7 @@ For a reviewed local source, use
 `systemx update --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"`
 after the bootstrap preview and explicit policy unlock shown above; preview it
 with `--dry-run` first, then pin the selected version again. Verify that this
-source's `.SYSTEMX/VERSION` is `1.9.0-alpha.2`. Omitting `--version`
+source's `.SYSTEMX/VERSION` is `1.9.0-alpha.3`. Omitting `--version`
 on an unpinned update discovers the selected version's channel: stable versions
 select only final releases; alpha versions select newer published alpha or final
 releases. Discovery cannot silently downgrade a project. `--source` selects
@@ -173,6 +181,11 @@ stop selection and remain in place for inspection. An interrupted partial cache
 can still be completed by retrying. This closes the path where an unlisted local
 module could be imported by a verified runner; it does not authenticate the
 remote publisher.
+From 1.9.0-alpha.3, distribution manifest schema 2 requires exact-byte hashes
+for binary media and unknown file types. Only reviewed UTF-8 text formats have
+CRLF/LF checkout tolerance. Older schema-1 snapshots keep their published hash
+behavior for compatibility; alpha.3 cannot be represented as schema 1, and a
+1.9 distribution missing Agent Y core files is refused.
 
 ## Independent archive pin
 
@@ -180,10 +193,10 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 "6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0" --dry-run
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 "6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0"
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 "9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87" --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 "9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87"
 ```
 
 For any later version, replace the version and digest together, and unlock the

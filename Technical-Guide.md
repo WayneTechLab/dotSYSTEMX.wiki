@@ -2,7 +2,7 @@
 
 > **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
 
-Agent Y details on this page describe 1.9.0-alpha.2 tooling. The older
+Agent Y details on this page describe 1.9.0-alpha.2 and later tooling. The older
 1.8.9-alpha.1 release includes Agent X/Z only.
 
 `.SYSTEMX` is a file-based project operating format with optional Python tools.
@@ -65,6 +65,10 @@ release below 1.8.7-alpha.1. Historical reselection needs a separately reviewed
 backup or legacy path. Old root defaults are preserved. Task state is stored once
 in `WORK/TASKS.json`; CURRENT and status pages are derived views. The
 [format contract](Standard-Format) defines record fields and transitions.
+An external `systemx run --target` refuses a target without managed selection
+before executing its local Python. Use `audit` or a dry-run install for initial
+inspection; local checkout scripts and target-owned managed state still require
+a source trust decision before use.
 
 ## Installation lifecycle
 
@@ -78,11 +82,15 @@ adopting executable code that the reviewed release did not supply.
 
 Updates add snapshots and missing root files. They do not replace project records
 or remove upstream-deleted files. Manual updates remain the default; in the
-1.8.9 and 1.9.0-alpha.2 managers, startup checks are opt-in notices and never select an
-update. Major upgrades require review. Distribution hashes normalize
-CRLF to LF for portable text checkouts. They check consistency with the manifest;
-they are not independent release signatures. A selected release cache must also
-have exactly the expected files and parent directories: unlisted modules,
+1.8.9 and later check-only managers, startup checks are opt-in notices and never
+select an update. Major upgrades require review. The 1.9.0-alpha.3 distribution
+manifest uses schema 2: only reviewed UTF-8 text formats allow CRLF-to-LF
+equivalence, while binary media and unknown file types use exact-byte SHA-256.
+The manager still reads historical schema-1 snapshots with their original hash
+rules, but a release at or above alpha.3 cannot claim schema 1. A 1.9 release
+must include the Agent Y core files. These hashes check consistency with the
+manifest; they are not independent release signatures. A selected release cache
+must also have exactly the expected files and parent directories: unlisted modules,
 packages, links, special entries, and unexpected directories are rejected before
 the cached runner executes. Partial snapshots can be resumed only when every
 present entry matches the reviewed distribution.
@@ -120,8 +128,9 @@ an add-only refresh has no old file to back up. The operation is logged. See
 An exact remote tag ZIP can have a separately trusted raw SHA-256 pin checked
 before archive parsing. `INSTALLATION.json` records `explicit-pin`,
 `observed-only`, or no remote digest for each selected release. In the
-1.8.9 and 1.9.0-alpha.2 managers, startup discovery reads metadata only and waits at most
-five seconds before continuing with installed defaults; a later manual download
+1.8.9 and later check-only managers, startup discovery reads metadata only and
+waits at most five seconds before continuing with installed defaults; a later
+manual download
 can use an independently obtained digest pin. Neither the manifest nor an
 observed digest makes a movable tag immutable. See [installation](Installation-and-Updates).
 

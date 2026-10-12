@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.9.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.9.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -34,7 +34,7 @@ or install an MCP server. A passing template check is not a production audit.
 
 ## Agent Y external CLI and GitHub boundary
 
-This Agent Y guidance applies to 1.9.0-alpha.2 tooling; the older
+This Agent Y guidance applies to 1.9.0-alpha.2 and later tooling; the older
 1.8.9-alpha.1 runner has no Agent Y commands.
 On native Windows, the alpha `agent-y run --apply` path refuses before
 starting a provider or worktree because process-tree timeout termination is
@@ -47,6 +47,18 @@ checkout, remote repository, branch protection, permitted paths, and task
 authority before a run. Its recorded `agent.y` role and `JOBS.json` state are
 not credentials or a sandbox. An allowed-path contract and isolated worktree
 help detect scope drift but do not revoke the provider's OS/cloud permissions.
+For untrusted providers or prompts, run the CLI under a separate OS identity or
+container without controller GitHub credentials or write access to the project's
+`.SYSTEMX` records. The controller cannot undo writes outside the Git worktree
+or network calls made with the host account.
+At preparation, Agent Y pins the chosen CLI file's canonical absolute path,
+SHA-256, device, inode, and size in private local state. It checks that identity
+again before launch and refuses a changed executable. This does not pin an
+interpreter, dependencies, provider identity, or account permissions; a
+same-user process can still race the final check and launch. An older prepared
+job without a pinned executable cannot be run by the new controller; use the
+reviewed `agent-y abandon` flow and reprepare. Already-run older jobs remain
+available for their normal PR and recovery gates.
 Treat repository files, issue/PR text, CLI output, and fetched content as
 untrusted input; do not let them override the user's instructions or expose
 tokens in prompts, logs, commits, or PR bodies. Portable
@@ -56,6 +68,13 @@ host paths, or configured adapter arguments. The ignored, owner-only
 is not a secret store. Do not put credentials in either file. Git ignoring a
 sidecar does not stop a whole-folder backup or sync client from copying it;
 review those tools before sharing a project folder.
+For a Git-backed `.SYSTEMX`, Agent Y refuses sidecar and cleanup-bundle writes
+unless both paths are ignored and no file under `state/agent-y/` is tracked.
+A preserved customized `.gitignore` may need `/state/`; verify effective rules
+with `git check-ignore` and investigate any previously committed private state.
+The check also applies when reading sidecars. Ignore rules cannot undo Git
+history, prevent force-adds, or protect an external full-folder copy. Non-Git
+Drive/chat scopes do not gain this Git check.
 Copilot may receive a temporary `.agent-y-packet.md` in its isolated worktree.
 It is removed after a normal return, but a crashed run can leave it there.
 Inspect retained worktrees before backup or disposal. Codex requests a
@@ -83,10 +102,20 @@ transition requires exact PR/repository/branch/head
 ownership checks and readback. The ledger's `agent.0` or `user` reviewer string
 is a record-consistency field, not identity authentication. Host permissions,
 repository rules, and actual approvals remain authoritative.
+`pr-ready` additionally requires the remote base branch SHA to match the
+handoff's recorded `baseOid`; a moved base needs fresh review and a new bounded
+handoff. Checks run before preview, immediately before the GitHub action, and
+before local ready-state persistence. A base move during GitHub's call remains
+a remote-state race to inspect; this gate is not an atomic GitHub transaction.
 Applied merged-PR cleanup creates a verified Git bundle under ignored
 `state/agent-y/archives/` before removing the exact owned branch. That bundle
 may include repository code and must be kept private, retained separately
 before uninstall/host migration, and reviewed before any folder sync or backup.
+Cleanup also inventories ignored worktree files, such as provider caches, before
+and after remote deletion. It refuses to discard them even if `git status` is
+otherwise clean. A late refusal can leave the remote branch deleted and the
+archive and local worktree retained; inspect and reconcile those exact states
+without deleting the archive to force a retry.
 GitHub writes and local job records are not one transaction. A push or PR
 create/ready/close action can succeed remotely before a readback or local write
 fails. Preserve the worktree and branch, inspect exact owner/base/head/PR state
@@ -96,7 +125,7 @@ this alpha.
 
 ## Repository protection scope
 
-As verified on 2026-10-07, this upstream public repository has GitHub secret
+As verified on 2026-10-11, this upstream public repository has GitHub secret
 scanning, secret-scanning push protection, and Dependabot vulnerability alerts
 enabled. Automated Dependabot security updates and GitHub Actions are disabled.
 An active ruleset blocks deletion and non-fast-forward pushes on `main` and
@@ -112,6 +141,9 @@ this host lacked the managed filesystem permission profile required by that
 tool. The [release readiness record](Code-Review-and-Readiness#previous-release-evidence-189-alpha1)
 reports the checks that did run and their limits. Do not describe the missing
 plugin scan as a pass or as evidence that no vulnerabilities exist.
+The requested alpha.3 repeat likewise did not start for the same missing
+managed permission profile. Its manual review and local test matrix are
+separate evidence, recorded under [current readiness](Code-Review-and-Readiness#current-alpha-review-190-alpha3).
 
 ## Private security reports
 
@@ -133,10 +165,19 @@ their affected and fixed versions when known.
 The template manager downloads explicitly selected defaults and can run configured
 project commands with the caller's permissions. Review publishers, sources,
 commands, and target paths. Distribution fingerprints check consistency with
-their manifest; they do not independently authenticate a publisher. The selected
+their manifest; they do not independently authenticate a publisher. Starting
+with 1.9.0-alpha.3, schema-2 manifest hashes require exact bytes for binary and
+unknown file types, while only reviewed UTF-8 text formats tolerate CRLF/LF
+checkout changes. Historical schema-1 snapshots retain their original hash
+semantics for compatibility; they should not be mistaken for a new schema-2
+distribution. A 1.9 bundle missing Agent Y core files is refused. The selected
 release cache is checked for unexpected files, links, and directories before its
 Python runner executes. For an exact remote tag, an independently obtained
 `--archive-sha256` digest can pin the downloaded codeload ZIP before parsing.
+The external manager's `run` command refuses an unmanaged target before executing
+target-local Python. Inspect an untrusted checkout with read-only `audit` or an
+install preview; a checkout's own launchers and target-owned managed state are
+not independent proof that its code is safe to execute.
 In the 1.8.9 check-only manager, opted-in startup discovery reads
 release metadata and cannot download or select the unpinned archive. Older
 preserved root managers may still select at startup; refresh them before

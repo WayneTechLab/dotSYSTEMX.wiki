@@ -1,6 +1,57 @@
 # Code review and readiness
 
-## Current alpha review: 1.9.0-alpha.2
+## Current alpha review: 1.9.0-alpha.3
+
+The alpha.3 review covers the distribution manifest's byte-exact binary/unknown
+file hashes, 1.9 Agent Y core-file requirement, unmanaged-target `run` refusal,
+Agent X closure chronology, and Agent Y ignored-file, Git privacy, remote-base,
+and provider-executable checks. These are template and controller checks; the
+external CLI still runs with its host account's permissions. Agent Y's allowed
+paths and PR gates are not an OS sandbox, and a GitHub base update is not atomic
+with `gh pr ready`. See [Security and support](Security-and-Support) and
+[Agent Y](Agent-Y) before an authorized provider run.
+
+The requested Codex Security Deep Scan could not start on this host because its
+managed filesystem permission profile was unavailable. No plugin scan result or
+coverage is claimed. A separate manual code review identified issues addressed
+in alpha.3 and the remaining provider/supply-chain boundaries; it is not a
+substitute for that plugin's scan. Template tests and offline Git simulations
+do not establish a real provider, GitHub write, cloud, or downstream project
+acceptance. Native Windows Agent Y execution remains disabled.
+
+In a disposable local upgrade, the published alpha.2 folder archive was
+checksum-verified before installation. The alpha.3 manager refused selection
+until an explicit `bootstrap-refresh` preview and apply replaced the one changed
+stock `manager.py`; its byte-for-byte backup was verified. An additive update
+then selected alpha.3, retained both schema-1 and schema-2 releases, and added
+only the new white-paper erratum file at the project root. Offline validation,
+uninstall, restore, and final audit passed. A user-added file, edited context,
+and host-project file kept their original bytes. This local transition does not
+prove remote archive trust or another project's compatibility.
+
+The [immutable alpha.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
+names source commit `d43eab15397329512069f1e606eb4626d9a480d0`, matching
+both `main` and `Alpha1` at publication. Template validation covered **154
+portable files, 153 manifest entries under schema 2, 96 Markdown documents,
+and 12/12 blank record hashes**. The folder-only release ZIP and wheel each
+contained all 154 portable files with exact source bytes and no unexpected
+portable files.
+Ten local media-publication security tests passed. The 96-page white paper and
+four 3840 × 2160 infographic cards kept their original bytes; the separate
+erratum corrects one frozen citation.
+
+Full macOS suites discovered **223 tests on Python 3.14.5 and 223 on Python
+3.9.6**, with zero failures and five expected case-sensitive-filesystem skips
+per run. Shell syntax, PowerShell parsing on macOS, and local documentation
+targets passed. A disposable exact wheel first-run/uninstall/restore lifecycle,
+an alpha.2-to-alpha.3 upgrade, and a digest-pinned public codeload install
+passed; a wrong digest was rejected before installation. All four downloaded
+release assets matched the uploaded bytes and their published SHA-256 digests.
+See [Versions and changelog](Versions-and-Changelog) for the separate raw
+codeload ZIP digest and each asset hash. Native Linux/Windows runtime suites,
+real provider execution, and live Agent Y PR writes were not covered.
+
+## Previous alpha review: 1.9.0-alpha.2
 
 The 1.9.0-alpha.2 source adds optional Agent Y CLI channels and guarded draft
 PR handoffs. The corrected source commit is

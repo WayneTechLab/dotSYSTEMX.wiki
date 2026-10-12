@@ -18,9 +18,9 @@ them, remove the branch references. Their commits remain in history, and publish
 release tags remain available. The merged feature branches were cleaned up on
 2026-09-28.
 
-The current installation version is **1.9.0-alpha.2**, tagged
-[`v1.9.0-alpha.2`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
-from reviewed commit `764af8df6fd5bb960776dc09567ebb00ef602bdc`. The
+The current installation version is **1.9.0-alpha.3**, tagged
+[`v1.9.0-alpha.3`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
+from reviewed commit `d43eab15397329512069f1e606eb4626d9a480d0`. The
 `v1.9.0-alpha.1` tag was withdrawn after a distribution mismatch; do not
 install it or use it as a fallback.
 
@@ -108,21 +108,21 @@ from this template must configure its own repository protections and checks.
 Managers from 1.5.0 and earlier cannot parse alpha IDs. Upgrade the external
 tool environment first, from outside the project's `.SYSTEMX` folder. Use the
 interpreter belonging to that environment. The example below targets
-1.9.0-alpha.2. Verify the tag and the exact codeload ZIP digest through a
+1.9.0-alpha.3. Verify the tag and the exact codeload ZIP digest through a
 channel you trust before the
 [manual update steps](Installation-and-Updates#select-lock-or-update-a-version).
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.2"
+python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.3"
 systemx --version
 systemx status --target "/path/to/project"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0 --dry-run
-systemx update --target "/path/to/project" --version 1.9.0-alpha.2 \
-  --archive-sha256 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87 --dry-run
+systemx update --target "/path/to/project" --version 1.9.0-alpha.3 \
+  --archive-sha256 9776e99c6b1da3c0c0bb7754865f4c2a9489adcc96a1b0112bef9718fa1f0c87
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
@@ -156,7 +156,7 @@ be explicit and preserve source records and evidence. For removal, use the logge
 ## Public distribution and support
 
 GitHub hosts the source, template, wiki, versioned folder archive, and Python wheel.
-The [alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.2)
+The [alpha.3 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
 lists its files and checksums. The library is not currently
 published to PyPI. No hosted application, background service, telemetry collector,
 or MCP server is deployed by the source distribution. Network
