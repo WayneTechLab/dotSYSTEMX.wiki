@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.9.0-alpha.5](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5).**
+**Current alpha: [1.9.0-alpha.6](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -169,3 +169,11 @@ template validation do not certify a downstream project's production readiness.
 Both guides explain the shared-context feedback model and provide copyable prompts.
 Verified project knowledge can accumulate across turns; persistence and review
 remain explicit rather than automatic model training or a guarantee of AGI.
+
+## Optional Gusto HR package
+
+[Set up Gusto and test without an account](Gusto-HR-Integration) with portable
+HR page/role/data contracts and fictional fixtures. WebAppX supplies the
+synthetic management, employee, manager and contractor portals plus a
+development-only genuine SDK directory. Real Demo access uses application-specific
+credentials; no shared public test key or payroll execution is enabled.

@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.9.0-alpha.5 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)
+**Current alpha: 1.9.0-alpha.6** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.9.0a5`. `systemx --version` reports the external
+metadata spells this release `1.9.0a6`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,29 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.9.0-alpha.6 — Gusto HR contracts and synthetic testing — 2026-10-13
+
+- Add the optional `.SYSTEMX/GUSTO/` package: 64 page specifications, 33
+  capabilities and seven reference roles, with schemas and fictional fixtures.
+- Pin the published Gusto React SDK 0.56.6 / API 2026-06-15 endpoint inventory
+  and preserve its Apache license and byte fingerprints.
+- Separate provider payroll/tax/bank workflows from native HR features and
+  host-owned auth, data, infrastructure and execution. Default mode is disabled.
+- Document account-free fixture/UI testing, the hosted Flows showcase,
+  application-specific Demo credentials and phased acceptance gates.
+- Keep core coordination seeds blank, retain prior release identities, and
+  preserve existing project files through ordinary additive imports.
+
+Reviewed source is `7f0d82b7ba8531ac04d897209d8c1ed263ee29cb`.
+The local macOS gate passed 235 tests with five filesystem-specific skips;
+public validation checked 188 files and 111 Markdown documents. All 188 files
+in the wheel and folder ZIP match source, including 30 Gusto files. This does
+not establish Windows/Linux runtime or real Gusto payroll acceptance.
+
+See [Gusto setup and account-free testing](Gusto-HR-Integration) and the
+[alpha.6 artifacts and checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6).
+The folder ZIP/wheel checksum is not the manager's separate codeload tag ZIP pin.
 
 ## 1.9.0-alpha.5 — CLI, tooling, and named project scopes
 
