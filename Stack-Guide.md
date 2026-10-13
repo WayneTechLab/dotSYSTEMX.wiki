@@ -5,6 +5,16 @@
 `.SYSTEMX` is stack-neutral. It organizes how work is understood and verified;
 your project chooses its languages, frameworks, data stores, and deployment tools.
 
+## CLI and tool boundaries
+
+Use [CLI and Tools](CLI-and-Tools) to choose installed `systemx` management,
+reviewed local shell/PowerShell launchers, configured application commands, or
+an Agent Y provider. The installed alpha.5 CLI exposes
+`systemx projects --target OUTER_DIR -- ... --project NAME`, defaulting offline.
+Shared outer tools route to `.SYSTEMX/Projects/NAME/.SYSTEMXP`; children keep
+records and explicitly configured commands, not nested installations. Menu 18
+and `tools-guide` print the same portable entry-point map.
+
 ## What is required
 
 | Usage | Requirement | Installed by `.SYSTEMX`? |

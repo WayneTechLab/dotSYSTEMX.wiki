@@ -103,6 +103,31 @@ Fill the selected child's context, Master Plan, memory, and source references
 with authorized facts. Its tasks and focus start empty; Agent 0 is the only
 registered role. Parent memory is never copied into a new child.
 
+## Installed CLI and shared tools
+
+From alpha.5, the installed management CLI routes child operations directly:
+
+```bash
+systemx projects --target "/path/to/workspace" -- list
+systemx projects --target "/path/to/workspace" -- context --project Project-A
+systemx projects --target "/path/to/workspace" -- roles-init --project Project-A
+systemx projects --target "/path/to/workspace" -- agent-y providers --project Project-A
+systemx projects --target "/path/to/workspace" -- check --project Project-A --dry-run
+```
+
+`--target` selects the directory containing the outer `.SYSTEMX`; `--project`
+selects the registered child. The direct command defaults offline. Opt-in
+`--online` permits an eligible configured startup metadata check and never
+selects defaults. The old `run ... -- projects ...` form and the reviewed local
+shell/PowerShell launcher still work. The selected outer tools read/write the
+child records; no child installs its own manager, CLI, cache, or `Projects` tree.
+Configured child commands execute from `.SYSTEMX/Projects/NAME`, beside the
+records; referencing an external source does not silently change the working
+directory. A recorded repository URL supplies no clone or credentials.
+`--offline` suppresses startup discovery only; configured commands, provider
+CLIs, Git, and `gh` may still use the network when explicitly run.
+See [CLI and Tools](CLI-and-Tools) and [Command reference](Command-Reference).
+
 ## Daily work and explicit selection
 
 Every scoped work command requires `--project NAME` or `--root`. There is no

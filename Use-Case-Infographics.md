@@ -5,7 +5,8 @@ Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
 same context → work → evidence → review → checkpoint pattern to a different
 execution environment. Pick the card matching where the tools actually run.
 These four raster cards retain their historical Agent 0/X/Z artwork. The new
-[full-system poster](Visual-Guide#full-system-overview) includes Agent Y; the cards’
+[full-system poster](Visual-Guide#full-system-overview) includes Agent Y, CLI/tool
+entry points, and named `.SYSTEMXP` scopes; the cards’
 text below applies the current four-role workflow to each environment. None of
 the illustrations establishes a live CLI/PR run. The
 [Agent Y diagram](Agent-Y#lifecycle-and-authority-gates) explains its optional
@@ -14,6 +15,11 @@ task-selected external CLI channel and authority gates added in 1.9.0-alpha.2.
 The 3840 × 2160 downloads are resized JPEG exports. Only the 4K outputs appear in the current media library. Original PNG sources
 remain in the historical release; upscaling does not add source detail. [Media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
 includes dimensions, checksums, exact prompts and offline text guides.
+
+The [CLI and Tools](CLI-and-Tools) guide separates management commands, reviewed
+local launchers, app-native workers, configured project commands, and the
+external provider lane. Children share one outer installation and selected
+defaults while keeping their own records.
 
 ## ChatGPT + Google Drive
 

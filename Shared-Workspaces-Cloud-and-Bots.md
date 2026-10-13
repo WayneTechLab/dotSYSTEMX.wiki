@@ -16,6 +16,13 @@ claiming a connection. A chat without writable tools returns a proposed handoff
 for an owner to save. Use [First-time setup](First-Time-Setup) and the
 [one-shot project guide](One-Shot-Project-Guide) for the full execution workflow.
 
+For local/VM tooling, read [CLI and Tools](CLI-and-Tools). The direct alpha.5
+`systemx projects --target OUTER_DIR -- context --project NAME` reads that child's
+records under the one outer installation. `--offline` only suppresses startup
+release discovery; it does not disable explicitly run cloud/provider commands
+or create shared transport. The [current infographic](Visual-Guide#full-system-overview)
+shows those entry points and exact `.SYSTEMXP` names.
+
 ## Choose a topology and one authority per record
 
 | Pattern | Good fit | Canonical records |

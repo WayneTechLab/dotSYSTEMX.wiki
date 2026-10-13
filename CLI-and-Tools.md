@@ -1,0 +1,158 @@
+# CLI and Tools
+
+`.SYSTEMX` is the shared project format. The optional **`systemx` CLI** selects
+reviewed defaults and routes record operations; your AI app, IDE, shell, Git,
+cloud tools, and explicitly configured commands provide execution. **Agent Y**
+adds a separate task-selected provider process when another installed CLI is
+useful. These entry points have distinct responsibilities and contexts.
+
+The commands on this page describe **1.9.0-alpha.5**. Install or select a compatible
+reviewed release before using them. The current wiki can change; a release's
+`START-HERE.md` and local guides remain the fixed instructions for that release.
+See [Installation and updates](Installation-and-Updates), [Command reference](Command-Reference),
+and the [portable CLI/tools guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/CLI-TOOLS.md).
+
+## Choose the entry point
+
+| Entry point | What it does | What you must select |
+| --- | --- | --- |
+| `systemx` / `python -I -B -m systemx` | Installed library/management CLI: install, pins, audit, backups, selected-default run, child routing, chat export | Explicit outer project `--target`; a reviewed Python environment |
+| `bash .SYSTEMX/SYSTEMX.sh` | Local shell launcher for a reviewed folder copy or a managed installation | Correct outer working directory; compatible trusted defaults |
+| `powershell -File .SYSTEMX/SYSTEMX.ps1` | Local PowerShell launcher with the same record/menu interface | Exact `.SYSTEMX` path; an allowed existing execution environment |
+| App / IDE tools | Native worker/subagent creation, file changes, tool calls, permission and process controls | Authorized task, scope, files, budget, and harness capability |
+| Configured project tools | `check`, `dev`, `build`, `deploy`, doctor inspections | Explicit argument arrays in the selected scope's `project.json`; inspect `--dry-run` |
+| Agent Y provider CLI | One bounded separately selected Codex, Copilot, or configured provider run | Existing task, provider, repository, base, packet, paths, budget, and PR policy |
+| Git and GitHub CLI (`gh`) | Repository state/worktrees and authorized PR operations used by Agent Y | Actual repository/account and recorded lifecycle authority |
+| Drive/cloud/connector tools | Authorized access and snapshot transport | Real access, one record owner, conflict handling, saved revision/readback |
+
+For an unmanaged folder copy, review the local source and invoke its own launcher.
+The external manager's `run` and `projects` commands require a valid managed
+installation. Existing `INSTALLATION.json` state is validated; an invalid file,
+conflicting path, directory, or dangling marker must stop execution rather than
+silently falling back to local code. Shell/PowerShell support is a local entry
+point, not evidence that all native platforms or external providers were tested.
+
+The local command `tools-guide` and menu option **18** print the portable CLI/tools
+guide. They do not install, log in to, or launch a provider. Menu 15 displays
+SYSTEMX PROJECTS, menu 16 lists registered children, and menu 17 displays the role
+guides. Use [Exact casing and alias](Exact-Case-and-Alias) for `.SYSTEMX` naming.
+
+## Start with one explicit installation
+
+```bash
+# Inspect tool and installation; these are different versions.
+systemx --version
+systemx status --target "/path/to/workspace"
+
+# Inspect selected workspace records and the command map.
+systemx run --target "/path/to/workspace" --offline -- status
+systemx run --target "/path/to/workspace" --offline -- tools-guide
+
+# Reviewed local copy or managed launcher from its outer working directory.
+bash .SYSTEMX/SYSTEMX.sh tools-guide
+bash .SYSTEMX/SYSTEMX.sh doctor
+bash .SYSTEMX/SYSTEMX.sh check --dry-run
+```
+
+`systemx status` describes installation metadata. The runtime `status` describes
+the selected task ledger. `doctor` reports observed tools/configuration and cannot
+prove logins, service access, or deployment health. `check --dry-run` prints the
+configured argument arrays without running the checks. An explicitly permitted
+`check` executes those tools and returns their actual exit status; `deploy`
+requires the existing project/service authority and a reviewed target.
+
+Python tools require Python 3.9+ and use the standard library. Prefer a maintained
+interpreter. Installing the optional package does not provision Git, `gh`, provider
+CLIs, cloud accounts, an application stack, MCP, or a scheduler. Review your
+existing toolchain before configuring commands. See [Stack Guide](Stack-Guide),
+[Configuration and quality](Configuration-and-Quality), and [Library integration](Library-Integration).
+
+## Select a `.SYSTEMXP` child with shared outer tools
+
+```text
+workspace/
+└── .SYSTEMX/                         one installation and selected default version
+    ├── SYSTEMX.sh / SYSTEMX.ps1      reviewed local launchers
+    ├── scripts/ / manager.py         shared runtime and management tools
+    ├── GLOBAL/ / PLAN/ / WORK/       outer coordination records
+    ├── Projects/REGISTRY.json        explicit child identities
+    └── Projects/
+        ├── Project-A/.SYSTEMXP/     A context, plan, tasks, agents, evidence
+        └── Project-B/.SYSTEMXP/     B context, plan, tasks, agents, evidence
+```
+
+A child **`.SYSTEMXP`** holds records. It has no nested `.SYSTEMX`, independently
+installed CLI/default cache, or recursive projects tree. The command `--target`
+is the directory containing the outer `.SYSTEMX`; `--project` is the registered
+child identity. For example:
+
+```bash
+# Preview creation; apply is a separate explicit step.
+systemx projects --target "/path/to/workspace" -- add Project-A --kind software
+systemx projects --target "/path/to/workspace" -- add Project-A --kind software --apply
+systemx projects --target "/path/to/workspace" -- list
+systemx projects --target "/path/to/workspace" -- context --project Project-A --agent agent.0
+systemx projects --target "/path/to/workspace" -- status --project Project-A
+systemx projects --target "/path/to/workspace" -- check --project Project-A --dry-run
+systemx projects --target "/path/to/workspace" -- context --root --agent agent.0
+```
+
+The direct `projects` command defaults **offline**. `--online` only permits an
+eligible advisory startup metadata check under the installed policy; it does
+not download/select defaults, ignore the pin, contact recorded source URLs, or
+sync a child. `--offline` suppresses only startup release discovery; explicitly
+run project commands, providers, Git, or `gh` may still access the network. Put
+manager flags before `--` and scoped subcommand arguments after it. The compatibility form remains:
+
+```bash
+systemx run --target "/path/to/workspace" --offline -- projects context --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects context --project Project-A
+```
+
+Scoped operations require `--project NAME` or `--root`. Listing is inherently an
+outer registry operation, and unselected `projects validate` deliberately checks
+all registered scopes. Top-level runtime operations continue to address outer
+records. Configured child commands execute from `.SYSTEMX/Projects/Project-A`, beside
+the selected records; an external source path does not silently change that
+working directory. Choose explicit command arguments for that layout. IDs and
+agent memory are local to each child; include the project name in handoffs. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
+
+## Agent Y is a separate external provider lane
+
+```bash
+# Preview scoped role activation, then inspect installed providers.
+systemx projects --target "/path/to/workspace" -- roles-init --project Project-A
+systemx projects --target "/path/to/workspace" -- agent-y providers --project Project-A
+```
+
+Agent 0 assigns an existing scoped task to `agent.y` and records its packet,
+allowed files, actual repository/base, provider/model choice, cost/concurrency
+limits, and acceptance criteria. Preparation pins the selected executable path,
+raw hash, and file identity. Agent Y returns a task-owned worktree and scoped
+commit, plus a draft PR only when separately opted in. Agent 0 independently
+checks the original criteria; X records observed event/time/revision/evidence;
+Z reviews a matching policy and subject. Agent Y's CLI does not inherit an app's
+chat automatically, and its lifecycle does not merge a PR.
+
+Accepted `done` enables a separately requested ready transition. Recorded
+cancellation enables close while preserving unmerged work. Cleanup requires an
+externally verified merge, acceptance, exact owned head, and retained archive.
+The provider runs with its host account's access; path/PR gates are not OS
+isolation. Native Windows Agent Y execution remains disabled in this alpha.
+Read [Agent Y](Agent-Y) before any applied provider/PR command and
+[Security and support](Security-and-Support) for the remaining boundaries.
+
+## Keep a reproducible operational record
+
+Record the selected installation/defaults version, outer target, child selector,
+actual working directory/repository, command/provider identity, observed revision,
+original output, and relevant timestamps. Save accepted results to the selected
+ledger and generated views; keep private sidecars and credentials out of public
+history. Preview explicit operations before applying them, retain backups, and
+verify the saved state after transport or recovery. A URL or a diagram grants no
+access and starts no process.
+
+[Full-system infographic](Visual-Guide#full-system-overview) ·
+[Command reference](Command-Reference) · [Tool configuration](Configuration-and-Quality) ·
+[Agent 0](Agent-0-and-Subagents) · [Agent X](Agent-X) · [Agent Y](Agent-Y) ·
+[Agent Z](Agent-Z) · [SYSTEMX PROJECTS](SYSTEMX-Projects)

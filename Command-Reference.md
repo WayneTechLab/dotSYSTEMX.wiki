@@ -1,8 +1,8 @@
 # Command reference
 
 Run commands from the project directory containing `.SYSTEMX`, or invoke its
-launcher using an absolute path. Configured project commands always execute
-from that project root.
+launcher using an absolute path. Root project commands execute from the outer containing project directory.
+Selected child commands execute from `.SYSTEMX/Projects/NAME`, beside `.SYSTEMXP`.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh --help
@@ -12,13 +12,18 @@ The compatibility launcher `.SYSTEMX/WSG-MENU.sh` accepts the same arguments.
 On native Windows, use `.SYSTEMX\SYSTEMX.ps1` with the same command and flags.
 For a managed installation, the package command `systemx run --target ... -- <command>`
 selects the intended release even when an older root launcher is retained.
+The direct `systemx projects --target ... -- <subcommand>` routes explicit child
+operations through the selected outer release. See [CLI and Tools](CLI-and-Tools)
+for the entry-point and project-tool distinctions. A reviewed unmanaged local
+folder copy can use its own shell/PowerShell launcher; external manager execution
+still requires a valid managed installation.
 
 ## Installation and version management
 
 Read [release policy](Release-Policy) before upgrading an older manager to alpha.
 The tool version and each project's selected defaults version are independent.
-The current installation version is **1.9.0-alpha.4**. Alpha.1 was withdrawn and
-must not be installed. Review the [alpha.4 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)
+The current installation version is **1.9.0-alpha.5**. Alpha.1 was withdrawn and
+must not be installed. Review the [alpha.5 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)
 and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
@@ -42,9 +47,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.9.0-alpha.4` | Install the exact GitHub release |
+| `install --target PATH --version 1.9.0-alpha.5` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.9.0-alpha.4` | Select the exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.9.0-alpha.5` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -54,10 +59,13 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.9.0-alpha.4 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.9.0-alpha.5 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
+| `projects --target PATH -- list` | List registered child scopes using selected outer defaults; offline by default |
+| `projects --target PATH -- context --project NAME` | Read explicit child context; target is the directory containing outer `.SYSTEMX` |
+| `projects --target PATH --online -- status --project NAME` | Permit an eligible check-only startup notice, then read the selected child; no automatic selection |
 | `export-chat --target PATH --output NEW_FILE` | Write a new local chat packet; no upload or overwrite |
 
 Manager `status` describes the installation. Project `run ... -- status`
@@ -124,7 +132,8 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X/Y/Z guides in 1.9.0-alpha.4 |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.9.0-alpha.5 |
+| `tools-guide` or menu option 18 | Print the local CLI and Tools guide; no provider install, launch, or configuration |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -275,9 +284,31 @@ or `--root` under `projects`. Execution commands are `check`, `dev`, `build`, an
 checks every registered scope. No implicit project, source fetch, or agent launch
 occurs. See [SYSTEMX PROJECTS](SYSTEMX-Projects) for the complete contract.
 
+### Direct installed CLI for child scopes
+
+From alpha.5, the external CLI accepts:
+
+```bash
+systemx projects --target "/path/to/workspace" -- list
+systemx projects --target "/path/to/workspace" -- context --project Project-A
+systemx projects --target "/path/to/workspace" -- roles-init --project Project-A
+systemx projects --target "/path/to/workspace" -- agent-y providers --project Project-A
+systemx projects --target "/path/to/workspace" -- check --project Project-A --dry-run
+```
+
+The outer command defaults to `--offline`. `--online` permits an eligible
+configured startup release check; it does not download/select defaults or sync
+cloud records. `--offline` suppresses only startup discovery, not network use by
+explicitly invoked project commands, providers, Git, or `gh`. Arguments after `--` belong to the selected release's `projects`
+interface. Scope is always `--project NAME` or `--root` for scoped operations;
+listing and deliberately all-scope validation have their documented exceptions.
+The existing `systemx run --target PATH --offline -- projects ...` wrapper
+remains available. `projects` executes no command merely because a source URL,
+provider, or child record exists. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
+
 ## Agent X, Agent Y, and Agent Z
 
-The 1.9.0-alpha.4 release includes Agent X, Agent Y, Agent Z, and explicit
+The 1.9.0-alpha.5 release includes Agent X, Agent Y, Agent Z, and explicit
 three-role activation. Confirm the project's selected defaults are compatible
 before using these commands. Historical 1.8.9-alpha.1 installations have only
 the Agent X/Z interface.

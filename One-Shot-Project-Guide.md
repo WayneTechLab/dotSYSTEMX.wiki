@@ -19,6 +19,8 @@ the actual harness, budget, and authority.
 
 See the [full-system infographic](Visual-Guide#full-system-overview) for one map
 of the folders, agents, logs, toolchain, and project scopes used throughout this guide.
+[CLI and Tools](CLI-and-Tools) shows the direct alpha.5 child command and the
+boundary between app-native workers, configured checks, and Agent Y providers.
 
 ## 1. Research before building
 

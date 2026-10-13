@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.9.0-alpha.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4).**
+**Current alpha: [1.9.0-alpha.5](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -27,8 +27,10 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
 to see how Agent 0/X/Y/Z, app-native workers, an authorized external CLI, records,
-tooling, project scopes, and installation logs connect. The poster now includes
-Agent Y’s task packet, isolated worktree, and opt-in draft-PR delivery path.
+tooling, project scopes, and installation logs connect. The poster now separates the .SYSTEMX management CLI, configured project tools,
+app/IDE workers, and Agent Y's external CLI lane. It shows the exact
+`.SYSTEMX/Projects/Project-A/.SYSTEMXP` child path and the shared outer tools.
+Use [CLI and Tools](CLI-and-Tools) to select the correct command and scope.
 [Agent Y](Agent-Y) gives the exact lifecycle and command examples; the optional
 channel was introduced in **1.9.0-alpha.2**.
 Its PR path keeps draft creation, accepted-ready, cancellation-close, and
@@ -131,6 +133,7 @@ recorded; it does not mean the project is complete.
 | [Stack Guide](Stack-Guide) | Connect an existing application's tools and commands |
 | [Library integration](Library-Integration) | Use the optional Python package and CLI |
 | [Configuration and quality](Configuration-and-Quality) | Register real checks, builds, and authorized delivery commands |
+| [CLI and Tools](CLI-and-Tools) | Choose installed CLI, trusted local launcher, project tools, or Agent Y provider |
 | [Command reference](Command-Reference) | Find exact syntax and flags |
 | [Operations and troubleshooting](Operations-and-Troubleshooting) | Diagnose conflicts, failures, and interrupted work |
 | [Security and support](Security-and-Support) | Handle private records, report issues, and get help |
@@ -147,9 +150,10 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.9.0-alpha.4**. This documentation and media release
-updates the full-system poster and manuals for Agent Y while retaining alpha.3’s
-runtime and hardening behavior. Agent 0 owns task acceptance; X records time, Y
+The current alpha tool is **1.9.0-alpha.5**. This release adds a direct
+`systemx projects` command, a local CLI/tools guide, and reviewed local
+folder-copy launcher support, then updates the poster and manuals for tooling
+and exact `.SYSTEMXP` scopes. Agent 0 owns task acceptance; X records time, Y
 returns an optional CLI/PR handoff, and Z reviews the evidence. Exact release IDs, downloads,
 validation evidence, and changes belong in
 [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a

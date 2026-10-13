@@ -1,13 +1,13 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.9.0-alpha.4
+> **Release status:** Agent Y is included in the current 1.9.0-alpha.5
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
 Alpha.4 refreshes the public manual and media; its Agent Y execution and PR
 semantics retain the alpha.3 implementation. The
-[release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/PUBLIC-REVIEW-1.9.0-alpha.4.json)
+[release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/PUBLIC-REVIEW-1.9.0-alpha.5.json)
 identifies the exact source, checks, and inherited limits.
 
 Agent Y is the optional **CLI channel** role (`agent.y`). Agent 0 can delegate one
@@ -419,8 +419,8 @@ reviewed changes. See [shared workspaces](Shared-Workspaces-Cloud-and-Bots),
 The [full-system walkthrough](Visual-Guide#full-system-overview) connects Agent Y
 to the Global context, Master Plan, canonical task ledger, scoped memory,
 `.SYSTEMXP` children, and installation/update records. The
-[portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-full-system-4k.jpg)
-and [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/full-system.md)
+[portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
+and [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/cli-projects.md)
 travel with the template. A diagram is a record/authority map; actual provider,
 GitHub, and cloud access come from the authorized host tools.
 

@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.9.0-alpha.4 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)
+**Current alpha: 1.9.0-alpha.5 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.9.0a4`. `systemx --version` reports the external
+metadata spells this release `1.9.0a5`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,93 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.9.0-alpha.5 — CLI, tooling, and named project scopes
+
+This release makes the CLI/tool boundaries and shared `.SYSTEMXP` structure
+explicit in commands, guides, and the current full-system infographic:
+
+- The installed CLI adds `systemx projects --target OUTER_DIR -- SUBCOMMAND ...`.
+  It defaults offline; optional `--online` permits only an eligible configured
+  startup metadata notice. Select `--project NAME` or `--root` explicitly for
+  scoped operations. The existing `run ... -- projects ...` wrapper remains.
+- `tools-guide` and menu option 18 print the new portable guide. The guide
+  separates installed management CLI, reviewed local launchers, Python API,
+  app/IDE workers, configured project commands, Git/gh, and Agent Y providers.
+- Reviewed shell/PowerShell launchers support an unmanaged folder copy through
+  its own local runner. External manager run/projects requires valid managed
+  selection. Invalid or conflicting installation markers fail closed.
+- The full-system poster shows shared outer tools and the exact child path
+  `.SYSTEMX/Projects/Project-A/.SYSTEMXP`, with app/IDE workers separate from
+  Agent Y's independently selected external provider. Children own records;
+  there is no nested installation or per-child cache.
+- A new portable `MEDIA/Infographics/systemx-cli-projects-4k.jpg` and
+  `MEDIA/Reference/cli-projects.md` add the current map without overwriting an
+  adopted alpha.4 map. The template source keeps one current map; additive
+  updates preserve the earlier installed media. The canonical web PNG stays stable.
+- Guides and current versioned setup references are aligned. Frozen paper/media
+  editions and historical evidence remain attributed to their examined baseline.
+
+The [alpha.5 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)
+is published and immutable. The annotated tag peels to reviewed source
+`aba9620ac07c9fe27572fd37ba80df8d1deeded4`; `main` and `Alpha1` matched
+that commit at publication. The tag object is
+`8576d2f392f1614f3041c9f4cfffd397d1f5b40a`.
+
+The exact raw **GitHub codeload tag ZIP** SHA-256 is
+`8acbd10d27c21f47bc1dd8dcfef3a83f1b8c5fbb64206487f1ee2681a0806662`.
+The wiki updater downloaded and checked that exact public ZIP independently.
+Use it with `--version 1.9.0-alpha.5 --archive-sha256` after confirming it
+through a channel you trust. The folder-only ZIP and wheel are different byte
+streams; a checksum from the same publisher does not independently authenticate
+that publisher.
+
+| Release asset | Bytes | SHA-256 | Purpose |
+| --- | ---: | --- | --- |
+| [SYSTEMX-1.9.0-alpha.5.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/SYSTEMX-1.9.0-alpha.5.zip) | 9,299,239 | `51de0f924c357d4600623edf82a2a4ff40b16e68c09b53a5a5e64f267155b765` | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.9.0a5-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/dotsystemx-1.9.0a5-py3-none-any.whl) | 9,317,191 | `f25423dd04b705df7242edaadcdb64a427e03b3b1b830d20d04289b49e431650` | Optional Python library and CLI |
+| [PUBLIC-REVIEW-1.9.0-alpha.5.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/PUBLIC-REVIEW-1.9.0-alpha.5.json) | 5,741 | `53943c3ff2968c8121dcddd403b2d6472e7cc70e81eebb9a3c3bee9fa58779e6` | Exact source, validation, and stated limits |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/SHA256SUMS) | 618 | `e8fc599a94c0aa9cd1bfd268f23ef9f56310ebc9ccb5a266aaa9a0cdd0b9f4f2` | Asset checksums and separately labeled codeload digest |
+
+All four uploaded assets downloaded byte-identically. Published GitHub API
+asset sizes/digests matched these values; readback confirmed draft=false,
+prerelease=true, immutable=true. The frozen public review was generated before
+publication, so its pending-publication note records that earlier generation
+time, not the final release state.
+
+
+The complete macOS suites ran **230 tests each** on Python **3.14.5**
+(**329.112 seconds**) and **3.9.6** (**392.225 seconds**). Each run had **225
+passes and five expected case-sensitive-filesystem skips**, with no errors.
+Actual PowerShell **7.5.5** launcher tests ran successfully on macOS; this is
+not a native Windows end-to-end result. Template checks passed for **157 portable
+files, 98 Markdown documents, 156 schema-2 manifest entries, and 12/12 blank
+record hashes**. Root/child task and project seeds remain blank and Agent 0 only.
+
+The exact folder ZIP and wheel each contained all **157 committed portable files**
+with matching bytes. An offline exact-wheel workflow passed lifecycle, separate
+Project-A/Project-B routing, roles, uninstall/restore, and audit while preserving
+root/child/custom/host files. The alpha.4-to-alpha.5 upgrade first refused outdated
+stock bootstraps, then passed an explicit backed-up refresh and additive update.
+It retained the old installed map and added the new one; selected `tools-guide`
+and direct child CLI operations succeeded. The exact public tag passed pinned
+first-run preview/apply, child operations, guide, and validation, reporting
+`explicit-pin`. A wrong digest was rejected before installation.
+
+The new PNG/JPEG map was generated at **1672 × 941** and exported via macOS
+`sips` to **3840 × 2160**, with portable JPEG quality **80**. The JPEG is
+**1,867,015 bytes**, SHA-256
+`cc09f9cde7aba3bb77c109257a937b031254d599b81479ad96b05909a617e1b1`.
+The PNG is **7,334,619 bytes**, SHA-256
+`48d0a9f413da3d30c8f6853f8fa3d30ce2639c2bf4a300edae1680b322065e2e`.
+Those bytes matched independent public-tag readback. Resizing adds no native
+detail; historical paper/cards preserve their examined baseline.
+
+No new Codex Security plugin result, live provider/PR write, native Windows/Linux
+end-to-end result, or downstream production certification is claimed. See
+[CLI and Tools](CLI-and-Tools), [Visual Guide](Visual-Guide), and
+[Code review and readiness](Code-Review-and-Readiness).
+
 
 ## 1.9.0-alpha.4 — Four-role manuals and full-system media
 

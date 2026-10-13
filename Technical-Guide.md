@@ -55,6 +55,16 @@ folder. It is different from the nested manager cache. Follow the
 | `config/distribution.json` | Explicit public file inventory with release fingerprints |
 | `config/template-records.json` | Reviewed blank seed fingerprints |
 
+The library and CLI use the same manager functions. Alpha.5 adds the direct
+`systemx projects --target OUTER_DIR -- SUBCOMMAND ...` entry point: it delegates
+to the selected release's scoped record/execution interface, defaults offline,
+and requires each operation's documented explicit selector. The local
+`tools-guide` command and menu option 18 print the portable command map.
+Reviewed shell and PowerShell launchers support an unmanaged local folder copy
+through its own runner; external manager `run`/`projects` continues to require
+valid managed selection. An invalid or conflicting managed state fails closed.
+See [CLI and Tools](CLI-and-Tools).
+
 The library and CLI use the same manager functions. A managed run verifies its
 selected default snapshot and invokes its runner with Python `-I -B` and
 `--root` pointing to the outer project records. An already selected, verified
@@ -287,7 +297,9 @@ or ignored worktree material. These gates coordinate delivery; the project’s
 original checks, provider credentials, process access, and merge authorization
 remain with the actual host/project. Agent Y has no merge command.
 
-The 1.9.0-alpha.4 update is documentation/media work. Alpha.3’s runtime regression
-results remain attributed to the alpha.3 source; a refreshed diagram does not
-establish a new provider run or platform validation. See
+The alpha.5 update adds direct child CLI routing and reviewed folder-copy
+launcher support, plus a local tooling guide and refreshed CLI/`.SYSTEMXP`
+poster. Exact new regression evidence belongs to the alpha.5 source; earlier
+results remain attributed to their reviewed release. A diagram does not
+establish a provider run or platform validation. See
 [Versions and changelog](Versions-and-Changelog) and [readiness evidence](Code-Review-and-Readiness).

@@ -49,6 +49,7 @@
 - [Technical Guide](Technical-Guide)
 - [Stack Guide](Stack-Guide)
 - [Library integration](Library-Integration)
+- [CLI and Tools](CLI-and-Tools)
 - [Command reference](Command-Reference)
 - [Configuration and quality](Configuration-and-Quality)
 - [Operations and troubleshooting](Operations-and-Troubleshooting)

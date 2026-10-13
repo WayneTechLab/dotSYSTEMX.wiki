@@ -36,6 +36,16 @@ items, or create OS schedulers. In Bash, set `SYSTEMX_PYTHON` to the intended
 Python executable if your terminal uses a different environment. Read [installation](Installation-and-Updates)
 for update policy and [the library guide](Library-Integration) for Git-based setup.
 
+## CLI and named projects
+
+For a managed alpha.5 workspace, `systemx projects --target 'C:\Projects\Example' -- list`
+reads registered child identities; add `--project NAME` to a scoped operation.
+The records live at `.SYSTEMX/Projects/NAME/.SYSTEMXP` and share outer tools.
+A reviewed folder-only copy can invoke its local `SYSTEMX.ps1` or `SYSTEMX.sh`
+without installation metadata. Invalid managed markers fail closed, and the
+external manager still requires valid managed selection before `run`/`projects`.
+Use `tools-guide` or menu option 18 for [CLI and Tools](CLI-and-Tools).
+
 ## Shared chats, cloud references, and bots
 
 The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers repository,

@@ -12,7 +12,7 @@ From the public Git repository:
 ```bash
 python3 -m venv .venv
 # Activate this environment using your platform's normal command, then:
-python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.4"
+python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.9.0-alpha.5"
 python -I -B -m systemx setup --profile project
 python -I -B -m systemx install --target "/path/to/project" --profile project
 ```
@@ -31,7 +31,7 @@ Upgrading the Python package only updates that tool environment. Each project's
 default version and pin remain independent. `systemx update --target ...` selects
 project defaults under the [preservation contract](Installation-and-Updates).
 
-The public release ID `1.9.0-alpha.4` is spelled `1.9.0a4` in Python package
+The public release ID `1.9.0-alpha.5` is spelled `1.9.0a5` in Python package
 metadata and wheel filenames (PEP 440). They identify the same release.
 `systemx --version` shows both; `status --target ...` shows project defaults.
 The library and CLI are alpha APIs; review [release policy](Release-Policy)
@@ -152,6 +152,23 @@ Uninstall moves the whole `.SYSTEMX` folder, including user records, to an exter
 backup on the same filesystem. It does not uninstall this Python package. Run
 removal/restore from an external environment or checkout. Preserve the receipt
 and use the [cleanup guide](Uninstall-and-Cleanup) for package removal and intentional leftovers.
+
+## Direct SYSTEMX PROJECTS CLI
+
+The alpha.5 external command exposes the same scoped API directly:
+
+```bash
+systemx projects --target "/path/to/workspace" -- list
+systemx projects --target "/path/to/workspace" -- context --project Project-A
+systemx projects --target "/path/to/workspace" -- agent-y providers --project Project-A
+```
+
+The target contains the outer `.SYSTEMX`; do not point it at a child `.SYSTEMXP`.
+It defaults to offline; `--online` allows an eligible check-only startup notice
+under the installed policy. It does not select a release automatically.
+The existing `systemx run --target PATH --offline -- projects ...` wrapper remains
+valid. The CLI is an installed management/record entry point, distinct from
+Codex, Copilot, or another Agent Y provider. See [CLI and Tools](CLI-and-Tools).
 
 ## SYSTEMX PROJECTS API and selected chat export
 

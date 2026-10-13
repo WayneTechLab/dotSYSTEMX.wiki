@@ -1,6 +1,53 @@
 # Code review and readiness
 
-## Current documentation/media review: 1.9.0-alpha.4
+## Current CLI/tooling and media review: 1.9.0-alpha.5
+
+The current release adds direct installed `systemx projects` routing, the
+portable CLI/tools map with `tools-guide`/menu 18, reviewed unmanaged folder-copy
+launcher support, and invalid-managed-state refusal. The refreshed poster
+shows CLI entry points and exact named `.SYSTEMXP` scopes under one shared
+outer installation. Children retain separate project-owned records; app/IDE
+workers and Agent Y providers remain explicit execution choices.
+
+The [immutable alpha.5 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)
+names reviewed source `aba9620ac07c9fe27572fd37ba80df8d1deeded4`. Its
+[public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/PUBLIC-REVIEW-1.9.0-alpha.5.json)
+records **230 full-suite tests each** on Python **3.14.5** and **3.9.6**:
+225 passes plus five expected case-sensitive-filesystem skips per run, no errors.
+The suite includes real PowerShell 7.5.5 launcher tests on macOS. Template checks
+covered **157 portable files / 98 Markdown documents**, a **156-entry schema-2
+manifest**, and **12/12 blank seed hashes**.
+
+The exact ZIP/wheel matched all 157 committed portable file bytes. The offline
+wheel workflow passed lifecycle, Project-A/Project-B selection, role routing,
+uninstall/restore, and audit with user/host bytes retained. Alpha.4-to-alpha.5
+first blocked outdated stock bootstrap files, then passed backed-up refresh and
+additive update while retaining the old map and adding the new one. An exact
+public-tag install passed the explicit raw codeload digest pin and child/tool-guide
+checks; a wrong digest was refused before installation.
+
+The current 3840 × 2160 PNG/JPEG map is a `sips` export of 1672 × 941 native
+imagegen artwork; the JPEG uses quality 80. Independent tag readback matched its
+metadata hashes. Upscaling adds no native detail. The earlier four cards and
+paper keep their frozen baseline. The wiki audit
+covered **51 pages, 602 local references, 63 heading fragments, and 94 current
+source targets**, with zero broken local targets. External URLs were not
+exhaustively validated. Published release asset sizes/digests matched the
+uploaded/downloaded bytes; release readback confirmed an immutable prerelease.
+The public review's pending-publication note preserves its generation-time state.
+
+
+The current evidence does not establish a real provider, live GitHub PR write,
+native Windows/Linux end-to-end support, cloud transport, or downstream project
+production readiness. Agent Y native Windows execution remains disabled.
+Codex Security Deep Scan coverage remains unknown because the earlier scan
+could not start with this host's filesystem permission profile. Earlier test
+runs remain attributed to their historical source; this release does not turn
+those runs into new coverage. See [CLI and Tools](CLI-and-Tools),
+[Visual Guide](Visual-Guide#full-system-overview), and
+[Versions and changelog](Versions-and-Changelog).
+
+## Historical documentation/media review: 1.9.0-alpha.4
 
 This release refreshes the full-system poster and Agent Y instructions across
 the README, portable guides, and wiki. It preserves alpha.3’s runtime behavior
@@ -29,7 +76,7 @@ and needed no bootstrap refresh. All four published assets matched upload
 readback and API digests; publication readback confirmed a published immutable
 prerelease. The report’s prepublication note reflects when it was generated.
 
-The current PNG/JPEG are 3840 × 2160 exports of a 1672 × 941 imagegen edit;
+The alpha.4 PNG/JPEG are 3840 × 2160 exports of a 1672 × 941 imagegen edit;
 resizing adds no native detail. Three focused Mermaid/SVG/PNG sets were rendered
 and visually checked. Eight frozen baseline artifacts remain byte-identical to
 alpha.3. See [Visual Guide](Visual-Guide#full-system-overview) for accessible

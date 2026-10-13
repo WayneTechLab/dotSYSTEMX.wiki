@@ -19,7 +19,8 @@ menu option 11 checks the current layout without changing it.
    Identify the destination working directory and inspect existing files, including
    hidden files and local changes.
 2. Use the [additive installer](Installation-and-Updates) for a managed version and pin,
-   or copy the complete `.SYSTEMX` folder for documentation-only use. If one already
+   or copy the complete reviewed `.SYSTEMX` folder for document use and optional
+   trusted local launcher commands. If one already
    exists, do not copy over it. Review an installer dry run and preserve existing records.
    Use a clean template checkout or reviewed release archive; a working project's
    folder can contain ignored private data that ordinary filesystem copying retains.
@@ -40,6 +41,11 @@ Before initializing a pristine distribution, `validate --template` additionally
 checks that its project seeds are blank and that only distribution files are
 present. Use ordinary `validate` after adoption. The [format contract](Standard-Format)
 documents these separate modes.
+
+The [CLI and Tools](CLI-and-Tools) guide distinguishes the installed management
+CLI from local launchers, app/IDE workers, configured tools, and external provider
+CLIs. `tools-guide` and menu option 18 print the local guide. For child scopes,
+use the [direct `.SYSTEMXP` command examples](SYSTEMX-Projects#installed-cli-and-shared-tools).
 
 ## Record project choices
 

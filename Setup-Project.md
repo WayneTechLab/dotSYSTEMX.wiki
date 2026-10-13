@@ -18,8 +18,11 @@ configuration. New installs are pinned and use manual updates.
 
 For a VS Code workspace with several roots, install separately into each project
 that needs its own context and task ledger. Do not silently merge those projects'
-Global context or agent memory. A portfolio directory can have its own separate
-SYSTEMX installation and explicit references to the individual projects.
+Global context or agent memory. A portfolio directory can have one outer
+`.SYSTEMX` with [named `.SYSTEMXP` children](SYSTEMX-Projects), or explicit
+references to independently owned repository records. With managed alpha.5
+defaults, `systemx projects --target OUTER_DIR -- context --project NAME` selects
+one child through shared outer tools. See [CLI and Tools](CLI-and-Tools).
 
 Use [the root instruction template](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/AGENT-ENTRYPOINT.md) only after
 reconciling it with any existing instructions. See [installation](Installation-and-Updates).

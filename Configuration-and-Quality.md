@@ -37,7 +37,12 @@ be unique, and every configured check needs a nonempty command.
 
 ## How execution works
 
-Commands run as argument arrays from the containing project's root. Shell
+Root commands run as argument arrays from the outer containing project directory.
+A selected child's commands run from `.SYSTEMX/Projects/NAME`, beside its
+`.SYSTEMXP/project.json`; recorded external source URLs do not change the CWD.
+Preview with `systemx projects --target OUTER_DIR -- check --project NAME --dry-run`
+when using a managed alpha.5 installation. [CLI and Tools](CLI-and-Tools) explains
+shared tool routing and the compatible local launcher. Shell
 operators, redirects, glob patterns, and `$VARIABLE` expressions are not
 automatically expanded. Use a reviewed project script when a workflow needs
 shell orchestration.
