@@ -3,6 +3,6 @@
 [User manual](Home) · [Prompt cookbook](Prompt-Cookbook) ·
 [MIT license](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/LICENSE)
 
-Alpha 1.9.0-alpha.5 — use at your own risk; may change daily.
+Alpha 1.9.0-alpha.6 — use at your own risk; may change daily.
 [Release policy](Release-Policy). Project records, configured commands, and verified
 evidence determine the state of each adopted project.
