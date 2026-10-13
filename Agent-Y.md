@@ -5,6 +5,11 @@
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
+Alpha.4 refreshes the public manual and media; its Agent Y execution and PR
+semantics retain the alpha.3 implementation. The
+[release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/PUBLIC-REVIEW-1.9.0-alpha.4.json)
+identifies the exact source, checks, and inherited limits.
+
 Agent Y is the optional **CLI channel** role (`agent.y`). Agent 0 can delegate one
 bounded, existing task to a chosen external CLI assistant, such as Codex CLI,
 Copilot CLI, or another provider actually installed on the user's machine.

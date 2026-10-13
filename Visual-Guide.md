@@ -57,6 +57,10 @@ records. Review scores do not authorize work or launch an automatic rebuild loop
 See [technical details](Technical-Guide), [commands](Command-Reference),
 [Agent X](Agent-X), [Agent Y](Agent-Y), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
 
+The current map ships with alpha.4. For a fixed artwork revision, use the
+[tagged 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.4/docs/assets/systemx-full-system.png);
+`main` and this wiki can evolve in later releases.
+
 ## Shared context, work, time, and review
 
 ![A researched brief and Global/Master Plan guide Agent 0. App workers or an optional Agent Y CLI return bounded work for independent project checks. Agent X records time and evidence; Agent Z reviews 100 questions; Agent 0/user accepts or saves a concrete next action.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png)
