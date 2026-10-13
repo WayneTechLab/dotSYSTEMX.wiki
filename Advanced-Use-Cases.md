@@ -177,3 +177,18 @@ local/VM bot memory; and explicit handoffs between chats. Every child needs the
 named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
 verify write/readback and transport, and keep workers scoped to the selected project.
 For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).
+
+## App-native workers plus a different CLI provider
+
+A coordinator in Codex App or VS Code may assign one non-conflicting task to
+app-native workers and another to [Agent Y](Agent-Y) using a separately installed
+Codex CLI, Copilot CLI, or reviewed configured adapter. Select the provider per
+task, review its account and data access, and give both paths the same canonical
+scope, accepted objective, evidence contract, and shared resource budget.
+Distinct worktrees protect code edit scopes; they do not synchronize ledgers or
+isolate credentials. Agent 0 integrates original check evidence, X records actual
+run/PR observations, and Z reviews the matching result. An opted-in draft PR
+may be created before acceptance; readiness requires accepted `done`. A cancelled
+unmerged PR keeps its branch/worktree; cleanup requires an external merge and
+accepted task with verified recovery bundle. Agent Y does not merge. See the
+[current complete system poster](Visual-Guide#full-system-overview).

@@ -1,6 +1,46 @@
 # Code review and readiness
 
-## Current alpha review: 1.9.0-alpha.3
+## Current documentation/media review: 1.9.0-alpha.4
+
+This release refreshes the full-system poster and Agent Y instructions across
+the README, portable guides, and wiki. It preserves alpha.3’s runtime behavior
+and blank generic template records. The poster and focused diagrams now connect Agent 0/X/Y/Z,
+app-native workers, task-selected CLI worktrees, opt-in draft PRs, canonical
+records, `.SYSTEMXP` children, and versioned setup/recovery. Frozen edition 1.2
+and the four environment cards remain historical Agent 0/X/Z media.
+
+The [immutable alpha.4 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)
+names source `191dba6d18c130ac7ebc74a8e765542c08598917`. Its
+[public review record](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/PUBLIC-REVIEW-1.9.0-alpha.4.json)
+records template validation on Python 3.14.5/3.9.6, **156 portable files, 97
+Markdown documents, 155 schema-2 manifest entries, and 12/12 blank seed hashes**.
+The final focused Python 3.14 checks passed **31 runner + 48 manager tests**
+with zero failures. Repository link/anchor validation covered 106 Markdown
+files, 655 local references, and 144 heading fragments with zero broken local
+references; external URLs were not exhaustively checked.
+
+The exact ZIP and wheel contained 156 portable files each, matching committed
+source bytes. The fresh offline wheel workflow passed first-run, validation,
+status, uninstall, restore, and audit with user/host data preserved. The exact
+public tag ZIP passed explicit-digest remote install; the wrong digest was
+refused before target folder creation. Alpha.3-to-alpha.4 update preview/apply,
+validation, and audit preserved user context/custom files/older media/host bytes
+and needed no bootstrap refresh. All four published assets matched upload
+readback and API digests; publication readback confirmed a published immutable
+prerelease. The report’s prepublication note reflects when it was generated.
+
+The current PNG/JPEG are 3840 × 2160 exports of a 1672 × 941 imagegen edit;
+resizing adds no native detail. Three focused Mermaid/SVG/PNG sets were rendered
+and visually checked. Eight frozen baseline artifacts remain byte-identical to
+alpha.3. See [Visual Guide](Visual-Guide#full-system-overview) for accessible
+text, hashes, and the complete four-role workflow.
+
+The 223-test Python 3.9/3.14 runs below belong to alpha.3’s source. The current
+media/docs release does not claim a new full-suite run, native Linux/Windows
+runtime verification, live provider/PR writes, or a Codex Security scan pass.
+See [Versions and changelog](Versions-and-Changelog) for exact source and assets.
+
+## Historical runtime review: 1.9.0-alpha.3
 
 The alpha.3 review covers the distribution manifest's byte-exact binary/unknown
 file hashes, 1.9 Agent Y core-file requirement, unmanaged-target `run` refusal,

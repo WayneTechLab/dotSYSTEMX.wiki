@@ -223,7 +223,8 @@ requires process/GitHub readback before a retry or conflicting replacement.
 
 The [one-shot project guide](One-Shot-Project-Guide) shows how a researched brief
 becomes milestones, task dependencies, and bounded execution waves. Agent X
-records time/evidence and Agent Z performs a fixed-policy review at a boundary;
+records time/evidence, Agent Y may carry a task through a selected CLI/worktree,
+and Agent Z performs a fixed-policy review at a boundary;
 these roles may be performed by the same assistant and do not require permanent
 extra processes. Registering roles does not expand the session's worker limit.
 

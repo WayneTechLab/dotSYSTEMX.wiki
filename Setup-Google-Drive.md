@@ -38,3 +38,16 @@ local/VM bot memory; and explicit handoffs between chats. Every child needs the
 named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
 verify write/readback and transport, and keep workers scoped to the selected project.
 For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).
+
+## Agent Y and private execution state
+
+A locally available Git repository and reviewed installed CLI can support
+[Agent Y](Agent-Y) while Drive carries portable coordination records. Choose the
+provider and execution host per task; keep one canonical writer. A browser-only
+Drive folder cannot run the CLI. Exclude host-local `state/agent-y/`, prompt
+packets, and retained worktrees from cloud sync as appropriate: Git ignores do
+not exclude them from Drive. The portable job remains in its selected root or
+named `.SYSTEMXP`; another host must reconcile with Agent 0 and prepare its own
+reviewed handoff. Use X for real observed times, Y for the bounded CLI result,
+and Z for matching evidence review; Agent 0/user owns acceptance. See the
+[current four-role poster](Visual-Guide#full-system-overview).

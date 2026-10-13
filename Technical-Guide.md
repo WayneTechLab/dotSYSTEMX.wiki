@@ -266,3 +266,28 @@ for the boundary between model/harness, records, app tools, verification, and
 delivery. The [shared workspace guide](Shared-Workspaces-Cloud-and-Bots) covers
 cloud snapshot requirements, multi-chat writer ownership, and bot startup context.
 These are integration patterns over the current CLI/library, not new cloud services.
+
+## Agent Y execution and publication boundaries
+
+The [current full-system map](Visual-Guide#full-system-overview) adds Agent Y’s
+CLI/worktree/PR lane to the shared records. At prepare, the host-local sidecar
+pins the CLI’s canonical absolute executable path, SHA-256, device, inode, and
+size. Built-in commands are resolved through `PATH` only at preparation; run
+uses and rechecks the pinned target. A configured adapter must name the same
+regular, unlinked absolute command at prepare and run. This file check covers
+neither its interpreter/dependencies nor the same-user verification/launch race.
+
+The Git-backed selected scope must effectively ignore and not track private
+sidecars/archives. The controller rechecks task status, owned branch/PR identity,
+and recorded base/head for lifecycle actions. `pr-ready` requires accepted
+`done` and a live base matching `baseOid`; `pr-close` requires `cancelled` and
+keeps unmerged work. `pr-cleanup` requires a verified remote merge and accepted
+task, archives a private Git bundle, and refuses to remove tracked, untracked,
+or ignored worktree material. These gates coordinate delivery; the project’s
+original checks, provider credentials, process access, and merge authorization
+remain with the actual host/project. Agent Y has no merge command.
+
+The 1.9.0-alpha.4 update is documentation/media work. Alpha.3’s runtime regression
+results remain attributed to the alpha.3 source; a refreshed diagram does not
+establish a new provider run or platform validation. See
+[Versions and changelog](Versions-and-Changelog) and [readiness evidence](Code-Review-and-Readiness).

@@ -1,6 +1,6 @@
 # From one research brief to a completed project
 
-![Six project waves: research, foundation, parallel work, integration, verification and review, then authorized delivery. Agent 0 coordinates and Agent X records time and evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png)
+![Six project waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, then authorized delivery. Agent 0 coordinates and Agent X records time and evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png)
 
 **Diagram:** Each wave has an acceptance gate. Parallel work follows accepted shared contracts; delivery needs actual target evidence.
 
@@ -227,7 +227,10 @@ At each meaningful work turn or handoff:
    then check changed inputs and outstanding task dependencies.
 2. Agent 0 selects the next bounded action; the assistant and authorized workers
    use the actual toolchain within their assigned scopes.
-3. Agent X records meaningful events with occurrence time, recording time, actor,
+3. For a separately authorized CLI workstream, Agent Y runs the selected
+   provider with one task packet and isolated write scope, then returns a commit
+   and optional draft PR. Agent 0 independently checks the result. Agent X
+   records meaningful events with occurrence time, recording time, actor,
    revision, and original evidence. Failed attempts remain part of the timeline.
 4. Update canonical tasks through the CLI. It regenerates TODO, WORKING-ON,
    BLOCKED, REVIEW, DONE, CANCELLED, and CURRENT views as applicable.
@@ -237,8 +240,9 @@ At each meaningful work turn or handoff:
    Save reviewed durable facts and the next action before moving on.
 
 Load the relevant changes, not every past note on every token or tool call.
-Agent X events and Agent Z scorecards support the task ledger; neither is a
-second task-status authority. A higher score does not trigger another build.
+Agent X events, Agent Y job/PR records, and Agent Z scorecards support the task
+ledger; none becomes a second task-status authority. A higher score does not
+trigger another build.
 
 ## 7. Verify, deliver, and finish
 
@@ -292,8 +296,11 @@ harness; role registration alone is not execution. Keep one integration owner.
 
 Activate Agent X/Y/Z records in this scope if needed after inspecting the preview.
 Use Agent X for meaningful event/due facts and original evidence. For a distinct
-CLI workstream, explicitly select [Agent Y](Agent-Y)'s provider, task, repo,
-base, allowed paths, and PR opt-in; its draft PR remains a review handoff.
+CLI workstream, select Agent Y’s installed provider per task, task ID, repo,
+base, allowed paths, and draft-PR opt-in; its draft remains a review handoff.
+Agent 0 owns acceptance. Ready requires accepted done; cancelled close preserves
+its branch/worktree. After a separately authorized merge, archive-first cleanup
+requires verified merged state and accepted done. Agent Y does not merge.
 Use Agent Z's
 versioned 100-question policy for requested prompt review and acceptance boundaries.
 Reuse unchanged reviews; scores do not create a rebuild or deployment loop.

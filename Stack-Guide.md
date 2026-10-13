@@ -92,3 +92,13 @@ authority and remote-state checks. The optional CLI channel adds external
 tool requirements and token/compute costs to the same project budget as any
 app-native subagents. See [security](Security-and-Support) and the
 [command reference](Command-Reference) before enabling PR actions.
+
+## Read the current Agent 0/X/Y/Z map
+
+The [updated complete-system infographic](Visual-Guide#full-system-overview)
+shows the application/toolchain layer alongside the records. Agent Y is an
+optional task-selected external CLI channel; it does not select a framework,
+install a provider, or replace project checks. Agent 0/user owns acceptance,
+Agent X records actual events, and Agent Z reviews the evidence. An opted-in
+draft PR is a delivery handoff; readiness, cancellation closure preserving work,
+and archive-first cleanup after a separate authorized merge have distinct gates.

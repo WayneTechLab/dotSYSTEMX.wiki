@@ -49,3 +49,15 @@ local/VM bot memory; and explicit handoffs between chats. Every child needs the
 named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
 verify write/readback and transport, and keep workers scoped to the selected project.
 For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).
+
+## Four roles across chat and a CLI host
+
+[Agent 0](Agent-0-and-Subagents) coordinates the selected scope; [Agent X](Agent-X)
+records observed events and [Agent Z](Agent-Z) reviews saved evidence. A chat
+may hand an independently bounded task to [Agent Y](Agent-Y) on an authorized
+filesystem/CLI host using its existing canonical task ID, provider choice,
+base revision, allowed paths, and reviewed packet. Chat-only access cannot launch
+that host’s provider or infer a successful result. Return original evidence to
+Agent 0 for independent checks and acceptance. A task-selected CLI or draft PR
+does not automatically synchronize private conversations. See the
+[current four-role poster](Visual-Guide#full-system-overview).

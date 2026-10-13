@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.9.0-alpha.3 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)
+**Current alpha: 1.9.0-alpha.4 (Alpha1)** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.9.0a3`. `systemx --version` reports the external
+metadata spells this release `1.9.0a4`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,89 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.9.0-alpha.4 — Four-role manuals and full-system media
+
+This documentation/media release refreshes the complete-system infographic for
+Agent 0/X/Y/Z and aligns current-use guides with the optional Agent Y CLI channel:
+
+- Agent 0 remains canonical task coordinator, integration owner, and acceptance
+  role; app-native workers and task-selected CLI runs share one project budget.
+- Agent Y selects the installed CLI provider per task, pins the local executable,
+  returns an isolated worktree/scoped commit, and may publish an opted-in draft
+  PR. Agent 0 independently runs/cites project checks; X records observed time
+  and Z reviews matching evidence without granting authority.
+- Ready requires accepted `done`; cancelled close retains unmerged work. Cleanup
+  needs an externally merged PR, accepted task, exact owned head, and verified
+  private bundle. Agent Y has no merge command.
+- The three focused Mermaid diagrams now include the optional Agent Y lane,
+  with matching PNG/SVG exports and text.
+- One current 3840 × 2160 PNG serves the repository/wiki; the portable 4K JPEG and
+  text equivalent travel under `.SYSTEMX/MEDIA`. The older white-paper edition
+  and four environment cards keep their frozen baseline artwork and labels.
+- Setup/version pins and the wiki now point to the new exact release. Runtime
+  behavior is unchanged from alpha.3; historical test evidence stays attributed
+  to its reviewed source rather than being presented as a new full-suite run.
+
+The [alpha.4 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)
+is published and marked immutable. The annotated tag peels to reviewed source
+`191dba6d18c130ac7ebc74a8e765542c08598917`; `main` and `Alpha1` matched that
+commit at publication. The tag object is
+`8c2f7ffabee19abdf62060fb03c5e664a3b4afe8`.
+
+The manager’s exact raw **GitHub codeload tag ZIP** SHA-256 is
+`f98d65a49ccfea351cebe55bf35f56e0ff10cabac0b36f1560931bcc1f4c289a`.
+Use it with `--version 1.9.0-alpha.4 --archive-sha256` after confirming the digest
+through a channel you trust. It is a different byte stream from the folder-only
+release archive. A checksum fetched from the same source does not independently
+authenticate the publisher.
+
+| Release asset | Bytes | SHA-256 | Purpose |
+| --- | ---: | --- | --- |
+| [SYSTEMX-1.9.0-alpha.4.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/SYSTEMX-1.9.0-alpha.4.zip) | 9,484,426 | `6e2592e2315789122a7b68b455e4070828106e3697545c7b74b1842e1e660c70` | Portable `.SYSTEMX` folder only |
+| [dotsystemx-1.9.0a4-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/dotsystemx-1.9.0a4-py3-none-any.whl) | 9,501,895 | `22d864f9244f599d1bc673fb6cb91d3765c8ab08e9cda37ca7a4b2cdb4aef1e4` | Optional Python library and CLI |
+| [PUBLIC-REVIEW-1.9.0-alpha.4.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/PUBLIC-REVIEW-1.9.0-alpha.4.json) | 5,161 | `74cf20309b2424eebde21ab0717f8b6c9b68b45bf558a638d32ec2337cf6001b` | Exact source, validation, and stated limits |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/SHA256SUMS) | 618 | `12485007f7063326030899a36a0a7ade7330364e29bdfa327e573676e93e1ec8` | Asset checksums and separately labeled codeload digest |
+
+The four downloaded assets matched the uploaded bytes; GitHub’s published
+asset digests and sizes matched those values. The public review JSON was frozen
+before release publication, so its pending-publication note records generation
+time; subsequent GitHub API readback verified the published immutable prerelease.
+
+Template validation passed on Python **3.14.5 and 3.9.6**, covering **156 portable
+files, 97 Markdown documents, 155 schema-2 manifest entries, and 12/12 blank seed
+hashes**. Root/child task and project records remain blank, with only Agent 0
+seeded. The final focused Python 3.14 suites passed **31 runner tests and 48
+manager tests**, zero failures. The independent repository documentation audit
+covered **106 Markdown files, 655 local references, and 144 heading fragments**,
+with no broken local references. External URLs were not exhaustively validated.
+
+The ZIP and wheel each contained all 156 portable files matching committed
+source bytes. A fresh exact-wheel installation in an offline Python 3.14 venv
+passed first-run preview/apply, validation, status, uninstall preview/apply,
+restore preview/apply, and audit while preserving user/host files. A digest-pinned
+public codeload preview/install passed and reported `explicit-pin`; an incorrect
+digest was rejected before `.SYSTEMX` creation. The alpha.3-to-alpha.4 additive
+upgrade passed preview/apply/validation/audit without bootstrap refresh. It added
+the new graphic and retained prior user context, custom files, media, and host
+bytes.
+
+The updated full-system poster was generated at **1672 × 941** and exported via
+macOS `sips` to **3840 × 2160**, with quality-90 portable JPEG. Its JPEG SHA-256
+is `78be159877e015c2bbb98848267665b7c171cbd15b8bf3a8f2f780dfa65cddfa`;
+the public PNG SHA-256 is
+`8c003e1d638c5fcea6702410539ea9e0deec79253e7f5b4d2298335de6dcff84`.
+Upscaling adds no native detail. Three Mermaid/source/SVG/PNG diagram sets were
+rendered and visually checked. All **eight frozen baseline artifacts** matched
+alpha.3 byte for byte, including the four older cards and paper/metadata/erratum.
+
+The 223-test full-suite results belong to alpha.3 and were not repeated for this
+documentation/media release. No new security-plugin scan is claimed; the prior
+Deep Scan could not start without a managed filesystem permission profile.
+Native Linux/Windows runtime suites, live provider/PR writes, and downstream
+project production readiness remain unverified. Host-account, executable
+interpreter/dependency, and external-provider access boundaries are unchanged.
+See [Code review and readiness](Code-Review-and-Readiness) and [Agent Y](Agent-Y).
 
 ## 1.9.0-alpha.3 — Distribution and coordination hardening
 

@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.9.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.9.0-alpha.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -143,7 +143,7 @@ reports the checks that did run and their limits. Do not describe the missing
 plugin scan as a pass or as evidence that no vulnerabilities exist.
 The requested alpha.3 repeat likewise did not start for the same missing
 managed permission profile. Its manual review and local test matrix are
-separate evidence, recorded under [current readiness](Code-Review-and-Readiness#current-alpha-review-190-alpha3).
+separate evidence, recorded under [current readiness](Code-Review-and-Readiness#historical-runtime-review-190-alpha3).
 
 ## Private security reports
 

@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.9.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3).**
+**Current alpha: [1.9.0-alpha.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -23,12 +23,14 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 ## The complete system at a glance
 
-[![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
+[![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Y selected CLI/worktree and draft-PR handoffs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
 
 [Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
-to see how Agent 0/X/Z, workers, records, tooling, projects, and installation logs connect.
-The [Agent Y guide](Agent-Y) explains the optional external-CLI and pull-request
-channel introduced in **1.9.0-alpha.2**, with a text-equivalent workflow diagram.
+to see how Agent 0/X/Y/Z, app-native workers, an authorized external CLI, records,
+tooling, project scopes, and installation logs connect. The poster now includes
+Agent Y’s task packet, isolated worktree, and opt-in draft-PR delivery path.
+[Agent Y](Agent-Y) gives the exact lifecycle and command examples; the optional
+channel was introduced in **1.9.0-alpha.2**.
 Older 1.8.9-alpha.1 installations do not include Agent Y. See
 [Versions and changelog](Versions-and-Changelog).
 
@@ -143,9 +145,10 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.9.0-alpha.3**. It retains Agent Y's optional CLI
-channel and strengthens the distribution and task handoff checks while preserving
-project-owned files, the Access Matrix, and System MAP records. Exact release IDs, downloads,
+The current alpha tool is **1.9.0-alpha.4**. This documentation and media release
+updates the full-system poster and manuals for Agent Y while retaining alpha.3’s
+runtime and hardening behavior. Agent 0 owns task acceptance; X records time, Y
+returns an optional CLI/PR handoff, and Z reviews the evidence. Exact release IDs, downloads,
 validation evidence, and changes belong in
 [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

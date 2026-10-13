@@ -1,6 +1,6 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.9.0-alpha.3
+> **Release status:** Agent Y is included in the current 1.9.0-alpha.4
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
@@ -86,21 +86,23 @@ sessions edit the same branch or project records at once.
 ## Lifecycle and authority gates
 
 ```mermaid
-flowchart LR
-    A["Agent 0: authorized task packet"] --> B["Agent Y: selected Codex, Copilot, or configured CLI worktree"]
-    B --> C["Controller scope and Git checks; commit candidate"]
-    C --> D{"Zero CLI exit, scoped commit, and draft-PR opt-in?"}
-    D -->|Yes| E["Push task branch and open draft PR"]
-    D -->|No| F["Return evidence or failure without automatic PR"]
-    E --> G["Agent 0 project checks; Agent X events; optional Agent Z review"]
+flowchart TD
+    A["Agent 0: selected scope and authorized task packet"] --> B["Agent Y: selected Codex, Copilot, or configured CLI"]
+    B --> C["Pinned executable; isolated worktree; controller scope/Git checks"]
+    C --> D{"Zero exit, scoped commit, and draft-PR opt-in?"}
+    D -->|Yes| E["Push absent owned branch; open draft PR"]
+    D -->|No| F["Retain local result or failure for inspection"]
+    E --> G["Agent 0: independent project checks; X observed events; Z matching review"]
     F --> G
-    G --> H{"Agent 0 accepts or cancels?"}
-    H -->|Accepted and PR exists| I["Ready decision; external merge; verified cleanup"]
-    H -->|Accepted without PR| N["Keep accepted local handoff; no PR action"]
-    H -->|Cancelled and PR exists| J["Close abandoned PR; retain branch and worktree"]
-    H -->|Cancelled without PR| O["Record cancellation; no PR action"]
-    H -->|Not yet| K["Keep channel open; record concrete next action"]
-    I --> L["Reconcile merged PR and exact owned head; optional authorized cleanup"]
+    G --> H{"Agent 0/user records disposition"}
+    H -->|Accepted done and PR exists| I["Separate pr-ready; recheck recorded base/head"]
+    H -->|Accepted without PR| N["Keep local accepted handoff; no PR operation"]
+    H -->|Cancelled and PR exists| J["Separate pr-close with reason; retain branch/worktree"]
+    H -->|Cancelled without PR| O["Keep local cancellation/evidence; no PR operation"]
+    H -->|Concrete gap| K["Return bounded next action or blocker"]
+    I --> M["Separate authorized merge outside Agent Y"]
+    M --> L["Merged + accepted + exact owned head + no local material to discard"]
+    L --> Archive["Separate pr-cleanup: verify private bundle, then remove owned branch/worktree"]
 ```
 
 **Text equivalent:** Agent 0 authorizes a task and provider. Agent Y runs the
@@ -266,7 +268,9 @@ Select `codex` or `copilot` only after `agent-y providers` shows the CLI install
 and the account permissions are checked. A `configured` provider uses an
 explicit reviewed absolute executable: pass `--command ABSOLUTE_EXE` at
 `prepare` and again at `run --apply`, with repeatable `--arg VALUE` options
-for that run. The provider listing cannot authenticate this adapter or decide
+for that run. Preparation pins that same executable in the private sidecar;
+run rechecks it before launch and refuses replacement or drift. The provider
+listing cannot authenticate this adapter or decide
 whether its flags are safe. Keep tokens out of those arguments and the sidecar.
 Provider versions differ. If a selected CLI refuses the scoped permissions or
 noninteractive mode, stop and report that limit; do not automatically retry
@@ -402,3 +406,27 @@ A local `.SYSTEMX` lock is not a distributed Git, Drive, or cloud lock. Multiple
 app sessions or CLIs must establish one canonical writer and integrate by
 reviewed changes. See [shared workspaces](Shared-Workspaces-Cloud-and-Bots),
 [subagent processing](Subagent-Processing), and [security](Security-and-Support).
+
+## See Agent Y in the complete system
+
+[![.SYSTEMX four-role coordination: Agent 0 owns task routing and acceptance; Agent X records observed events; Agent Y runs one selected CLI task in an isolated worktree and may return a draft PR; Agent Z reviews evidence against the fixed policy.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
+
+The [full-system walkthrough](Visual-Guide#full-system-overview) connects Agent Y
+to the Global context, Master Plan, canonical task ledger, scoped memory,
+`.SYSTEMXP` children, and installation/update records. The
+[portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-full-system-4k.jpg)
+and [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/full-system.md)
+travel with the template. A diagram is a record/authority map; actual provider,
+GitHub, and cloud access come from the authorized host tools.
+
+| Decision | Required task and remote facts | Result |
+| --- | --- | --- |
+| Prepare/run | Existing dependency-ready `agent.y` task is `in_progress`; reviewed provider, base, scope, packet, and budget | One host-local handoff and isolated CLI worktree |
+| Publish draft | `--open-draft-pr` was chosen for this handoff; provider exit zero and controller scope/commit checks pass | Review artifact; project acceptance still pending |
+| Ready | Agent 0/user accepted `done`; owned draft and recorded remote base/head still match | Separate ready-for-review transition; no merge |
+| Cancelled close | Canonical task says `cancelled`; owned unmerged PR and explicit reason | PR closed, branch/worktree retained |
+| Cleanup | Remote PR actually merged; task accepted `done`; exact owned head; no local material to discard | Verified private bundle, then gated branch/worktree removal |
+
+The provider, model, and account are selected for each task. No choice increases
+the harness limit or the project budget, and a failed provider does not silently
+fall back to another provider or broader permissions.

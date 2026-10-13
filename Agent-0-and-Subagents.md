@@ -223,3 +223,13 @@ boundary. Registering roles does not expand the session's worker limit.
 Multiple threads and worktrees need a shared base revision, disjoint write scopes,
 and one canonical integration owner. Follow [shared workspace convergence](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions);
 separate copies of `.SYSTEMX` do not synchronize themselves.
+
+## Read the complete four-role map
+
+The [updated full-system infographic](Visual-Guide#full-system-overview) shows
+both execution paths beneath Agent 0: app-native bounded workers and an optional
+Agent Y task-selected CLI/worktree. X records their observed events; Z reviews
+matching evidence; Agent 0/user accepts against the original criteria. A draft PR
+is a review handoff. Accepted readiness, cancellation closure with retained work,
+and archive-first cleanup after external merge are separate transitions. These
+roles share one project budget and do not create extra default workers.

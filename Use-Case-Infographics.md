@@ -4,7 +4,10 @@ Four standalone .SYSTEMX cards cover ChatGPT with Google Drive, Codex with GitHu
 Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
 same context → work → evidence → review → checkpoint pattern to a different
 execution environment. Pick the card matching where the tools actually run.
-These raster cards predate Agent Y and are not evidence of a CLI/PR run. The
+These four raster cards retain their historical Agent 0/X/Z artwork. The new
+[full-system poster](Visual-Guide#full-system-overview) includes Agent Y; the cards’
+text below applies the current four-role workflow to each environment. None of
+the illustrations establishes a live CLI/PR run. The
 [Agent Y diagram](Agent-Y#lifecycle-and-authority-gates) explains its optional
 task-selected external CLI channel and authority gates added in 1.9.0-alpha.2.
 
@@ -212,4 +215,4 @@ efficiency hypotheses and adoption tradeoffs behind these cards.
 
 [First-time setup](First-Time-Setup) · [Shared workspaces, clouds and bots](Shared-Workspaces-Cloud-and-Bots) ·
 [One-shot project guide](One-Shot-Project-Guide) · [Visual Guide](Visual-Guide) ·
-[Agent 0](Agent-0-and-Subagents) · [Agent X](Agent-X) · [Agent Z](Agent-Z)
+[Agent 0](Agent-0-and-Subagents) · [Agent X](Agent-X) · [Agent Y](Agent-Y) · [Agent Z](Agent-Z)

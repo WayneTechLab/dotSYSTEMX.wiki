@@ -118,7 +118,7 @@ serialized write. Report persistence only after successful write and readback.
 
 One chat may research, another implement, and another review. Each receives a
 bounded task packet and returns a uniquely identified report with its base
-revision. Agent 0 integrates accepted facts, task changes, X events, and Z
+revision. Agent 0 integrates accepted facts, task changes, X events, Y handoffs, and Z
 scorecards. All roles can run sequentially in one assistant when parallelism is
 unavailable. A thread title, agent ID, or folder name is not an access credential.
 
@@ -260,7 +260,7 @@ For offline chats, clearly label results as pending integration until this happe
 The durable knowledge can improve over successive turns because evidence,
 corrections, and accepted decisions accumulate. Maintain one original source for
 each fact, refresh stale observations, and avoid copying whole sibling histories.
-See [Planning and memory](Planning-and-Memory), [Agent X](Agent-X), [Agent Z](Agent-Z),
+See [Planning and memory](Planning-and-Memory), [Agent X](Agent-X), [Agent Y](Agent-Y), [Agent Z](Agent-Z),
 and [the Visual Guide](Visual-Guide) for the shared-context feedback model.
 
 ## Recovery, privacy, and removal
@@ -282,3 +282,33 @@ that created them, with receipts. [Uninstall and cleanup](Uninstall-and-Cleanup)
 
 See the [four environment infographics](Use-Case-Infographics) for visual
 walkthroughs, 4K downloads, accessible text and copyable prompts.
+
+## Add an external CLI channel without duplicating authority
+
+Agent 0 in an app/IDE, cloud workspace, or bot host can use [Agent Y](Agent-Y)
+for one independently bounded CLI task when that host has the selected provider,
+Git repository, and authorized account. Choose Codex CLI, Copilot CLI, or a
+reviewed configured adapter **per task**. A Drive/chat-only session without
+local execution tools can prepare a human handoff, but cannot claim it ran a CLI.
+
+Keep the canonical task in the explicitly selected root or named `.SYSTEMXP`.
+Agent Y’s portable `AGENTS/agent.y/JOBS.json` records the handoff and evidence
+references; private `state/agent-y/` paths, prompts, executable identity, and
+arguments stay on their execution host. Exclude that state from both Git and
+cloud/Drive sync. A portable job does not give another machine its executable,
+account, or worktree; reconcile with Agent 0 before preparing a replacement.
+
+App-native workers and CLI processes share the same concurrency, time, cost,
+and resource budget. Assign distinct write scopes and ports, keep one integration
+owner, and return original evidence. An opted-in draft PR is a handoff; Agent 0
+runs/cites project checks and Agent Z reviews matching evidence. X records real
+run/publication/review events. Acceptance remains with Agent 0/user. `pr-ready`
+requires accepted `done` and an unchanged recorded base; cancellation closes the
+owned unmerged PR while preserving its branch/worktree. Cleanup requires an
+externally merged PR, accepted task, exact owned head, and verified private bundle.
+Agent Y has no merge or background reconciliation command. A partial remote
+operation needs read-only Git/GitHub inspection and reviewed recovery.
+
+See the [current four-role infographic](Visual-Guide#full-system-overview) and
+[Agent Y lifecycle gates](Agent-Y#lifecycle-and-authority-gates). The historical
+white-paper edition and environment cards remain baseline illustrations.

@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** This prompt targets
-> `1.9.0-alpha.3`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
+> `1.9.0-alpha.4`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
 > manifest mismatch; do not install or select it. An exact release identifies
 > the defaults you chose. See [release policy](Release-Policy).
 
@@ -15,14 +15,14 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.3/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.3/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.4/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.4/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.9.0-alpha.3` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/SYSTEMX-1.9.0-alpha.3.zip) |
-| Exact release and checksums | [Alpha3 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3) |
+| Download only the operating folder | [`.SYSTEMX 1.9.0-alpha.4` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/SYSTEMX-1.9.0-alpha.4.zip) |
+| Exact release and checksums | [Alpha4 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
 `6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0`.
@@ -50,8 +50,8 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.9.0-alpha.3
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.3
+Pinned release: 1.9.0-alpha.4
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.4
 
 The 1.9.0-alpha.1 tag is withdrawn; do not install it as a fallback.
 
@@ -59,11 +59,11 @@ Remote manager codeload ZIP SHA-256 for this exact release:
 6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.3/SYSTEMX-1.9.0-alpha.3.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.4/SYSTEMX-1.9.0-alpha.4.zip
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.3/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.3/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.4/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.4/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup

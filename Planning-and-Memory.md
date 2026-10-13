@@ -114,7 +114,8 @@ commands. Current focus references selected existing tasks. Keep detailed source
 research indexed and load the evidence needed for the active task.
 
 Agent 0 connects this plan to each meaningful work turn, Agent X records the
-time and observed evidence, and Agent Z reviews at an acceptance boundary or
+time and observed evidence, Agent Y may return a bounded task-selected CLI/PR
+handoff, and Agent Z reviews at an acceptance boundary or
 on request. Accepted corrections improve shared project knowledge; they do not
 retrain the model or guarantee that every turn is an improvement. The
 [one-shot guide](One-Shot-Project-Guide#6-keep-each-meaningful-turn-connected)
