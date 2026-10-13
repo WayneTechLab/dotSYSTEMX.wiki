@@ -31,6 +31,8 @@ tooling, project scopes, and installation logs connect. The poster now includes
 Agent Y’s task packet, isolated worktree, and opt-in draft-PR delivery path.
 [Agent Y](Agent-Y) gives the exact lifecycle and command examples; the optional
 channel was introduced in **1.9.0-alpha.2**.
+Its PR path keeps draft creation, accepted-ready, cancellation-close, and
+merged-and-accepted cleanup separate; Agent Y supplies no merge command.
 Older 1.8.9-alpha.1 installations do not include Agent Y. See
 [Versions and changelog](Versions-and-Changelog).
 
