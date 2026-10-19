@@ -6,10 +6,10 @@ one project spans several execution surfaces or needs more planning detail than
 a milestone table. A small task can continue using the existing Master Plan and
 `WORK/TASKS.json` alone.
 
-This guide describes the published **[1.11.0-alpha.1 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)**.
+This guide describes the published **[1.11.0-alpha.2 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)**.
 Use a reviewed compatible selection; the wiki can describe features newer than
-your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.1/.SYSTEMX/ROOT/SX-RULES.md)
-and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.1/.SYSTEMX/ROOT/SX-MILESTONE.md)
+your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.2/.SYSTEMX/ROOT/SX-RULES.md)
+and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.2/.SYSTEMX/ROOT/SX-MILESTONE.md)
 are the fixed portable guides for that release. See
 [Versions and changelog](Versions-and-Changelog) for verification and publication evidence.
 
@@ -69,9 +69,9 @@ structure, rather than a second set of task statuses.
 | Group | Optional collection within a phase | Omit it when it adds no useful distinction |
 | Task | Bounded work with ownership and acceptance | Use an existing canonical `TASK-...` ID |
 | Subtask | Optional finer planning detail | Give independently owned/accepted work its own canonical `TASK-...` ID |
-| Single action | One concrete step within a task | Keep as a checklist/next action unless separate ownership or acceptance is needed |
+| SingleTask / single action | One concrete step within a task | Represent it with an `action` node or a checklist/next action unless separate ownership or acceptance is needed |
 | RTask | The originating request from a person or harness | Keep the accepted objective/source reference stable |
-| STask | A delegated request linked to its parent request | State its narrower scope; delegation alone changes no task state |
+| STask | A child, follow-up, or delegated request linked to its parent request | State its narrower scope; it starts no separate agent and changes no task state |
 | Event | An observed incident, crash, bug, unknown, or time observation | Record with Agent X and link relevant tasks; it is not a planning depth |
 
 Skip optional levels. For a small change, a milestone and one task may be enough.
@@ -200,9 +200,11 @@ check indefinitely or create a new worker just because a delta exists.
 
 ROOT is optional in adopted projects. Initialization previews missing files;
 `--apply` adds the reviewed seeds while preserving existing project files.
-Enable it separately in each scope where it is useful:
+Enable it separately in each scope where it is useful. Run relative launcher
+commands from the outer workspace directory containing the intended `.SYSTEMX`:
 
 ```bash
+cd "/path/to/workspace"
 # Outer records: preview, then apply the reviewed addition.
 bash .SYSTEMX/SYSTEMX.sh root init
 bash .SYSTEMX/SYSTEMX.sh root init --apply
@@ -230,6 +232,14 @@ selection truncation and refuses an oversized packet, rather than silently
 removing task acceptance criteria. Select fewer tasks and leave large evidence
 behind references when needed. It makes no remote observation or tool call.
 
+The packet cap measures the **actual final CLI output in UTF-8 bytes**, including
+indented JSON, scope/limit metadata, and its trailing newline. Other ROOT command
+replies are bounded to **128 KiB**. An output-cap refusal happens before a
+request/node/binding/observation/card replaces its ledger; initialization also
+checks its final response before writing scaffolds or an operation log. This
+specific rejection leaves records unchanged. Other filesystem failures retain
+the normal atomic-write and operation-receipt behavior.
+
 `root status` derives milestone task counts from unique canonical task IDs,
 including descendant references and canonical milestone assignments. Counts
 show recorded task progress, while `milestoneAcceptanceEstablished` remains
@@ -248,8 +258,31 @@ bash .SYSTEMX/SYSTEMX.sh root request \
 ```
 
 An STask uses `--kind stask --parent RETURNED_REQUEST_ID` with its own title,
-source reference, and stable key. Create/accept the Master Plan's milestone row
-and the canonical task before referencing them in a planning node:
+source reference, and stable key. Declare `M-001` in the selected
+`PLAN/MASTER-PLAN.md` table before creating its canonical task. For example:
+
+```markdown
+| ID | Outcome | Acceptance evidence required | Dependencies | Task IDs |
+| --- | --- | --- | --- | --- |
+| M-001 | Reviewed project baseline | Reproducible setup and retained relevant checks | None | Fill with the returned task ID |
+```
+
+Then create the task **with that same canonical milestone assignment**:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh task-add \
+  --title 'Establish the project baseline' --milestone M-001 \
+  --acceptance 'Setup is reproducible and relevant verification evidence is retained' \
+  --next 'Inspect the actual project setup and required checks'
+```
+
+The following commands assume the returned ID is `TASK-001` in a fresh ledger.
+Use the actual returned ID throughout if it differs. Add that ID to the Master
+Plan row. An existing unassigned task cannot be placed under an `M-001` planning
+node; its canonical milestone must already match. The standard `task-set` command
+does not reassign milestones. Omit milestone ancestry for unassigned work, or
+review a deliberate canonical-record migration while preserving its history.
+Declaring a milestone is not accepting its outcome.
 
 ```bash
 bash .SYSTEMX/SYSTEMX.sh root node \
@@ -285,7 +318,14 @@ bash .SYSTEMX/SYSTEMX.sh root delta --task TASK-001 --layer harness --layer bot
 
 Use `--layer bot` for an actual cloud/bot/provider identity. Repeat `--task` on a
 binding for several existing tasks and `--evidence` on an observation for
-multiple references. The normalized observation states are `pending`, `running`,
+multiple references. The fresh task in the example is still canonical `todo`;
+a real external `running` observation therefore exposes `state_difference`.
+That is a successful report of disagreement, not a command failure. Record the
+actual external state and follow the normal task workflow; do not rewrite a
+canonical state simply to make the delta look aligned. Assessing `bot` without
+a real bot binding likewise reports unmapped work.
+
+The normalized observation states are `pending`, `running`,
 `blocked`, `completed`, `cancelled`, `unknown`, and `unavailable`; preserve the
 original label in `--raw-state`. An optional `--at` supplies an actually observed
 time. Evidence references and revision strings remain caller claims until
@@ -296,8 +336,9 @@ public records.
 
 Some harness plan tools expose an item list without a native revision. Capture
 the actual observed plan snapshot and use a reproducible digest of that
-snapshot when a revision identity is needed. Label it **plan-snapshot digest**,
-retain the capture evidence, and document the normalization used to make the
+snapshot when a revision identity is needed. Label it **plan-snapshot digest**
+(for example `observed-snapshot:sha256:ACTUAL_DIGEST`), retain the capture time,
+scope/tool readback evidence, and document the normalization used to make the
 digest reproducible. A Git commit ID describes source code; it cannot silently
 stand in for the harness plan's version.
 

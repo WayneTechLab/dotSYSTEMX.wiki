@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1).**
+**Current alpha: [1.11.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -161,10 +161,12 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.1**. This release adds optional
-[ROOT rules, planning, and task delta](ROOT-Planning-and-Task-Delta): request
-provenance, a flexible milestone/wave/phase/task outline, bounded tool cards, and
-explicit observations of IDE/harness and optional cloud/bot task lists.
+The current alpha tool is **1.11.0-alpha.2**. This patch strengthens the optional
+[ROOT rules, planning, and task delta](ROOT-Planning-and-Task-Delta) with actual
+UTF-8 output bounds and rejection before record writes. Agent Y's current
+coordination guard reserves ROOT/AUTOBOT records for their owner while retaining
+historical handoffs for inspection. Request provenance, flexible planning,
+bounded tool cards, and observed IDE/harness/cloud-bot mappings remain explicit.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.

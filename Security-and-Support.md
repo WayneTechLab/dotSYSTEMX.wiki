@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.11.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.11.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -47,6 +47,17 @@ checkout, remote repository, branch protection, permitted paths, and task
 authority before a run. Its recorded `agent.y` role and `JOBS.json` state are
 not credentials or a sandbox. An allowed-path contract and isolated worktree
 help detect scope drift but do not revoke the provider's OS/cloud permissions.
+The coordination-path guard includes `.SYSTEMX/ROOT/` and
+`.SYSTEMX/AUTOBOT/`, case-insensitively, in addition to existing canonical
+coordination/secret/Git exclusions. New preparation, the selected job's `run`
+and `pr-ready` actions, and post-run changed-path checks enforce the current
+policy. Earlier jobs validly recorded with those paths remain readable under
+the historical structural rules; their old path/secret/containment checks still
+apply. This compatibility preserves evidence and existing lifecycle inspection
+without allowing protected legacy handoffs to execute or become ready. Do not
+erase or rewrite historical scopes. Shared planning/rules and AUTOBOT reference
+records remain with their authorized coordinator/record owner. The controller
+guard does not create an OS permission boundary.
 For untrusted providers or prompts, run the CLI under a separate OS identity or
 container without controller GitHub credentials or write access to the project's
 `.SYSTEMX` records. The controller cannot undo writes outside the Git worktree

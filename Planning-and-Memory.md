@@ -107,11 +107,14 @@ resume or handoff request from [Prompt cookbook](Prompt-Cookbook).
 
 ## Phases, waves, and knowledge across turns
 
-Phases group kinds of work; milestones define measurable gates; tasks hold
-canonical status; waves select ready, non-conflicting tasks for one execution
-batch. Phases/waves are Master Plan conventions, not new JSON fields or CLI
-commands. Current focus references selected existing tasks. Keep detailed source
-research indexed and load the evidence needed for the active task.
+Milestones define measurable outcomes or gates; a wave groups related phases,
+and a phase holds a coherent task list. Optional groups, subtasks, and single
+actions add detail only where useful. A ready execution batch selects eligible,
+non-conflicting canonical tasks for actual workers; it is separate from the
+planning hierarchy. The optional ROOT `root node` command records that structure
+without adding status fields to `WORK/TASKS.json`. Current focus references
+selected existing tasks. Keep detailed source research indexed and load the
+evidence needed for the active task. See [ROOT planning](ROOT-Planning-and-Task-Delta).
 
 Agent 0 connects this plan to each meaningful work turn, Agent X records the
 time and observed evidence, Agent Y may return a bounded task-selected CLI/PR

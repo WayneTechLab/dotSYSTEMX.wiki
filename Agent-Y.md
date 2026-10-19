@@ -1,11 +1,11 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.11.0-alpha.1
+> **Release status:** Agent Y is included in the current 1.11.0-alpha.2
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/PUBLIC-REVIEW-1.11.0-alpha.1.json)
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/PUBLIC-REVIEW-1.11.0-alpha.2.json)
 identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 
@@ -281,6 +281,17 @@ noninteractive mode, stop and report that limit; do not automatically retry
 with broad all-tools access or silently switch providers.
 The Codex adapter requests a worktree-write scope. Copilot and configured
 adapters do not gain an equivalent operating-system sandbox from Agent Y.
+The coordination-path guard also rejects `.SYSTEMX/ROOT/` and
+`.SYSTEMX/AUTOBOT/` as Agent Y edit scopes, with case-insensitive path comparison.
+New preparation and the selected job's `run` and `pr-ready` actions enforce the
+current guard before side effects; returned changed-path checks remain strict.
+Historical jobs that were valid under the earlier ROOT/AUTOBOT path policy stay
+readable without changing their recorded scope. Inspection, validation, and the
+existing abandonment/cancellation/recovery paths retain their normal lifecycle
+gates. Historical readability does not permit an old protected handoff to run
+or become ready. Preserve its history and review the intended coordination
+change with Agent 0 or the appropriate authorized record owner; do not erase
+the job or silently rewrite its allow list to bypass the refusal.
 Post-run allowed-path checks detect a changed local diff; they cannot reverse
 network calls, external writes, or provider-side effects. Give each provider
 only the host permissions and task resources it needs.

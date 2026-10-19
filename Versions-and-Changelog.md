@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.1** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
+**Current alpha: 1.11.0-alpha.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a1`. `systemx --version` reports the external
+metadata spells this release `1.11.0a2`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,76 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.2 — ROOT output bounds and coordination-path review — 2026-10-19
+
+The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)
+was independently read back through GitHub's API: release **417384748**,
+published **2026-10-19 14:23:57 UTC**, draft=false, prerelease=true,
+immutable=true. All four retained downloads matched the uploaded asset bytes,
+and published API sizes/digests match the release table.
+
+- Measure ROOT packet bounds against the actual final indented UTF-8 CLI output,
+  including scope/limit metadata and newline: 64 KiB for packets, 128 KiB for
+  other ROOT responses. Refuse oversized mutation responses before persisting
+  candidate records; initialization preflights before scaffold/log writes.
+- Extend Agent Y's case-insensitive coordination-path exclusions to
+  `.SYSTEMX/ROOT/` and `.SYSTEMX/AUTOBOT/` for new preparation, selected
+  execution/readiness, and returned-diff checks. Historical scopes remain
+  readable without rewriting their evidence; protected older handoffs cannot
+  run or become ready. Existing inspection/abandonment/cancellation/recovery
+  retains its lifecycle gates. The controller creates no OS sandbox or
+  independent identity boundary.
+- Correct stale wave/phase descriptions, explicit containing-directory
+  prerequisites, ROOT canonical milestone assignment examples, and matching
+  Library API preview/apply arguments. Explain SingleTask/action vocabulary
+  and labeled harness plan-snapshot digests.
+- Preserve the frozen 1.10 infographic edition and historical release evidence;
+  ROOT's current Mermaid/text manual describes newer optional coordination.
+
+Focused Python 3.9 verification passed **77 methods** with no skips/timeouts:
+25 ROOT, 35 runner, 13 workspace, and four Agent Y regression tests. Strict
+validation covers **259 portable files / 163 Markdown documents**.
+The full **Python 3.14** suite completed **306 tests** in 335.899 seconds:
+**301 passed and five case-sensitive-filesystem-only tests were skipped**,
+with no failures or errors. The 77-method Python 3.9 run was targeted coverage,
+not a second full-suite invocation. Do not add overlapping focused/full counts.
+
+Exact-package verification matched all 259 source files. Installed alpha.1 to
+alpha.2 update preserved adopted guides, request/task records, child ROOT, and
+local DATA; selected-runtime output refusal persisted no candidate despite
+retained older outer code. Logged uninstall/restore preserved an **820-file
+synthetic inventory** byte-for-byte. Read-only Codex CLI 0.160.1/Copilot CLI
+1.0.61 help/version and official GitHub CLI flag checks launched no real
+provider and establish no external model/PR/cloud acceptance.
+
+Reviewed source: `22d4a78f628443244b537c6688bb0b5bf0b3e059`. Published
+`main`, `Alpha1`, and the annotated `v1.11.0-alpha.2` tag resolve to that commit.
+The source worktree is clean and the local/upstream pointers match. The
+repository remains public, marked as a template, and GitHub Actions stay disabled.
+The correct explicit codeload SHA-256 pin passed remote first-run installation,
+recorded its pin receipt, and passed validation. An incorrect all-zero pin
+returned exit status 2 before creating `.SYSTEMX`. The published immutable
+prerelease is release **417384748**, published **2026-10-19 14:23:57 UTC**, with
+draft=false, prerelease=true, immutable=true. All four uploaded assets were
+downloaded and compared byte-for-byte, and their published API digests/sizes
+match the retained artifacts.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.2.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/dotSYSTEMX-1.11.0-alpha.2.zip) | 14,505,875 | `f8e54aea7a50ae602069f3e6d1ca24a4a61d9f0e47c6f17868d3d1022bf43e86` |
+| [dotsystemx-1.11.0a2-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/dotsystemx-1.11.0a2-py3-none-any.whl) | 14,535,025 | `4ed629af1d5c23222a147cdbad48ae52a3ca34e6d4d8f7488e7611012b30210c` |
+| [PUBLIC-REVIEW-1.11.0-alpha.2.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/PUBLIC-REVIEW-1.11.0-alpha.2.json) | 4,269 | `650b0308842dbbdcef4cf4fb26a589530b258714a8c36cf857d37dfa53db0fc0` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/SHA256SUMS) | 543 | `aeed0138878bffb2321ff9f42fc58dd9be01f378f306577895b99b7b7768b590` |
+
+The raw GitHub codeload tag ZIP pin is `6ecdd483e9b2cac7d920129be087a2f82cc19dcad9e83de42d80adc656515e43`;
+its byte count is **17,164,422**. All **292 tracked source files** match
+the fresh public tag ZIP byte-for-byte. It is distinct from the folder-only ZIP
+asset and wheel; use the codeload digest for `--archive-sha256`.
+
+[ROOT manual](ROOT-Planning-and-Task-Delta) ·
+[Public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/PUBLIC-REVIEW-1.11.0-alpha.2.json) ·
+[Readiness](Code-Review-and-Readiness).
 
 ## 1.11.0-alpha.1 — Optional ROOT planning and observed task delta — 2026-10-19
 

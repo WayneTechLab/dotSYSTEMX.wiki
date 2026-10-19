@@ -149,15 +149,19 @@ or an automatic endless work loop. [Turn protocol](One-Shot-Project-Guide#6-keep
 
 ![Six waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, and authorized delivery. Agent X records time/evidence; Agent 0 maintains canonical state.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png)
 
-**Text equivalent:** wave 0 researches the brief; wave 1 verifies shared
-foundations/contracts; wave 2 performs independent scoped tasks; wave 3 integrates
-user journeys; wave 4 verifies and reviews; wave 5 delivers within authority and
-checks the actual target. Each transition requires the milestone's evidence.
+**Text equivalent:** this earlier illustration labels six delivery segments as
+“waves”: research the brief, verify foundations/contracts, perform independent
+scoped tasks, integrate user journeys, verify/review, then deliver within
+authority and check the actual target. Each transition requires its agreed
+evidence. The current planning vocabulary uses milestone → wave → phase → task;
+a wave groups related phases, while a ready execution batch contains concurrent
+non-conflicting tasks. The old artwork does not prescribe six levels or counts.
 Agent X records events throughout; Agent 0 owns plan/task consistency. An
-independent wave task may use Agent Y’s selected CLI lane under the same scope,
-concurrency, cost, and acceptance limits as the app’s workers.
+independent eligible task may use Agent Y’s selected CLI lane under the same
+scope, concurrency, cost, and acceptance limits as the app’s workers.
 
-Phases and waves are planning conventions, not extra commands or schema fields.
+Optional ROOT `root node` records planning structure without duplicating
+canonical task state. See [ROOT planning and task delta](ROOT-Planning-and-Task-Delta).
 See the [20-page app walkthrough](One-Shot-Project-Guide) for the route matrix,
 research and execution prompts, acceptance gates, and alternative project types.
 

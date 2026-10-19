@@ -1,6 +1,57 @@
 # Code review and readiness
 
-## Current ROOT planning/runtime review: 1.11.0-alpha.1
+## Current ROOT bounds and coordination-path review: 1.11.0-alpha.2
+
+The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)
+was independently read back through GitHub's API: release **417384748**,
+published **2026-10-19 14:23:57 UTC**, draft=false, prerelease=true,
+immutable=true. All four retained downloads matched the uploaded asset bytes,
+and published API sizes/digests match the release table.
+
+The patch measures ROOT packet/reply bounds against the complete rendered
+UTF-8 output and preflights mutation responses before writes. Agent Y's strict
+coordination guard includes ROOT/AUTOBOT for new preparation and selected
+execution/readiness while preserving original valid historical scopes for
+inspection. Existing non-ROOT path/secret/containment checks remain enforced.
+The public/manual review fixes first-use milestone/CWD prerequisites, matching
+preview/apply kinds, and planning vocabulary without changing graphic editions.
+
+Final **Python 3.9 focused verification passed 77 methods**, without skips or
+timeouts: ROOT 25, runner 35, workspaces 13, and four Agent Y regressions.
+Strict validation covers **259 portable files / 163 Markdown documents**.
+The full **Python 3.14** suite completed **306 tests** in 335.899 seconds:
+**301 passed and five case-sensitive-filesystem-only tests were skipped**,
+with no failures or errors. The 77-method Python 3.9 run was targeted coverage,
+not a second full-suite invocation. Do not add overlapping focused/full counts.
+
+Exact-package checks verified all 259 portable bytes. An installed alpha.1
+project upgraded to alpha.2 while retaining adopted ROOT guides/requests/tasks,
+child ROOT records, and local DATA. The selected new runtime rejects oversized
+output without persisting a candidate even when older root files remain.
+Logged uninstall/restore preserved the observed **820-file synthetic inventory**
+byte-for-byte.
+
+Codex CLI 0.160.1 help and Copilot CLI 1.0.61 version/help, plus official GitHub
+CLI flags, were inspected read-only. These checks launched no real model/provider
+run and establish neither provider/PR/cloud acceptance nor native Windows/Linux
+end-to-end coverage. No new Codex Security plugin scan pass is claimed.
+
+Published `main`, `Alpha1`, and the annotated tag name reviewed source
+`22d4a78f628443244b537c6688bb0b5bf0b3e059`. The source worktree is clean
+and local/upstream pointers match. The public repository remains a template
+with GitHub Actions disabled.
+The correct explicit codeload SHA-256 pin passed remote first-run installation,
+recorded its pin receipt, and passed validation. An incorrect all-zero pin
+returned exit status 2 before creating `.SYSTEMX`. The published immutable
+prerelease is release **417384748**, published **2026-10-19 14:23:57 UTC**, with
+draft=false, prerelease=true, immutable=true. All four uploaded assets were
+downloaded and compared byte-for-byte, and their published API digests/sizes
+match the retained artifacts.
+
+[Versions and changelog](Versions-and-Changelog) ·
+[ROOT manual](ROOT-Planning-and-Task-Delta) · [Agent Y](Agent-Y).
+
+## Historical ROOT planning/runtime review: 1.11.0-alpha.1
 
 The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
 names reviewed source `cc8a43e964716ed7277745c267113f0de6372a70`.

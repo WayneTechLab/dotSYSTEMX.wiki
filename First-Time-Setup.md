@@ -9,7 +9,7 @@ It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
 The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
-do not install or select that version. The commands below target `1.11.0-alpha.1`.
+do not install or select that version. The commands below target `1.11.0-alpha.2`.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -47,7 +47,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.1"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.2"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -55,7 +55,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.2"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -121,6 +121,22 @@ The ordinary `install` command remains available when you want only the managed
 folder without configuration initialization. Both workflows use the same defaults.
 
 ## 4. Record this project's actual facts
+
+The preceding `--target` commands do not change the shell's working directory.
+Before editing relative paths or using the local launchers below, enter the
+**same containing project directory** that you installed:
+
+```bash
+cd "/path/to/project"
+```
+
+```powershell
+Set-Location -LiteralPath 'C:\path\to\project'
+```
+
+Replace these example paths with your actual target. From another directory,
+keep using `systemx run --target ACTUAL_PROJECT --offline -- COMMAND` instead of
+a relative `.SYSTEMX` launcher. Confirm the target before applying task changes.
 
 - Fill `.SYSTEMX/GLOBAL/CONTEXT.md` with purpose, constraints, accepted sources,
   terminology, and privacy boundaries for this project.
@@ -227,7 +243,7 @@ writer, actual access, selected version, and persistence before the first task.
 
 ## Optional Tier 2 and local DATA setup
 
-After selecting compatible **1.11.0-alpha.1** defaults, preview optional
+After selecting compatible **1.11.0-alpha.2** defaults, preview optional
 [AUTOBOT/Agent Alpha setup](AUTOBOT-and-Agent-Alpha) in the intended root or
 child, then explicitly apply it if needed. Alpha activation is separate from
 X/Y/Z `roles-init`. Populate only known project facts and retain existing bytes.

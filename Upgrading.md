@@ -202,3 +202,21 @@ reset to the new seeds. Optional `agent.a` activation is explicit and separate
 from X/Y/Z. Child panel/DATA initialization is selected and additive. Older
 runners cannot interpret a newly activated reserved role; keep compatible
 defaults selected or recover through a reviewed backup/migration.
+
+
+## Agent Y coordination-path policy compatibility
+
+The ROOT/AUTOBOT coordination guard reserves `.SYSTEMX/ROOT/` and
+`.SYSTEMX/AUTOBOT/` for their authorized record owner. New preparation, an
+existing selected job's `run` and `pr-ready`, and returned-diff checks enforce
+that policy before the relevant side effect.
+
+An earlier valid job can retain its original protected scope for historical
+inspection. List/show/validate and the existing abandonment, cancellation, and
+recovery flows remain available under their normal lifecycle gates; historical
+readability does not authorize execution or readiness. Other path, secret, and
+containment guards still apply. Preserve the complete job and task evidence.
+Do not erase history, split the ledger, or silently rewrite old allowed paths
+to make an action pass. Review the intended coordination change with Agent 0
+or its authorized owner, then choose the next bounded action explicitly.
+See [Agent Y](Agent-Y) and [Security and support](Security-and-Support).

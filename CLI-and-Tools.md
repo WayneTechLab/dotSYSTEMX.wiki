@@ -211,3 +211,10 @@ The report defaults to ten tasks and exposes selection coverage/truncation; its
 optional `--limit` maximum is 100. `root packet` supplies a bounded selected-work
 handoff of at most ten tasks and 64 KiB. Mapped external-item state/freshness is
 checked across all its bound tasks, including members outside that selection.
+
+The **1.11.0-alpha.2** patch checks ROOT limits against the final rendered UTF-8
+response before persistence, rather than a smaller intermediate representation.
+Agent Y's ROOT/AUTOBOT coordination guard preserves historical handoff scopes
+for inspection while blocking protected legacy jobs from execution/readiness.
+See [ROOT output limits](ROOT-Planning-and-Task-Delta) and
+[Agent Y migration](Upgrading#agent-y-coordination-path-policy-compatibility).
