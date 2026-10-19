@@ -1,8 +1,9 @@
 # Visual Guide
 
 The current **[four-part 4K field guide](Four-Part-System-Infographic)** shows
-Agent 0/X/Y/Z, AGENTA and all ten AUTOBOTS, DATA, CLI/tooling, and named
-`.SYSTEMXP` projects together. One overview page is followed by three detailed
+ROOT internal rules/planning, canonical task and harness/optional-bot TODO
+observations, Agent 0/X/Y/Z, AGENTA and all ten AUTOBOTS, DATA, CLI/tooling, and
+named `.SYSTEMXP` projects together. One overview page is followed by three detailed
 pages. The diagrams below add text and record-flow explanations. Arrows describe
 responsibilities and evidence flow; opening an image does not start a worker or
 install transport. Use the exact command manuals for syntax and permissions.
@@ -55,9 +56,9 @@ See [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) and
 
 ## Full-system overview
 
-[![One selected .SYSTEMX or named .SYSTEMXP scope connects Global context, Master Plan, task ledger and memory; Agent 0 coordinates work, X records events and time, Y carries optional external CLI tasks, Z reviews evidence, and AGENTA selects from all ten AUTOBOT specialists. DATA stores local payloads under default Git-ignore rules.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
 [Read all four pages and their text equivalents](Four-Part-System-Infographic).
 The overview connects one explicit scope, Global context, Master Plan, canonical
@@ -67,9 +68,9 @@ need not carry every implementation limit in small type.
 
 | Detail page | What it explains |
 | --- | --- |
-| [2. Agent coordination and CLI tooling](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling) | Bounded task assignment, app workers versus external CLI, actual checks, X evidence, Z review, acceptance and checkpoint |
-| [3. AGENTA and the ten AUTOBOTS](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) | Exact files, specialist responsibilities, selected requests, fingerprints, result reuse, context bounds and authority |
-| [4. DATA and named project scopes](Four-Part-System-Infographic#page-4--data-and-named-project-scopes) | Eight payload folders, tracked scaffold policy, audit limits, explicit root/child routing, versions and recovery |
+| [2. Agent coordination and TODO reconciliation](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling) | Bounded task assignment, app workers versus external CLI, actual checks, X evidence, Z review, acceptance and checkpoint |
+| [3. ROOT planning, AGENTA, and ten AUTOBOTS](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) | Exact files, specialist responsibilities, selected requests, fingerprints, result reuse, context bounds and authority |
+| [4. Scoped ROOT, DATA, and the toolchain](Four-Part-System-Infographic#page-4--data-and-named-project-scopes) | Eight payload folders, tracked scaffold policy, audit limits, explicit root/child routing, versions and recovery |
 
 **Text equivalent:** Agent 0 owns the plan, integration, canonical task ledger,
 and acceptance within user authority. The harness supplies running agents and
@@ -91,7 +92,8 @@ links exact-byte metadata, native/export dimensions, and prompts. The images are
 The [alpha.5 4K poster](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
 and its [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Reference/cli-projects.md)
 remain available as a frozen Agent 0/X/Y/Z CLI/`.SYSTEMXP` baseline. The new
-four-part guide replaces it as the current overview and adds Tier 2. Additive
+four-part guide replaces it as the current overview and includes ROOT and
+observed task-list reconciliation alongside Tier 2. Additive
 updates preserve older local media; they never delete an existing file merely
 because the latest template uses a different image name. The optional sibling
 `.systemx → .SYSTEMX` alias remains distinct from the internal `.SYSTEMX/.systemx/`
@@ -257,13 +259,14 @@ text equivalents. Three focused workflow diagrams retain their examined
 Agent 0/X/Y/Z baseline as editable Mermaid sources, PNG previews and SVG exports
 in the repository's [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
 The live Tier 2 and scope diagrams on this page show Agent Alpha/AUTOBOT/DATA;
-the four-page series combines those responsibilities in the current overview.
+the refreshed four-page series combines those responsibilities with ROOT
+planning/rules and observed harness/optional-bot task-list reconciliation.
 The earlier full-system poster, six-step illustration, four environment cards,
 and white paper retain their historical baselines.
 
 | Diagram | Source / explanation | Export |
 | --- | --- | --- |
-| Current four-part system field guide | [Four pages, accessible detail and provenance](Four-Part-System-Infographic) | [Overview](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Agent coordination](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [AUTOBOT panel](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [DATA/projects](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) |
+| Current four-part system field guide | [Four pages, accessible detail and provenance](Four-Part-System-Infographic) | [Overview](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Agent coordination](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [AUTOBOT panel](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [DATA/projects](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) |
 | Shared-context coordination, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png) |
 | Project waves, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png) |
 | Shared workspace, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png) |
@@ -310,6 +313,10 @@ has no merge command. Readback and recovery details are in [Agent Y](Agent-Y).
 
 The optional [ROOT guide](ROOT-Planning-and-Task-Delta) includes editable Mermaid
 views of originating/delegated requests, the flexible milestone/wave/phase/task
-structure, and many-to-many observed harness/cloud mappings. These supplement
-the versioned four-page artwork without changing its baseline. Canonical task
-status remains in `WORK/TASKS.json`; local observations are not live connections.
+structure, and many-to-many observed harness/cloud mappings. These complement
+the refreshed ROOT-aware four-page artwork. Canonical task status remains in
+`WORK/TASKS.json`; local observations are not live connections. The delta is
+read-only; Agent 0 reconciles through actual authorized tools and retains
+external readback. One item may cover several scoped task IDs, and optional bot
+assessment requires a real bot mapping. Completed execution never means
+automatic task acceptance.

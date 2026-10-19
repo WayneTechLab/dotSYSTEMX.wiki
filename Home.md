@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2).**
+**Current alpha: [1.11.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -23,14 +23,15 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 ## The complete system at a glance
 
-[![One selected .SYSTEMX or named .SYSTEMXP scope connects Global context, Master Plan, task ledger and memory; Agent 0 coordinates work, X records events and time, Y carries optional external CLI tasks, Z reviews evidence, and AGENTA selects from all ten AUTOBOT specialists. DATA stores local payloads under default Git-ignore rules.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
 The **[four-part 4K field guide](Four-Part-System-Infographic)** starts with one
 complete overview, then gives three detailed pages for Agent 0/X/Y/Z and CLI
 coordination, AGENTA with all ten AUTOBOTS, and DATA with named `.SYSTEMXP`
-projects. Each page has a separate full-size download and accessible text.
+projects. The refreshed artwork now includes ROOT internal rules/planning and
+SYSTEMX/harness/optional-bot TODO observations and reconciliation. Each page has a separate full-size download and accessible text.
 The panel connects shared context, plan, tasks, evidence, tools, and scoped memory.
 
 Agent 0 retains task acceptance. Agent X records events/time, Agent Y carries an
@@ -47,7 +48,8 @@ Use [CLI and Tools](CLI-and-Tools) to select the command, defaults, and scope.
 
 [Four environment cards](Use-Case-Infographics) cover ChatGPT + Drive,
 Codex + GitHub, Dots / Codex Cloud, and a local CLI. Their earlier artwork retains
-its stated baseline; the new four-part field guide depicts the complete Tier 2.
+its stated baseline; the refreshed four-part field guide includes ROOT together
+with the Tier 2 panel and existing agent/tooling boundaries.
 
 ## 1. Understand the working model
 
@@ -161,18 +163,20 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.2**. This patch strengthens the optional
-[ROOT rules, planning, and task delta](ROOT-Planning-and-Task-Delta) with actual
-UTF-8 output bounds and rejection before record writes. Agent Y's current
-coordination guard reserves ROOT/AUTOBOT records for their owner while retaining
-historical handoffs for inspection. Request provenance, flexible planning,
-bounded tool cards, and observed IDE/harness/cloud-bot mappings remain explicit.
+The current alpha tool is **1.11.0-alpha.3**. This media/manual release refreshes
+all four 4K field-guide pages to depict ROOT internal rules/planning, canonical
+SYSTEMX tasks, and observed harness/optional-bot TODO reconciliation alongside
+the existing agents, AUTOBOTS, DATA, and project scopes. Runtime behavior
+retains the reviewed alpha.2 contract.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
 
-The existing [four-page 4K field guide](Four-Part-System-Infographic) keeps its
-1.10 media edition; the ROOT manual adds current Mermaid diagrams and examples.
+The refreshed [four-page 4K field guide](Four-Part-System-Infographic) now depicts
+ROOT, `SX-RULES.md`, `SX-MILESTONE.md`, and observed task-list reconciliation
+alongside the existing agents, AUTOBOTS, DATA, and named projects. The
+[ROOT manual](ROOT-Planning-and-Task-Delta) supplies current Mermaid diagrams
+and exact examples.
 Agent 0 retains acceptance, X records events/time, Y carries an optional CLI/PR
 handoff, Z reviews evidence, and AGENTA supplies selected specialist context
 without extra checking loops. Exact release IDs, downloads, validation evidence,

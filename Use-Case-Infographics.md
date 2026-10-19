@@ -7,7 +7,8 @@ execution environment. Pick the card matching where the tools actually run.
 These four environment cards retain their historical Agent 0/X/Z artwork.
 For the complete current structure, use the separate **[four-part system
 infographic](Four-Part-System-Infographic)**: overview, agent/CLI coordination,
-AGENTA plus ten AUTOBOTS, and DATA with named `.SYSTEMXP` scopes. The environment
+ROOT planning/rules and observed task-list reconciliation, AGENTA plus ten
+AUTOBOTS, and DATA with named `.SYSTEMXP` scopes. The environment
 cards below remain useful execution examples; they are not the new four-page
 system series. Their text applies the current role boundaries to each environment.
 No illustration establishes a live CLI/PR run.
@@ -233,7 +234,10 @@ The four environment cards retain their examined baseline. The current
 Design/Soul/Memory/Rules/Research/Brand/Media/Tokens/Data/Archive detail for
 1.10.0-alpha.2. Select only relevant specialists in the explicit root/child,
 reuse unchanged result/evidence, and keep private/large payloads in
-[DATA](Local-DATA-Storage). Git-ignore does not prevent a Drive, cloud snapshot,
+[DATA](Local-DATA-Storage). The refreshed system artwork also includes ROOT
+internal rules/planning and observed TODO mappings. Its delta compares retained
+scoped observations; actual synchronization needs authorized tools and readback.
+Git-ignore does not prevent a Drive, cloud snapshot,
 chat attachment, or whole-folder copy from including local payloads; review
 transport content and destination permissions. No environment gets an automatic
 bot, hidden memory transfer, sync service, or extra worker budget from this tier.

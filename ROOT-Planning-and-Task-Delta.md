@@ -6,10 +6,10 @@ one project spans several execution surfaces or needs more planning detail than
 a milestone table. A small task can continue using the existing Master Plan and
 `WORK/TASKS.json` alone.
 
-This guide describes the published **[1.11.0-alpha.2 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)**.
+This guide describes the published **[1.11.0-alpha.3 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)**.
 Use a reviewed compatible selection; the wiki can describe features newer than
-your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.2/.SYSTEMX/ROOT/SX-RULES.md)
-and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.2/.SYSTEMX/ROOT/SX-MILESTONE.md)
+your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/ROOT/SX-RULES.md)
+and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/ROOT/SX-MILESTONE.md)
 are the fixed portable guides for that release. See
 [Versions and changelog](Versions-and-Changelog) for verification and publication evidence.
 
@@ -442,3 +442,16 @@ entire planning tree is not required context for every turn.
 [One-shot project guide](One-Shot-Project-Guide) ·
 [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots) ·
 [CLI and Tools](CLI-and-Tools)
+
+
+## ROOT in the four-part 4K field guide
+
+The refreshed [four-part infographic](Four-Part-System-Infographic) shows this
+layer together with Agent 0/X/Y/Z, AGENTA, all ten AUTOBOTS, DATA, and named
+`.SYSTEMXP` scopes. The overview identifies internal rules/planning and the three
+task surfaces; the detailed pages trace selected evidence and context routing.
+Read the accompanying text for exact file paths and limits. The pictures show a
+coordination workflow: local observations → read-only delta → Agent 0's
+authorized tool action → external readback. They do not install an IDE/cloud
+connector, synchronize TODOs in the background, or accept a task because an
+external item reports completed.

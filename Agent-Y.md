@@ -1,11 +1,11 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.11.0-alpha.2
+> **Release status:** Agent Y is included in the current 1.11.0-alpha.3
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.2/PUBLIC-REVIEW-1.11.0-alpha.2.json)
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/PUBLIC-REVIEW-1.11.0-alpha.3.json)
 identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 
@@ -424,13 +424,14 @@ reviewed changes. See [shared workspaces](Shared-Workspaces-Cloud-and-Bots),
 
 ## See Agent Y in the complete system
 
-[![Agent 0 coordinates scoped app workers or Agent Y's separate external CLI. Project checks produce evidence; Agent X records actual time, Agent Z reviews, and Agent 0/user accepts. AGENTA supplies selected AUTOBOT context.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+[![Agent 0 uses ROOT internal rules/planning, canonical task IDs and observed harness or optional bot TODOs to coordinate scoped app workers or Agent Y CLI. Read-only delta informs authorized reconciliation/readback; X records events, Z reviews, AGENTA supplies selected context, and Agent 0/user accepts.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
 
 [Page 2 of the four-part field guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
 shows Agent Y beside the other execution and review responsibilities. The
 [overview](Four-Part-System-Infographic#page-1--full-system-overview) connects
-the lane to Global context, Master Plan, canonical work, AGENTA/AUTOBOT, DATA,
-and named `.SYSTEMXP` children. A diagram is a record/authority map; actual
+the lane to Global context, Master Plan, ROOT internal rules/planning, canonical
+work, observed harness/optional-bot TODOs, AGENTA/AUTOBOT, DATA, and named
+`.SYSTEMXP` children. A diagram is a record/authority map; actual
 provider, GitHub and cloud access come from the authorized host tools.
 
 | Decision | Required task and remote facts | Result |

@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)
+**Current alpha: 1.11.0-alpha.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a2`. `systemx --version` reports the external
+metadata spells this release `1.11.0a3`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,78 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.3 — ROOT-aware four-page 4K field guide — 2026-10-19
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
+was independently read back through GitHub's API: release **417770466**,
+published **2026-10-19 21:24:51 UTC**, draft=false, prerelease=true,
+immutable=true. Its target is reviewed source
+`e9428deef7175737e2a0151d8512d8e60d26fa65`.
+
+- Refresh all four 3840 × 2160 field-guide pages: overview; agent coordination
+  and CLI tooling; AGENTA and all ten AUTOBOT functions; DATA and named projects.
+  The new artwork incorporates ROOT, `SX-RULES.md`, `SX-MILESTONE.md`, and
+  canonical/harness/optional-bot TODO observations and reconciliation.
+- Keep `WORK/TASKS.json` as the only canonical task state/acceptance authority.
+  ROOT mirrors retain scoped many-to-many item observations; `root delta` is
+  read-only. Agent 0 uses actual authorized tools and external readback to
+  reconcile the affected surface. Completed execution never auto-accepts work.
+- Update media metadata, prompts, accessible explanations, README/wiki embeds,
+  and exact release links. Current graphics use the same four canonical names;
+  historical 1.10 artwork stays at its immutable release. Additive installed
+  updates preserve existing local image files and adopted project records.
+- Runtime behavior remains the reviewed **1.11.0-alpha.2** contract. Prior
+  full-suite/runtime evidence remains historical, with media-release checks
+  documented separately rather than presented as a fresh full-suite run.
+
+Strict template/distribution validation passed on **Python 3.9 and 3.14** for
+**259 portable files / 163 Markdown documents**. An independent focused ROOT
+suite passed **25 tests**. The folder ZIP and wheel matched all 259 portable
+source files byte-for-byte. Fresh installed-wheel first-run preview/apply and
+validation passed.
+
+An installed alpha.2 project upgraded to alpha.3 through preview/apply and
+validation. **Ten checked existing files** retained exact bytes: four earlier
+local graphics, an owner file, a DATA payload, ROOT PLAN/MIRRORS, TASKS, and
+project memory. The selected new defaults cache contained all four refreshed
+image bytes. Additive update preserves old root image files; select the new
+release snapshot or versioned public links to view the refreshed edition.
+
+Reviewed source: `e9428deef7175737e2a0151d8512d8e60d26fa65`.
+At publication, `main`, `Alpha1`, and the annotated `v1.11.0-alpha.3` tag
+resolved to the reviewed source. The source worktree was clean with local and
+upstream pointers matching; GitHub Actions remained disabled. All four draft
+assets were downloaded and compared byte-for-byte before publication. The live
+release API confirmed **417770466**, draft=false, prerelease=true, immutable=true,
+published **2026-10-19 21:24:51 UTC**, and all four exact asset sizes/digests.
+
+The installed wheel passed exact-SHA-pinned remote first-run and validation.
+A wrong all-zero pin returned exit 2 before `.SYSTEMX` creation and preserved
+the existing owner marker. The exact codeload ZIP is a separate byte stream
+from the folder-only release asset; use its digest for `--archive-sha256`.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.3.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/dotSYSTEMX-1.11.0-alpha.3.zip) | 14,909,411 | `ddc466e5c366728557bd068c17b34e0bd86c25fb6b93bba3869c10b0523e7acd` |
+| [dotsystemx-1.11.0a3-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/dotsystemx-1.11.0a3-py3-none-any.whl) | 14,939,095 | `53a3f26298199773e8990e7cf7ff7cedb82fd1b50f7ad33c4dad614e0cebf01d` |
+| [PUBLIC-REVIEW-1.11.0-alpha.3.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/PUBLIC-REVIEW-1.11.0-alpha.3.json) | 11,651 | `37b30335704f0171cc92cd78c546e4ea42aa12268e780e7380879de4ae34c5bd` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/SHA256SUMS) | 445 | `74a3c22b5e3da130e165edeb38b5bd907660ded0fa96d06a2c10c95689c90226` |
+
+The exact codeload tag ZIP pin is `a4ab3e9c52f369620eaa9a6a6eb1eeb9a8b0ca899bb7793b6edb3b118fdbab1f`;
+its size is **17,569,178 bytes**. All **292 tracked repository files** matched
+the downloaded tag ZIP byte-for-byte, and a second normal-URL fetch had the same
+digest. It is a different stream from the folder-only release ZIP and wheel;
+use the codeload digest for `--archive-sha256`.
+
+Installed-wheel remote first-run and validation passed with the exact pin.
+A wrong all-zero SHA-256 returned exit 2 before `.SYSTEMX` creation, while
+retaining the target's existing owner marker.
+
+[Four-part field guide](Four-Part-System-Infographic) ·
+[ROOT manual](ROOT-Planning-and-Task-Delta) ·
+[Public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/PUBLIC-REVIEW-1.11.0-alpha.3.json) ·
+[Readiness](Code-Review-and-Readiness).
 
 ## 1.11.0-alpha.2 — ROOT output bounds and coordination-path review — 2026-10-19
 

@@ -5,27 +5,35 @@ one full-system overview followed by three detailed views. Read page 1 for the
 connections, then pages 2–4 for execution, reference routing, and storage/scope
 boundaries. Click any image to open its full-size export.
 
-The diagrams describe the **1.10.0-alpha.2 feature contract**, published as a
-media/manual update with **1.10.0-alpha.3**. A diagram is a navigation aid, not
+The refreshed edition depicts the **1.11.0-alpha.2 feature contract**, including
+ROOT planning/rules and observed task-list reconciliation, for the
+**1.11.0-alpha.3 media/manual release**. A diagram is a navigation aid, not
 proof of a running worker, a permission grant, or a deployed application.
 [First-time setup](First-Time-Setup) explains installation before use.
 
 | Page | Read it to answer |
 | --- | --- |
-| [1. Full-system overview](#page-1--full-system-overview) | How do Agent 0/X/Y/Z, AGENTA, all ten AUTOBOTS, DATA and `.SYSTEMXP` connect? |
-| [2. Agent coordination and CLI tooling](#page-2--agent-coordination-and-cli-tooling) | Who assigns, executes, verifies, reviews, accepts and records a task? |
-| [3. AGENTA and the ten AUTOBOTS](#page-3--agenta-and-the-ten-autobots) | How does an on-demand detail request select specialists and reuse results? |
-| [4. DATA and named project scopes](#page-4--data-and-named-project-scopes) | Where do private/large payloads go, and how do multiple projects stay separate? |
+| [1. Full-system overview](#page-1--full-system-overview) | How do ROOT, task-list observations, Agent 0/X/Y/Z, AGENTA, all ten AUTOBOTS, DATA, and `.SYSTEMXP` connect? |
+| [2. Agent coordination and CLI tooling](#page-2--agent-coordination-and-cli-tooling) | Who assigns/executes/reviews a task, compares external TODO observations, and reconciles through authorized tools plus readback? |
+| [3. AGENTA and the ten AUTOBOTS](#page-3--agenta-and-the-ten-autobots) | How do selected specialist references and ROOT internal rules support the task without creating a second backlog? |
+| [4. DATA and named project scopes](#page-4--data-and-named-project-scopes) | Where do private payloads go, and how do each project’s ROOT, canonical tasks, and external mappings stay separate? |
 
 ## Page 1 — Full-system overview
 
-[![One selected .SYSTEMX or named .SYSTEMXP scope connects Global context, Master Plan, task ledger and memory; Agent 0 coordinates work, X records events and time, Y carries optional external CLI tasks, Z reviews evidence, and AGENTA selects from all ten AUTOBOT specialists. DATA stores local payloads under default Git-ignore rules.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+**Current artwork:** Complete system with ROOT.
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
 **Text equivalent:** start with one authorized objective in one explicit scope.
 Global context and the Master Plan define accepted purpose and outcomes;
-`WORK/TASKS.json` owns task status and evidence. Agent 0 routes work, integrates
+`WORK/TASKS.json` owns task status and evidence. Optional `ROOT/SX-RULES.md`
+defines internal coordination conventions, `ROOT/SX-MILESTONE.md` explains
+planning/tool cards, `ROOT/PLAN.json` holds request/structure references, and
+`ROOT/MIRRORS.json` retains external bindings/observations/cards. These records
+link the selected task ledger to IDE/harness and optional cloud/bot task items
+without duplicating canonical status. Agent 0 routes work, integrates
 results, and retains acceptance with the user. The harness supplies real tools,
 processes, permissions, and native workers. Agent X records actual events/time;
 Agent Y carries a bounded task through one selected installed external CLI;
@@ -37,17 +45,33 @@ Named `.SYSTEMXP` children share outer tools while retaining separate records.
 Useful detail remains in its canonical home. `CURRENT.md` and the six work-state
 views are generated from task/focus records; Memory and Archive do not create
 competing status lists. Select only the context needed for the current task.
+The IDE and an optional bot keep their actual external task lists; ROOT retains
+observations and a read-only delta. Agent 0 uses authorized tools to reconcile
+the affected surface, reads back the result, and records the observation.
+Provider completion does not accept a canonical task.
+[ROOT planning and task delta](ROOT-Planning-and-Task-Delta) ·
 [Planning and memory](Planning-and-Memory) · [Task workflow](Task-Workflow) ·
 [Standard format](Standard-Format) · [System MAP](System-MAP).
 
 ## Page 2 — Agent coordination and CLI tooling
 
-[![A bounded task moves from authorized objective through Agent 0 planning, app-native workers or Agent Y external CLI, independent project verification, Agent X event evidence, Agent Z fixed review, and Agent 0 or user acceptance and checkpoint. Agent Alpha supplies only requested reference detail.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+**Current artwork:** Three TODO surfaces, one task authority.
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+[![Agent 0 connects ROOT rules/planning to canonical tasks, authorized app or Agent Y CLI execution, X event evidence, Z review and acceptance. Retained harness and optional bot observations feed read-only delta; actual authorized tools and readback reconcile the selected scope.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
 
-**Text equivalent:** Agent 0 turns the accepted brief into phases, milestones,
-and bounded tasks. Each assignment identifies its scope, task ID, source
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+
+**Text equivalent:** three surfaces meet through scoped task-ID bindings:
+canonical `WORK/TASKS.json`, an actual IDE/harness plan snapshot, and an optional
+bot/run snapshot. ROOT retains raw/normalized states, observation/recording time,
+source revision, evidence, and canonical fingerprints. Revisions remain
+caller-supplied claims. Agent 0 selects affected tasks, reads actual external
+state, retains a snapshot, runs read-only delta, reconciles through authorized
+tools, reads back the result, and checkpoints.
+
+Agent 0 also connects the originating request to a milestone, related
+waves/phases, and bounded canonical tasks. Optional hierarchy levels are
+expanded only where useful; fixed counts are not required. Each assignment identifies its scope, task ID, source
 revision, permitted files, dependency boundary, acceptance evidence, budget,
 and return format. Independent tasks may use authorized app/IDE workers or an
 explicitly selected Agent Y CLI lane. The two execution lanes need separate
@@ -55,12 +79,13 @@ write scopes; a CLI role is not another invisible app subagent.
 
 | Role or tool | Responsibility and boundary |
 | --- | --- |
-| Agent 0 | Maintain the selected plan and canonical task ledger, assign bounded work, integrate, and accept within user authority. |
+| Agent 0 | Maintain plan/tasks, select bounded work, examine task delta, reconcile through authorized real tools and readback, and retain acceptance. |
 | App / IDE workers | Execute scoped work with tools and permissions actually supplied by the harness; return changes and original evidence. |
 | Agent X | Record events, actors, occurrence times, attempts, revisions, evidence, and due items. External tools execute schedules. |
 | Agent Y | Use one task-selected, already installed CLI provider and isolated Git scope; return its commit/worktree and optional opted-in draft PR. |
 | Agent Z | Review the fixed policy of 10 categories × 10 questions; preserve unknowns and evidence. A score does not accept a task. |
 | Agent Alpha / AGENTA | Select relevant AUTOBOT reference material and retain bounded request/result pointers. It does not execute the task. |
+| ROOT tools | Save scoped request/structure/card references and external observations; compare retained snapshots without contacting or updating a harness/bot. |
 | Management CLI / local launcher | Select defaults, installation or root/child records, and explicit commands; it does not install a model provider. |
 | Configured project tools | Run actual check/dev/build/deploy commands when configured and authorized, retaining real exit status and evidence. |
 
@@ -71,18 +96,37 @@ runs independent project checks before acceptance and retains a precise remainin
 delta when criteria are unmet. Save reviewed facts and a checkpoint; do not repeat
 unchanged reviews or open a new work loop merely because an event was recorded.
 
+Three task surfaces need mapped agreement about the same work, rather than
+equal row counts: canonical SYSTEMX tasks, actual harness items, and optional
+bot/provider items. One item may map several tasks; one task may have several
+attempts. The delta compares the aggregate state and fingerprints of all bound
+tasks, including members outside the selected output. It reports unmapped,
+unavailable, unverified, stale, or divergent observations. Default assessment
+is harness-only; explicitly include a bot layer when one is actually used.
+
 [Agent 0 and subagents](Agent-0-and-Subagents) · [Agent X](Agent-X) ·
 [Agent Y](Agent-Y) · [Agent Z](Agent-Z) · [CLI and Tools](CLI-and-Tools) ·
 [Evidence and acceptance](Evidence-and-Acceptance).
 
 ## Page 3 — AGENTA and the ten AUTOBOTS
 
-[![Agent Alpha routes selected reference requests to Design, Soul, Memory, Rules, Research, Brand, Media, Tokens, Data and Archive. The request fingerprint reuses matching completed work; changed inputs justify a new bounded request. Specialist records do not launch models or own task acceptance.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
+**Current artwork:** ROOT planning and on-demand specialists.
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
+[![AGENTA routes selected reference requests to all ten named AUTOBOT functions. ROOT internal rules and milestone/tool-card references support the canonical task; Rules.MD holds selected project policy. Fingerprints reuse matching results without launching every specialist or creating a second TODO authority.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
 
-**Text equivalent:** Agent 0, X, Y, Z, or an explicitly configured Tools step
-submits a scoped purpose and input revision to Agent Alpha. Alpha selects only
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
+
+**Text equivalent:** ROOT defines internal rules and the planning/tool-card
+vocabulary below actual user and host instructions. `PLAN.json` links RTask
+origin and bounded STask child/follow-up/delegation provenance to structural
+nodes. The flexible outline is milestone → wave → phase → optional group →
+task → optional subtask → single action; task status remains canonical.
+`MIRRORS.json` retains bounded tool cards and observations. A saved card
+describes a call; actual authorized harness tools perform it. ROOT packets allow
+at most ten selected tasks and 64 KiB; other responses allow 128 KiB.
+
+Agent 0, X, Y, Z, or an explicitly configured Tools step submits a scoped purpose
+and input revision to Agent Alpha. Alpha selects only
 the necessary fixed slots; the coordinator is **outside the ten-specialist
 limit**. Exact file names, including uppercase `.MD`, are part of the format.
 
@@ -118,20 +162,31 @@ file edits, or model calls through the available harness. Rules and imported
 research remain lower-authority project data; caller labels are attribution,
 not authentication. Request completion never changes task acceptance.
 
+`ROOT/SX-RULES.md` governs internal coordination conventions; the selected
+`Rules.MD` specialist holds project/policy reference detail. Link the applicable
+source and scope rather than copying every rule or task status into both. ROOT
+planning/tool cards may request relevant context, and Agent Alpha reuses matching
+results with their original evidence time. Neither layer automatically calls
+all specialists, runs a review, or creates another TODO authority.
+
 [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) contains activation,
 request, completion, reuse, and child-scope command examples.
 
 ## Page 4 — DATA and named project scopes
 
-[![One outer .SYSTEMX shares selected tools and defaults with named Projects/Project-A/.SYSTEMXP and Project-B/.SYSTEMXP record scopes. Root and children retain separate plans, tasks, memory and optional AUTOBOT panels and DATA. DATA has TEMP, LARGE, IMPORTS, RESEARCH, ASSETS, EXPORTS, CACHE and ARCHIVE folders.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
+**Current artwork:** Scoped ROOT, DATA and the toolchain.
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
+[![One outer .SYSTEMX shares reviewed tools with named Project-A and Project-B .SYSTEMXP scopes. Each selected scope keeps separate ROOT rules/planning, canonical tasks, harness and optional bot observations, memory, AUTOBOTS and DATA. Eight local payload folders use default Git-ignore rules; real transport needs authorized tools and readback.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
+
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
 
 **Text equivalent:** one outer installation provides selected standards, tooling,
 version policy, and a registry. Explicitly select the root or one named child:
 `.SYSTEMX/Projects/Project-A/.SYSTEMXP`. Project B has its own named child path.
 Each owns separate context, plan, task ledger, focus, memory, and optional role,
-AUTOBOT and DATA records. Children do not inherit parent/sibling private facts,
+AUTOBOT, ROOT, and DATA records. Each initialized ROOT layer has its own
+`SX-RULES.md`, `SX-MILESTONE.md`, `PLAN.json`, and `MIRRORS.json`. Task IDs and
+external bindings are local to that selected scope. Children do not inherit parent/sibling private facts,
 request results, brand, or payloads. Do not create nested `.SYSTEMX`, a nameless
 `Projects/.SYSTEMXP`, a second manager, or recursive child Projects trees.
 
@@ -158,6 +213,9 @@ A named source URL describes a location; it does not grant access or transport
 bytes. Git/Drive/cloud connectors need real authorized access, one record writer,
 conflict handling, saved revisions and readback. Child setup and updates add
 missing scaffolds without replacing adopted records or deleting local folders.
+A cloud/chat URL provides a pointer; saved observations are not a live connector.
+Use real authorized transport and readback to carry records between hosts, then
+resolve the selected scope’s delta without merging unrelated project ledgers.
 TEMP/CACHE names authorize no cleanup. Whole-install uninstall/restore includes
 local DATA and the Projects tree in the reviewed external backup, so stop writers
 and inspect the preview before a lifecycle change.
@@ -168,39 +226,44 @@ and inspect the preview before a lifecycle change.
 
 ## Export provenance and reading limits
 
-The built-in imagegen native outputs are **1672 × 941** pixels. The selected
-outputs were resized with **macOS `sips` to 3840 × 2160 and JPEG quality 85**.
-No native detail is created by that export; native dimensions are recorded
-separately from the 4K canvas. All four final images were visually reviewed
-against the source contracts.
+The four selected native imagegen outputs are **1672 × 941 pixels**. Their
+shipped **3840 × 2160 JPEG** exports use **macOS `sips`, JPEG quality 85**.
+They are **upscaled**: the 4K canvas adds pixels without creating native detail.
+Only the selected 4K exports ship; original native dimensions and exact-byte
+fingerprints remain in metadata. Final technical/visual review checked the
+ROOT paths, five role boundaries, ten specialist slots, independent child
+records, observed task mappings, read-only delta, and authorized readback.
+Generation and targeted technical edits are retained in the prompt record.
 
-The four JPEG outputs are linked to the fixed `v1.10.0-alpha.3` tag so this
-manual's illustrations can be reproduced. **4K describes the 3840 × 2160 export
-canvas; resizing does not create native detail.** Exact native dimensions,
-export method, byte sizes, SHA-256 checksums, and generation prompts are retained
-in the [asset metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Reference/ASSETS.json) and [media reference library](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.10.0-alpha.3/.SYSTEMX/MEDIA).
-The [portable text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Reference/systemx-field-guide.md)
-and [generation prompts](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Reference/systemx-field-guide-prompts.md)
-travel with the release. The text on this page supplies an accessible explanation
-and exact file names; use the current command manuals as the authority for
-syntax and limits.
+The refreshed JPEG outputs are linked to the fixed `v1.11.0-alpha.3` tag so
+this edition can be reproduced. Exact native/export dimensions, method, byte
+sizes, SHA-256 checksums, and prompts are retained in the
+[asset metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Reference/ASSETS.json)
+and [media reference library](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA).
+The [portable text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Reference/systemx-field-guide.md)
+and [generation prompts](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Reference/systemx-field-guide-prompts.md)
+travel with the release. Use the command manuals for exact syntax and limits.
 
-| Page | Bytes | SHA-256 of exact 4K JPEG |
+| Page / final artwork title | Bytes | SHA-256 of exact 4K JPEG |
 | --- | ---: | --- |
-| 1 — Complete system overview | 1,789,030 | `d62e59186efcddce53799027a52f3817d9f38c154c8ffb6a9659724a91826283` |
-| 2 — Coordination, tools and evidence | 1,825,911 | `fa355d18c7edf51703de2bab7edb7baab2862ff339bf7b01f3279b8051a6e036` |
-| 3 — AGENTA and the ten AUTOBOT specialists | 1,754,811 | `fe3819592990a7927dd4771124db2fb89791ca1c6b35c580a27ac3c7938b94d7` |
-| 4 — Local DATA, project scopes and safe updates | 1,739,691 | `2f83730562bd2020566926bb22f2f924362d4193158f90b1da2cd5b186d724a8` |
+| 1 — Complete system with ROOT | 1,900,067 | `932b114f65f277ebce216f47795ec03c1e8001c749ba63f4f3840168a4b6d7e6` |
+| 2 — Three TODO surfaces, one task authority | 1,893,890 | `9950a100561b4c30d2aad232865af09fa9a3a51d142e004291e76c83a37584e8` |
+| 3 — ROOT planning and on-demand specialists | 1,809,511 | `4f44e03bd7103e0464f87af063b97a312e985f44d0d86ca81368e9a9345c049f` |
+| 4 — Scoped ROOT, DATA and the toolchain | 1,919,070 | `86118223ad7cdd34ab74cd0b541dc73d0f274ad4915ef9db6df037989175e966` |
 
-Earlier full-system and environment-card artwork is historical. The current
-four-part series adds the Agent Alpha/AUTOBOT/DATA tier; the white paper remains
-an explicitly frozen edition. Media files never become canonical task records,
-launch workers, supply a scheduler, or prove runtime health.
+The earlier [1.10 field-guide edition](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.10.0-alpha.3/.SYSTEMX/MEDIA)
+remains available at its immutable tag. New release assets and URLs identify the
+refreshed ROOT artwork; preserved local project files may still show an older
+edition after an additive update. Earlier environment cards and the white paper
+retain their stated historical baselines.
 
-## Optional ROOT planning extension
+## ROOT reconciliation is an observed workflow
 
-The four raster pages retain their stated 1.10 baseline. The newer optional
-[ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) page adds
-Mermaid views for milestone → wave → phase → task planning and the observed
-SYSTEMX/harness/cloud-bot reconciliation path. Its diagrams describe references
-and coordination, rather than extra running agents or a continuous connector.
+Read [ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) for the
+editable hierarchy and task-surface diagrams, first-use setup, tool cards,
+selected packets, freshness checks, and role boundaries. `root delta` compares
+retained local observations; it never calls an IDE/provider API, executes a
+worker, accepts work, or writes an external TODO list. An actual reconciliation
+uses available authorized tools, verifies their result, and retains readback.
+Unknown access and stale evidence remain explicit. A current diagram cannot
+prove a live external connection or downstream production acceptance.

@@ -1,6 +1,57 @@
 # Code review and readiness
 
-## Current ROOT bounds and coordination-path review: 1.11.0-alpha.2
+## Current ROOT infographic/media review: 1.11.0-alpha.3
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
+was independently read back through GitHub's API: release **417770466**,
+published **2026-10-19 21:24:51 UTC**, draft=false, prerelease=true,
+immutable=true. Its target is reviewed source
+`e9428deef7175737e2a0151d8512d8e60d26fa65`.
+
+This media/manual update refreshes the four-page field guide to include ROOT
+internal rules/planning, `SX-RULES.md`, `SX-MILESTONE.md`, canonical task state,
+and observed harness/optional-bot TODO reconciliation. Agent 0 owns acceptance
+and authorized reconciliation with external readback; ROOT compares retained
+local observations and supplies no continuous connector. All four existing
+image filenames receive current release artwork; historical versions remain
+at immutable tags, and additive installations retain older local file bytes.
+
+Strict template/distribution validation passed on **Python 3.9 and 3.14** for
+**259 portable files / 163 Markdown documents**. An independent focused ROOT
+suite passed **25 tests**. The folder ZIP and wheel matched all 259 portable
+source files byte-for-byte. Fresh installed-wheel first-run preview/apply and
+validation passed.
+
+An installed alpha.2 project upgraded to alpha.3 through preview/apply and
+validation. **Ten checked existing files** retained exact bytes: four earlier
+local graphics, an owner file, a DATA payload, ROOT PLAN/MIRRORS, TASKS, and
+project memory. The selected new defaults cache contained all four refreshed
+image bytes. Additive update preserves old root image files; select the new
+release snapshot or versioned public links to view the refreshed edition.
+
+Runtime behavior remains the alpha.2 contract below. The earlier 306-test full
+Python 3.14 run and 77-method focused Python 3.9 run remain attributed to that
+source; a media update does not turn them into new full-suite coverage.
+The illustrations establish neither external tool execution nor cloud/PR/live
+acceptance, native platform certification, or a new Codex Security plugin pass.
+
+Reviewed source: `e9428deef7175737e2a0151d8512d8e60d26fa65`.
+At publication, `main`, `Alpha1`, and the annotated `v1.11.0-alpha.3` tag
+resolved to the reviewed source. The source worktree was clean with local and
+upstream pointers matching; GitHub Actions remained disabled. All four draft
+assets were downloaded and compared byte-for-byte before publication. The live
+release API confirmed **417770466**, draft=false, prerelease=true, immutable=true,
+published **2026-10-19 21:24:51 UTC**, and all four exact asset sizes/digests.
+
+The installed wheel passed exact-SHA-pinned remote first-run and validation.
+A wrong all-zero pin returned exit 2 before `.SYSTEMX` creation and preserved
+the existing owner marker. The exact codeload ZIP is a separate byte stream
+from the folder-only release asset; use its digest for `--archive-sha256`.
+
+[Four-part field guide](Four-Part-System-Infographic) ·
+[ROOT manual](ROOT-Planning-and-Task-Delta) · [Versions and changelog](Versions-and-Changelog).
+
+## Historical ROOT bounds and coordination-path review: 1.11.0-alpha.2
 
 The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.2)
 was independently read back through GitHub's API: release **417384748**,
