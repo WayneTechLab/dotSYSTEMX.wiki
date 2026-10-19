@@ -6,7 +6,8 @@ cloud tools, and explicitly configured commands provide execution. **Agent Y**
 adds a separate task-selected provider process when another installed CLI is
 useful. These entry points have distinct responsibilities and contexts.
 
-The commands on this page describe **1.9.0-alpha.5**. Install or select a compatible
+The core CLI/project commands began in **1.9.0-alpha.5**; AUTOBOT/Agent Alpha
+and DATA commands require **1.10.0-alpha.2** or compatible newer defaults. Install or select a compatible
 reviewed release before using them. The current wiki can change; a release's
 `START-HERE.md` and local guides remain the fixed instructions for that release.
 See [Installation and updates](Installation-and-Updates), [Command reference](Command-Reference),
@@ -156,3 +157,21 @@ access and starts no process.
 [Command reference](Command-Reference) · [Tool configuration](Configuration-and-Quality) ·
 [Agent 0](Agent-0-and-Subagents) · [Agent X](Agent-X) · [Agent Y](Agent-Y) ·
 [Agent Z](Agent-Z) · [SYSTEMX PROJECTS](SYSTEMX-Projects)
+
+## Tier 2 detail from an explicit Tools step
+
+[AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) adds a selected local detail
+request, not a new execution provider. A Tools step, including an integration's
+step 7, can deliberately invoke its documented commands with the selected root
+or child. Agent 0/X/Y/Z may request relevant Brand, Design, Rules, Research, or
+other panel detail for a task. Keep one canonical task ledger and the same host
+permissions. Neither a document read nor a saved request launches a bot.
+
+Use `data init` to preview missing [local DATA scaffolds](Local-DATA-Storage),
+`data init --apply` to create them additively, and `data audit` to inspect the
+actual Git exclusion policy and tracked payloads. In a child, route the same
+command through `projects data ... --project NAME`. Raw payloads are not
+included in default context, request packets, or a recursive validation scan.
+
+See the two guides for exact commands and scope rules. Agent Alpha activation is
+separate from `roles-init`; adding X/Y/Z never silently enables a Tier 2 role.

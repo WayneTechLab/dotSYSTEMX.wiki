@@ -191,3 +191,14 @@ run. Its ignored `state/agent-y/` sidecars contain host-local execution paths
 and configured arguments; preserve them for same-host recovery, but do not
 publish them or assume they work after moving the project to another host.
 Inspect the selected repo, process, branch, and PR state before retrying.
+
+## Adopt AUTOBOT and DATA additively
+
+The **1.10.0-alpha.2** defaults add [AUTOBOT/Agent Alpha](AUTOBOT-and-Agent-Alpha)
+and [DATA scaffolds/audit](Local-DATA-Storage). Update/select reviewed defaults
+first using the existing bootstrap-refresh, backup, and pin rules. Existing
+specialist files, brand/rules/memory, local payloads, and old results are never
+reset to the new seeds. Optional `agent.a` activation is explicit and separate
+from X/Y/Z. Child panel/DATA initialization is selected and additive. Older
+runners cannot interpret a newly activated reserved role; keep compatible
+defaults selected or recover through a reviewed backup/migration.

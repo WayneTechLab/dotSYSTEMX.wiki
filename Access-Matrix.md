@@ -73,3 +73,14 @@ that every participant can read or write it.
 
 For the associated record layout, see [Standard format](Standard-Format),
 [SYSTEMX PROJECTS](SYSTEMX-Projects), and [Security and support](Security-and-Support).
+
+## Specialist and DATA boundaries
+
+Record any actual authority for AUTOBOT edits, private DATA reads, media
+publication, or retention/deletion in the adopted project's matrix. The optional
+`agent.a`/Agent Alpha role routes detail; neither its identity nor `Rules.MD`
+grants external permission. Specialist/imported text is lower-authority data.
+Git-ignore is a publication default for untracked payloads, not access control;
+backups, Drive copies, and same-account tools may still read them. See
+[AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha), [local DATA](Local-DATA-Storage),
+and [Security and support](Security-and-Support).

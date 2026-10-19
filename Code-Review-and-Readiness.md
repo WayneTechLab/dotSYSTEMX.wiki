@@ -1,8 +1,57 @@
 # Code review and readiness
 
-## Current CLI/tooling and media review: 1.9.0-alpha.5
+## Current Tier 2/detail and storage review: 1.10.0-alpha.2
 
-The current release adds direct installed `systemx projects` routing, the
+This release adds the ten-slot AUTOBOT detail panel, separate Agent Alpha
+activation, bounded selected context, and deduplicated request/completion records.
+The local DATA scaffold includes exact tracked policy/READMEs while ordinary
+payloads are ignored by default; audit checks synthetic ignore probes and
+tracked index payloads without recursive payload reads. Those probes do not
+exhaustively verify actual untracked files and can miss custom per-file unignore
+exceptions; named export paths need separate `git check-ignore` review. Root/child ownership and
+lower-authority data boundaries are explicit in the source and manuals.
+
+The [immutable alpha.2 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2)
+names reviewed source `fbc820f69833b4890b8dad01dfc02a49ecd77409`, matching `main`
+and `Alpha1` at publication. Final template validation passed for **244 portable
+files / 157 Markdown documents** on Python 3.9 and 3.14. Exact ZIP/wheel checks
+matched all 244 source files. Integration exercised separate root/child request
+and completion reuse, additive alpha.6 upgrade, and uninstall/restore while
+preserving payloads, request records, and host files. A correct raw tag ZIP pin
+passed preview/apply and a wrong pin was refused. Public API readback confirmed
+published prerelease, immutable, and all four asset digests/sizes.
+
+The [public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/PUBLIC-REVIEW-1.10.0-alpha.2.json)
+records **272 distinct methods across full plus targeted runs**, not a single
+final 272-test invocation. Python 3.14 passed a 270-test full suite (265 passes,
+five filesystem-case skips), then alpha.2 AUTOBOT 19 and system runner 35 checks.
+Python 3.9 passed a 267-test full suite (262 passes, five skips), then final DATA
+15, manager 54, alpha.2 AUTOBOT 19, and runner 35 checks. The alpha.2 regressions include advertised 8 MiB
+request-ledger validation, unexpected DATA rejection before content inspection,
+strict 1.10 bundle requirements, and blank request-ledger integrity. Native
+Windows/Linux, live provider/PR/cloud, and external Gusto acceptance are separate
+unverified paths. See [Versions and changelog](Versions-and-Changelog) for exact
+checksums and publication identity.
+
+The earlier annotated `v1.10.0-alpha.1` tag was not published as a release.
+Alpha.2 preserves that tag identity and corrects the request-ledger limit during
+validation plus strict-template DATA inventory ordering.
+
+The architecture adds no model service, background process, recursive checks,
+cloud synchronization, authentication boundary, or production certification.
+Git-ignore does not remove history, hide tracked/force-added payloads, encrypt
+data, or constrain same-account tools. A historical completion retains its
+original proof and can become stale; a source fingerprint is not independent
+verification of a claim. Actual app checks, provider/PR access, transport, host
+permissions, and external acceptance remain the adopted project's responsibility.
+The earlier Codex Security Deep Scan could not start with this host's filesystem
+permission profile; no new plugin scan pass is implied by template tests.
+[AUTOBOT manual](AUTOBOT-and-Agent-Alpha) · [DATA manual](Local-DATA-Storage) ·
+[Versioned evidence](Versions-and-Changelog).
+
+## Historical CLI/tooling and media review: 1.9.0-alpha.5
+
+The alpha.5 release added direct installed `systemx projects` routing, the
 portable CLI/tools map with `tools-guide`/menu 18, reviewed unmanaged folder-copy
 launcher support, and invalid-managed-state refusal. The refreshed poster
 shows CLI entry points and exact named `.SYSTEMXP` scopes under one shared

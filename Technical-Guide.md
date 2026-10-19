@@ -22,6 +22,8 @@ Host project
     ├── GLOBAL, PLAN, MEMORY       project context, outcomes, durable facts
     ├── WORK                       canonical tasks and current focus
     ├── AGENTS                     Agent 0, optional X/Y/Z, and scoped worker memory/jobs
+    ├── AUTOBOT                    selected detail panel; optional Agent Alpha
+    ├── DATA                       ignored local payloads; exact tracked scaffolds
     ├── EVENTS                     event and due ledgers after activation
     ├── REVIEWS                    policy, requests, scorecards after activation
     ├── Projects/REGISTRY.json      explicit child identities
@@ -51,6 +53,8 @@ folder. It is different from the nested manager cache. Follow the
 | `scripts/agent_standards.py` | Explicit X/Y/Z setup, safe records, common scope dispatch |
 | `scripts/agent_x.py` | Event occurrence/recording time and due-item tracking |
 | `scripts/agent_y.py` | Bounded external CLI job records, worktree handoff, and guarded GitHub PR transitions |
+| `scripts/autobots.py` | Optional Alpha setup, fixed catalog, bounded selected detail, deduplicated requests/completions |
+| `scripts/data_tools.py` | Additive DATA scaffolds and read-only effective Git exclusion/tracked-payload audit |
 | `scripts/agent_z.py` | Fixed 100-question policy, request/report validation, score math and deltas |
 | `config/distribution.json` | Explicit public file inventory with release fingerprints |
 | `config/template-records.json` | Reviewed blank seed fingerprints |
@@ -216,7 +220,9 @@ See [Anti-drift and long-running work](Anti-Drift-and-Long-Running-Work).
 
 ## Verification and efficiency
 
-`validate --template` checks a pristine public distribution. Ordinary `validate`
+`validate --template` checks a pristine public distribution and rejects unexpected
+DATA entries before JSON/Markdown content inspection. This strict inventory is
+separate from adopted DATA audit and normal context loading. Ordinary `validate`
 checks an adopted folder and records; configured `check` commands test the host
 project. Neither establishes production readiness by itself. Tests use temporary
 projects across Windows, macOS, Linux, and supported Python versions.
@@ -303,3 +309,26 @@ poster. Exact new regression evidence belongs to the alpha.5 source; earlier
 results remain attributed to their reviewed release. A diagram does not
 establish a provider run or platform validation. See
 [Versions and changelog](Versions-and-Changelog) and [readiness evidence](Code-Review-and-Readiness).
+
+## Tier 2 implementation and storage boundary
+
+From **1.10.0-alpha.2**, `scripts/autobots.py` reads the fixed ten-slot catalog,
+contained exact-case specialist Markdown and Agent Alpha charter; it never
+fetches their references or runs embedded content. `autobot`/`agent-a` are the
+same local interface. Explicit init adds missing seeds/`agent.a` memory and
+registers the reserved role; request/completion writes use the selected scope's
+coordination lock. Fingerprints include selected document bytes and purpose/
+input/scope so unchanged completed calls reuse the same result. Changed detail
+retains historical evidence and labels its result stale instead of refreshing
+old proof or automatically looping.
+
+`scripts/data_tools.py` creates missing exact DATA scaffolds and reports local
+synthetic Git-ignore probe results plus tracked index payloads. These bounded
+probes do not exhaustively verify actual untracked paths and can miss a custom
+per-file unignore exception; check named exports separately. It does not recursively read,
+hash, upload, move, or delete payload bytes. Git worktree exclusions are separate
+from credentials, backups, Drive/cloud transport, Git history, and same-account
+process access. Child panel/storage setup is explicit under the selected
+`.SYSTEMXP`; shared outer tools provide the runtime/defaults only.
+[AUTOBOT manual](AUTOBOT-and-Agent-Alpha) · [DATA manual](Local-DATA-Storage) ·
+[Exact record schemas](Standard-Format#tier-2-autobot-records-schema-version-1).

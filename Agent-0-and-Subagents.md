@@ -233,3 +233,14 @@ matching evidence; Agent 0/user accepts against the original criteria. A draft P
 is a review handoff. Accepted readiness, cancellation closure with retained work,
 and archive-first cleanup after external merge are separate transitions. These
 roles share one project budget and do not create extra default workers.
+
+## Tier 2 specialist requests
+
+Agent 0 can ask [Agent Alpha](AUTOBOT-and-Agent-Alpha) (`agent.a`) for the
+smallest relevant AUTOBOT detail packet. The ten specialist files are document
+roles, separate from numeric subagents and the X/Y/Z activation. Agent Alpha
+routes selected detail; Agent 0 still owns task selection, the Master Plan,
+integration, acceptance, shared-file ownership, and the project's worker budget.
+A task packet should name the specialist revision/result and original evidence,
+not imply that another LLM inherited hidden context. Reuse unchanged completed
+requests, and create new work only for a relevant changed input or concrete gap.

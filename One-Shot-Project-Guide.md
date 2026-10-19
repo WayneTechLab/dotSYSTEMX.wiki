@@ -333,3 +333,16 @@ proof, review the remaining delta, and stop when the accepted outcome is met.
 
 Use the [four environment cards](Use-Case-Infographics) to adapt this project
 flow to ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, or a local CLI.
+
+## Use Tier 2 only where the deliverable needs it
+
+For the 20-page app example, ask [Agent Alpha](AUTOBOT-and-Agent-Alpha) for
+Design, Brand, Media, and Tokens while defining the visual foundation, and for
+Research/Rules/Data only when those details affect a concrete task. Store safe
+approved conventions in the selected panel and private draft/source bytes under
+[DATA](Local-DATA-Storage). Include exact specialist/result revisions in bounded
+task packets. Reuse unchanged completed results; update only facts changed by
+this work. Agent 0 still owns phases, milestones, ledger and acceptance; X
+records actual time, Y handles an optional CLI channel, and Z uses the same
+fixed review policy. Extra detail supports informed work without requiring all
+specialists at every wave.

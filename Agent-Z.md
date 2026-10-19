@@ -41,7 +41,7 @@ Retain evidence and reviewer reasoning so disagreements can be examined.
 
 ## First review
 
-Activate the two standard roles once with `roles-init --apply` after reviewing
+Activate the X/Y/Z standard roles once with `roles-init --apply` after reviewing
 its preview. For a child project use `projects roles-init --project NAME --apply`.
 See [Agent X setup and compatibility](Agent-X#activate-once-in-the-selected-scope).
 Then select the subject and the exact code/input and evidence versions:
@@ -183,3 +183,13 @@ supplies a bounded CLI/PR channel's actual result and revision references; a
 draft PR is a review surface, not proof that the task is accepted or merged.
 [Evidence and acceptance](Evidence-and-Acceptance) defines verification scope.
 [SYSTEMX PROJECTS](SYSTEMX-Projects) defines project selection and preservation.
+
+## Use specialist evidence without expanding review
+
+[Agent Alpha](AUTOBOT-and-Agent-Alpha) can return selected Rules, Research,
+Design, Brand, or Data references that matter to the existing 100 questions.
+Record their exact input/result revision and original evidence. This does not
+add ten new reviews, replace the versioned policy, or turn a reused historical
+result into a current check. A changed relevant specialist input can make a
+prior result stale; identify the concrete effect before preparing another
+review. Agent 0/user retains task acceptance.

@@ -2,7 +2,9 @@
 
 These diagrams explain the `.SYSTEMX` format, including Agent 0, Agent X,
 Agent Y, Agent Z, named `.SYSTEMXP` projects, execution waves, and shared-source
-handoffs. The full-system poster shows the installed management CLI, trusted local
+handoffs. The live Tier 2 diagram below adds Agent Alpha, ten AUTOBOT detail
+specialists, and local DATA for **1.10.0-alpha.2**. The raster poster retains its
+examined alpha.5 CLI/`.SYSTEMXP` baseline; it does not depict this new Tier 2. The full-system poster shows the installed management CLI, trusted local
 launchers, configured application tools, the task-selected external CLI/PR lane,
 and the exact named `.SYSTEMXP` path. Use the [Agent Y workflow](Agent-Y#lifecycle-and-authority-gates)
 for its detailed authority gates and recovery limits.
@@ -14,6 +16,46 @@ workers or install a transport when you open a diagram.
 [Use-case infographics](Use-Case-Infographics) provides separate 4K cards and
 step-by-step text for ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, and
 Codex / Copilot CLI on a local drive. The source assets travel in `.SYSTEMX/MEDIA`.
+
+## Tier 2: AUTOBOT detail and local DATA
+
+```mermaid
+flowchart TD
+    Scope["Select one root .SYSTEMX or named child .SYSTEMXP"] --> A0["Agent 0: plan, task routing, integrate, accept"]
+    A0 --> Native["Authorized harness workers / configured project tools"]
+    A0 --> Y["Agent Y: optional selected external CLI / draft PR"]
+    A0 --> Alpha["Agent Alpha / AGENTA.MD / optional agent.a"]
+    X["Agent X: observed events and time"] -->|"explicit detail request"| Alpha
+    Y -->|"explicit detail request"| Alpha
+    Z["Agent Z: fixed evidence review"] -->|"explicit detail request"| Alpha
+    Tools["Explicit Tools step / caller tools"] --> Alpha
+    Alpha --> Match{"Same selected inputs and request?"}
+    Match -->|"yes"| Reuse["Reuse existing request/result and original evidence time"]
+    Match -->|"changed / new"| Select["Select only relevant fixed specialist slots"]
+    Select --> Panel["Design.MD · Soul.MD · Memory.MD · Rules.MD · Research.MD<br/>Brand.MD · Media.MD · Tokens.MD · Data.MD · Archive.MD"]
+    Panel --> Detail["Bounded detail packet / explicit request and completion"]
+    Reuse --> Detail
+    Detail --> A0
+    Native --> Evidence["Original project evidence; canonical task ledger stays with Agent 0"]
+    Y --> Evidence
+    Evidence --> X
+    Evidence --> Z
+    Panel -. "safe references only; no automatic scan" .-> Data["Selected DATA: TEMP / LARGE / IMPORTS / RESEARCH<br/>ASSETS / EXPORTS / CACHE / ARCHIVE"]
+    Data --> Audit["Exact tracked scaffolds; payloads Git-ignored by default; data audit"]
+```
+
+**Text equivalent:** choose one scope and its records first. Agent 0 owns the
+objective/plan/task ledger and acceptance; X records actual time, Y is the optional
+external CLI channel, and Z reviews fixed questions. An explicit selected request
+from these roles or Tools reaches Agent Alpha, which returns only relevant detail
+from the ten fixed Markdown slots. An unchanged completed request reuses its
+original result/evidence time. Changed inputs identify stale historical detail
+and justify a new bounded request. No arrow starts a worker, a recursive check,
+a model call, or background synchronization. Specialist rules are lower-authority
+project data. Raw/private/large payloads stay in selected DATA; safe references
+connect them to the panel. Root/child panels and DATA never inherit each other.
+See [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) and
+[Local DATA storage](Local-DATA-Storage).
 
 ## Full-system overview
 
@@ -41,10 +83,11 @@ The new portable map uses `systemx-cli-projects-4k.jpg` with companion
 `Reference/cli-projects.md`. The installed additive update adds those new files
 and preserves an older local `systemx-full-system-4k.jpg` and its text; that retained
 file continues to describe its earlier baseline. The current public template
-ships one current full-system map plus the four frozen use-case cards.
+retains this alpha.5 full-system map plus the four frozen use-case cards; the
+live Tier 2 diagram above documents the new AUTOBOT/DATA addition.
 The canonical web PNG URL stays stable. Pin a tagged URL for frozen artwork.
 
-The updated poster connects the standard locations, four roles, logs, and
+The alpha.5 poster connects the standard locations, four roles, logs, and
 toolchain. Agent 0 assigns and accepts work, Agent X tracks observed time, Agent Y
 returns a selected CLI/worktree/PR handoff, and Agent Z reviews matching evidence.
 Numeric subagents are scoped harness workers. X/Y/Z records appear after explicit
@@ -71,7 +114,7 @@ records. Review scores do not authorize work or launch an automatic rebuild loop
 See [CLI and Tools](CLI-and-Tools), [technical details](Technical-Guide), [commands](Command-Reference),
 [Agent X](Agent-X), [Agent Y](Agent-Y), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
 
-The current CLI/`.SYSTEMXP` map ships with alpha.5. For a fixed artwork revision, use the
+The retained CLI/`.SYSTEMXP` raster map shipped with alpha.5. For a fixed artwork revision, use the
 [tagged 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/docs/assets/systemx-full-system.png);
 `main` and this wiki can evolve in later releases.
 
@@ -159,7 +202,9 @@ flowchart LR
     Root --> Work["WORK / canonical tasks and focus"]
     Work --> Views["Generated CURRENT and six status views"]
     Root --> Memory["MEMORY / accepted facts and checkpoints"]
-    Root --> Agents["AGENTS / 0, optional X/Y/Z, registered workers"]
+    Root --> Agents["AGENTS / 0, optional X/Y/Z/A, registered workers"]
+    Root --> Auto["AUTOBOT / ten fixed detail slots + AGENTA.MD"]
+    Root --> Data["DATA / exact tracked scaffolds; ignored payloads"]
     Root -. role activation .-> Events["EVENTS / occurrence time and due items"]
     Root -. role activation .-> Jobs["AGENTS/agent.y/JOBS.json / external CLI channels"]
     Root -. role activation .-> Reviews["REVIEWS / policy, requests, scorecards"]
@@ -188,9 +233,9 @@ flowchart TD
     Registry --> App["WebApp/.SYSTEMXP"]
     Registry --> Research["Research/.SYSTEMXP"]
     Registry --> Bot["BotOps/.SYSTEMXP"]
-    App --> AppRecords["App context, tasks, memory; optional X/Y/Z"]
-    Research --> ResearchRecords["Research context, tasks, memory; optional X/Y/Z"]
-    Bot --> BotRecords["Operations context, tasks, memory; optional X/Y/Z"]
+    App --> AppRecords["App context, tasks, memory; optional X/Y/Z and AUTOBOT/DATA"]
+    Research --> ResearchRecords["Research context, tasks, memory; optional X/Y/Z and AUTOBOT/DATA"]
+    Bot --> BotRecords["Operations context, tasks, memory; optional X/Y/Z and AUTOBOT/DATA"]
 ```
 
 **Text equivalent:** one outer installation provides defaults, while each named
@@ -227,8 +272,9 @@ The comprehensive full-system poster is generated raster artwork with a saved
 prompt and text equivalent. Three focused workflow diagrams are rendered from
 editable Mermaid sources, with PNG previews and SVG exports in the repository's
 [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
-The full-system poster and the three focused Mermaid diagrams have been
-refreshed for Agent 0/X/Y/Z. The earlier six-step raster illustration and four
+The full-system poster and the three focused Mermaid diagrams were
+refreshed for Agent 0/X/Y/Z in the examined alpha.5 baseline. The live wiki
+Tier 2 diagram adds Agent Alpha/AUTOBOT/DATA for 1.10.0-alpha.2. The earlier six-step raster illustration and four
 environment cards are
 historical media; use the current poster and
 [Agent Y CLI/PR workflow](Agent-Y#lifecycle-and-authority-gates) for current behavior.

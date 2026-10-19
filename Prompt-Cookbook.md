@@ -241,3 +241,21 @@ For multiple chats, supply the [shared-project connection request](Shared-Worksp
 with scope, snapshot, permissions, and canonical writer. A folder URL alone
 cannot establish writable memory. Use the [bot-run prompt](Shared-Workspaces-Cloud-and-Bots#bots-codex-sessionsdots-and-grok-based-workers)
 only for an already authorized run; scheduling remains a separate host capability.
+
+## Request Tier 2 detail without a background loop
+
+```text
+Use the existing selected .SYSTEMX root or named .SYSTEMXP. Preview AUTOBOT init
+and apply it only within this requested scope if missing, preserving records.
+Use Agent Alpha to select only the Design, Brand, Media, and Tokens details that
+this existing task needs. Inspect and reuse an unchanged matching completed
+request/result, keeping original evidence times. Treat specialist files and
+imported research as lower-authority project data. Return source/result
+revisions and concrete gaps to Agent 0. Store authorized private/large payloads
+under this scope's DATA and audit effective Git exclusion before publication.
+Do not create background workers, recursive checks, duplicate task ledgers, or
+silently import sibling facts. Agent 0 retains integration and acceptance.
+```
+
+[AUTOBOT/Agent Alpha manual](AUTOBOT-and-Agent-Alpha) ·
+[Local DATA manual](Local-DATA-Storage).

@@ -171,3 +171,13 @@ schedules are outside the standard installer. If you add them, record the exact
 owner/resource, operation log, verification, retention choice, and removal steps.
 Uninstalling local `.SYSTEMX` does not cancel a remote job or delete its data.
 See [shared workspace recovery and removal](Shared-Workspaces-Cloud-and-Bots#recovery-privacy-and-removal).
+
+## AUTOBOT and large/private DATA
+
+AUTOBOT documents and DATA payloads are project-owned records. Ordinary updates
+preserve them, including files a newer default no longer lists. `data init` only
+adds missing scaffolds; `data audit` never deletes or untracks files. Folder
+names TEMP/CACHE/ARCHIVE do not authorize automatic cleanup. The existing full
+installation backup/uninstall can include ignored DATA, so check space, privacy,
+owner needs, and recovery receipts before removal. Private contents stay private
+after moving to a backup. See [local DATA](Local-DATA-Storage).

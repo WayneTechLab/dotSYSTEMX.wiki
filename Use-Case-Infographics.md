@@ -222,3 +222,16 @@ efficiency hypotheses and adoption tradeoffs behind these cards.
 [First-time setup](First-Time-Setup) · [Shared workspaces, clouds and bots](Shared-Workspaces-Cloud-and-Bots) ·
 [One-shot project guide](One-Shot-Project-Guide) · [Visual Guide](Visual-Guide) ·
 [Agent 0](Agent-0-and-Subagents) · [Agent X](Agent-X) · [Agent Y](Agent-Y) · [Agent Z](Agent-Z)
+
+## Tier 2 detail across these environments
+
+The four cards retain their examined baseline. The live
+[AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) guide and
+[Tier 2 diagram](Visual-Guide#tier-2-autobot-detail-and-local-data) add on-demand
+Design/Soul/Memory/Rules/Research/Brand/Media/Tokens/Data/Archive detail for
+1.10.0-alpha.2. Select only relevant specialists in the explicit root/child,
+reuse unchanged result/evidence, and keep private/large payloads in
+[DATA](Local-DATA-Storage). Git-ignore does not prevent a Drive, cloud snapshot,
+chat attachment, or whole-folder copy from including local payloads; review
+transport content and destination permissions. No environment gets an automatic
+bot, hidden memory transfer, sync service, or extra worker budget from this tier.

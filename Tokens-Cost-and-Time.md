@@ -135,3 +135,14 @@ reviewable summaries; X timestamps and Z scorecards preserve meaningful evidence
 This can make later turns better informed without retraining the model. Measure
 research, coordination, integration, and review costs together. Compare accepted
 outcomes, not agent count or prompt length. See [the one-shot guide](One-Shot-Project-Guide).
+
+## On-demand detail and result reuse
+
+[Agent Alpha](AUTOBOT-and-Agent-Alpha) can reduce avoidable context by selecting
+only the specialist documents required for the current task instead of loading
+all design/brand/research/policy detail. Stable request fingerprints reuse an
+unchanged request or completed result without another update/check loop. Original
+evidence time remains visible; reuse is not a fresh measurement. Default context
+does not recursively read [DATA payloads](Local-DATA-Storage). Measure actual
+input/output tokens, tool time, and accepted outcomes against an equivalent
+baseline; this architecture alone establishes no fixed savings percentage.

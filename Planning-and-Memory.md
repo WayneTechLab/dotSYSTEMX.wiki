@@ -120,3 +120,15 @@ on request. Accepted corrections improve shared project knowledge; they do not
 retrain the model or guarantee that every turn is an improvement. The
 [one-shot guide](One-Shot-Project-Guide#6-keep-each-meaningful-turn-connected)
 explains the founder's shared-brain metaphor and its practical limits.
+
+## Specialist short-term detail and archives
+
+[AUTOBOT](AUTOBOT-and-Agent-Alpha) holds optional detailed working references.
+Its `Memory.MD` is short-term specialist context; `Archive.MD` points to
+superseded detail. Promote reviewed durable facts into `MEMORY/PROJECT.md` only
+when useful, with provenance, rather than copying an entire request or dataset.
+Agent Alpha fingerprints selected requests and reuses matching completed results
+without refreshing original evidence time. Raw/private/large files belong in
+[local DATA](Local-DATA-Storage); default context does not scan that payload tree.
+Each `.SYSTEMXP` child must explicitly initialize its own panel/storage and
+retains separate facts and requests.

@@ -144,3 +144,13 @@ Use the [one-shot project guide](One-Shot-Project-Guide) for researched briefs,
 phases, milestone gates, task dependencies, worker waves, and final delivery.
 With several chats or bots, follow [the shared workspace handoff](Shared-Workspaces-Cloud-and-Bots#safe-convergence-across-multiple-sessions)
 so every turn resumes the same scope and verified snapshot.
+
+## Request detail only for the selected task
+
+If a task needs brand, CSS tokens, research, policy, data, or archive detail,
+ask [Agent Alpha](AUTOBOT-and-Agent-Alpha) for the relevant specialist(s) in this
+scope. Inspect any matching completed result before starting work. Carry its
+revision and original evidence into the task packet, and update only facts
+changed by accepted work. Keep raw/private/large files under
+[DATA](Local-DATA-Storage). This optional detail step does not create another
+status ledger, acceptance path, or repeated daily checklist.

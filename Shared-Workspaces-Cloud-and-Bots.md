@@ -319,3 +319,15 @@ operation needs read-only Git/GitHub inspection and reviewed recovery.
 See the [current four-role infographic](Visual-Guide#full-system-overview) and
 [Agent Y lifecycle gates](Agent-Y#lifecycle-and-authority-gates). The historical
 white-paper edition and environment cards remain baseline illustrations.
+
+## Share selected detail without copying private payloads
+
+An authorized bot/chat can request a bounded [Agent Alpha](AUTOBOT-and-Agent-Alpha)
+packet from the selected root or child panel. Record the exact source/result
+revision and evidence time; a URL or local DATA path alone supplies no access.
+Use one record owner for specialist edits just as for the ledger. Do not silently
+import sibling/parent facts or copy every specialist into every chat.
+[DATA](Local-DATA-Storage) is ignored by Git by default, but Drive, snapshots,
+VM backups, and whole-folder copies can include it. Review transport scope and
+destination permissions separately; there is no automatic upload/sync/delete
+or cross-machine lock.

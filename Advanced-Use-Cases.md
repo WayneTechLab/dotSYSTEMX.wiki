@@ -192,3 +192,14 @@ may be created before acceptance; readiness requires accepted `done`. A cancelle
 unmerged PR keeps its branch/worktree; cleanup requires an external merge and
 accepted task with verified recovery bundle. Agent Y does not merge. See the
 [current complete system poster](Visual-Guide#full-system-overview).
+
+## On-demand brand, research, and policy detail
+
+Use [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) when a project needs more
+detail than the compact startup handoff. A UI task can select Design/Brand/Media/
+Tokens; a research task can select Research/Data/Rules; a resume can select
+Memory/Archive. Ten specialists form one bounded panel per explicit scope, not
+ten permanent workers. Save original source/evidence pointers and reuse matching
+results. Private large imports and draft assets belong in
+[ignored local DATA](Local-DATA-Storage), with intentional publication of approved
+outputs through the actual project's tools.

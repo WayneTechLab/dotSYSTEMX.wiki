@@ -105,3 +105,13 @@ See the local
 for the evidence contract and the
 [security standard](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/SECURITY.md)
 for credential and execution boundaries.
+
+## Explicit AUTOBOT calls from tools
+
+An integration may make an explicit Tools step select relevant
+[AUTOBOT detail](AUTOBOT-and-Agent-Alpha) for a task. Use the documented commands
+and actual selected scope; do not turn the panel into automatic startup work,
+recursive check hooks, or a second policy engine. Request/result fingerprints
+support unchanged reuse while preserving original proof. Actual check/dev/build/
+deploy tools still use reviewed argument arrays and the host's permissions.
+Audit [local DATA](Local-DATA-Storage) exclusions before deciding to publish files.

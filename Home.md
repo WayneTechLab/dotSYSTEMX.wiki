@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.9.0-alpha.6](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6).**
+**Current alpha: [1.10.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -26,8 +26,9 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 [![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Y selected CLI/worktree and draft-PR handoffs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
 
 [Open the full-system poster and accessible walkthrough](Visual-Guide#full-system-overview)
-to see how Agent 0/X/Y/Z, app-native workers, an authorized external CLI, records,
-tooling, project scopes, and installation logs connect. The poster now separates the .SYSTEMX management CLI, configured project tools,
+for the examined alpha.5 CLI/`.SYSTEMXP` baseline. It connects Agent 0/X/Y/Z,
+app-native workers, an authorized external CLI, records, tooling, project scopes,
+and installation logs. The poster separates the .SYSTEMX management CLI, configured project tools,
 app/IDE workers, and Agent Y's external CLI lane. It shows the exact
 `.SYSTEMX/Projects/Project-A/.SYSTEMXP` child path and the shared outer tools.
 Use [CLI and Tools](CLI-and-Tools) to select the correct command and scope.
@@ -40,6 +41,17 @@ Older 1.8.9-alpha.1 installations do not include Agent Y. See
 
 [Choose one of four use-case cards](Use-Case-Infographics) for ChatGPT + Drive,
 Codex + GitHub, Dots / Codex Cloud, or a local CLI, with separate 4K downloads.
+
+## Tier 2: request project detail on demand
+
+[AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) documents the ten-specialist
+panel at `.SYSTEMX/AUTOBOT/`, separate optional `agent.a` activation, bounded
+request/result reuse, and root/child ownership. [Local DATA storage](Local-DATA-Storage)
+explains the eight payload folders, exact tracked scaffolds, effective Git-ignore
+audit, and privacy limits. These are documents and local record tools; they add
+no background workers, model calls, recursive check loop, or permission grants.
+The [live tier diagram](Visual-Guide#tier-2-autobot-detail-and-local-data) extends
+the earlier CLI/`.SYSTEMXP` poster above without changing its frozen artwork.
 
 ## 1. Understand the working model
 
@@ -75,6 +87,8 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | Guide | Responsibility |
 | --- | --- |
 | [SYSTEMX PROJECTS](SYSTEMX-Projects) | Set up separate `.SYSTEMXP` records for multiple projects or channels |
+| [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) | Ten on-demand detail specialists and bounded request/result reuse |
+| [Local DATA storage](Local-DATA-Storage) | Local payload folders ignored by Git by default, audit, and privacy limits |
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
 | [System MAP](System-MAP) | Trace sources, record scopes, toolchain, environments, and evidence routes |
 | [Access Matrix](Access-Matrix) | Record project-specific actors, action boundaries, approval sources, and freshness |
@@ -150,11 +164,13 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.9.0-alpha.5**. This release adds a direct
-`systemx projects` command, a local CLI/tools guide, and reviewed local
-folder-copy launcher support, then updates the poster and manuals for tooling
-and exact `.SYSTEMXP` scopes. Agent 0 owns task acceptance; X records time, Y
-returns an optional CLI/PR handoff, and Z reviews the evidence. Exact release IDs, downloads,
+The current alpha tool is **1.10.0-alpha.2**. It adds an on-demand Tier 2
+AUTOBOT panel coordinated by Agent Alpha and explicitly ignored local DATA
+storage. The ten specialists keep selected design, purpose, memory, rules,
+research, brand, media, design-token, data, and archive detail. Agent 0 owns task
+acceptance; X records time, Y returns an optional CLI/PR handoff, and Z reviews
+the evidence. Agent Alpha supplies only the requested specialist context;
+unchanged requests/results are reused with their original evidence time. Exact release IDs, downloads,
 validation evidence, and changes belong in
 [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),

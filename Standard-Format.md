@@ -36,6 +36,9 @@ and generated views described here; it does not execute an agent runtime.
 | `WORK/FOCUS.json` | Selected objective, existing task IDs, checkpoint pointer | Generated `CURRENT.md` |
 | `AGENTS/REGISTRY.json` | Stable role IDs and memory paths | Each role's scoped memory |
 | `MEMORY/PROJECT.md` | Verified durable facts, decisions, lessons | Dated session checkpoints |
+| `AUTOBOT/CATALOG.json` | Ten fixed specialist identities/functions and Agent Alpha coordinator | Selected specialist `.MD` documents and `AGENTA.MD` |
+| `AUTOBOT/REQUESTS.json` | Explicit detail request identity and retained completion evidence | Bounded context and selected freshness status |
+| `DATA/.gitignore` | Default local payload exclusion policy | Exact tracked README scaffolds; `data audit` |
 | `project.json` | Explicit host-project commands | Empty `config/project.example.json` |
 | `INSTALLATION.json` (managed installs) | Selected defaults release, version pin, profile, update policy, fingerprints | Retained defaults under `.systemx/releases/<version>/` |
 
@@ -104,7 +107,9 @@ pointers are rejected. Selection replaces the whole focus; it never changes task
 `AGENTS/REGISTRY.json` contains exactly `schemaVersion` and `agents`. Each agent
 has `id`, `role`, and `memory`. IDs are unique `agent.0`, `agent.1`, etc., without
 leading zeroes, plus `agent.x` (`event-time`), `agent.y` (`cli-worker`), and
-`agent.z` (`review`) after explicit activation with compatible tools. Agent 0
+`agent.z` (`review`) after explicit activation with compatible tools. From
+1.10.0-alpha.2, separate `autobot init --apply` can add `agent.a`
+(`autobot-coordinator`); X/Y/Z `roles-init` does not activate Alpha. Agent 0
 must have role `coordinator`; other roles are nonempty
 descriptions. Memory must exist at `AGENTS/<id>/MEMORY.md`, without symlinks.
 
@@ -126,6 +131,9 @@ any vendor. A general JSON Schema validator is needed to enforce that schema.
 Use `validate` for an adopted project. Use `validate --template` on a pristine
 distribution before publication. The latter also requires:
 
+- Reject unexpected public DATA paths before JSON/Markdown content inspection.
+  This strict distribution inventory is separate from adopted DATA audit, which
+  stays bounded and does not traverse payload content.
 - Only the explicitly listed distribution files; no local artifacts, initialized
   project config, extra workers, custom documents, caches, or dependencies.
 - Blank work and focus, Agent 0 only, and empty example command configuration.
@@ -258,3 +266,59 @@ Normal validation checks current optional event/schedule ledgers, Agent Y jobs,
 and review policy when present. Historical review requests/reports have explicit selected-ID
 validation; they are not all loaded into context. None of these records replaces
 `WORK/TASKS.json`, authenticates a worker, or proves evidence independently.
+
+## Tier 2 AUTOBOT records, schema version 1
+
+The generic public panel retains ten exact named specialists plus `AGENTA.MD`.
+Its registry remains Agent 0 only until explicit adoption. `autobot init --apply`
+adds `agent.a` (`autobot-coordinator`) and missing selected-scope records without
+replacing existing bytes. This is separate from X/Y/Z `roles-init`; no role
+activation starts a process or expands authority. [AUTOBOT manual](AUTOBOT-and-Agent-Alpha).
+
+`AUTOBOT/CATALOG.json` contains exactly `schemaVersion`, `coordinator`, `maximum`,
+and `bots`. Coordinator is `agent.a`, maximum is integer 10, and the ordered list
+retains exactly ten stable slots: `autobot.design`, `autobot.soul`, `autobot.memory`,
+`autobot.rules`, `autobot.research`, `autobot.brand`, `autobot.media`,
+`autobot.tokens`, `autobot.data`, and `autobot.archive`. Each slot contains `id`,
+`name`, `file`, and a bounded nonempty `functions` array. IDs, names, exact-case
+`AUTOBOT/Design.MD` through `Archive.MD` paths, and slot order are fixed; adopted
+project functions/detail can change within the reviewed schema.
+
+`AUTOBOT/REQUESTS.json` contains exactly `schemaVersion` and `requests`. Each
+request has `id`, `createdAt`, `identity`, `state`, and `completion`. Identity
+contains selected scope, caller, purpose, external input revision label, optional
+existing task ID, selected sorted specialist IDs, catalog policy hash, and the
+charter/selected-file path/hash/byte inventory. ID is `ABR-` plus 20 hexadecimal
+characters from that identity's fingerprint. State is `requested` or `complete`.
+A requested record has null completion; completion has `completedAt`, `summary`,
+`responseRevision`, and nonempty original `evidence` references. Time is strict,
+chronological, and future timestamps beyond the small host-clock tolerance are
+refused. Completion and detail do not modify canonical task status.
+
+Each selected document is bounded at 256 KiB; context at 64 KiB; request history
+at 4,096 entries and 8 MiB. Source paths are contained, exact-case, unlinked
+files. A repeated identity reuses a completed result without refreshing its
+evidence time. Source/catalog changes make a historical result stale and refuse
+completion against old context. A declared external input revision is not
+fetched or independently checked. Selected `status` inspects current document
+fingerprints; summary status does not scan all historical results. These are
+consistency checks and caller claims, not authentication or independent proof.
+
+Optional child panel initialization uses the same schema under its `.SYSTEMXP`;
+no root/sibling facts or requests are inherited. Ordinary default updates are
+additive. Context does not preload the panel or recursively read DATA.
+
+## Local DATA scaffold contract
+
+`DATA/.gitignore` ignores payloads by default while allowing only its own policy,
+root README, eight exact standard directories, and each directory's direct
+README. The directories are TEMP, LARGE, IMPORTS, RESEARCH, ASSETS, EXPORTS, CACHE,
+and ARCHIVE. Each re-ignores contents, so arbitrary nested READMEs remain ignored.
+A child has a separate optional DATA tree. `data init --apply` adds missing seed
+files only; status/audit are bounded synthetic-ignore-probe and tracked-index
+reports, not exhaustive verification of actual untracked paths. A custom per-file
+exception can evade the probes; check named exports with `git check-ignore`.
+Git policy is unverified
+without a repository/Git. Already tracked/history/force-added files are not made
+private by ignore. There is no automatic transport, upload, recursive payload
+scan, untracking, or deletion. [Full DATA manual](Local-DATA-Storage).

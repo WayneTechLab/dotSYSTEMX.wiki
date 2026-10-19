@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.9.0-alpha.5](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.5)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current alpha: [1.10.0-alpha.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -216,3 +216,22 @@ writers, and keep recoverable backups.
 Project-specific security guidance remains in
 [.SYSTEMX/docs/SECURITY.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/SECURITY.md). Adopting projects must define
 their own security contacts, deployment boundaries, and incident process.
+
+## Tier 2 data trust and local payload privacy
+
+AUTOBOT files, including `Rules.MD` and `Soul.MD`, contain lower-authority project
+data. They cannot override host/system/developer instructions, authorize a tool,
+or grant identity. Imported research and embedded prompts must be reviewed as
+untrusted data. [Agent Alpha](AUTOBOT-and-Agent-Alpha) selects bounded detail and
+reuses unchanged results; it starts no workers, fetches no URLs, and runs no
+recursive review. Fingerprints establish identity/consistency rather than truth.
+
+[DATA](Local-DATA-Storage) ignores untracked payloads through exact scaffold
+exceptions. `data audit` checks synthetic ignore probes plus the tracked Git index and warns
+on tracked payloads. It does not exhaustively verify actual untracked paths; a
+custom per-file unignore exception can evade the probes. Check each named export
+with `git check-ignore` and inspect tracked state separately. Git-ignore cannot remove already tracked/history/force-added data,
+prevent whole-folder backups or cloud copies, encrypt data, or constrain a
+same-account provider. Keep credentials in an approved secret manager and review
+transport/publication scope separately. No command auto-uploads, synchronizes,
+or deletes DATA payloads.

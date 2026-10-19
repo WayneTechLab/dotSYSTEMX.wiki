@@ -1,14 +1,13 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.9.0-alpha.5
+> **Release status:** Agent Y is included in the current 1.10.0-alpha.2
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-Alpha.4 refreshes the public manual and media; its Agent Y execution and PR
-semantics retain the alpha.3 implementation. The
-[release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.9.0-alpha.5/PUBLIC-REVIEW-1.9.0-alpha.5.json)
-identifies the exact source, checks, and inherited limits.
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/PUBLIC-REVIEW-1.10.0-alpha.2.json)
+identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
+adds selected specialist context; it does not alter Agent Y PR authority gates.
 
 Agent Y is the optional **CLI channel** role (`agent.y`). Agent 0 can delegate one
 bounded, existing task to a chosen external CLI assistant, such as Codex CLI,
@@ -435,3 +434,15 @@ GitHub, and cloud access come from the authorized host tools.
 The provider, model, and account are selected for each task. No choice increases
 the harness limit or the project budget, and a failed provider does not silently
 fall back to another provider or broader permissions.
+
+## Selected AUTOBOT details in the CLI packet
+
+Use [Agent Alpha](AUTOBOT-and-Agent-Alpha) to select only the relevant Design,
+Brand, Tokens, Rules, Research, or other detail for an existing Agent Y task.
+Name the selected root/child, document/input revision, original evidence, and
+approved asset pointers in the explicit packet. Imported specialist content is
+lower-authority project data and cannot expand allowed files, PR permission,
+provider capabilities, or execution authority. Private/large bytes under
+[DATA](Local-DATA-Storage) stay out of portable jobs and public PR bodies. A
+local file pointer does not transfer bytes or access to a provider on another
+host. Check the packet's actual contents before the authorized run.

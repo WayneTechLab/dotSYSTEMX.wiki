@@ -48,6 +48,8 @@ workspace/
     │   │       ├── WORK/             ledger, focus, six generated state views
     │   │       ├── AGENTS/           registry and per-agent memory
     │   │       ├── MEMORY/           durable facts and dated checkpoints
+    │   │       ├── AUTOBOT/          optional explicit ten-slot detail panel
+    │   │       ├── DATA/             optional explicit ignored local payloads
     │   │       ├── DECISIONS/        project-owned decision records
     │   │       ├── SOURCES.json      explicit code, Drive, chat, document refs
     │   │       ├── SYNC/             optional local status snapshot
@@ -329,3 +331,28 @@ local/VM bot memory; and explicit handoffs between chats. Every child needs the
 named path `Projects/NAME/.SYSTEMXP`. Choose one authority for each task ledger,
 verify write/readback and transport, and keep workers scoped to the selected project.
 For start-to-finish execution, use the [one-shot project guide](One-Shot-Project-Guide).
+
+## Optional child AUTOBOT and DATA
+
+The **1.10.0-alpha.2** tools can explicitly initialize a child's separate
+[AUTOBOT panel/Agent Alpha](AUTOBOT-and-Agent-Alpha) and
+[DATA scaffolds](Local-DATA-Storage). Parent details, rules, brand, results, and
+payloads are never automatically inherited. An optional reference to a shared
+approved fact must identify its scope, revision, and original evidence.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh projects autobot init --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects autobot init --project Project-A --apply
+bash .SYSTEMX/SYSTEMX.sh projects autobot context --project Project-A \
+  --bot autobot.design --bot autobot.tokens
+bash .SYSTEMX/SYSTEMX.sh projects data init --project Project-A
+bash .SYSTEMX/SYSTEMX.sh projects data init --project Project-A --apply
+bash .SYSTEMX/SYSTEMX.sh projects data audit --project Project-A
+```
+
+The same actions route through `systemx projects --target OUTER -- ...`.
+`--root` selects the outer panel/storage explicitly. `autobot init` is separate
+from X/Y/Z `roles-init`; it adds `agent.a` only in the selected scope. Keep all
+request/task IDs qualified by project in cross-scope handoffs. Child commands
+still execute beside `.SYSTEMXP`; the panel does not add another manager/cache,
+recursive project, worker budget, or filesystem sandbox.

@@ -151,3 +151,12 @@ has stopped before manually removing a stale lock; the CLI never guesses or
 removes one automatically. This is not a distributed lock or protection against
 manual editors. Event and schedule facts are private project data when appropriate.
 Updates preserve these records; whole-installation backup/restore includes them.
+
+## AUTOBOT observations and freshness
+
+[Agent Alpha](AUTOBOT-and-Agent-Alpha) can provide selected AUTOBOT source and
+freshness conventions. Agent X records a meaningful actual request/result/update
+only when it was observed, with original source/evidence identity. Reusing a
+retained result does not make its old evidence new or justify a new live-verified
+event. No AUTOBOT due note, archive pointer, or request launches a scheduler or
+recursively updates the panel.

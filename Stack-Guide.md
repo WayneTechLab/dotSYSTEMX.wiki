@@ -112,3 +112,14 @@ install a provider, or replace project checks. Agent 0/user owns acceptance,
 Agent X records actual events, and Agent Z reviews the evidence. An opted-in
 draft PR is a delivery handoff; readiness, cancellation closure preserving work,
 and archive-first cleanup after a separate authorized merge have distinct gates.
+
+## Brand and design detail with the existing stack
+
+The [Tier 2 AUTOBOT panel](AUTOBOT-and-Agent-Alpha) can specify approved identity,
+media/font rights, favicon/ICO variants, semantic CSS variables, typography,
+spacing, accessibility, and component conventions. These are scoped project
+records and safe asset pointers. Keep executable CSS/themes, generated icons,
+and framework code in the actual application source. Use
+[DATA/ASSETS and EXPORTS](Local-DATA-Storage) for authorized local drafts and
+large exports, and intentionally publish only approved assets. No AUTOBOT
+installs a font, framework, model, cloud tool, or provider.

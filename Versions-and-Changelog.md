@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.9.0-alpha.6** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6)
+**Current alpha: 1.10.0-alpha.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.9.0a6`. `systemx --version` reports the external
+metadata spells this release `1.10.0a2`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,92 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.10.0-alpha.2 — Tier 2 AUTOBOT and local DATA — 2026-10-19
+
+- Add `.SYSTEMX/AUTOBOT/` with Agent Alpha's `AGENTA.MD` and ten exact named
+  specialist files: Design, Soul, Memory, Rules, Research, Brand, Media, Tokens,
+  Data, and Archive. Slot IDs/order/case are fixed; adopted detail stays generic
+  until the owner supplies facts. Soul describes purpose/voice, not consciousness;
+  Tokens describes semantic design tokens rather than provider billing.
+- Add separate optional `agent.a` setup through `autobot init --apply`, preserving
+  existing records. X/Y/Z `roles-init` remains separate; the public registry is
+  Agent 0 only. `agent-a` aliases `autobot`.
+- Add explicit selected detail packets and request/completion records with stable
+  fingerprints. Identical completed requests reuse original result/evidence times;
+  changed selected inputs produce new identities and stale historical labels.
+  There are no background bots, model calls, automatic check loops, source fetches,
+  or canonical task acceptance changes.
+- Add root/selected-child DATA scaffolds: TEMP, LARGE, IMPORTS, RESEARCH, ASSETS,
+  EXPORTS, CACHE, ARCHIVE. Exact README/policy scaffolds are tracked while payloads
+  are Git-ignored by default. `data init` is additive; read-only `status`/`audit`
+  reports effective local Git exclusions and tracked payloads without recursively
+  reading/hashing/uploading/moving/deleting their bytes.
+- Keep child panel/storage initialization explicit, with no parent/sibling facts,
+  raw payload inheritance, nested installation, or automatic transport. Updates
+  preserve local detail/payloads; ignore cannot hide tracked/history/force-added
+  data or prevent a whole-folder backup/Drive copy.
+- Enforce the documented 8 MiB request-ledger limit during ordinary optional
+  validation, rather than applying a specialist-document limit to that ledger.
+  Strict public-template validation rejects unexpected DATA paths before JSON/
+  Markdown content inspection; ordinary adopted use still avoids payload scans.
+- Extend manuals, setup prompts, the format/architecture map, and a live Tier 2
+  Mermaid diagram. Existing imagegen poster, four cards, frozen paper, Gusto
+  contracts, and historical release evidence retain their examined baseline.
+
+[AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) ·
+[Local DATA storage](Local-DATA-Storage) ·
+[Current tier diagram](Visual-Guide#tier-2-autobot-detail-and-local-data).
+
+The earlier annotated `v1.10.0-alpha.1` tag names the initial implementation and
+was not published as a GitHub release. Review found the request-ledger validation
+limit mismatch and strict-template DATA inspection ordering after that tag was
+pushed. Its identity is preserved; alpha.2 supersedes it without re-pointing the
+old tag. Install the published alpha.2 release rather than the initial tag.
+
+The [published alpha.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2)
+is immutable. Its annotated tag, `main`, and `Alpha1` name reviewed source
+`fbc820f69833b4890b8dad01dfc02a49ecd77409`. Independent wiki readback confirmed
+GitHub release ID **417102205**, draft=false, prerelease=true, immutable=true,
+and the four asset names/sizes/digests below. The release owner downloaded and
+compared every asset byte-for-byte after publication.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.10.0-alpha.2.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/dotSYSTEMX-1.10.0-alpha.2.zip) | 9,425,902 | `0f6088ae02019cff716e176df808178a120866b4dd83a9b5721237feb01f1ed0` |
+| [dotsystemx-1.10.0a2-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/dotsystemx-1.10.0a2-py3-none-any.whl) | 9,450,546 | `081856d50d77502bdbb2abc95e25679a3ed3a30781c415c02c398223a8b01919` |
+| [PUBLIC-REVIEW-1.10.0-alpha.2.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/PUBLIC-REVIEW-1.10.0-alpha.2.json) | 4,819 | `dc35ae4b5792b337666ae6ee675d6d4bebcd47543268cebafadfe148d8e82376` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/SHA256SUMS) | 550 | `6888630cc0251ab0c126e5a3e880c322a2458044d5dcca943129bff801ee4244` |
+
+The exact **GitHub codeload tag ZIP** SHA-256 is
+`1616ded8760d369b60e02858801651e0aac8ee5305a435691f930766cce9941c`.
+This is a different byte stream from the folder-only release ZIP and wheel.
+The release owner verified correct-pin preview/apply and wrong-pin rejection.
+Use an independently trusted digest with `--version 1.10.0-alpha.2
+--archive-sha256 DIGEST`; a checksum from the same publisher is not an independent
+publisher signature.
+
+Final template checks passed on Python **3.9** and **3.14** for **244 portable
+files / 157 Markdown documents**. Exact folder ZIP and wheel integrations matched
+all 244 source files. Scoped root/child requests, completion reuse, an additive
+alpha.6 upgrade, and uninstall/restore checks retained project-owned payloads,
+requests, and host files. Manager verification additionally requires complete
+1.10 core AUTOBOT/DATA files and strictly blank root/creation-seed request ledgers;
+rehashed omissions or populated/invalid blank ledgers are refused.
+
+Test evidence covers **272 distinct methods across full and targeted runs**,
+not one final 272-test invocation. Python 3.14 ran a 270-test full suite (**265
+passes, five filesystem-case skips**), followed by alpha.2 AUTOBOT 19 and system
+runner 35 checks. Python 3.9 ran a 267-test full suite (**262 passes, five such
+skips**), followed by final DATA 15, manager 54, alpha.2 AUTOBOT 19, and runner 35
+checks. All reported runs passed. The
+[public review report](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/PUBLIC-REVIEW-1.10.0-alpha.2.json)
+records exact scope and limits; earlier results remain attributed to their
+examined revision. GitHub Actions remains disabled.
+
+These local/package checks do not establish native Windows/Linux end-to-end,
+real provider/live PR, cloud transport, Gusto payroll acceptance, downstream
+production readiness, or a new Codex Security plugin scan pass.
 
 ## 1.9.0-alpha.6 — Gusto HR contracts and synthetic testing — 2026-10-13
 

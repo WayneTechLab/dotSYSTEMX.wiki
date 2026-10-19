@@ -17,6 +17,8 @@
 **2. Work and continuity**
 
 - [SYSTEMX PROJECTS](SYSTEMX-Projects)
+- [AUTOBOT and Agent Alpha: Tier 2](AUTOBOT-and-Agent-Alpha)
+- [Local DATA storage](Local-DATA-Storage)
 - [Planning and memory](Planning-and-Memory)
 - [System MAP](System-MAP)
 - [Access Matrix](Access-Matrix)

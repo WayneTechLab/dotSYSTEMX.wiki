@@ -85,3 +85,14 @@ map change alone cannot finish a task, deploy software, or prove a live result.
 Use [Planning and memory](Planning-and-Memory) for the session load order and
 [Code review and readiness](Code-Review-and-Readiness) for current evidence
 limits.
+
+## Route Tier 2 detail and local payloads
+
+Add the selected `AUTOBOT/` panel and `DATA/` location to the adopted map only
+when they are used. Record which specialist owns an approved convention or
+source pointer, which Agent Alpha result/revision a task used, and where the
+original evidence lives. Root and child panels/storage are distinct scopes.
+Keep payload content, private endpoints, and credentials out of a public MAP.
+[Agent Alpha](AUTOBOT-and-Agent-Alpha) routes detail without replacing the Global
+source hierarchy or canonical ledger. [DATA audit](Local-DATA-Storage) reports
+local Git exclusions; it is not transport, cloud access control, or history cleanup.
