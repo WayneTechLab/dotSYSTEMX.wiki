@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.10.0-alpha.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2)
+**Current alpha: 1.10.0-alpha.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.10.0a2`. `systemx --version` reports the external
+metadata spells this release `1.10.0a3`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,57 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select alpha.1. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.10.0-alpha.3 — Four-page 4K system field guide — 2026-10-19
+
+- Add one complete overview followed by three detailed infographic pages for
+  Agent 0/X/Y/Z and CLI/tool coordination, AGENTA with all ten exact AUTOBOT
+  reference functions, and DATA with named `.SYSTEMXP` project scopes.
+- Add the complete portable text companion, exact generation/correction prompts,
+  native/export metadata and SHA-256 checksums. The 3840 × 2160 JPEG canvases
+  are resized from 1672 × 941 native imagegen outputs using macOS `sips`, quality
+  85. Resizing does not create native detail. Final visual review checks the
+  Alpha/ten-slot distinction, eight DATA folders, real Y/Z record locations,
+  scope isolation, request reuse and task acceptance boundaries.
+- Update the public/portable READMEs, media index and wiki. Fresh distributions
+  retain the current four-page series and the four historical environment cards;
+  the superseded full-system poster stays available through immutable history.
+  Additive updates preserve older local posters and adopted user files.
+- Runtime behavior stays unchanged from alpha.2. Template validation passes
+  **249 portable files / 159 Markdown documents** on Python **3.9 and 3.14**.
+  **Six targeted tests pass per interpreter**; the broader 272-method runtime
+  review belongs to alpha.2 below and was not rerun as a full suite for this
+  media patch. Wheel parity covers all 249 portable source files. Fresh install,
+  alpha.2 upgrade, new-page additions, older-poster/DATA/context preservation,
+  and uninstall/restore checks pass.
+
+[Four-part field guide](Four-Part-System-Infographic) ·
+[Media/asset metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Reference/ASSETS.json) ·
+[Public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/PUBLIC-REVIEW-1.10.0-alpha.3.json).
+
+The [published alpha.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3)
+is immutable. Its annotated tag, `main`, and `Alpha1` name reviewed source
+`cf6729f938b7907ddd7f6217d756c11a4ea71ffc` at publication. Independent GitHub API
+readback confirmed release ID **417180237**, draft=false, prerelease=true,
+immutable=true, and the four asset sizes/digests below. The release owner
+retained and compared downloaded asset bytes before publication.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.10.0-alpha.3.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/dotSYSTEMX-1.10.0-alpha.3.zip) | 14,436,262 | `ef37fe9c8f4a0b50236d50791779f46f1fef9dc3d81834dfd030469287f89a2c` |
+| [dotsystemx-1.10.0a3-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/dotsystemx-1.10.0a3-py3-none-any.whl) | 14,461,464 | `449c326810d448d51bdfe8b1448e7a2760fcd0d213bb458d7e2bfe0f3b9d89ba` |
+| [PUBLIC-REVIEW-1.10.0-alpha.3.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/PUBLIC-REVIEW-1.10.0-alpha.3.json) | 8,992 | `9cd4980c03fa314b7b483db5dbbc649efa58f626c855a29e6369ae5cf1cc0e2e` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/SHA256SUMS) | 538 | `2b9024985f243a07d78e0ce0cccb0dd93a9e5fbebefc275d927198d37e871e33` |
+
+The exact **GitHub codeload tag ZIP** is **17,090,058 bytes**, SHA-256
+`ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7`.
+It is a different byte stream from the folder-only ZIP and wheel above. Correct-pin
+remote preview/apply succeeded, a wrong pin was refused, and all four pages were
+installed. Use `--version 1.10.0-alpha.3 --archive-sha256 DIGEST` with an
+independently trusted digest. Checksums from the same publisher establish byte
+consistency; they are not an independent publisher signature. The portable
+inventory has **249 files / 16,588,309 uncompressed bytes**.
+
 
 ## 1.10.0-alpha.2 — Tier 2 AUTOBOT and local DATA — 2026-10-19
 

@@ -1,5 +1,10 @@
 # AUTOBOT and Agent Alpha
 
+[Page 3 of the four-part 4K field guide](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots)
+shows AGENTA and all ten exact specialist files. [Page 1](Four-Part-System-Infographic#page-1--full-system-overview)
+places the panel beside Agent 0/X/Y/Z, tools, DATA and named children. The command
+and authority rules below remain the detailed contract.
+
 **Tier 2** is the optional `.SYSTEMX/AUTOBOT/` detail panel. It gives an adopted
 project ten named Markdown specialists and one coordinator, **Agent Alpha**
 (`AGENTA.MD`, role `agent.a`). Each specialist describes a narrow set of project

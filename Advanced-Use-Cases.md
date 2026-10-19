@@ -191,7 +191,7 @@ run/PR observations, and Z reviews the matching result. An opted-in draft PR
 may be created before acceptance; readiness requires accepted `done`. A cancelled
 unmerged PR keeps its branch/worktree; cleanup requires an external merge and
 accepted task with verified recovery bundle. Agent Y does not merge. See the
-[current complete system poster](Visual-Guide#full-system-overview).
+[current four-part system guide](Four-Part-System-Infographic).
 
 ## On-demand brand, research, and policy detail
 

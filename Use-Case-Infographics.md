@@ -4,17 +4,19 @@ Four standalone .SYSTEMX cards cover ChatGPT with Google Drive, Codex with GitHu
 Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
 same context → work → evidence → review → checkpoint pattern to a different
 execution environment. Pick the card matching where the tools actually run.
-These four raster cards retain their historical Agent 0/X/Z artwork. The new
-[full-system poster](Visual-Guide#full-system-overview) includes Agent Y, CLI/tool
-entry points, and named `.SYSTEMXP` scopes; the cards’
-text below applies the current four-role workflow to each environment. None of
-the illustrations establishes a live CLI/PR run. The
-[Agent Y diagram](Agent-Y#lifecycle-and-authority-gates) explains its optional
-task-selected external CLI channel and authority gates added in 1.9.0-alpha.2.
+These four environment cards retain their historical Agent 0/X/Z artwork.
+For the complete current structure, use the separate **[four-part system
+infographic](Four-Part-System-Infographic)**: overview, agent/CLI coordination,
+AGENTA plus ten AUTOBOTS, and DATA with named `.SYSTEMXP` scopes. The environment
+cards below remain useful execution examples; they are not the new four-page
+system series. Their text applies the current role boundaries to each environment.
+No illustration establishes a live CLI/PR run.
 
-The 3840 × 2160 downloads are resized JPEG exports. Only the 4K outputs appear in the current media library. Original PNG sources
-remain in the historical release; upscaling does not add source detail. [Media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
-includes dimensions, checksums, exact prompts and offline text guides.
+The 3840 × 2160 environment-card downloads are resized JPEG exports. Only selected
+4K outputs appear in the current media library. Native sources remain in the
+historical release; upscaling does not add native detail. The
+[media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
+records dimensions, checksums, exact prompts and offline text guides.
 
 The [CLI and Tools](CLI-and-Tools) guide separates management commands, reviewed
 local launchers, app-native workers, configured project commands, and the
@@ -225,9 +227,9 @@ efficiency hypotheses and adoption tradeoffs behind these cards.
 
 ## Tier 2 detail across these environments
 
-The four cards retain their examined baseline. The live
+The four environment cards retain their examined baseline. The current
 [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) guide and
-[Tier 2 diagram](Visual-Guide#tier-2-autobot-detail-and-local-data) add on-demand
+[four-part field guide](Four-Part-System-Infographic) add on-demand
 Design/Soul/Memory/Rules/Research/Brand/Media/Tokens/Data/Archive detail for
 1.10.0-alpha.2. Select only relevant specialists in the explicit root/child,
 reuse unchanged result/evidence, and keep private/large payloads in

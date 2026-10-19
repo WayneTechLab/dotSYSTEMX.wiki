@@ -10,6 +10,7 @@
 - [One-shot project guide](One-Shot-Project-Guide)
 - [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots)
 - [Use-case infographics: four environments](Use-Case-Infographics)
+- [Four-part system infographic](Four-Part-System-Infographic)
 - [Visual Guide](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)
 - [Prompt cookbook](Prompt-Cookbook)

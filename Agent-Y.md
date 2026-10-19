@@ -1,11 +1,11 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.10.0-alpha.2
+> **Release status:** Agent Y is included in the current 1.10.0-alpha.3
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/PUBLIC-REVIEW-1.10.0-alpha.2.json)
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/PUBLIC-REVIEW-1.10.0-alpha.3.json)
 identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 
@@ -413,15 +413,14 @@ reviewed changes. See [shared workspaces](Shared-Workspaces-Cloud-and-Bots),
 
 ## See Agent Y in the complete system
 
-[![.SYSTEMX four-role coordination: Agent 0 owns task routing and acceptance; Agent X records observed events; Agent Y runs one selected CLI task in an isolated worktree and may return a draft PR; Agent Z reviews evidence against the fixed policy.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](Visual-Guide#full-system-overview)
+[![Agent 0 coordinates scoped app workers or Agent Y's separate external CLI. Project checks produce evidence; Agent X records actual time, Agent Z reviews, and Agent 0/user accepts. AGENTA supplies selected AUTOBOT context.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
 
-The [full-system walkthrough](Visual-Guide#full-system-overview) connects Agent Y
-to the Global context, Master Plan, canonical task ledger, scoped memory,
-`.SYSTEMXP` children, and installation/update records. The
-[portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
-and [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/cli-projects.md)
-travel with the template. A diagram is a record/authority map; actual provider,
-GitHub, and cloud access come from the authorized host tools.
+[Page 2 of the four-part field guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
+shows Agent Y beside the other execution and review responsibilities. The
+[overview](Four-Part-System-Infographic#page-1--full-system-overview) connects
+the lane to Global context, Master Plan, canonical work, AGENTA/AUTOBOT, DATA,
+and named `.SYSTEMXP` children. A diagram is a record/authority map; actual
+provider, GitHub and cloud access come from the authorized host tools.
 
 | Decision | Required task and remote facts | Result |
 | --- | --- | --- |

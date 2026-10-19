@@ -1,15 +1,11 @@
 # Visual Guide
 
-These diagrams explain the `.SYSTEMX` format, including Agent 0, Agent X,
-Agent Y, Agent Z, named `.SYSTEMXP` projects, execution waves, and shared-source
-handoffs. The live Tier 2 diagram below adds Agent Alpha, ten AUTOBOT detail
-specialists, and local DATA for **1.10.0-alpha.2**. The raster poster retains its
-examined alpha.5 CLI/`.SYSTEMXP` baseline; it does not depict this new Tier 2. The full-system poster shows the installed management CLI, trusted local
-launchers, configured application tools, the task-selected external CLI/PR lane,
-and the exact named `.SYSTEMXP` path. Use the [Agent Y workflow](Agent-Y#lifecycle-and-authority-gates)
-for its detailed authority gates and recovery limits.
-The arrows show responsibilities and evidence flow. The folder does not launch
-workers or install a transport when you open a diagram.
+The current **[four-part 4K field guide](Four-Part-System-Infographic)** shows
+Agent 0/X/Y/Z, AGENTA and all ten AUTOBOTS, DATA, CLI/tooling, and named
+`.SYSTEMXP` projects together. One overview page is followed by three detailed
+pages. The diagrams below add text and record-flow explanations. Arrows describe
+responsibilities and evidence flow; opening an image does not start a worker or
+install transport. Use the exact command manuals for syntax and permissions.
 
 ## Four environment cards
 
@@ -59,64 +55,47 @@ See [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) and
 
 ## Full-system overview
 
-[![.SYSTEMX full-system map: shared context, Agent 0 and authorized subagents, canonical tasks and generated views, Agent X event logs, Agent Y selected CLI/worktree and draft-PR handoffs, Agent Z fixed reviews, execution tools, named .SYSTEMXP children, and versioned setup and recovery.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
+[![One selected .SYSTEMX or named .SYSTEMXP scope connects Global context, Master Plan, task ledger and memory; Agent 0 coordinates work, X records events and time, Y carries optional external CLI tasks, Z reviews evidence, and AGENTA selects from all ten AUTOBOT specialists. DATA stores local payloads under default Git-ignore rules.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
-[Download the portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg) ·
-[View the 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png) ·
-[Read the complete text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system.md) ·
-[Generation and correction prompts](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system-prompt.md)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
-The built-in imagegen edit returned a **1672 × 941** native image. The public
-PNG and portable JPEG were exported to **3840 × 2160** using macOS `sips`;
-the JPEG uses quality **80**. Resizing adds canvas pixels rather than native detail.
-The current portable JPEG is **1,867,015 bytes**, SHA-256
-`cc09f9cde7aba3bb77c109257a937b031254d599b81479ad96b05909a617e1b1`.
-The canonical web PNG is **7,334,619 bytes**, SHA-256
-`48d0a9f413da3d30c8f6853f8fa3d30ce2639c2bf4a300edae1680b322065e2e`.
-Both values were independently read back from the exact public alpha.5 tag ZIP.
-The [asset metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/ASSETS.json)
-records exact-byte hashes and export method. The JPEG travels in the installed
-`.SYSTEMX/MEDIA/Infographics/` folder with its portable
-[text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/Reference/cli-projects.md).
+[Read all four pages and their text equivalents](Four-Part-System-Infographic).
+The overview connects one explicit scope, Global context, Master Plan, canonical
+work, Agent 0/X/Y/Z, Agent Alpha, all ten specialist files, execution tools, DATA,
+and named children. The detail pages separate the responsibilities so the overview
+need not carry every implementation limit in small type.
 
-The new portable map uses `systemx-cli-projects-4k.jpg` with companion
-`Reference/cli-projects.md`. The installed additive update adds those new files
-and preserves an older local `systemx-full-system-4k.jpg` and its text; that retained
-file continues to describe its earlier baseline. The current public template
-retains this alpha.5 full-system map plus the four frozen use-case cards; the
-live Tier 2 diagram above documents the new AUTOBOT/DATA addition.
-The canonical web PNG URL stays stable. Pin a tagged URL for frozen artwork.
-
-The alpha.5 poster connects the standard locations, four roles, logs, and
-toolchain. Agent 0 assigns and accepts work, Agent X tracks observed time, Agent Y
-returns a selected CLI/worktree/PR handoff, and Agent Z reviews matching evidence.
-Numeric subagents are scoped harness workers. X/Y/Z records appear after explicit
-role activation; installation metadata appears after installation. Use the linked
-guides for exact commands and permissions.
-
-| Section | How information moves |
+| Detail page | What it explains |
 | --- | --- |
-| Shared context | Read relevant instructions, Global context, Master Plan, reviewed memory, and checkpoints. |
-| Agent 0 and workers | Assign bounded tasks; workers return results and original evidence to the integration owner. |
-| Canonical work | Update `WORK/TASKS.json` and focus; generate current and status views from those records. |
-| Agent X | Record actual events, actor/time/revision/evidence, retry keys, and due items. Scheduling execution stays external. |
-| Agent Y | Delegate an authorized task to one selected installed CLI in an isolated worktree; return changed paths/commit and an opt-in draft PR. Agent 0 runs/cites independent project checks. |
-| Agent Z | Assess the fixed 100 questions with evidence; return findings to Agent 0/user for acceptance or a concrete next task. |
-| CLI and Tools | `systemx` supplies installation/record routing; reviewed `SYSTEMX.sh`/`SYSTEMX.ps1` launch local defaults; Git/gh/Python and configured check/dev/build/deploy commands supply actual execution. Providers remain separately installed. |
-| App / IDE workers | The harness supplies models, native subagents, processes, permissions, and application tools. Agent Y's external CLI is a separate process/context. |
-| SYSTEMX PROJECTS | Select `.SYSTEMX/Projects/Project-A/.SYSTEMXP` or another named child explicitly; outer tools/defaults are shared, child context/plan/ledger/agents/evidence remain scoped. |
-| Defaults and recovery | Use selected versions, additive updates, audits, and backup/restore receipts. |
+| [2. Agent coordination and CLI tooling](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling) | Bounded task assignment, app workers versus external CLI, actual checks, X evidence, Z review, acceptance and checkpoint |
+| [3. AGENTA and the ten AUTOBOTS](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) | Exact files, specialist responsibilities, selected requests, fingerprints, result reuse, context bounds and authority |
+| [4. DATA and named project scopes](Four-Part-System-Infographic#page-4--data-and-named-project-scopes) | Eight payload folders, tracked scaffold policy, audit limits, explicit root/child routing, versions and recovery |
 
-The internal `.SYSTEMX/.systemx/` cache is distinct from an optional sibling
-`.systemx → .SYSTEMX` alias. Cloud/Drive/Git transport requires actual authorized
-access and verified snapshots; a URL alone neither grants access nor synchronizes
-records. Review scores do not authorize work or launch an automatic rebuild loop.
-See [CLI and Tools](CLI-and-Tools), [technical details](Technical-Guide), [commands](Command-Reference),
-[Agent X](Agent-X), [Agent Y](Agent-Y), [Agent Z](Agent-Z), and [project routing](SYSTEMX-Projects).
+**Text equivalent:** Agent 0 owns the plan, integration, canonical task ledger,
+and acceptance within user authority. The harness supplies running agents and
+tools. Agent X records actual event/time/evidence; Agent Y is an optional selected
+external CLI lane with separately gated draft-PR lifecycle; Agent Z reviews the
+fixed 100 questions. Agent Alpha selects requested reference detail from the ten
+AUTOBOT documents and reuses unchanged results. Root/child DATA remains local
+payload storage with default Git exclusions. Named `.SYSTEMXP` children share
+outer defaults/tools but keep separate facts, tasks, memory, panel and payloads.
+No arrow grants permission, merges a PR, synchronizes a cloud folder, or starts
+an automatic review/rebuild loop.
 
-The retained CLI/`.SYSTEMXP` raster map shipped with alpha.5. For a fixed artwork revision, use the
-[tagged 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/docs/assets/systemx-full-system.png);
-`main` and this wiki can evolve in later releases.
+The [four-part guide's provenance section](Four-Part-System-Infographic#export-provenance-and-reading-limits)
+links exact-byte metadata, native/export dimensions, and prompts. The images are
+3840 × 2160 exports; canvas size does not establish native generated detail.
+
+### Historical CLI and project poster
+
+The [alpha.5 4K poster](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
+and its [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Reference/cli-projects.md)
+remain available as a frozen Agent 0/X/Y/Z CLI/`.SYSTEMXP` baseline. The new
+four-part guide replaces it as the current overview and adds Tier 2. Additive
+updates preserve older local media; they never delete an existing file merely
+because the latest template uses a different image name. The optional sibling
+`.systemx → .SYSTEMX` alias remains distinct from the internal `.SYSTEMX/.systemx/`
+managed cache. [Exact case and alias](Exact-Case-and-Alias).
 
 ## CLI, tools, and named project routing
 
@@ -268,23 +247,22 @@ automatically reopens tasks, executes jobs, or repeats the pipeline.
 
 The brand is the standalone **`.SYSTEMX`** wordmark. Maintainer attribution stays
 separate in project information. The original imagegen logo remains current.
-The comprehensive full-system poster is generated raster artwork with a saved
-prompt and text equivalent. Three focused workflow diagrams are rendered from
-editable Mermaid sources, with PNG previews and SVG exports in the repository's
-[asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
-The full-system poster and the three focused Mermaid diagrams were
-refreshed for Agent 0/X/Y/Z in the examined alpha.5 baseline. The live wiki
-Tier 2 diagram adds Agent Alpha/AUTOBOT/DATA for 1.10.0-alpha.2. The earlier six-step raster illustration and four
-environment cards are
-historical media; use the current poster and
-[Agent Y CLI/PR workflow](Agent-Y#lifecycle-and-authority-gates) for current behavior.
+The current [four-part field guide](Four-Part-System-Infographic) is generated
+raster artwork with retained prompts, exact export metadata, and accessible
+text equivalents. Three focused workflow diagrams retain their examined
+Agent 0/X/Y/Z baseline as editable Mermaid sources, PNG previews and SVG exports
+in the repository's [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
+The live Tier 2 and scope diagrams on this page show Agent Alpha/AUTOBOT/DATA;
+the four-page series combines those responsibilities in the current overview.
+The earlier full-system poster, six-step illustration, four environment cards,
+and white paper retain their historical baselines.
 
-| Diagram | Editable source | Vector | Raster |
-| --- | --- | --- | --- |
-| Full-system overview | [Imagegen prompt](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-full-system-prompt.md) | Raster artwork | [View the 4K PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-full-system.png) · [Portable 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg) |
-| Shared-context coordination | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png) |
-| Project waves | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png) |
-| Shared workspace | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.svg) | [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png) |
+| Diagram | Source / explanation | Export |
+| --- | --- | --- |
+| Current four-part system field guide | [Four pages, accessible detail and provenance](Four-Part-System-Infographic) | [Overview](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Agent coordination](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [AUTOBOT panel](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [DATA/projects](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.10.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) |
+| Shared-context coordination, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png) |
+| Project waves, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png) |
+| Shared workspace, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png) |
 
 Text equivalents and alt text accompany the diagrams. Color is not the sole
 indicator of meaning. Mermaid source also remains readable when a viewer cannot

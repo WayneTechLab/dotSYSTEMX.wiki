@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Alpha: use at your own risk; may change daily.** This prompt targets
-> `1.10.0-alpha.2`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
+> `1.10.0-alpha.3`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
 > manifest mismatch; do not install or select it. An exact release identifies
 > the defaults you chose. See [release policy](Release-Policy).
 
@@ -15,17 +15,17 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.2/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.2/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.10.0-alpha.2` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/dotSYSTEMX-1.10.0-alpha.2.zip) |
-| Exact release and checksums | [Alpha5 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2) |
+| Download only the operating folder | [`.SYSTEMX 1.10.0-alpha.3` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/dotSYSTEMX-1.10.0-alpha.3.zip) |
+| Exact release and checksums | [Alpha.3 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
-`6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0`.
+`ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7`.
 That digest differs from the folder-only ZIP's checksum. Verify it through a
 channel you trust before treating it as an independent pin.
 
@@ -50,20 +50,20 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.10.0-alpha.2
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.2
+Pinned release: 1.10.0-alpha.3
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3
 
 The 1.9.0-alpha.1 tag is withdrawn; do not install it as a fallback.
 
 Remote manager codeload ZIP SHA-256 for this exact release:
-6e13b1f004744dffa9ee09f2bb43d3d74250c1e5817bc5c968c861c34ba9c8d0
+ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7
 
 Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.2/dotSYSTEMX-1.10.0-alpha.2.zip
+https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/dotSYSTEMX-1.10.0-alpha.3.zip
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.2/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.2/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.10.0-alpha.3/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -237,7 +237,7 @@ and this chat's read/write scope. Verify access and freshness before changes.
 ## Optional Tier 2 detail after setup
 
 ```text
-After selecting reviewed 1.10.0-alpha.2 defaults, inspect AUTOBOT and local DATA
+After selecting reviewed 1.10.0-alpha.3 defaults, inspect AUTOBOT and local DATA
 setup in the selected root or named child only. Preview separate Alpha
 initialization and preserve existing records when applying it. Populate only
 authorized project facts; leave unknown company/brand/design/research details

@@ -1,6 +1,41 @@
 # Code review and readiness
 
-## Current Tier 2/detail and storage review: 1.10.0-alpha.2
+## Current media/manual review: 1.10.0-alpha.3
+
+This is a **media and documentation update** for the alpha.2 feature contract;
+runtime behavior is unchanged. It adds a four-page 4K field guide: complete
+overview, Agent 0/X/Y/Z and CLI coordination, AGENTA with the ten exact AUTOBOT
+specialists, and DATA with named `.SYSTEMXP` records. The README, portable media
+index, text companion, prompts, provenance metadata and wiki connect all four
+pages. The older full-system JPEG moves to an immutable historical link in fresh
+distributions; additive updates preserve older local posters and user files.
+
+All four exports are **3840 × 2160** JPEGs from **1672 × 941** native imagegen
+outputs, resized with macOS `sips`, JPEG quality 85. Upscaling adds canvas pixels,
+not native detail. Visual review checked the ten specialists with Alpha outside
+the slot count, all eight DATA folders, actual Agent Y/Agent Z record paths,
+explicit project scopes, and the on-demand reuse and acceptance boundaries.
+
+Template/distribution validation passed for **249 portable files / 159 Markdown
+documents** on **Python 3.9 and 3.14**. **Six targeted tests passed on each
+interpreter**; this patch did **not** rerun the full 272-method runtime baseline.
+The wheel's 249 portable files matched reviewed source bytes. Local lifecycle
+checks covered fresh installation, alpha.2 upgrade, addition of all four new
+pages, preservation of the older local poster, local DATA and context, and
+uninstall/restore preservation.
+
+The [alpha.3 public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/PUBLIC-REVIEW-1.10.0-alpha.3.json)
+and [Versions and changelog](Versions-and-Changelog) record publication identity,
+artifact sizes/digests and the remote-install checks. Independent API readback confirms published prerelease, immutable=true, release
+ID 417180237, and the four asset sizes/digests. Correct/wrong raw tag ZIP pin
+installation checks pass; all four pages install. The retained alpha.2 results below
+are the broader runtime baseline; neither these media checks nor the diagrams
+establish live external provider/PR/cloud acceptance or production certification.
+
+[Four-part field guide](Four-Part-System-Infographic) ·
+[Visual Guide](Visual-Guide) · [Versions and changelog](Versions-and-Changelog).
+
+## Historical Tier 2/detail and storage review: 1.10.0-alpha.2
 
 This release adds the ten-slot AUTOBOT detail panel, separate Agent Alpha
 activation, bounded selected context, and deduplicated request/completion records.

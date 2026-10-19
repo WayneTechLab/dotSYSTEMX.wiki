@@ -1,5 +1,11 @@
 # SYSTEMX PROJECTS
 
+[Page 4 of the four-part 4K field guide](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
+illustrates one outer installation and named Project-A/Project-B `.SYSTEMXP`
+scopes, with independent optional AUTOBOT and DATA records. The
+[overview page](Four-Part-System-Infographic#page-1--full-system-overview) connects
+those scopes to Agent 0/X/Y/Z and Agent Alpha.
+
 Use **`.SYSTEMX/Projects/Project-A/.SYSTEMXP`** to track multiple projects,
 channels, research streams, or operating areas under one shared `.SYSTEMX`.
 The exact child directory name is **`.SYSTEMXP`**: SYSTEMX PROJECTS. Preserve

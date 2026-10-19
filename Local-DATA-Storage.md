@@ -1,5 +1,11 @@
 # Local DATA storage
 
+[Page 4 of the four-part 4K field guide](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
+shows all eight DATA folders and separate root/child records.
+[Page 1](Four-Part-System-Infographic#page-1--full-system-overview) connects storage
+to the agent and reference tiers. The audit and privacy limits below apply to
+every illustrated path.
+
 **`.SYSTEMX/DATA/` is local payload storage, ignored by Git by default.** GitHub
 receives files through Git; the template's nested `DATA/.gitignore` supplies the
 default exclusion policy. The policy itself and exact README scaffolds are

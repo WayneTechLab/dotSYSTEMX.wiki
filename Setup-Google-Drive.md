@@ -50,4 +50,4 @@ not exclude them from Drive. The portable job remains in its selected root or
 named `.SYSTEMXP`; another host must reconcile with Agent 0 and prepare its own
 reviewed handoff. Use X for real observed times, Y for the bounded CLI result,
 and Z for matching evidence review; Agent 0/user owns acceptance. See the
-[current four-role poster](Visual-Guide#full-system-overview).
+[current four-part system guide](Four-Part-System-Infographic).
