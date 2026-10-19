@@ -21,6 +21,7 @@
 - [AUTOBOT and Agent Alpha: Tier 2](AUTOBOT-and-Agent-Alpha)
 - [Local DATA storage](Local-DATA-Storage)
 - [Planning and memory](Planning-and-Memory)
+- [ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta)
 - [System MAP](System-MAP)
 - [Access Matrix](Access-Matrix)
 - [Task workflow](Task-Workflow)

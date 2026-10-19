@@ -1,18 +1,83 @@
 # Versions and changelog
 
-**Current alpha: 1.10.0-alpha.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3)
+**Current alpha: 1.11.0-alpha.1** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.10.0a3`. `systemx --version` reports the external
+metadata spells this release `1.11.0a1`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
 **Withdrawn tag:** `v1.9.0-alpha.1` failed an exact pinned remote install
 because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
-or select alpha.1. The tag is not being re-pointed; later corrected releases
+or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.1 — Optional ROOT planning and observed task delta — 2026-10-19
+
+The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
+was independently read back through GitHub's API: release **417217113**,
+published **2026-10-19 11:33:48 UTC**, draft=false, prerelease=true,
+immutable=true. All four downloaded asset bytes matched the retained files,
+and the published API sizes/digests match the table below.
+
+- Add `ROOT/SX-RULES.md` and `ROOT/SX-MILESTONE.md` for internal conventions,
+  request provenance, flexible milestone → wave → phase → optional group → task
+  → optional subtask → action structure, and a vendor-neutral tool-card contract.
+  Counts are project-defined; expand only the next useful work.
+- Add optional `ROOT/PLAN.json` requests/nodes and `ROOT/MIRRORS.json`
+  bindings/observations/cards with explicit preview/apply commands. Task status
+  and acceptance stay in `WORK/TASKS.json`; ROOT nodes carry no competing state.
+- Compare actual many-to-many external item mappings with the aggregate state
+  and fingerprints of all bound tasks. Preserve unverified, unavailable, stale,
+  and divergent observations. Default delta assessment is harness-only; omitted
+  layers are unassessed, and explicit both-layer selection needs real mappings.
+- Bound delta output to ten tasks by default (maximum 100) with coverage and
+  truncation; selected work packets allow at most ten tasks and 64 KiB.
+  Superseded mappings/attempts retain their history and do not cancel processes.
+- Initialize outer and selected child ROOT records independently and additively.
+  Existing Agent 0/X/Y/Z/Alpha boundaries, provider/PR gates, private DATA
+  ownership, exact case, and no-GitHub-Actions policy remain intact.
+- Update the public README, portable instructions, and wiki, including two ROOT
+  Mermaid diagrams. The four 4K infographic pages keep their 1.10 media baseline.
+
+Focused checks passed 21 ROOT tests on Python 3.9 and 3.14, plus 35 system runner
+and 13 workspace tests on Python 3.9. Strict validation covers **259 portable
+files / 163 Markdown documents**. The wheel matches all 259 source files;
+package first-run checks cover separate root/child records and logged
+uninstall/restore with 558 observed files preserved byte-for-byte.
+The complete **Python 3.14** suite ran **299 tests** in 360.165 seconds:
+**294 passed, five case-sensitive-filesystem-only tests were skipped**, and
+there were no errors or failures. The **Python 3.9** run was a focused set of
+**69 passing tests** (21 ROOT, 35 runner, 13 workspaces), with no skips; it was
+not a second full-suite run. The full-suite total already includes the ROOT
+tests and must not be added to the focused counts.
+
+Reviewed source: `cc8a43e964716ed7277745c267113f0de6372a70`. Published
+`main`, `Alpha1`, and the annotated `v1.11.0-alpha.1` tag resolve to that commit.
+The repository remains public and marked as a template, with GitHub Actions
+disabled. A correct explicit SHA-256 pin passed remote first-run installation,
+recorded the archive pin, and passed ROOT validation. A wrong all-zero pin was
+refused with exit status 2 before creating `.SYSTEMX`. Downloaded asset bytes
+and published API sizes/digests were verified for all four release assets.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.1.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/dotSYSTEMX-1.11.0-alpha.1.zip) | 14,493,510 | `d8ce671a3208ec04142a93039869b9ef941b2bf06c152a859d1d070b4f76f63e` |
+| [dotsystemx-1.11.0a1-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/dotsystemx-1.11.0a1-py3-none-any.whl) | 14,522,513 | `a6f0c624058665ecf255275dd64b12cfa805a8da0087f067c007e4f430a059e8` |
+| [PUBLIC-REVIEW-1.11.0-alpha.1.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/PUBLIC-REVIEW-1.11.0-alpha.1.json) | 3,064 | `bd2b6c0f0bc2283e7ad513540b2baf97f6381f8177442c38df714aff3e6e64f5` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/SHA256SUMS) | 543 | `2413cf109826e034b5216374449423d53e6a5a7a48caad592c5c14fabee846e8` |
+
+The exact GitHub codeload tag ZIP digest is `579da309da3f0c8209bac5a17bbb6c2448e3da6ff271b755ddf0e48cfcdda9b7`; its
+byte count is **17,151,916**. All **292 tracked repository files** match this
+fresh public tag ZIP byte-for-byte. This is a different stream from the folder-only ZIP
+or wheel. An independent trusted pin binds the requested archive bytes; the
+publisher's own checksum is not an independent signature or security audit.
+
+[ROOT planning and task delta](ROOT-Planning-and-Task-Delta) ·
+[Public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/PUBLIC-REVIEW-1.11.0-alpha.1.json) ·
+[Current readiness](Code-Review-and-Readiness).
 
 ## 1.10.0-alpha.3 — Four-page 4K system field guide — 2026-10-19
 

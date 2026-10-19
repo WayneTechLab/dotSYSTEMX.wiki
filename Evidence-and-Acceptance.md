@@ -47,3 +47,14 @@ requires it.
 The CLI checks consistency of recorded evidence and reviewer names. It cannot
 authenticate the reviewer, independently establish artifact truth, or grant
 permission for an external action.
+
+## External task-state observations
+
+The optional [ROOT task delta](ROOT-Planning-and-Task-Delta) preserves actual
+external item identity, observed state/time/revision, canonical task fingerprint,
+and evidence pointers. A matching snapshot means those retained values compare
+within the documented scope; it is not independent proof of the provider's
+claim, continuous synchronization, or application behavior. A missing expected
+revision remains unverified. Recheck changed decisive inputs and the actual
+external surface when the next decision requires it. Keep acceptance separate
+from an IDE/bot completed label or a provider exit code.

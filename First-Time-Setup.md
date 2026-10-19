@@ -9,7 +9,7 @@ It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
 The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
-do not install or select that version. The commands below target `1.10.0-alpha.3`.
+do not install or select that version. The commands below target `1.11.0-alpha.1`.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -47,7 +47,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.10.0-alpha.3"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.1"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -55,7 +55,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.10.0-alpha.3"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.1"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -227,10 +227,30 @@ writer, actual access, selected version, and persistence before the first task.
 
 ## Optional Tier 2 and local DATA setup
 
-After selecting compatible **1.10.0-alpha.3** defaults, preview optional
+After selecting compatible **1.11.0-alpha.1** defaults, preview optional
 [AUTOBOT/Agent Alpha setup](AUTOBOT-and-Agent-Alpha) in the intended root or
 child, then explicitly apply it if needed. Alpha activation is separate from
 X/Y/Z `roles-init`. Populate only known project facts and retain existing bytes.
 Preview `data init`, use `--apply` for missing scaffolds, then `data audit` to
 inspect effective exclusions and tracked payloads. Start with one relevant
 specialist request; no startup bot/check loop is required.
+
+
+## Optional ROOT planning after the first task
+
+Once the selected defaults support ROOT, preview `root init` and apply it only
+where useful. Read `ROOT/SX-RULES.md` and `ROOT/SX-MILESTONE.md`, then use existing
+canonical task IDs for request/outline references and actual harness/bot
+bindings. A small project can keep using the Master Plan and task ledger alone.
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh root init
+bash .SYSTEMX/SYSTEMX.sh root init --apply
+bash .SYSTEMX/SYSTEMX.sh root status
+bash .SYSTEMX/SYSTEMX.sh projects root init --project Project-A
+```
+
+The child must already be registered. Its ROOT records initialize separately
+with an explicit `--apply`; outer records never become the child's task state.
+See [ROOT planning and task delta](ROOT-Planning-and-Task-Delta) for flexible
+hierarchy, selected packets, tool cards, and readback-based reconciliation.

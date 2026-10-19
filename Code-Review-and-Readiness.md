@@ -1,6 +1,48 @@
 # Code review and readiness
 
-## Current media/manual review: 1.10.0-alpha.3
+## Current ROOT planning/runtime review: 1.11.0-alpha.1
+
+The published [immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
+names reviewed source `cc8a43e964716ed7277745c267113f0de6372a70`.
+This optional extension adds internal coordination rules, flexible planning
+nodes, originating/delegated request references, bounded tool cards/packets, and
+explicit harness/bot observations. It retains canonical task acceptance, existing
+Agent X/Y/Z lifecycles, and on-demand AGENTA routing. It adds no provider, cloud
+connector, background checks, or automatic review/acceptance loop.
+
+Focused verification passed **21 ROOT tests on Python 3.9 and 3.14**, plus
+**35 system runner and 13 project-workspace tests on Python 3.9**. Strict
+template checks cover **259 portable files / 163 Markdown documents**. The
+wheel matched all 259 portable source files byte-for-byte. Package first-run
+checks cover independent root/child initialization and validation; logged
+uninstall/restore retains the observed 558-file inventory byte-for-byte.
+The complete **Python 3.14** suite ran **299 tests** in 360.165 seconds:
+**294 passed, five case-sensitive-filesystem-only tests were skipped**, and
+there were no errors or failures. The **Python 3.9** run was a focused set of
+**69 passing tests** (21 ROOT, 35 runner, 13 workspaces), with no skips; it was
+not a second full-suite run. The full-suite total already includes the ROOT
+tests and must not be added to the focused counts.
+
+`main`, `Alpha1`, and the annotated tag resolve to the reviewed source. GitHub
+API readback confirms published prerelease **417217113**, draft=false,
+prerelease=true, immutable=true, published at **2026-10-19 11:33:48 UTC**, with
+all four asset sizes/digests matching retained downloaded bytes. A correct
+explicit codeload SHA-256 pin passed remote first-run, recorded the pin, and
+passed ROOT validation; a wrong pin was refused with exit 2 before `.SYSTEMX`
+creation. The 17,151,916-byte public codeload ZIP matched all 292 tracked source
+files; it is distinct from the folder-only distribution ZIP and wheel.
+The repository remains public and a template; GitHub Actions remain disabled.
+Exact archive and asset digests are listed in
+[Versions and changelog](Versions-and-Changelog).
+
+Read the [ROOT manual](ROOT-Planning-and-Task-Delta) and
+[Versions and changelog](Versions-and-Changelog) for exact release evidence.
+The 1.10 media edition and historical checks below retain their original scope.
+Local observations and passing template checks do not establish actual harness,
+cloud/provider, external PR, native Windows/Linux, or downstream production
+acceptance. No new Codex Security plugin scan result is claimed.
+
+## Historical media/manual review: 1.10.0-alpha.3
 
 This is a **media and documentation update** for the alpha.2 feature contract;
 runtime behavior is unchanged. It adds a four-page 4K field guide: complete

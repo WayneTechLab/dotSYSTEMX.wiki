@@ -182,3 +182,32 @@ included in default context, request packets, or a recursive validation scan.
 
 See the two guides for exact commands and scope rules. Agent Alpha activation is
 separate from `roles-init`; adding X/Y/Z never silently enables a Tier 2 role.
+
+## ROOT planning and a bounded tool-card contract
+
+The optional [ROOT layer](ROOT-Planning-and-Task-Delta) needs compatible
+**1.11.0-alpha.1** defaults. It records request/structure references, actual
+harness/bot bindings, and timestamped observations. `root delta` compares the
+recorded mappings with canonical task state; it does not call an external API
+or set a task done. `root init` previews missing records and `--apply` adds them
+without replacing project files. Child use is `projects root ... --project NAME`
+or explicit `--root`.
+
+`ROOT/SX-MILESTONE.md` describes a generic tool card: selected scope/request/task,
+advertised tool/capability, reviewed inputs, expected effect, actual permissions,
+revision/evidence requirements, and stopping condition. The app/IDE/CLI supplies
+the real tool name, schema, consent, and execution result. A card starts no
+process and grants no access. Existing Agent Y, project commands, Agent X, Agent
+Z, and AGENTA retain their own roles and explicit invocation boundaries.
+
+`root card` previews a bounded handoff and explicit `--apply` saves it; neither
+form invokes the named tool. Use the exact flags in the [command reference](Command-Reference#root-planning-and-observed-task-delta).
+`root-guide` and menu option **21** print the selected defaults' guide without
+initializing records or starting a provider.
+
+`root delta` defaults to the harness layer; explicitly repeat `--layer harness
+--layer bot` when both real surfaces apply. Omitted layers are `not_assessed`.
+The report defaults to ten tasks and exposes selection coverage/truncation; its
+optional `--limit` maximum is 100. `root packet` supplies a bounded selected-work
+handoff of at most ten tasks and 64 KiB. Mapped external-item state/freshness is
+checked across all its bound tasks, including members outside that selection.

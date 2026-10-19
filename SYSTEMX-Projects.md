@@ -362,3 +362,13 @@ from X/Y/Z `roles-init`; it adds `agent.a` only in the selected scope. Keep all
 request/task IDs qualified by project in cross-scope handoffs. Child commands
 still execute beside `.SYSTEMXP`; the panel does not add another manager/cache,
 recursive project, worker budget, or filesystem sandbox.
+
+## Optional ROOT records are scope-local
+
+Initialize [ROOT planning and task delta](ROOT-Planning-and-Task-Delta) only where
+needed: `projects root init --project Project-A` previews; adding `--apply`
+creates missing seeds while preserving existing files. A selected child uses
+`Projects/Project-A/.SYSTEMXP/ROOT/`, separate from outer `.SYSTEMX/ROOT/`.
+Its requests, nodes, mirror observations, task references, and IDs stay local.
+Use `projects root delta --project Project-A` to inspect that child's recorded
+differences; shared outer tools do not imply shared task or mirror state.

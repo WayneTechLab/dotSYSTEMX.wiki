@@ -32,6 +32,9 @@ and generated views described here; it does not execute an agent runtime.
 | `GLOBAL/ACCESS-MATRIX.md` | Project-owned description of actors, scoped actions, actual authority sources, and review freshness | [Access Matrix](Access-Matrix); no host permission grant |
 | `PLAN/MASTER-PLAN.md` | Outcomes, milestones, acceptance, sequencing rationale | Task ID references |
 | `PLAN/MAP.md` | Project-owned pointers to source locations, system interfaces, trust boundaries, and evidence routes | [System MAP](System-MAP); accepted source hierarchy stays in Global context |
+| `ROOT/SX-RULES.md` / `ROOT/SX-MILESTONE.md` (optional) | Internal coordination conventions and planning/tool-card vocabulary | [ROOT planning and task delta](ROOT-Planning-and-Task-Delta) |
+| `ROOT/PLAN.json` (optional) | Request provenance and structural nodes referencing existing milestones/tasks | Derived progress; no duplicated task state |
+| `ROOT/MIRRORS.json` (optional) | Actual external item bindings, timestamped observations, and bounded cards | Read-only task delta; no continuous connector |
 | `WORK/TASKS.json` | Task ownership, state, dependencies, evidence, history | Six generated work views |
 | `WORK/FOCUS.json` | Selected objective, existing task IDs, checkpoint pointer | Generated `CURRENT.md` |
 | `AGENTS/REGISTRY.json` | Stable role IDs and memory paths | Each role's scoped memory |

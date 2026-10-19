@@ -331,3 +331,14 @@ import sibling/parent facts or copy every specialist into every chat.
 VM backups, and whole-folder copies can include it. Review transport scope and
 destination permissions separately; there is no automatic upload/sync/delete
 or cross-machine lock.
+
+## Optional ROOT mapping for independent task surfaces
+
+[ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) records
+explicit many-to-many bindings between canonical tasks, IDE/harness items, and
+optional cloud/bot items. Keep the exact scope, actual external identity, source
+revision, observation time, and evidence. A snapshot is not a persistent sync
+connection; unavailable access and stale observations remain visible until an
+authorized readback resolves them. One record owner updates canonical tasks
+and acceptance. ROOT does not provide a Drive/cloud connector, permissions, or
+a replacement for conflict resolution and transport receipts.

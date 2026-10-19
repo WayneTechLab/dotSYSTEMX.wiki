@@ -244,3 +244,14 @@ integration, acceptance, shared-file ownership, and the project's worker budget.
 A task packet should name the specialist revision/result and original evidence,
 not imply that another LLM inherited hidden context. Reuse unchanged completed
 requests, and create new work only for a relevant changed input or concrete gap.
+
+## ROOT requests and cross-surface task delta
+
+Use optional [ROOT planning](ROOT-Planning-and-Task-Delta) when a request needs
+structural milestones/waves/phases or several harness/bot task lists. Agent 0
+keeps the originating RTask stable, bounds delegated STasks, selects ready work,
+and reconciles observed mappings to existing `TASK-...` IDs. The planning
+structure carries no second task status and does not require fixed counts.
+Update the correct surface under the existing authority, retain readback
+evidence, and checkpoint unresolved delta. No ROOT record starts a worker,
+expands the concurrency budget, or accepts work on a provider's completion.

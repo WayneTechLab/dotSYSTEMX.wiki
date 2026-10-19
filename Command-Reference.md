@@ -22,8 +22,8 @@ still requires a valid managed installation.
 
 Read [release policy](Release-Policy) before upgrading an older manager to alpha.
 The tool version and each project's selected defaults version are independent.
-The current installation version is **1.10.0-alpha.3**. The older `v1.9.0-alpha.1` was withdrawn and
-must not be installed. Review the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3)
+The current installation version is **1.11.0-alpha.1**. The older `v1.9.0-alpha.1` was withdrawn and
+must not be installed. Review the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
 and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
@@ -47,9 +47,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.10.0-alpha.3` | Install the exact GitHub release |
+| `install --target PATH --version 1.11.0-alpha.1` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.10.0-alpha.3` | Select the exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.11.0-alpha.1` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -59,7 +59,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.10.0-alpha.3 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-alpha.1 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -132,7 +132,7 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X/Y/Z guides in 1.10.0-alpha.3 |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-alpha.1 |
 | `tools-guide` or menu option 18 | Print the local CLI and Tools guide; no provider install, launch, or configuration |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
@@ -308,7 +308,7 @@ provider, or child record exists. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
 
 ## Agent X, Agent Y, and Agent Z
 
-The 1.10.0-alpha.3 release includes Agent X, Agent Y, Agent Z, and explicit
+The 1.11.0-alpha.1 release includes Agent X, Agent Y, Agent Z, and explicit
 three-role activation. Confirm the project's selected defaults are compatible
 before using these commands. Historical 1.8.9-alpha.1 installations have only
 the Agent X/Z interface.
@@ -440,11 +440,14 @@ No command infers acceptance from an Agent Z score.
 
 ## Workflow concepts and transport boundaries
 
-Phases and waves are planning conventions in the Master Plan; no `phase`, `wave`,
-`cloud-sync`, bot launcher, or automatic review-loop command is shipped. Use the
-existing task, focus, role, and project commands with an explicit scope. The
-[one-shot guide](One-Shot-Project-Guide) and [shared workspace guide](Shared-Workspaces-Cloud-and-Bots)
-show how an authorized harness or external adapter supplies execution/transport.
+Phases and waves are planning structure. Compatible ROOT defaults can record
+that structure through `root node`; canonical task fields remain unchanged.
+No `cloud-sync`, bot launcher, or automatic review-loop command is shipped.
+Use existing task, focus, role, and project commands with an explicit scope.
+[ROOT planning and task delta](ROOT-Planning-and-Task-Delta), the
+[one-shot guide](One-Shot-Project-Guide), and the
+[shared workspace guide](Shared-Workspaces-Cloud-and-Bots) distinguish saved
+observations from actual harness execution/transport.
 
 ## AUTOBOT / Agent Alpha and local DATA: introduced in 1.10.0-alpha.2
 
@@ -468,3 +471,50 @@ Preview precedes each explicit `--apply`; request/completion requires the
 selected `agent.a` activation. Caller labels remain unauthenticated local claims.
 See [AUTOBOT examples and limits](AUTOBOT-and-Agent-Alpha) and
 [DATA privacy and ignore exceptions](Local-DATA-Storage).
+
+
+## ROOT planning and observed task delta
+
+These optional commands require compatible **1.11.0-alpha.1** defaults.
+`root init` previews; `--apply` creates missing records without replacing files.
+The detailed [ROOT guide](ROOT-Planning-and-Task-Delta) explains scope, vocabulary,
+status/acceptance boundaries, and examples.
+
+| Command | Purpose |
+| --- | --- |
+| `root init [--apply]` | Preview/add missing ROOT seeds in the selected scope |
+| `root status` | Inspect selected records and bounded derived milestone task counts; no automatic milestone acceptance |
+| `root packet [--task TASK_ID] [--limit N]` | Selected canonical task/request/node/card packet; 1–10 tasks, at most 64 KiB |
+| `root request --key KEY --kind rtask\|stask --title TEXT --source-ref REF [--parent REQUEST_ID] [--apply]` | Record origin or a bounded delegated request; STask names a parent |
+| `root node --key KEY --kind KIND --title TEXT --request REQUEST_ID [--parent NODE_ID] [--milestone M_ID] [--task TASK_ID] [--apply]` | Reference a milestone/wave/phase/group/task/subtask/action structure; repeat task references as needed |
+| `root bind --key KEY --layer harness\|bot --channel TEXT --item ACTUAL_ID --task TASK_ID [--supersedes BIND_ID] [--apply]` | Bind an actual external identity to existing tasks; repeat `--task` for many-to-many mapping |
+| `root observe --key KEY --binding BIND_ID --raw-state TEXT --state STATE --revision REV --evidence REF [--expected-revision REV] [--at TIMESTAMP] [--apply]` | Save a timestamped readback; repeat evidence references |
+| `root card --key KEY --task TASK_ID --provider TEXT --tool TEXT --purpose TEXT --input-revision REV --expected-evidence REF --permission-boundary TEXT --stop-condition TEXT [--request REQUEST_ID] [--apply]` | Preview/save a tool-card contract; repeat task/evidence flags as needed; no tool execution |
+| `root delta [--task TASK_ID] [--layer harness\|bot] [--limit N] [--max-age-seconds N]` | Bounded read-only mapping/freshness/status comparison; default harness layer and 10 tasks, maximum 100 |
+
+Normalized observation states are `pending`, `running`, `blocked`, `completed`,
+`cancelled`, `unknown`, and `unavailable`. A completed observation is not canonical
+acceptance. References/revisions/evidence remain caller-supplied records, not
+provider authentication or proof of live access. Child routing uses
+`projects root COMMAND --project NAME` or explicit `--root`. Installed forms are
+`systemx run --target OUTER --offline -- root COMMAND` and
+`systemx projects --target OUTER -- root COMMAND --project NAME`.
+
+Without `--expected-revision`, an observation remains revision-unverified; with
+it, revision agreement is still a caller-declared comparison rather than a
+remote verification. `--supersedes` retains a corrected binding's prior history.
+Default freshness is change-based; an optional delta age limit is not a polling
+or retry schedule. Local menu option **21** and `root-guide` print the ROOT guide
+without initializing records or invoking a provider.
+
+Repeat `--layer harness --layer bot` to assess both layers; omitted layers are
+explicitly `not_assessed`. Do not create a placeholder bot mapping for a project
+that does not use one. Default delta task selection uses focus, otherwise active
+tasks first, with coverage/truncation counts for that selected candidate set.
+An item's expected state and canonical fingerprint cover **all** its bound
+tasks, including members outside the requested delta selection.
+
+Binding supersession retains the same layer/channel. It can correct the same
+item's task mapping, or replace the external item with a new attempt while
+retaining the same canonical task set. Old bindings/observations remain in
+history and leave only the current comparison; no external cancellation occurs.

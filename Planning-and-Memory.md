@@ -132,3 +132,14 @@ without refreshing original evidence time. Raw/private/large files belong in
 [local DATA](Local-DATA-Storage); default context does not scan that payload tree.
 Each `.SYSTEMXP` child must explicitly initialize its own panel/storage and
 retains separate facts and requests.
+
+## Optional structured ROOT planning
+
+[ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) adds
+`ROOT/SX-RULES.md`, `ROOT/SX-MILESTONE.md`, structural requests/nodes, and
+observed harness/bot mappings in compatible defaults. Use milestone → wave
+(group of phases) → phase (coherent task list) → optional group → task →
+optional subtask → single action. Skip levels that add no value and expand only
+the next useful work. RTask/STask describe request origin/delegation; events
+belong to Agent X. Canonical task state and acceptance stay in `WORK/TASKS.json`;
+ROOT does not create a competing master plan or completion ledger.

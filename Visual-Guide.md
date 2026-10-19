@@ -301,3 +301,11 @@ Z reviews evidence without granting authority. Agent 0/user records acceptance
 or cancellation. Ready, close, merge, and archived cleanup remain separate gates.
 A cancelled unmerged branch/worktree stays available for manual review. Agent Y
 has no merge command. Readback and recovery details are in [Agent Y](Agent-Y).
+
+## ROOT request, planning, and task-delta diagrams
+
+The optional [ROOT guide](ROOT-Planning-and-Task-Delta) includes editable Mermaid
+views of originating/delegated requests, the flexible milestone/wave/phase/task
+structure, and many-to-many observed harness/cloud mappings. These supplement
+the versioned four-page artwork without changing its baseline. Canonical task
+status remains in `WORK/TASKS.json`; local observations are not live connections.

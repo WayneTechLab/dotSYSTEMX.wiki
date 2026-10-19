@@ -128,3 +128,14 @@ support the canonical task ledger; they do not change statuses automatically.
 An Agent Y job or draft PR does not make a task `done` or authorize merge.
 Agent 0/user still reviews before `done`. Use [Daily workflow](Daily-Workflow)
 for a task and [the one-shot guide](One-Shot-Project-Guide) for phased projects.
+
+## Mirror external task lists without duplicating authority
+
+The optional [ROOT task delta](ROOT-Planning-and-Task-Delta) maps actual IDE/harness
+items and cloud/bot items to existing tasks. The mapping is many-to-many and
+preserves observed raw/normalized state, source revision, time, and evidence.
+A provider's completed label is execution evidence for review; it cannot accept
+a canonical task. Unmapped, stale, unknown, or unavailable observations remain
+explicit. Read back the external surface before recording a fresh observation;
+ROOT supplies local records and a read-only delta, rather than a continuous
+connector or automatic status writer.

@@ -332,3 +332,17 @@ process access. Child panel/storage setup is explicit under the selected
 `.SYSTEMXP`; shared outer tools provide the runtime/defaults only.
 [AUTOBOT manual](AUTOBOT-and-Agent-Alpha) · [DATA manual](Local-DATA-Storage) ·
 [Exact record schemas](Standard-Format#tier-2-autobot-records-schema-version-1).
+
+## Optional ROOT extension
+
+[ROOT planning and task delta](ROOT-Planning-and-Task-Delta) adds bounded local
+request/structure and mirror records in compatible defaults. `ROOT/PLAN.json`
+holds requests/nodes; `ROOT/MIRRORS.json` holds bindings/observations/cards.
+Task status, owner, dependencies, and acceptance remain canonical in
+`WORK/TASKS.json`; milestones reference the existing Master Plan table.
+The optional extension initializes root and selected children independently,
+uses preview/explicit-apply mutations, and reports observed differences without
+external execution or background transport. Its generic tool-card contract
+uses actual advertised host tools and their schemas; no universal provider API
+or MCP server is implied. See the release's versioned ROOT guides for exact
+record fields and bounds.

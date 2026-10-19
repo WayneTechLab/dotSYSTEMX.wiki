@@ -1,11 +1,11 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.10.0-alpha.3
+> **Release status:** Agent Y is included in the current 1.11.0-alpha.1
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.10.0-alpha.3/PUBLIC-REVIEW-1.10.0-alpha.3.json)
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.1/PUBLIC-REVIEW-1.11.0-alpha.1.json)
 identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 
@@ -445,3 +445,13 @@ provider capabilities, or execution authority. Private/large bytes under
 [DATA](Local-DATA-Storage) stay out of portable jobs and public PR bodies. A
 local file pointer does not transfer bytes or access to a provider on another
 host. Check the packet's actual contents before the authorized run.
+
+## ROOT mapping for CLI task handoffs
+
+Optional [ROOT task delta](ROOT-Planning-and-Task-Delta) can bind a provider/job
+identity to one or more existing selected-scope tasks and preserve its observed
+state/revision/evidence. The ROOT record links the existing Agent Y job rather
+than duplicating its worktree or PR lifecycle. A provider-completed observation
+or exit 0 remains a review candidate; Agent 0/user acceptance and the existing
+draft-ready, cancellation, merge-readback, and cleanup gates still apply.
+ROOT creates no provider process or automatic PR action.

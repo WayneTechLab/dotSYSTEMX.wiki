@@ -96,3 +96,12 @@ Keep payload content, private endpoints, and credentials out of a public MAP.
 [Agent Alpha](AUTOBOT-and-Agent-Alpha) routes detail without replacing the Global
 source hierarchy or canonical ledger. [DATA audit](Local-DATA-Storage) reports
 local Git exclusions; it is not transport, cloud access control, or history cleanup.
+
+## Route optional ROOT records
+
+If [ROOT planning](ROOT-Planning-and-Task-Delta) is enabled, identify the selected
+`ROOT/` path, originating/delegated requests, structural plan references, and
+actual harness/bot binding identities. Link canonical milestones/tasks and
+retained readback evidence; keep statuses in `WORK/TASKS.json`. The MAP explains
+where an external surface lives and who owns its reconciliation. It does not
+turn a saved ROOT observation into a continuously connected live source.

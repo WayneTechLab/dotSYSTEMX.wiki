@@ -160,3 +160,13 @@ only when it was observed, with original source/evidence identity. Reusing a
 retained result does not make its old evidence new or justify a new live-verified
 event. No AUTOBOT due note, archive pointer, or request launches a scheduler or
 recursively updates the panel.
+
+## ROOT planning and incident delta
+
+[ROOT](ROOT-Planning-and-Task-Delta) distinguishes request origin, planning
+structure, task state, and observed events. Keep crashes, bugs, unknown tickets,
+and time observations in Agent X with their task/revision/evidence pointers.
+An actionable event may justify a separately scoped canonical follow-up task;
+logging it does not create a task, reset state, or launch a retry. ROOT mirror
+observations describe an external item's readback, while Agent X retains the
+existing event history. Preserve both failed attempts and original timestamps.

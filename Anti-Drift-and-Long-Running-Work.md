@@ -147,3 +147,14 @@ evidence and corrections are reviewed, retained, and retrieved in the right scop
 Follow [the turn protocol](One-Shot-Project-Guide#6-keep-each-meaningful-turn-connected):
 read relevant changes, perform a bounded action, record time and proof, update
 canonical tasks, review at a meaningful boundary, and save the next step or stop.
+
+## Keep planning depth proportional to the work
+
+Optional [ROOT planning and task delta](ROOT-Planning-and-Task-Delta) organizes
+milestones, waves, phases, groups, tasks, subtasks, and concrete actions without
+requiring every level or fixed counts. Expand the next useful segment rather
+than multiplying a speculative tree. RTask/STask preserve request provenance;
+Agent X events preserve observations; neither becomes a second task-status
+system. ROOT delta makes stale, unavailable, unverified, or divergent harness/bot
+observations explicit. An unchanged mismatch is a checkpoint/blocker to resolve,
+not a reason to run every agent or review again.

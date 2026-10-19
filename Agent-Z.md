@@ -193,3 +193,14 @@ add ten new reviews, replace the versioned policy, or turn a reused historical
 result into a current check. A changed relevant specialist input can make a
 prior result stale; identify the concrete effect before preparing another
 review. Agent 0/user retains task acceptance.
+
+## ROOT delta and review boundaries
+
+The optional [ROOT layer](ROOT-Planning-and-Task-Delta) connects request origin,
+planning nodes, and timestamped task-surface observations. Use those references
+to identify the subject and evidence being reviewed. A status/revision delta
+may reveal missing evidence; it does not itself justify repeating the entire
+review. Reuse an applicable unchanged report with its original timestamp, and
+review again when the policy, subject, or decisive evidence changes. ROOT adds
+no review questions or automatic loop; Agent Z's score never sets a task done
+or accepts a milestone.

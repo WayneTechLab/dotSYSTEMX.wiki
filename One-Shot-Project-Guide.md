@@ -144,24 +144,31 @@ product. Label fixtures, simulated authentication, unsent contact forms, and
 unconnected services clearly. An attractive set of pages is not proof of working
 persistence, correct permissions, or production delivery.
 
-## 4. Plan phases, milestones, tasks, and waves
+## 4. Plan milestones, waves, phases, and tasks
 
 | Planning unit | Meaning | Where it lives |
 | --- | --- | --- |
-| Phase | A broad kind of work: discovery, foundation, implementation, verification, delivery | Master Plan prose/table |
 | Milestone | A measurable outcome with acceptance evidence and a stable `M-001`-style ID | Master Plan milestone table |
+| Wave | A group of related phases contributing to a milestone | Master Plan/coordination notes or optional ROOT structural nodes |
+| Phase | A coherent task list: discovery, foundation, implementation, verification, or delivery | Master Plan prose/table or optional ROOT nodes |
+| Group / subtask / single action | Optional detail that adds value for a particular plan | ROOT references or bounded task checklists; independently owned work gets its own task ID |
 | Task | A bounded outcome with owner, scope, dependencies, evidence, and history | Canonical `WORK/TASKS.json` |
-| Wave | A selected group of ready, non-conflicting tasks that may run together | Master Plan/coordination notes and current focus |
+| Ready execution batch | Non-conflicting eligible tasks selected for actual concurrent workers | Current focus, assignments, and harness |
 | Thread/subagent | An actual harness execution context assigned a task | Harness, referenced by scoped agent notes and reports |
 
-Phases and waves are planning conventions; there are no `phase` or `wave` CLI
-commands or additional task-schema fields. The CLI enforces local dependency and
-status consistency, while Agent 0 selects waves and resolves resource conflicts.
-The ten-task focus limit is separate from the requested worker limit.
+Use milestone → wave → phase → optional group → task → optional subtask → action
+when all levels help. Skip optional levels and expand only the next useful work;
+there are no mandatory counts. ROOT's optional `root node` command records the
+structure without changing the canonical task schema or status. RTask/STask
+capture request origin/delegation separately. Agent 0 selects ready execution
+batches and resolves resource conflicts. The ten-task focus limit is separate
+from the requested worker limit. See [ROOT planning and task delta](ROOT-Planning-and-Task-Delta).
 
-A practical sequence for the example app:
+A practical sequence of milestone delivery segments for the example app follows.
+Each milestone may use a small wave of phases; the segment number is not a
+mandatory nesting level:
 
-| Wave | Milestone and work | Gate before advancing |
+| Delivery segment | Milestone and work | Gate before advancing |
 | --- | --- | --- |
 | 0 | M-001: research, brief, route inventory, scope and acceptance | Material ambiguities resolved; brief reviewed |
 | 1 | M-002: app shell, design tokens, routing, data/auth contracts, test baseline | Shared interfaces and foundation verified |
@@ -187,7 +194,7 @@ contract a real completed prerequisite and keep final integration as separate wo
 
 ## 5. Run bounded parallel work, then integrate
 
-After shared contracts are accepted, one wave might assign public pages to
+After shared contracts are accepted, one ready execution batch might assign public pages to
 `agent.1`, member flows to `agent.2`, data/API implementation to `agent.3`, and
 independent test design to `agent.4`. Give the coordinator ownership of shared
 routing, dependency manifests, schema changes, and integration. These assignments

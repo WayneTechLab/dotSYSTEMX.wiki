@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.10.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3).**
+**Current alpha: [1.11.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -86,6 +86,7 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) | Ten on-demand detail specialists and bounded request/result reuse |
 | [Local DATA storage](Local-DATA-Storage) | Local payload folders ignored by Git by default, audit, and privacy limits |
 | [Planning and memory](Planning-and-Memory) | Context, milestones, verified facts, and session checkpoints |
+| [ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) | Optional request/plan structure and observed IDE/cloud task reconciliation |
 | [System MAP](System-MAP) | Trace sources, record scopes, toolchain, environments, and evidence routes |
 | [Access Matrix](Access-Matrix) | Record project-specific actors, action boundaries, approval sources, and freshness |
 | [Task workflow](Task-Workflow) | Ownership, dependencies, status transitions, and generated views |
@@ -160,15 +161,20 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.10.0-alpha.3**. This media/manual release adds
-the four-page field guide for the existing on-demand Tier 2 AUTOBOT panel
-coordinated by Agent Alpha and explicitly ignored local DATA storage. The ten specialists keep selected design, purpose, memory, rules,
-research, brand, media, design-token, data, and archive detail. Agent 0 owns task
-acceptance; X records time, Y returns an optional CLI/PR handoff, and Z reviews
-the evidence. Agent Alpha supplies only the requested specialist context;
-unchanged requests/results are reused with their original evidence time. Exact release IDs, downloads,
-validation evidence, and changes belong in
-[Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
+The current alpha tool is **1.11.0-alpha.1**. This release adds optional
+[ROOT rules, planning, and task delta](ROOT-Planning-and-Task-Delta): request
+provenance, a flexible milestone/wave/phase/task outline, bounded tool cards, and
+explicit observations of IDE/harness and optional cloud/bot task lists.
+`WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
+independently in outer and selected child scopes, compares retained snapshots,
+and starts no provider or synchronization service.
+
+The existing [four-page 4K field guide](Four-Part-System-Infographic) keeps its
+1.10 media edition; the ROOT manual adds current Mermaid diagrams and examples.
+Agent 0 retains acceptance, X records events/time, Y carries an optional CLI/PR
+handoff, Z reviews evidence, and AGENTA supplies selected specialist context
+without extra checking loops. Exact release IDs, downloads, validation evidence,
+and changes belong in [Versions and changelog](Versions-and-Changelog). `.SYSTEMX` is a
 project-maintained operating standard under the [MIT License](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/LICENSE),
 maintained by [Wayne Tech Lab LLC](https://github.com/WayneTechLab). Adoption and
 template validation do not certify a downstream project's production readiness.

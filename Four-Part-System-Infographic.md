@@ -196,3 +196,11 @@ Earlier full-system and environment-card artwork is historical. The current
 four-part series adds the Agent Alpha/AUTOBOT/DATA tier; the white paper remains
 an explicitly frozen edition. Media files never become canonical task records,
 launch workers, supply a scheduler, or prove runtime health.
+
+## Optional ROOT planning extension
+
+The four raster pages retain their stated 1.10 baseline. The newer optional
+[ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta) page adds
+Mermaid views for milestone → wave → phase → task planning and the observed
+SYSTEMX/harness/cloud-bot reconciliation path. Its diagrams describe references
+and coordination, rather than extra running agents or a continuous connector.

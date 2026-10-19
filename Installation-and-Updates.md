@@ -6,9 +6,9 @@ and [LLM chats](Setup-LLM-Chat). A profile describes location and persistence;
 it does not fork the task format, configure a stack, or start an agent runtime.
 Use `systemx setup --profile project` to print its setup URL and capabilities.
 
-The current installation version is **1.10.0-alpha.3**. The 1.9.0-alpha.1 tag
+The current installation version is **1.11.0-alpha.1**. The 1.9.0-alpha.1 tag
 was withdrawn after a distribution mismatch and must not be installed. Review
-the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.10.0-alpha.3)
+the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.1)
 and its exact codeload tag ZIP digest before using the pinned remote examples below.
 
 For a guided first adoption, use [first-time setup](First-Time-Setup). The `first-run`
@@ -137,10 +137,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.10.0-alpha.3 \
-  --archive-sha256 ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7 --dry-run
-systemx update --target "/path/to/project" --version 1.10.0-alpha.3 \
-  --archive-sha256 ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7
+systemx update --target "/path/to/project" --version 1.11.0-alpha.1 \
+  --archive-sha256 579da309da3f0c8209bac5a17bbb6c2448e3da6ff271b755ddf0e48cfcdda9b7 --dry-run
+systemx update --target "/path/to/project" --version 1.11.0-alpha.1 \
+  --archive-sha256 579da309da3f0c8209bac5a17bbb6c2448e3da6ff271b755ddf0e48cfcdda9b7
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -154,7 +154,7 @@ For a reviewed local source, use
 `systemx update --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"`
 after the bootstrap preview and explicit policy unlock shown above; preview it
 with `--dry-run` first, then pin the selected version again. Verify that this
-source's `.SYSTEMX/VERSION` is `1.10.0-alpha.3`. Omitting `--version`
+source's `.SYSTEMX/VERSION` is `1.11.0-alpha.1`. Omitting `--version`
 on an unpinned update discovers the selected version's channel: stable versions
 select only final releases; alpha versions select newer published alpha or final
 releases. Discovery cannot silently downgrade a project. `--source` selects
@@ -193,10 +193,10 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.10.0-alpha.3 \
-  --archive-sha256 "ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7" --dry-run
-systemx update --target "/path/to/project" --version 1.10.0-alpha.3 \
-  --archive-sha256 "ad68d1aca9babeaefd55b00ddbb9836e961f59b72dcde8c57e06b1801c2448e7"
+systemx update --target "/path/to/project" --version 1.11.0-alpha.1 \
+  --archive-sha256 "579da309da3f0c8209bac5a17bbb6c2448e3da6ff271b755ddf0e48cfcdda9b7" --dry-run
+systemx update --target "/path/to/project" --version 1.11.0-alpha.1 \
+  --archive-sha256 "579da309da3f0c8209bac5a17bbb6c2448e3da6ff271b755ddf0e48cfcdda9b7"
 ```
 
 For any later version, replace the version and digest together, and unlock the

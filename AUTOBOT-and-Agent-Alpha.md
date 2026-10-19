@@ -208,3 +208,12 @@ only the authorized component change, verify its acceptance criteria, and retain
 original evidence. Update specialist notes only if this work changes a relevant
 fact. Do not start background bots or repeat unchanged checks.
 ```
+
+## ROOT rules and specialist Rules are different scopes
+
+[ROOT/SX-RULES.md](ROOT-Planning-and-Task-Delta) defines internal coordination
+conventions. The `Rules.MD` AUTOBOT holds selected project/policy detail requested
+through Agent Alpha. Link the applicable source and scope instead of copying
+every rule into both places. ROOT tool cards may point to a needed specialist
+request, but they do not automatically query all ten slots. The original
+request/result fingerprint and evidence time remain the reuse boundary.
