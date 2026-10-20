@@ -220,3 +220,18 @@ Do not erase history, split the ledger, or silently rewrite old allowed paths
 to make an action pass. Review the intended coordination change with Agent 0
 or its authorized owner, then choose the next bounded action explicitly.
 See [Agent Y](Agent-Y) and [Security and support](Security-and-Support).
+
+## Removed application-specific reference bundles
+
+Fresh generic releases omit application-specific integration packages and their
+SDK/domain fixtures. Ordinary additive updates still preserve existing local
+files, including an older copied reference bundle. Their presence after an
+update does not make them a current SYSTEMX feature.
+
+If your adopted project used such content, review its ownership and references,
+then move maintained integration code/docs to the host project under its own
+versioning. Retain recoverable evidence and update Global/MAP pointers. Removal
+from the published template does not authorize deleting local user files or
+rewriting historical release evidence. Use ordinary validation for adopted
+records; strict `--template` inventory validation is for the pristine current
+distribution.

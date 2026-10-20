@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3).**
+**Current alpha: [1.11.0-alpha.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -163,11 +163,12 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.3**. This media/manual release refreshes
-all four 4K field-guide pages to depict ROOT internal rules/planning, canonical
-SYSTEMX tasks, and observed harness/optional-bot TODO reconciliation alongside
-the existing agents, AUTOBOTS, DATA, and project scopes. Runtime behavior
-retains the reviewed alpha.2 contract.
+The current alpha tool is **1.11.0-alpha.4**. This cleanup keeps the public
+package generic by removing an application-specific SDK/reference bundle and
+its integration advertising. Application SDKs, service contracts, fixtures, UI,
+and adapters belong in their host project's source and documentation; SYSTEMX
+records their scoped work and evidence. The ROOT-aware four-page artwork retains
+its reviewed **1.11.0-alpha.3 media edition** and exact image bytes.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
@@ -193,11 +194,3 @@ template validation do not certify a downstream project's production readiness.
 Both guides explain the shared-context feedback model and provide copyable prompts.
 Verified project knowledge can accumulate across turns; persistence and review
 remain explicit rather than automatic model training or a guarantee of AGI.
-
-## Optional Gusto HR package
-
-[Set up Gusto and test without an account](Gusto-HR-Integration) with portable
-HR page/role/data contracts and fictional fixtures. WebAppX supplies the
-synthetic management, employee, manager and contractor portals plus a
-development-only genuine SDK directory. Real Demo access uses application-specific
-credentials; no shared public test key or payroll execution is enabled.

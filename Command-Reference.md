@@ -22,8 +22,8 @@ still requires a valid managed installation.
 
 Read [release policy](Release-Policy) before upgrading an older manager to alpha.
 The tool version and each project's selected defaults version are independent.
-The current installation version is **1.11.0-alpha.3**. The older `v1.9.0-alpha.1` was withdrawn and
-must not be installed. Review the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
+The current installation version is **1.11.0-alpha.4**. The older `v1.9.0-alpha.1` was withdrawn and
+must not be installed. Review the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
 and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
@@ -47,9 +47,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.11.0-alpha.3` | Install the exact GitHub release |
+| `install --target PATH --version 1.11.0-alpha.4` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.11.0-alpha.3` | Select the exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.11.0-alpha.4` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -59,7 +59,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-alpha.3 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-alpha.4 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -132,7 +132,7 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-alpha.3 |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-alpha.4 |
 | `tools-guide` or menu option 18 | Print the local CLI and Tools guide; no provider install, launch, or configuration |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
@@ -308,7 +308,7 @@ provider, or child record exists. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
 
 ## Agent X, Agent Y, and Agent Z
 
-The 1.11.0-alpha.3 release includes Agent X, Agent Y, Agent Z, and explicit
+The 1.11.0-alpha.4 release includes Agent X, Agent Y, Agent Z, and explicit
 three-role activation. Confirm the project's selected defaults are compatible
 before using these commands. Historical 1.8.9-alpha.1 installations have only
 the Agent X/Z interface.
@@ -475,7 +475,7 @@ See [AUTOBOT examples and limits](AUTOBOT-and-Agent-Alpha) and
 
 ## ROOT planning and observed task delta
 
-These optional commands require compatible **1.11.0-alpha.3** defaults.
+These optional commands require compatible **1.11.0-alpha.4** defaults.
 `root init` previews; `--apply` creates missing records without replacing files.
 The detailed [ROOT guide](ROOT-Planning-and-Task-Delta) explains scope, vocabulary,
 status/acceptance boundaries, and examples.

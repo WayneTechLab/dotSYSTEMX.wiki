@@ -1,6 +1,70 @@
 # Code review and readiness
 
-## Current ROOT infographic/media review: 1.11.0-alpha.3
+## Current generic-template cleanup review: 1.11.0-alpha.4
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
+was independently read back through GitHub's API: release **418362343**,
+published **2026-10-20 12:20:00 UTC**, draft=false, prerelease=true,
+immutable=true. Its target is reviewed source
+`e086ba15a1e70c6b585b8f12a703defc5c984b2c`.
+
+This release removes the application-specific SDK/reference bundle and its
+integration page, advertising, navigation, contracts, and fixtures from the
+generic package/manual. Host applications own their service SDKs, domain
+schemas, data/UI, and adapters. SYSTEMX retains generic scoped coordination,
+planning, evidence, and the documented local/external-CLI toolchain.
+
+Strict distribution validation passed on **Python 3.9 and 3.14** for
+**228 portable files / 150 Markdown documents**. The complete manager and system
+runner modules passed **96 Python 3.9 tests** (61 manager, 35 runner), without
+skips; this is targeted module coverage rather than a second repository-wide
+full-suite run.
+The complete **Python 3.14** suite ran **302 tests** in 353.070 seconds:
+**297 passed and five were skipped**, with no failures/errors. All five skips
+require a case-sensitive filesystem unavailable on the macOS test volume.
+The 96-method Python 3.9 manager/runner result is targeted coverage, not a
+second full-repository suite; overlapping counts must not be added.
+
+The folder ZIP and wheel matched all **228 source files** byte-for-byte.
+The fresh installed-wheel first-run preview/apply and validation contain no
+retired integration bundle. Package metadata is MIT-only with **zero runtime
+dependencies**. The current distribution text, wheel entry names, and wheel
+content were checked for removed-provider/host references.
+
+An installed alpha.3 project updated to alpha.4 through preview/apply and
+validation. Its selected new 228-file defaults cache omits the bundle and test
+module, while **36 checked outer files** retain their exact bytes: 31 retired
+reference files, including owner/custom content, plus five canonical/payload
+files. All **259 files in the older cached snapshot** also remain unchanged.
+Every current media file matches the alpha.3 image/document bytes.
+
+The current four-page graphic bytes retain **1.11.0-alpha.3 media edition** and
+**alpha.2 feature baseline**. Historical release counts/checksums remain below
+with generic descriptions of removed host-integration history. Additive updates
+preserve existing adopted local files; removal from the public template is not
+permission to delete user records or rewrite history. Template checks do not
+establish an application's live service acceptance or production readiness.
+
+Reviewed source: `e086ba15a1e70c6b585b8f12a703defc5c984b2c`.
+At publication, `main`, `Alpha1`, and annotated `v1.11.0-alpha.4` resolved
+to the reviewed source. The source worktree was clean with local/upstream
+pointers matching; GitHub Actions remained disabled. All four assets were
+downloaded while the release was draft and matched retained candidate bytes.
+Independent live API readback confirmed release **418362343**, draft=false,
+prerelease=true, immutable=true, publication **2026-10-20 12:20:00 UTC**, and
+all four exact asset sizes/digests.
+
+The exact-pin remote installation and validation passed with no retired bundle
+in the fresh outer records or selected defaults cache. A wrong pin returned
+exit 2 before `.SYSTEMX` creation, preserving the existing owner marker.
+The repository remains a public template; its description and topics describe
+generic project coordination rather than an application/provider integration.
+
+[Stack boundary](Stack-Guide#keep-application-specific-integrations-in-the-host) ·
+[Upgrade preservation](Upgrading#removed-application-specific-reference-bundles) ·
+[Versions and changelog](Versions-and-Changelog).
+
+## Historical ROOT infographic/media review: 1.11.0-alpha.3
 
 The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
 was independently read back through GitHub's API: release **417770466**,
@@ -208,7 +272,7 @@ Python 3.9 passed a 267-test full suite (262 passes, five skips), then final DAT
 15, manager 54, alpha.2 AUTOBOT 19, and runner 35 checks. The alpha.2 regressions include advertised 8 MiB
 request-ledger validation, unexpected DATA rejection before content inspection,
 strict 1.10 bundle requirements, and blank request-ledger integrity. Native
-Windows/Linux, live provider/PR/cloud, and external Gusto acceptance are separate
+Windows/Linux, live provider/PR/cloud, and host-application acceptance are separate
 unverified paths. See [Versions and changelog](Versions-and-Changelog) for exact
 checksums and publication identity.
 

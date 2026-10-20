@@ -6,10 +6,10 @@ one project spans several execution surfaces or needs more planning detail than
 a milestone table. A small task can continue using the existing Master Plan and
 `WORK/TASKS.json` alone.
 
-This guide describes the published **[1.11.0-alpha.3 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)**.
+This guide describes the published **[1.11.0-alpha.4 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)**.
 Use a reviewed compatible selection; the wiki can describe features newer than
-your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/ROOT/SX-RULES.md)
-and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.3/.SYSTEMX/ROOT/SX-MILESTONE.md)
+your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.4/.SYSTEMX/ROOT/SX-RULES.md)
+and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.4/.SYSTEMX/ROOT/SX-MILESTONE.md)
 are the fixed portable guides for that release. See
 [Versions and changelog](Versions-and-Changelog) for verification and publication evidence.
 

@@ -53,7 +53,6 @@
 - [Technical Guide](Technical-Guide)
 - [Stack Guide](Stack-Guide)
 - [Library integration](Library-Integration)
-- [Gusto HR: setup and account-free mock](Gusto-HR-Integration)
 - [CLI and Tools](CLI-and-Tools)
 - [Command reference](Command-Reference)
 - [Configuration and quality](Configuration-and-Quality)

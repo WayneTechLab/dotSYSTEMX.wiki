@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.3)
+**Current alpha: 1.11.0-alpha.4** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a3`. `systemx --version` reports the external
+metadata spells this release `1.11.0a4`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,90 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.4 — Generic template package boundary — 2026-10-20
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
+was independently read back through GitHub's API: release **418362343**,
+published **2026-10-20 12:20:00 UTC**, draft=false, prerelease=true,
+immutable=true. Its target is reviewed source
+`e086ba15a1e70c6b585b8f12a703defc5c984b2c`.
+
+- Remove the application-specific integration reference bundle, endpoint
+  inventory, domain/provider contracts, fixtures, tests, and associated bundled
+  SDK material from the generic distribution. Such packages belong to the host
+  application, referenced from Global context or the System MAP as appropriate.
+- Remove the dedicated provider integration wiki page, navigation, active
+  advertising, and setup links. Historical source identities, artifact checksums,
+  and numerical verification evidence remain attributed to their original
+  immutable releases; the current manual does not advertise those old bundles.
+- Preserve the core Agent 0/X/Y/Z/Alpha, ROOT, AUTOBOT, DATA, `.SYSTEMXP`, and
+  reviewed local toolchain contracts. The four current images retain media
+  edition **1.11.0-alpha.3**, feature baseline alpha.2, and their exact bytes.
+- Keep ordinary updates additive. Existing adopted reference files remain until
+  their owner reviews a move/removal; template cleanup never authorizes deleting
+  local user content or rewriting historical release evidence.
+
+Strict distribution validation passed on **Python 3.9 and 3.14** for
+**228 portable files / 150 Markdown documents**. The complete manager and system
+runner modules passed **96 Python 3.9 tests** (61 manager, 35 runner), without
+skips; this is targeted module coverage rather than a second repository-wide
+full-suite run.
+The complete **Python 3.14** suite ran **302 tests** in 353.070 seconds:
+**297 passed and five were skipped**, with no failures/errors. All five skips
+require a case-sensitive filesystem unavailable on the macOS test volume.
+The 96-method Python 3.9 manager/runner result is targeted coverage, not a
+second full-repository suite; overlapping counts must not be added.
+
+The folder ZIP and wheel matched all **228 source files** byte-for-byte.
+The fresh installed-wheel first-run preview/apply and validation contain no
+retired integration bundle. Package metadata is MIT-only with **zero runtime
+dependencies**. The current distribution text, wheel entry names, and wheel
+content were checked for removed-provider/host references.
+
+An installed alpha.3 project updated to alpha.4 through preview/apply and
+validation. Its selected new 228-file defaults cache omits the bundle and test
+module, while **36 checked outer files** retain their exact bytes: 31 retired
+reference files, including owner/custom content, plus five canonical/payload
+files. All **259 files in the older cached snapshot** also remain unchanged.
+Every current media file matches the alpha.3 image/document bytes.
+
+Reviewed source: `e086ba15a1e70c6b585b8f12a703defc5c984b2c`.
+At publication, `main`, `Alpha1`, and annotated `v1.11.0-alpha.4` resolved
+to the reviewed source. The source worktree was clean with local/upstream
+pointers matching; GitHub Actions remained disabled. All four assets were
+downloaded while the release was draft and matched retained candidate bytes.
+Independent live API readback confirmed release **418362343**, draft=false,
+prerelease=true, immutable=true, publication **2026-10-20 12:20:00 UTC**, and
+all four exact asset sizes/digests.
+
+The exact-pin remote installation and validation passed with no retired bundle
+in the fresh outer records or selected defaults cache. A wrong pin returned
+exit 2 before `.SYSTEMX` creation, preserving the existing owner marker.
+The repository remains a public template; its description and topics describe
+generic project coordination rather than an application/provider integration.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.4.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/dotSYSTEMX-1.11.0-alpha.4.zip) | 14,852,831 | `e4e333ba357652eac16dbd997fd4e40f29ef5b4472a05bc12efa0d1b36ebb4a3` |
+| [dotsystemx-1.11.0a4-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/dotsystemx-1.11.0a4-py3-none-any.whl) | 14,875,425 | `bf5e176d650959c22e852c213798e3505f0442c4dfe43e277be53db511d81c1b` |
+| [PUBLIC-REVIEW-1.11.0-alpha.4.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/PUBLIC-REVIEW-1.11.0-alpha.4.json) | 4,899 | `0e6a84f9b28454ae6a9a18002d1548cd37ccd6663ad5bd8df7a191251070f2ac` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/SHA256SUMS) | 445 | `ea003ab296e3a26c70d443ed608b517027ce0593a3c5c1afbc32fe4dd8e97101` |
+
+The raw codeload tag ZIP pin is `93a7f59cf2296ea7652d4fcd204eeac71988a439a42ec322e7164f19e434157e`; its
+size is **17,503,477 bytes**. All **260 tracked source files** matched the
+downloaded tag ZIP exactly; retired package names/content were absent. This
+is a separate byte stream from the folder-only release asset and wheel.
+
+An exact-checksum remote installation and validation passed with neither the
+fresh outer records nor the selected cache containing the retired bundle.
+A wrong pin returned exit 2 before `.SYSTEMX` creation, preserving the target's
+existing owner marker.
+
+[Host integration boundary](Stack-Guide#keep-application-specific-integrations-in-the-host) ·
+[Upgrade preservation](Upgrading#removed-application-specific-reference-bundles) ·
+[Public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/PUBLIC-REVIEW-1.11.0-alpha.4.json) ·
+[Readiness](Code-Review-and-Readiness).
 
 ## 1.11.0-alpha.3 — ROOT-aware four-page 4K field guide — 2026-10-19
 
@@ -301,8 +385,9 @@ inventory has **249 files / 16,588,309 uncompressed bytes**.
   Strict public-template validation rejects unexpected DATA paths before JSON/
   Markdown content inspection; ordinary adopted use still avoids payload scans.
 - Extend manuals, setup prompts, the format/architecture map, and a live Tier 2
-  Mermaid diagram. Existing imagegen poster, four cards, frozen paper, Gusto
-  contracts, and historical release evidence retain their examined baseline.
+  Mermaid diagram. Existing imagegen poster, four cards, frozen paper, and
+  historical application-integration references retained their examined baseline.
+  Those application-specific files are absent from the current generic package.
 
 [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) ·
 [Local DATA storage](Local-DATA-Storage) ·
@@ -355,31 +440,32 @@ records exact scope and limits; earlier results remain attributed to their
 examined revision. GitHub Actions remains disabled.
 
 These local/package checks do not establish native Windows/Linux end-to-end,
-real provider/live PR, cloud transport, Gusto payroll acceptance, downstream
+real provider/live PR, cloud transport, host-application acceptance, downstream
 production readiness, or a new Codex Security plugin scan pass.
 
-## 1.9.0-alpha.6 — Gusto HR contracts and synthetic testing — 2026-10-13
+## 1.9.0-alpha.6 — Historical application-integration references — 2026-10-13
 
-- Add the optional `.SYSTEMX/GUSTO/` package: 64 page specifications, 33
-  capabilities and seven reference roles, with schemas and fictional fixtures.
-- Pin the published Gusto React SDK 0.56.6 / API 2026-06-15 endpoint inventory
-  and preserve its Apache license and byte fingerprints.
-- Separate provider payroll/tax/bank workflows from native HR features and
-  host-owned auth, data, infrastructure and execution. Default mode is disabled.
-- Document account-free fixture/UI testing, the hosted Flows showcase,
-  application-specific Demo credentials and phased acceptance gates.
-- Keep core coordination seeds blank, retain prior release identities, and
-  preserve existing project files through ordinary additive imports.
+This archived release included an application-specific integration reference
+bundle with contracts, synthetic fixtures, a versioned third-party endpoint
+inventory, and associated license/fingerprint records. It described host-owned
+UI, authentication, data, infrastructure, and provider execution rather than
+activating those services. The bundle is **not part of the current generic
+.SYSTEMX distribution**; application/provider code and reference packages belong
+in the host application.
 
-Reviewed source is `7f0d82b7ba8531ac04d897209d8c1ed263ee29cb`.
-The local macOS gate passed 235 tests with five filesystem-specific skips;
-public validation checked 188 files and 111 Markdown documents. All 188 files
-in the wheel and folder ZIP match source, including 30 Gusto files. This does
-not establish Windows/Linux runtime or real Gusto payroll acceptance.
+Core coordination seeds remained blank, existing project files were preserved
+through ordinary additive imports, and published release identities stay intact.
+Reviewed source is `7f0d82b7ba8531ac04d897209d8c1ed263ee29cb`. The local macOS
+gate passed 235 tests with five filesystem-specific skips; public validation
+checked 188 files and 111 Markdown documents. All 188 files in the wheel and
+folder ZIP matched that source, including 30 application-integration files.
+Those historical checks establish neither native Windows/Linux support nor
+actual external-provider acceptance.
 
-See [Gusto setup and account-free testing](Gusto-HR-Integration) and the
-[alpha.6 artifacts and checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6).
-The folder ZIP/wheel checksum is not the manager's separate codeload tag ZIP pin.
+The [alpha.6 artifacts and checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.9.0-alpha.6)
+retain the exact historical evidence. The folder ZIP/wheel checksum is not the
+manager's separate codeload tag ZIP pin. Historical assets are not current
+installation instructions or a recommendation to adopt removed content.
 
 ## 1.9.0-alpha.5 — CLI, tooling, and named project scopes
 

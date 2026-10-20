@@ -1,11 +1,11 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.11.0-alpha.3
+> **Release status:** Agent Y is included in the current 1.11.0-alpha.4
 > interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.3/PUBLIC-REVIEW-1.11.0-alpha.3.json)
+The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.4/PUBLIC-REVIEW-1.11.0-alpha.4.json)
 identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 

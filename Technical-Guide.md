@@ -346,3 +346,12 @@ external execution or background transport. Its generic tool-card contract
 uses actual advertised host tools and their schemas; no universal provider API
 or MCP server is implied. See the release's versioned ROOT guides for exact
 record fields and bounds.
+
+## Generic core and host-owned application packages
+
+Keep vendor/domain SDKs, service contracts, fixture datasets, application UI, and
+application-service adapters in the host project, outside the generic SYSTEMX
+distribution. Global context and the System MAP may reference their real source,
+version, ownership, and evidence without copying the integration into the base.
+SYSTEMX can track their authorized tasks/checks; it does not ship an application
+integration runtime or claim external provider acceptance.

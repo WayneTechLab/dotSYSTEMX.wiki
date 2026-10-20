@@ -123,3 +123,16 @@ and framework code in the actual application source. Use
 [DATA/ASSETS and EXPORTS](Local-DATA-Storage) for authorized local drafts and
 large exports, and intentionally publish only approved assets. No AUTOBOT
 installs a font, framework, model, cloud tool, or provider.
+
+## Keep application-specific integrations in the host
+
+The generic `.SYSTEMX` package supplies coordination records and optional local
+tools. Application SDKs, provider contracts, domain schemas, fixtures, UI, and
+cloud/server adapters belong in the host application's source and documentation.
+The host selects and maintains its application/service integrations; the base
+template bundles no application SDK or domain package.
+
+Link the host's actual integration location, version, authority, and evidence
+from Global context or the System MAP. Configure reviewed host-project commands
+when needed and retain their results against canonical task criteria. A source
+reference does not install an SDK, authenticate a provider, or enable a workflow.
