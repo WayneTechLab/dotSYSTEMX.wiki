@@ -1,6 +1,72 @@
 # Code review and readiness
 
-## Current generic-template cleanup review: 1.11.0-alpha.4
+## Current publication review: 1.11.0-alpha.5 / paper edition 2.0
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)
+was read back through GitHub's API: release **418402174**, published
+**2026-10-20 13:01:32 UTC**, draft=false, prerelease=true, immutable=true.
+Its reviewed publication source is
+`85c9d6b78b9143b7ad928cc2b26050d1194921fa`. All five assets were downloaded
+while draft and matched retained candidate bytes; live API sizes/digests were
+verified after publication. At publication, main, Alpha1, and annotated
+v1.11.0-alpha.5 resolved to that source. GitHub Actions remained disabled.
+
+
+This is a publication/manual update over the alpha.4 runtime, examined source
+`e086ba15a1e70c6b585b8f12a703defc5c984b2c`. Publication source:
+`85c9d6b78b9143b7ad928cc2b26050d1194921fa`.
+The template version, **paper edition 2.0**, and unchanged **alpha.3 four-part 4K
+media edition** have different identities.
+
+The final PDF has **24 pages, 4,728 words, four original figures, and 15
+references**, with selectable text, embedded Times New Roman, a professional
+MLA-style layout, linked citations, and branded headers/footers. Every rendered
+page passed publication review. Navigation inspection found **119 external
+HTTPS links, 104 valid internal links, and 15 outline entries**. It is not a
+tagged PDF/UA export, independent peer review, or production certification.
+PDF: **1,130,293 bytes**, SHA-256
+`def4d23341e1aabc6908cb02a330537af549f992b8fbe23151928ea6f8383771`.
+
+The source-grounded walkthrough completed **30 local CLI commands** on both
+**Python 3.9 and 3.14**. Its synthetic local fixtures test task authority,
+acceptance refusals, many-to-many external-item aggregation, stale member
+fingerprints, known-bad evidence, and future-event rules. It starts no models,
+contacts no provider, creates no PR, and makes no deployment. This supports
+bounded protocol behavior rather than real external readback or comparative
+productivity. The paper's input-only accounting is hypothetical, not measured
+token, cost, or time savings.
+
+New publication checks include **35 system runner tests on Python 3.9** and
+the same **35 on Python 3.14**, and **10 publication-security tests** on Python
+3.12.14. These counts overlap; they are not a new full repository suite.
+Package/adoption parity covers **237 portable files / 150 Markdown documents**.
+A fresh installed wheel passed first-run preview/apply and validation with
+only paper edition 2.0 in the new distribution/selected defaults. An alpha.4
+project updated through preview/apply and validation while **231 checked outer
+files** retained exact bytes, **including the three old edition 1.2 paper
+files**. All **228 files in the older defaults snapshot** remained unchanged.
+Owner task, memory, rules, and local payload content was preserved. The selected
+new snapshot matched all 237 manifest files. These are distinct trees; the
+three old paper files are already included in the 231 count.
+
+
+The complete alpha.4 suite and its targeted Python 3.9 results remain below,
+clearly attributed to the implementation release that ran them. Archived paper
+edition 1.2 remains available at v1.11.0-alpha.4; only edition 2.0 is active in
+the current paper folder. The four-page raster field guide is unchanged.
+
+The exact codeload pin is `14e911de34ddc9e4be6151d474f669a50b732ae434ac51ee3458514295b769b2` (**17,948,748 bytes**); all **272 tracked
+source files** matched the downloaded tag. Exact-pin remote install/validation
+passed. A wrong pin returned exit 2 before creating `.SYSTEMX`, preserving the
+owner marker. The five release asset sizes/hashes are retained in
+[Versions and changelog](Versions-and-Changelog#1110-alpha5--white-paper-edition-20--2026-10-20)
+and the [public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/PUBLIC-REVIEW-1.11.0-alpha.5.json).
+
+[Paper, metadata, example and archive](White-Paper) ·
+[Format and draft-build instructions](Research-Paper-Format) ·
+[Exact release evidence](Versions-and-Changelog).
+
+## Historical generic-template cleanup review: 1.11.0-alpha.4
 
 The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
 was independently read back through GitHub's API: release **418362343**,

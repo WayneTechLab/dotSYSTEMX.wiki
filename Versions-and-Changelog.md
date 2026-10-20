@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.4** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4)
+**Current alpha: 1.11.0-alpha.5** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a4`. `systemx --version` reports the external
+metadata spells this release `1.11.0a5`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,92 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.5 — White paper edition 2.0 — 2026-10-20
+
+The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)
+was read back through GitHub's API: release **418402174**, published
+**2026-10-20 13:01:32 UTC**, draft=false, prerelease=true, immutable=true.
+Its reviewed publication source is
+`85c9d6b78b9143b7ad928cc2b26050d1194921fa`. All five assets were downloaded
+while draft and matched retained candidate bytes; live API sizes/digests were
+verified after publication. At publication, main, Alpha1, and annotated
+v1.11.0-alpha.5 resolved to that source. GitHub Actions remained disabled.
+
+
+This publication update adds **edition 2.0**, *Portable Project Coordination
+for AI-Assisted Work*: **24 pages, 4,728 words, four original figures, and
+15 references**. Lucas (SatoshiUNO) is the author; the company credit is
+**A product of Wayne Tech Lab LLC**, separate from the `.SYSTEMX` product mark.
+Portfolio, business, repository, and manual links are clickable.
+
+The paper examines **1.11.0-alpha.4**, commit
+`e086ba15a1e70c6b585b8f12a703defc5c984b2c`. Publication source is
+`85c9d6b78b9143b7ad928cc2b26050d1194921fa`; software behavior remains the
+alpha.4 contract. Paper edition, technical baseline, publication release,
+and media edition are different identifiers. The existing four-page 4K raster
+field guide retains alpha.3 identity and exact bytes.
+
+The new paper explains the context/plan/canonical-task boundary, Agent 0/X/Y/Z/
+Alpha, selected AUTOBOT references, ROOT request/planning structure, observed
+harness and optional bot TODOs, `.SYSTEMXP` scopes, installation/recovery,
+evidence, and security limits. Four original schematics/illustrations accompany
+the manuscript as PNGs and editable SVGs. The input-token example uses declared
+hypothetical assumptions; it reports no measured savings or effectiveness.
+
+The provider-free walkthrough completed **30 local CLI commands on Python 3.9
+and 3.14**, including positive and refusal checks. It uses disposable records
+and synthetic harness observations; it starts no model, contacts no provider,
+creates no PR, and deploys no application. Sanitized commands, return codes,
+IDs, and response digests accompany the paper. The alpha.4 full-suite evidence
+is cited as historical implementation evidence, not as a new alpha.5 full run.
+
+All **24 rendered pages** passed publication review. The PDF has **119 external
+HTTPS links, 104 valid internal links, and 15 outline entries**. It is selectable
+and clickable, with embedded Times New Roman, linked references/navigation, and
+a branded MLA-style layout; it is not tagged PDF/UA. Exact PDF size is
+**1,130,293 bytes**, SHA-256
+`def4d23341e1aabc6908cb02a330537af549f992b8fbe23151928ea6f8383771`.
+
+Repeated checks for publication include **35 system runner tests on Python 3.9**
+and the same **35 on Python 3.14**, plus **10 publication-security tests** on
+Python 3.12.14. Counts overlap by test identity and are not a new 80-test
+repository-wide suite. Distribution inventory and installed/default adoption
+matched **237 portable files / 150 Markdown documents** exactly.
+A fresh installed wheel passed first-run preview/apply and validation with
+only paper edition 2.0 in the new distribution/selected defaults. An alpha.4
+project updated through preview/apply and validation while **231 checked outer
+files** retained exact bytes, **including the three old edition 1.2 paper
+files**. All **228 files in the older defaults snapshot** remained unchanged.
+Owner task, memory, rules, and local payload content was preserved. The selected
+new snapshot matched all 237 manifest files. These are distinct trees; the
+three old paper files are already included in the 231 count.
+
+
+Only edition 2.0 is active in the paper folder. The frozen edition 1.2 PDF,
+manuscript, metadata, and citation erratum remain at **v1.11.0-alpha.4**;
+old audio retains its original edition label. Reusable template context,
+TASKS, registries, and agent memory remain generic/blank for adoption.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [SYSTEMX-White-Paper-v2.0.pdf](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/SYSTEMX-White-Paper-v2.0.pdf) | 1,130,293 | `def4d23341e1aabc6908cb02a330537af549f992b8fbe23151928ea6f8383771` |
+| [dotSYSTEMX-1.11.0-alpha.5.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/dotSYSTEMX-1.11.0-alpha.5.zip) | 15,283,039 | `005d7fc31686549fee2db87c47694c91d7a752fcc584c904f20782eb24e6f99a` |
+| [dotsystemx-1.11.0a5-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/dotsystemx-1.11.0a5-py3-none-any.whl) | 15,303,541 | `6840cbdccf682ef3763a48748639a5df8234f816c9da1ddd1799ab2d414ade2e` |
+| [PUBLIC-REVIEW-1.11.0-alpha.5.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/PUBLIC-REVIEW-1.11.0-alpha.5.json) | 19,202 | `991588c69b682b22dd3865fb9ba9a5f558056f69f111146c851d7ceed68a4322` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/SHA256SUMS) | 660 | `4b694517d7ac5754726638218d60a16c332b9380857ab3800c433805eed64c55` |
+
+The codeload tag ZIP used by `--archive-sha256` is **17,948,748 bytes**,
+SHA-256 `14e911de34ddc9e4be6151d474f669a50b732ae434ac51ee3458514295b769b2`. It matched all **272 tracked repository files** at publication
+source `85c9d6b78b9143b7ad928cc2b26050d1194921fa`. This archive is distinct
+from the folder-only ZIP asset and wheel. An exact-pin remote install and
+validation passed; a wrong pin returned exit 2 before creating `.SYSTEMX`,
+preserving the target's owner marker.
+
+
+[Read the paper and reproduce the example](White-Paper) ·
+[Publishing format and tools](Research-Paper-Format) ·
+[Readiness evidence](Code-Review-and-Readiness).
 
 ## 1.11.0-alpha.4 — Generic template package boundary — 2026-10-20
 

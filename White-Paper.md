@@ -1,90 +1,177 @@
 # .SYSTEMX white paper
 
-**Portable Project Memory for Agentic Work** is a **96-page illustrated research
-paper** for founders, engineering teams and AI tooling practitioners.
+**Portable Project Coordination for AI-Assisted Work** is the current
+**24-page illustrated technical white paper** for founders, technical leads,
+developers, researchers, and operators. It explains record authority,
+coordination, evidence, adoption, and a proposed evaluation of `.SYSTEMX`.
 
-**Lucas (SatoshiUNO)** · **A product of Wayne Tech Lab LLC**
-**Edition 1.2 | 4 October 2026 | 29 chapters, reference appendices and visual atlas**
+**Edition 2.0 · 20 October 2026 · Lucas (SatoshiUNO)**
 
-Edition 1.2 is a **historical Agent 0/X/Z baseline**. It predates Agent Y and
-does not document the optional external-CLI/PR channel added in 1.9.0-alpha.2.
-For current use, read the [Agent Y manual](Agent-Y) and
-[Versions and changelog](Versions-and-Changelog) alongside the paper. The
-published PDF is preserved as its original edition.
+**A product of Wayne Tech Lab LLC**
 
-[Download the clickable PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.pdf) ·
-[Read the editable Markdown](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.md) ·
-[Metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json) ·
-[Edition 1.2 errata](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/ERRATA.md)
+[Download the clickable PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.5/SYSTEMX-White-Paper-v2.0.pdf) ·
+[Read the editable manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v2.0.md) ·
+[Edition metadata and checksums](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v2.0.json) ·
+[Local walkthrough report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v2.0-verification.json)
 
-The frozen edition's Works Cited entry for the `v1.8.3-alpha.1` public review
-report points to a release asset with the wrong `1.8.2-alpha.1` filename and
-returns 404. The [errata page](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/White-Paper/ERRATA.md)
-links the correct attached report. The PDF and Markdown are preserved with
-their original checksums; the correction is recorded outside the edition.
+**Published in the immutable [v1.11.0-alpha.5 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)**
+on **20 October 2026, 13:01:32 UTC**, release **418402174**. Reviewed
+publication source: `85c9d6b78b9143b7ad928cc2b26050d1194921fa`.
 
-[Portfolio: Networks.Chat](https://Networks.Chat) ·
-[Business: WayneTechLab.com](https://WayneTechLab.com) ·
-[GitHub source](https://github.com/WayneTechLab/dotSYSTEMX) · [Wiki home](Home)
+The paper examines **1.11.0-alpha.4**, source
+`e086ba15a1e70c6b585b8f12a703defc5c984b2c`. Its publication release is
+**1.11.0-alpha.5**. The paper edition, examined software, publication release,
+and **1.11.0-alpha.3 four-part 4K media edition** are separate identifiers.
+The [manual](Home) is the operational reference; the paper is a pinned
+explanation of its baseline. Alpha software is experimental and subject to
+change. Use it at your own risk.
 
-The new edition adds a branded cover, professional header/footer, MLA-style
-research body and Works Cited, complete navigation and six numbered figures.
-The four infographic cards explain ChatGPT + Drive, Codex + GitHub/main,
-Dots / Codex Cloud, and local Codex / Copilot CLI workflows. Company attribution
-is separate from the .SYSTEMX product mark. The [format guide](Research-Paper-Format)
-explains the reusable template and MLA adaptations.
+[Networks.Chat — author portfolio](https://Networks.Chat) ·
+[WayneTechLab.com — business](https://WayneTechLab.com) ·
+[Repository](https://github.com/WayneTechLab/dotSYSTEMX) · [Wiki manual](Home)
 
-## Reading routes
+## Choose a reading route
 
-| Need | Sections |
+| Reader or question | Route through edition 2.0 |
 | --- | --- |
-| Understand the purpose and architecture | 1-3, 15-16 |
-| Follow a complete coordination turn | 4-7, 15, 17-21 |
-| Inspect exact data and review contracts | 17-21 and appendices A/B |
-| Handle workers, locks, failures and recovery | 19, 22, 25 |
-| Install, update, remove or integrate tooling | 10, 23-24 and appendix C |
-| Coordinate child projects, chats and cloud sessions | 8-9, 28 |
-| Walk one real local task from failure to acceptance | 26-27 |
-| Assess efficiency, evidence and practical limits | 11-14, 29 |
-| Find every baseline file and component | Appendices D/E |
+| Founder: what problem does this solve? | Abstract; sections 1–3 for purpose, record authority, and flexible plans; section 12 for adoption. |
+| Operator: how do agents coordinate? | Sections 4–5 for Agent 0/X/Y/Z/Alpha, ten selected-reference AUTOBOTS, ROOT, and three TODO surfaces. |
+| Developer: show an executable example | Section 6 and Appendix B for the bounded walkthrough; section 9 for evidence, concurrency, and security limits. |
+| Multi-project or chat workflow | Sections 7–8 for `.SYSTEMXP`, authorized transport, versioned defaults, installation, and recovery. |
+| Evaluate tokens, money, or time | Sections 10–11 for assumptions, complete accounting, existing verification, and a proposed comparative study. |
+| Inspect terms and sources | Appendix A for implementation limits; Appendix B for reproducibility; linked Works Cited. |
 
-## Implementation coverage
+The twenty-page web application in section 6 is a planning example. The
+executable trace is a smaller protocol test; it does not claim that the paper
+or verifier built, deployed, or accepted that application.
 
-The new edition adds field-level task, focus, event, schedule, review and policy
-contracts; every permitted task transition; dependency and reopening rules;
-context bounds; Agent 0 assignment/return responsibilities; X/Z identity and replay
-mechanics; atomic-write and local-lock limits; recovery decisions; command plans;
-version selection; exact casing; multi-project ownership; and all 100 default
-Agent Z questions, copied directly from the examined policy.
+## Four figures explain authority and boundaries
 
-The [executable walkthrough](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.8.4-alpha.1/docs/media/verify_white_paper_example.py)
-creates a disposable project, observes a failed local HTML check, applies the
-specific correction, records Agent X evidence, retains and compares Agent Z
-reports, verifies task acceptance and closes a tracked due item. It checks replay
-behavior and refusal paths. It starts no subagent runtime or external job and
-makes no browser, hosting or production-readiness claim.
+[![Edition 2.0 architecture schematic showing canonical context, plan and task authority, supporting agent roles, and the host execution boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png)
 
-The new PDF includes selectable text, two vector coordination diagrams, four
-existing use-case infographics, linked contents and figure list, bookmarks,
-MLA-style linked citations and a 32-entry Works Cited. It is not a tagged PDF/UA
-export; Markdown remains available. The reusable format is documented in
-[Research paper format](Research-Paper-Format).
+| Figure | What it explains | Editable source |
+| --- | --- | --- |
+| [1. Record authority and agent responsibilities](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png) | Context/plans support one canonical ledger; the host supplies tools and permissions. | [SVG](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.svg) |
+| [2. Three TODO surfaces and reconciliation](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-02-coordination.png) | Tasks, observed harness items, and optional bot observations meet through ROOT and authorized reconciliation. | [SVG](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-02-coordination.svg) |
+| [3. Scope and lifecycle boundaries](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-03-records.png) | Outer tools/defaults, independent `.SYSTEMXP` records, and owner payloads have different lifecycles. | [SVG](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-03-records.svg) |
+| [4. Illustrative input accounting](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-04-evidence.png) | Declared hypothetical assumptions separate selected context and coordination overhead; no measured savings are reported. | [SVG](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-04-evidence.svg) |
 
-## Editions and interpretation
+These original publication figures are separate from the raster
+[four-part 4K field guide](Four-Part-System-Infographic), which retains its
+alpha.3 media edition and export provenance. Captions distinguish implementation
+schematics from mathematical illustration.
 
-Edition 1.2 examines the **v1.8.3-alpha.1** implementation and ships with the
-**v1.8.5-alpha.1** documentation patch. Runtime behavior and record schemas are
-unchanged. The paper distinguishes implementation, tested local examples,
-illustrative planning, efficiency hypotheses and proposed future extensions.
-It does not claim measured savings, AGI, vendor endorsement or certification.
+## Coordination grounded in the implementation
 
-The current media folder shows only edition 1.2. Earlier papers and the edition
-1.1 audio remain available through [Versions and changelog](Versions-and-Changelog).
-Publication tools in the 1.8.7 alpha require an explicit draft output when the
-same-edition PDF is already published. The archived PDF remains unchanged.
-See [research paper format](Research-Paper-Format) for build and security checks.
+`WORK/TASKS.json` is the canonical task status and acceptance record. Context
+and the Master Plan explain why work exists. `WORK/FOCUS.json` selects the
+current objective, task IDs, and checkpoint; TODO/DONE views are generated
+projections. ROOT adds request provenance, optional milestone/wave/phase/
+group structure, tool cards, and external task-list observations without
+creating another status authority. Task identities include their selected
+`.SYSTEMX` or named `.SYSTEMXP` scope.
 
-For hands-on adoption, use [First-time setup](First-Time-Setup) and the
-[New-chat setup prompt](New-Chat-Setup-Prompt). For visual workflow cards, open
-[Use-case infographics](Use-Case-Infographics). Downloads, version pins and release
-evidence remain in [Versions and changelog](Versions-and-Changelog).
+Agent 0 routes work, integrates evidence, and retains acceptance with the user.
+X records events/time; Y carries an optional selected installed CLI and draft-PR
+handoff; Z applies the fixed advisory review; Alpha selects references from the
+ten AUTOBOT functions. A role name or file starts no worker and grants no tools,
+credentials, network access, or authority. Add optional roles when useful.
+
+ROOT compares retained observations with all tasks bound to an external item,
+including members outside a selected output slice. It does not fetch an IDE or
+provider API. Agent 0 uses actual authorized tools, reads back external changes,
+and retains evidence. Provider `completed`, exit zero, or a review score never
+automatically accepts canonical `done`.
+
+Exact operating contracts: [ROOT](ROOT-Planning-and-Task-Delta),
+[Agent 0](Agent-0-and-Subagents), [Agent X](Agent-X), [Agent Y](Agent-Y),
+[Agent Z](Agent-Z), [Alpha/AUTOBOT](AUTOBOT-and-Agent-Alpha), and
+[evidence and acceptance](Evidence-and-Acceptance).
+
+## Reproduce the local walkthrough
+
+The [edition 2.0 verifier](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/verify_white_paper_v2.py)
+creates a disposable managed project, runs **30 local CLI commands**, prints
+sanitized arguments, return codes, returned IDs, and evidence digests, then
+removes the project. **Python 3.9 and Python 3.14** runs completed its stated
+positive and refusal checks against the examined alpha.4 implementation.
+
+From a reviewed checkout with Python 3.9 or newer:
+
+```bash
+python3 -I -B docs/media/verify_white_paper_v2.py
+```
+
+The example checks a synthetic harness item mapped to two tasks, aggregate
+running state with one task accepted and another active, and a stale bound
+member detected when only the other task is selected. External completion
+leaves canonical acceptance unchanged. Premature or missing-reviewer completion
+is refused; known-bad evidence fails while its counterpart passes; a future
+occurred event is refused while a planned event is allowed.
+
+The observations are synthetic fixtures. The verifier starts no model, contacts
+no provider, creates no PR, and deploys no application. It supports tested local
+record behavior; it is not actual external readback or a productivity, security,
+or autonomous-throughput benchmark. Alpha.4 full-suite evidence is cited
+separately, without relabeling it as a new full-suite run for this publication.
+
+## What the efficiency model establishes
+
+Reduced rediscovery and selected context are a **testable proposition**. The
+input-only example assumes repeated context, common task input, selected
+context, per-request record overhead, and setup. Changing its assumptions
+changes the arithmetic. It reports no measured `.SYSTEMX` token or dollar
+savings, runtime improvement, cache hit, or quality gain.
+
+A real comparison counts all billed input/output classes, workers, tools,
+retries, maintenance, quality, and human effort. End-to-end wall time differs
+from summed parallel worker durations. Section 11 proposes paired tasks,
+predefined acceptance, versioned tools/models, complete costs, negative checks,
+and retained failures. See [Tokens, cost, and time](Tokens-Cost-and-Time).
+
+## Publication format and verified artifact
+
+The **24-page** PDF contains **4,728 words, four original figures, and 15
+references**. Its professional MLA-style format uses a branded cover,
+author/page header, company/edition footer, linked contents/figure list,
+reading routes, and parenthetical citations. The body uses Times-family
+twelve-point double-spaced text, one-inch margins, and hanging-indent Works
+Cited, with compact tables/code and publication adaptations.
+
+All **24 rendered pages** passed publication review. Navigation inspection found
+**119 external HTTPS links, 104 valid internal links, and 15 outline entries**.
+Those counts describe link objects, not a check of every remote site's
+availability. The PDF is selectable and clickable but is **not tagged PDF/UA
+or a strict classroom submission**. Markdown is the editable text alternative.
+
+Exact PDF: **1,130,293 bytes**, SHA-256
+`def4d23341e1aabc6908cb02a330537af549f992b8fbe23151928ea6f8383771`.
+The [metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v2.0.json)
+records edition identity and verification; release checksums identify the
+separate downloadable package/archive streams.
+
+[Research paper format](Research-Paper-Format) explains draft builds, optional
+publishing dependencies, and review. Publication does not establish independent
+peer review, vendor endorsement, AGI, an external standard, or production
+certification.
+
+## Archived edition 1.2 and audio
+
+Edition **1.2**, *Portable Project Memory for Agentic Work*, remains preserved
+at **v1.11.0-alpha.4**: [96-page PDF](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.pdf),
+[manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.md),
+[metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper-v1.2.json),
+and [historical citation erratum](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.4/.SYSTEMX/MEDIA/White-Paper/ERRATA.md).
+It examines **1.8.3-alpha.1**, predates Y/Alpha/ROOT, and keeps its original
+PDF/Markdown bytes. The separate erratum corrects its release-report citation
+without rewriting the original. Its 29 chapters, six figures, and 32 references
+describe that older publication only.
+
+The current source and new defaults distribute edition 2.0. Additive updates
+preserve adopted older local files. Earlier publications remain in immutable
+tagged history. Edition 1.1 audio keeps its original label and does
+not narrate 2.0; a new recording requires its own transcript, completeness
+review, identity, and release evidence.
+
+[First-time setup](First-Time-Setup) · [Setup prompt](New-Chat-Setup-Prompt) ·
+[Version history](Versions-and-Changelog) · [Readiness](Code-Review-and-Readiness)

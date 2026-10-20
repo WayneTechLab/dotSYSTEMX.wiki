@@ -261,8 +261,11 @@ in the repository's [asset directory](https://github.com/WayneTechLab/dotSYSTEMX
 The live Tier 2 and scope diagrams on this page show Agent Alpha/AUTOBOT/DATA;
 the refreshed four-page series combines those responsibilities with ROOT
 planning/rules and observed harness/optional-bot task-list reconciliation.
-The earlier full-system poster, six-step illustration, four environment cards,
-and white paper retain their historical baselines.
+The earlier full-system poster, six-step illustration, and four environment
+cards retain their historical baselines. The current [edition 2.0 white
+paper](White-Paper) examines alpha.4 with four original architecture,
+coordination, scope, and input-accounting figures. Its publication release is
+alpha.5; the four-page raster field guide retains media edition alpha.3.
 
 | Diagram | Source / explanation | Export |
 | --- | --- | --- |

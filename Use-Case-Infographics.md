@@ -217,8 +217,10 @@ not a built-in integration or third-party endorsement.
 
 ## Read the illustrated research paper
 
-The [96-page illustrated research paper](White-Paper) explains the architecture, review model,
-efficiency hypotheses and adoption tradeoffs behind these cards.
+The [edition 2.0 illustrated research paper](White-Paper) explains current record
+authority, Agent 0/X/Y/Z/Alpha, ROOT coordination, scoped adoption, and a
+hypothetical efficiency model. Its four publication figures are distinct from
+these earlier environment cards; no measured savings are claimed.
 
 ## Continue in the manual
 

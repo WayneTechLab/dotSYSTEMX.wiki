@@ -1,68 +1,100 @@
 # Research paper format
 
-The .SYSTEMX white paper uses a reusable **branded MLA-style publication format**.
-Read or download the current edition from [White paper](White-Paper).
+The `.SYSTEMX` white paper uses a reusable **branded MLA-style publication
+format**. [Edition 2.0](White-Paper), *Portable Project Coordination for
+AI-Assisted Work*, is the current paper. Its publication release, examined
+software baseline, and media editions remain separate identifiers.
 
 ## Publication identity
 
-**.SYSTEMX** is the product mark. The publication credit is **A product of Wayne
-Tech Lab LLC**. The author credit is **Lucas (SatoshiUNO)**.
+**.SYSTEMX** is the product mark. Publication credit: **A product of Wayne
+Tech Lab LLC**. Author: **Lucas (SatoshiUNO)**.
 
 - [Networks.Chat](https://Networks.Chat): author portfolio.
 - [WayneTechLab.com](https://WayneTechLab.com): business website.
-- [dotSYSTEMX repository](https://github.com/WayneTechLab/dotSYSTEMX): source and releases.
+- [Repository](https://github.com/WayneTechLab/dotSYSTEMX): source and releases.
 - [Wiki home](Home): the public user manual.
 
-Credits are publication metadata. Reusable project context, tasks and agent memory
-remain blank until a user adopts the template for a real project.
+Credits are publication metadata; company attribution remains separate from
+the product mark. Reusable context, tasks, and agent memory stay blank until
+adopted for a real project.
 
 ## Page and research structure
 
-US Letter pages use one-inch text margins, twelve-point Times-family research
-text, double spacing and half-inch paragraph indents. The author/page running
-header and product header accompany a company/edition footer. Footer links open
-the portfolio, business, repository and wiki; Contents returns to the linked index.
+US Letter pages use one-inch margins, twelve-point Times-family body text,
+double-spaced paragraphs, and half-inch first-line indents. An author/page
+running header accompanies the company/edition footer. Navigation opens the
+portfolio, business, repository, and manual; Contents returns to the index.
 
-The reading order is cover, abstract/keywords, contents, figure list and reading
-routes, research chapters, technical appendices, visual atlas, publication notes
-and Works Cited. Captions identify each figure and its source. The four workflow
-cards open their full-resolution export when clicked in the PDF.
+Edition 2.0 uses a cover, abstract/keywords, linked contents, figure list,
+reading routes, twelve main sections, appendices A/B, and Works Cited. Four
+original figures explain architecture, coordination, scoped records, and a
+hypothetical input-token model. Local PNGs and editable SVGs are separate from
+the unchanged alpha.3 four-part 4K field guide. Captions distinguish schematic
+implementation and constructed accounting from measured findings.
 
-Parenthetical source references link to alphabetized Works Cited entries with
-hanging indents. Repository citations pin the reviewed version; unpaginated
-sources do not receive invented page numbers. The paper distinguishes observed
-implementation, local validation, hypothetical examples and future proposals.
+Parenthetical references link to alphabetized Works Cited entries with hanging
+indents. Implementation citations pin the examined version/full commit;
+unpaginated sources receive no invented page numbers. Keep creator history,
+implemented behavior, local verification, hypotheses, and proposals distinct.
 
-This is an MLA-style public white paper, with **deliberate publication adaptations**:
-cover and contents, numbered chapters, company branding, navigation footer, color,
-and compact tables/code/captions. It is not a strict classroom submission template.
-See the [official MLA guidance](https://style.mla.org/works-cited/works-cited-a-quick-guide/)
-and follow a receiving institution's submission rules.
+This is an MLA-style white paper with adaptations: cover, contents, numbered
+sections, company credit, footer navigation, color, and compact technical
+displays. It is not a strict classroom submission template. See the
+[official MLA guidance](https://style.mla.org/works-cited/works-cited-a-quick-guide/)
+and the receiving institution's rules.
 
-## Reuse the template
+## Build a separate draft
 
-The [publishing guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/README.md)
-explains the format contract and build commands. Edit the
-[publication configuration](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/publication-template.json)
-for identity, edition, URLs and typography; maintain the Markdown and bibliography
-entries together. Build with optional ReportLab and Pillow dependencies. These
-are publishing tools and are not required by the portable .SYSTEMX runtime.
+Use the [publishing guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/README.md),
+[edition 2.0 builder](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/build_white_paper_v2.py),
+and [edition 2.0 configuration](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/publication-template-v2.json).
+Keep manuscript, figures, citations, and metadata together. The old
+`publication-template.json` and builder are archival edition 1.2 tools.
 
-A new published edition must use a new filename. Keep only the latest paper and the selected 4K outputs in the active media tree.
-Preserve older editions and source artwork in immutable releases; update raw-byte
-checksums and the distribution inventory. The builder
-optimizes image representations inside the PDF without changing source images.
-The existing published PDF is protected from same-edition rebuilds because PDF
-creation metadata may change its checksum. Use a private draft directory and
-explicit output filename, as shown in the [publishing guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/README.md).
-The media tools require POSIX directory-descriptor operations for safe output
-replacement; they fail closed on native Windows. Run the local publishing
-security tests before a new edition. These restrictions apply to publication
-maintenance, not to adopting the portable template.
-Inspect every rendered page and validate internal/external links, text bounds,
-question parity and package limits. This PDF is selectable and linked, but is not
-a tagged PDF/UA export; the Markdown remains available as editable text.
+From a reviewed checkout, with ReportLab/Pillow already available:
 
-Existing edition 1.1 audio is kept under its original label. It is not a recording
-of edition 1.2. Publication changes do not create measured token savings, AGI,
-peer review, vendor endorsement or production certification.
+```bash
+draft_dir="$(mktemp -d)"
+python3 -I -B docs/media/verify_white_paper_v2.py \
+  --output "$draft_dir/coordination-verification.json"
+python3 -I -B docs/media/build_white_paper_v2.py \
+  --output "$draft_dir/SYSTEMX-White-Paper-v2.0-draft.pdf"
+python3 -I -B docs/media/tests/test_publication_security.py
+```
+
+The standard-library verifier creates disposable records and makes no provider
+call. The PDF builder embeds local PNG/JPEGs and executes no SVG, Mermaid,
+shell commands, or network requests. ReportLab/Pillow are optional publishing
+dependencies, never portable runtime requirements. The builder embeds licensed
+Times New Roman faces when available, otherwise uses standard PDF Times;
+record selected fonts/dependency versions and do not redistribute fonts.
+
+Write a separate draft under an existing directory. The tools pin directory
+components, reject linked/nonregular targets, and atomically replace a completed
+draft. They require POSIX directory-descriptor support on macOS/compatible Linux;
+this is not a native Windows publishing path. The portable manager has separate
+platform support.
+
+## Review and retain exact editions
+
+Render and inspect every page: cover, contents, figures, tables, code,
+references, headers, and footers. Check selectable text, navigation, citations,
+external links, bounds, metadata, package limits, and evidence scope. Passing a
+local walkthrough does not establish live application acceptance, cloud sync,
+productivity, or production security.
+
+New published editions use new filenames. Keep the latest paper active, retain
+older editions at immutable tags, and freeze PDF/manuscript/figure/metadata
+hashes after review. Rebuilds may change dates, document IDs, fonts, or dependency
+output despite similar appearance. Published PDF paths are reserved; inspect
+archived editions through their explicit source and separate draft output.
+
+The PDF is selectable and linked, but not tagged PDF/UA. Keep editable Markdown
+as a text alternative. Exclude PDF JavaScript, automatic navigation, tracking,
+and credentials. Edition 1.1 audio is historical and does not narrate 2.0;
+never relabel it. Format/review is not measured savings, AGI, peer review,
+endorsement, or production certification.
+
+[White paper and archive](White-Paper) · [Readiness](Code-Review-and-Readiness) ·
+[Version history](Versions-and-Changelog)

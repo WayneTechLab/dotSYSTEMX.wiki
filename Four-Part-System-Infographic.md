@@ -254,8 +254,10 @@ travel with the release. Use the command manuals for exact syntax and limits.
 The earlier [1.10 field-guide edition](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.10.0-alpha.3/.SYSTEMX/MEDIA)
 remains available at its immutable tag. New release assets and URLs identify the
 refreshed ROOT artwork; preserved local project files may still show an older
-edition after an additive update. Earlier environment cards and the white paper
-retain their stated historical baselines.
+edition after an additive update. Earlier environment cards retain their
+historical baseline. The current [edition 2.0 white paper](White-Paper) examines
+alpha.4 and supplies four separate publication figures; this four-image raster
+series retains **1.11.0-alpha.3 media edition** and its exact bytes.
 
 ## ROOT reconciliation is an observed workflow
 

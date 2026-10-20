@@ -62,7 +62,7 @@
 
 **5. Project information**
 
-- [White paper](White-Paper)
+- [White paper: edition 2.0](White-Paper)
 - [Research paper format](Research-Paper-Format)
 - [About and founder's note](About)
 - [Release policy](Release-Policy)

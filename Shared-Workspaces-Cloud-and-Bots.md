@@ -316,9 +316,12 @@ externally merged PR, accepted task, exact owned head, and verified private bund
 Agent Y has no merge or background reconciliation command. A partial remote
 operation needs read-only Git/GitHub inspection and reviewed recovery.
 
-See the [current four-role infographic](Visual-Guide#full-system-overview) and
-[Agent Y lifecycle gates](Agent-Y#lifecycle-and-authority-gates). The historical
-white-paper edition and environment cards remain baseline illustrations.
+See the [full-system overview](Visual-Guide#full-system-overview) and
+[Agent Y lifecycle gates](Agent-Y#lifecycle-and-authority-gates). The current
+[edition 2.0 white paper](White-Paper) explains Agent 0/X/Y/Z/Alpha, ROOT,
+authorized transport, and scoped records against alpha.4. Its executable trace
+uses synthetic local observations, not external readback. Archived papers and
+earlier environment cards retain their original baselines.
 
 ## Share selected detail without copying private payloads
 

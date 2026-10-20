@@ -7,6 +7,9 @@ useful work without losing the objective or repeatedly reconstructing the past.
 
 For practical instructions, begin with the [user manual](Home),
 [first-time setup](First-Time-Setup), and [daily workflow](Daily-Workflow).
+The [edition 2.0 white paper](White-Paper) develops the current coordination
+model, implementation evidence, and proposed evaluation. Its hypothetical
+resource example is not a measured savings claim.
 
 > **Alpha: use at your own risk; may change daily.** See [Release policy](Release-Policy).
 

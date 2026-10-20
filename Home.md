@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.4).**
+**Current alpha: [1.11.0-alpha.5](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -19,7 +19,7 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read the illustrated research paper](White-Paper)
+[Read white paper edition 2.0](White-Paper)
 
 ## The complete system at a glance
 
@@ -163,12 +163,14 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.4**. This cleanup keeps the public
-package generic by removing an application-specific SDK/reference bundle and
-its integration advertising. Application SDKs, service contracts, fixtures, UI,
-and adapters belong in their host project's source and documentation; SYSTEMX
-records their scoped work and evidence. The ROOT-aware four-page artwork retains
-its reviewed **1.11.0-alpha.3 media edition** and exact image bytes.
+The current alpha tool is **1.11.0-alpha.5**. This publication update adds
+[white paper edition 2.0](White-Paper), *Portable Project Coordination for
+AI-Assisted Work*: 24 pages, four original figures, a reproducible 30-command
+local walkthrough on Python 3.9/3.14, and a proposed evaluation. It examines the
+alpha.4 implementation and labels its input-token model hypothetical, without
+claiming measured savings. Application SDKs/business integrations remain
+host-owned; reusable template records stay generic. The ROOT-aware four-page
+artwork keeps its **1.11.0-alpha.3 media edition** and exact bytes.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
