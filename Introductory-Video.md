@@ -21,6 +21,16 @@ Click the 4K poster to watch on YouTube. The film is Full HD 1080p and
 approximately 1:50 long; the poster is a separate 3840 × 2160 image. The original
 MP4, SRT captions, and narration transcript remain available as release downloads.
 
+## Continue with the advanced walkthrough
+
+The separate **[Inside the coordination layer](Advanced-Walkthrough)** film takes
+5:54 across 18 animated scenes to explain the current alpha.6 workflow in depth.
+It includes a real 39-command local inventory fixture and a constructed
+input-context comparison with setup overhead and a compact-handoff control.
+The app-native and external-CLI diagrams remain illustrations, rather than
+claims of recorded provider execution. This new media edition 2.0 does not
+replace this introduction's edition 1.0, feature baseline, links, or history.
+
 ## What the film covers
 
 The ten animated scenes move from the basic project records through routing,

@@ -23,6 +23,22 @@ It complements the static field guide and its accessible text; its media edition
 streaming copy on the [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab); the
 release downloads remain available independently.
 
+## Advanced animated walkthrough
+
+[![.SYSTEMX advanced walkthrough poster: the coordination layer, Agent 0/X/Y/Z/Alpha, ROOT, project memory, and scoped records.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)](https://www.youtube.com/watch?v=pLQu1JAZfRU)
+
+[Inside the coordination layer](Advanced-Walkthrough) is a **5:54 / 1080p / 24 fps**
+film with **18 native animated scenes** and a separate **native 4K poster**.
+It develops the records, Agent 0/X/Y/Z/Alpha, AUTOBOT, DATA, ROOT, `.SYSTEMXP`,
+profiles, tools, adoption, and evidence boundaries across four parts. The local
+CLI demonstration and constructed input-token comparison are clearly distinguished
+from the illustrative app/provider diagrams. No real external Codex job, PR run,
+native cloud connector, or continuous synchronization is claimed.
+
+[Film, captions, prompts, and evidence](Advanced-Walkthrough) ·
+[4K poster download](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg) ·
+[Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-advanced-v2.0)
+
 ## Four environment cards
 
 [Use-case infographics](Use-Case-Infographics) provides separate 4K cards and

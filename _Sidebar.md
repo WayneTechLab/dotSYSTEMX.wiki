@@ -5,6 +5,7 @@
 **1. Start here**
 
 - [Introduction video and 4K poster](Introductory-Video)
+- [Advanced walkthrough: inside the coordination layer](Advanced-Walkthrough)
 - [Choose a workspace](Getting-Started)
 - [First-time setup](First-Time-Setup)
 - [Daily workflow](Daily-Workflow)

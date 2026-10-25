@@ -14,6 +14,39 @@ because the distribution manifest did not match
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
 
+## Advanced walkthrough media edition 2.0 — 2026-10-25
+
+[Inside the coordination layer](Advanced-Walkthrough) explains the implemented
+**1.11.0-alpha.6** format at feature source
+`f942daf38fc7f1661910912dbcf07faaec5ad7aa`. The film is **353.916666 seconds**,
+**1920 × 1080 / 24 fps**, with **18 animated Blender scenes/native MP4 chapters**
+and a separate **native 3840 × 2160 poster**. [Watch on YouTube](https://www.youtube.com/watch?v=pLQu1JAZfRU).
+Its media release label is
+[`media-advanced-v2.0`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-advanced-v2.0), separate from the installer/defaults version.
+
+The native-worker/Agent Y graphics explain supported host/controller workflows;
+they do not claim a recorded external Codex job or published PR. A separate
+**39-command local demonstration** uses **20 synthetic HTML inventory files**.
+The token fixture reports **7,475 / 1,008 / 396 per-resume input tokens** with
+**0 / 8,547 / 7,733 upfront input**, plus the **98 / 805 / 195 small-task**
+counterexample. These are constructed text counts, not billing, model quality,
+speed, projected future savings, or a production-app result.
+
+The [advanced guide](Advanced-Walkthrough) links the film, 4K poster, captions,
+transcript, copyable prompts, and fixture methodology. The original
+[media edition 1.0](Introductory-Video), white paper edition 2.0, and alpha.3
+four-part field guide keep their published identities and exact bytes. Software
+remains **1.11.0-alpha.6**; no runtime capability or automatic ingestion/sync
+service is added. GitHub Actions remains disabled. Large film/authoring assets
+stay outside the portable template payload.
+
+The media release groups the original film, native 4K poster, captions,
+transcript, prompts, chapter list, optional Blender source/HTML index, context
+fixture and methodology, third-party license/provenance notices, delivery
+metadata, and checksums. File identities
+and local verification scope are recorded in its metadata. The release label is
+separate from the software version and does not certify a downstream project.
+
 ## 1.11.0-alpha.6 — Documentation and media discovery — 2026-10-24
 
 This publication brings the reviewed README/manual and media-discovery updates

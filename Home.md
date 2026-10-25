@@ -35,6 +35,22 @@ Its media edition 1.0 is separate from the template release number.
 The [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab) hosts the streaming copy; the
 GitHub release retains the original MP4, captions, and transcript.
 
+## Go deeper: inside the coordination layer
+
+[![.SYSTEMX advanced walkthrough poster: the coordination layer, Agent 0/X/Y/Z/Alpha, ROOT, project memory, and scoped records.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)](https://www.youtube.com/watch?v=pLQu1JAZfRU)
+
+[Advanced walkthrough: chapters, evidence, and limits](Advanced-Walkthrough) ·
+[5:54 Full HD film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0.mp4) ·
+[Native 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)
+
+Eighteen animated scenes explain current alpha.6 coordination, app-native workers
+versus Agent Y's external CLI lane, ROOT observations, scoped projects, and
+preserved adoption. A 39-command local demonstration uses 20 inventory fixture
+files; it is not a production app or recorded provider/PR run. The input-context
+comparison includes setup overhead and an ordinary compact-handoff control,
+without claiming billed savings, model quality, or speed. Media edition 2.0 is
+separate from the software version and the original introduction.
+
 ## The complete system at a glance
 
 [![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
