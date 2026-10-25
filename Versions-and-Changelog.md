@@ -14,6 +14,26 @@ because the distribution manifest did not match
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
 
+## Introduction media edition 1.0 — 2026-10-24
+
+The [introduction film and 4K poster](Introductory-Video) are published under the
+separate [`media-intro-v1.0` media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-intro-v1.0). The film is 109.833333
+seconds at 1920 × 1080 / 24 fps, with ten animated Blender chapters, synthetic
+narration, original ambient music, and captions. Its feature reference is template
+`1.11.0-alpha.5`, source `85c9d6b78b9143b7ad928cc2b26050d1194921fa`.
+
+GitHub release **423103796** was published **2026-10-25 02:28:32 UTC**
+(24 October in America/Los_Angeles) with draft=false, prerelease=true, and
+immutable=true. Its annotated tag names publication source
+`78eb15467bd07ed1d3075959e7735c933c07e4ed`. The feature baseline above remains
+separate from this documentation/media publication source.
+
+This media publication changes no default instructions, runtime behavior, records,
+update policy, or installer version. The current template remains **1.11.0-alpha.5**;
+white paper edition 2.0 and the alpha.3 four-part field guide retain their existing
+identities. Large media is distributed as release assets rather than portable
+installer payload. Exact asset checksums are linked from the media release.
+
 ## 1.11.0-alpha.5 — White paper edition 2.0 — 2026-10-20
 
 The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)

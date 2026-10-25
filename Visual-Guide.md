@@ -8,6 +8,18 @@ pages. The diagrams below add text and record-flow explanations. Arrows describe
 responsibilities and evidence flow; opening an image does not start a worker or
 install transport. Use the exact command manuals for syntax and permissions.
 
+## Animated introduction
+
+[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/media-intro-v1.0/docs/assets/systemx-intro-poster-4k.jpg)](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4)
+
+[Open or download the 1:50 film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
+[Download the 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Chapters and format](Introductory-Video)
+
+The introduction animates the project records, agent responsibilities, ROOT
+observations, selected reference functions, DATA, and named project scopes.
+It complements the static field guide and its accessible text; its media edition
+1.0 does not relabel the existing alpha.3 field-guide artwork.
+
 ## Four environment cards
 
 [Use-case infographics](Use-Case-Infographics) provides separate 4K cards and

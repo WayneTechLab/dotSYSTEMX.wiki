@@ -19,7 +19,18 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.0](White-Paper)
+[Read white paper edition 2.0](White-Paper) · [Watch the introduction](Introductory-Video)
+
+## Watch the introduction
+
+[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/media-intro-v1.0/docs/assets/systemx-intro-poster-4k.jpg)](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4)
+
+[Open or download the 1:50 Full HD film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
+[4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Chapters and film details](Introductory-Video)
+
+The narrated Blender introduction covers the records, Agent 0/X/Y/Z, Agent Alpha
+and ten AUTOBOT references, ROOT, `.SYSTEMXP`, DATA, tools, and preserved updates.
+Its media edition 1.0 is separate from the current alpha.5 template release.
 
 ## The complete system at a glance
 

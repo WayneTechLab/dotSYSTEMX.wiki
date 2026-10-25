@@ -30,6 +30,13 @@ change. Use it at your own risk.
 [WayneTechLab.com — business](https://WayneTechLab.com) ·
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) · [Wiki manual](Home)
 
+## Watch the short introduction
+
+The [1:50 introduction film](Introductory-Video) gives a narrated animated
+overview of context, plans, canonical work, Agent 0/X/Y/Z/Alpha, ROOT, AUTOBOT,
+DATA, and `.SYSTEMXP` scopes. Its [4K poster](Introductory-Video) links the film.
+This overview is separate from a narrated reading of the complete 24-page paper.
+
 ## Choose a reading route
 
 | Reader or question | Route through edition 2.0 |

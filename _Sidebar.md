@@ -4,6 +4,7 @@
 
 **1. Start here**
 
+- [Introduction video and 4K poster](Introductory-Video)
 - [Choose a workspace](Getting-Started)
 - [First-time setup](First-Time-Setup)
 - [Daily workflow](Daily-Workflow)
