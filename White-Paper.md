@@ -32,10 +32,12 @@ change. Use it at your own risk.
 
 ## Watch the short introduction
 
-The [1:50 introduction film](Introductory-Video) gives a narrated animated
+[Watch the 1:50 introduction on YouTube](https://youtu.be/-EM-T6uNQAs) for a narrated animated
 overview of context, plans, canonical work, Agent 0/X/Y/Z/Alpha, ROOT, AUTOBOT,
-DATA, and `.SYSTEMXP` scopes. Its [4K poster](Introductory-Video) links the film.
+DATA, and `.SYSTEMXP` scopes. The [video guide and 4K poster](Introductory-Video)
+provide nine YouTube chapters and the original MP4, captions, and transcript.
 This overview is separate from a narrated reading of the complete 24-page paper.
+The streaming copy is on the [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab).
 
 ## Choose a reading route
 

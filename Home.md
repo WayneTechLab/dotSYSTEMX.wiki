@@ -19,18 +19,21 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.0](White-Paper) · [Watch the introduction](Introductory-Video)
+[Read white paper edition 2.0](White-Paper) · [Watch on YouTube](https://youtu.be/-EM-T6uNQAs)
 
 ## Watch the introduction
 
-[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/media-intro-v1.0/docs/assets/systemx-intro-poster-4k.jpg)](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4)
+[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
 
-[Open or download the 1:50 Full HD film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
+[Watch the 1:50 introduction on YouTube](https://youtu.be/-EM-T6uNQAs) ·
+[Download the Full HD MP4](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
 [4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Chapters and film details](Introductory-Video)
 
 The narrated Blender introduction covers the records, Agent 0/X/Y/Z, Agent Alpha
 and ten AUTOBOT references, ROOT, `.SYSTEMXP`, DATA, tools, and preserved updates.
 Its media edition 1.0 is separate from the current alpha.5 template release.
+The [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab) hosts the streaming copy; the
+GitHub release retains the original MP4, captions, and transcript.
 
 ## The complete system at a glance
 

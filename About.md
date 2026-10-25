@@ -11,6 +11,11 @@ The [edition 2.0 white paper](White-Paper) develops the current coordination
 model, implementation evidence, and proposed evaluation. Its hypothetical
 resource example is not a measured savings claim.
 
+[Watch the 1:50 .SYSTEMX introduction on YouTube](https://youtu.be/-EM-T6uNQAs) for an animated
+overview, or use the [video guide](Introductory-Video) for the 4K poster,
+chapters, and downloadable MP4, captions, and transcript. The streaming copy is
+hosted on the [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab).
+
 > **Alpha: use at your own risk; may change daily.** See [Release policy](Release-Policy).
 
 ## A note from the founder

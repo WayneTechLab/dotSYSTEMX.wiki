@@ -28,6 +28,11 @@ immutable=true. Its annotated tag names publication source
 `78eb15467bd07ed1d3075959e7735c933c07e4ed`. The feature baseline above remains
 separate from this documentation/media publication source.
 
+The film is also [available on YouTube](https://youtu.be/-EM-T6uNQAs) through the
+[Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab). YouTube supplies nine navigation
+chapters; the original downloadable film retains its ten animated scenes and
+ten MP4 chapter markers. The published release assets and checksums are unchanged.
+
 This media publication changes no default instructions, runtime behavior, records,
 update policy, or installer version. The current template remains **1.11.0-alpha.5**;
 white paper edition 2.0 and the alpha.3 four-part field guide retain their existing
