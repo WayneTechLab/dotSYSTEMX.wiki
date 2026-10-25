@@ -1011,9 +1011,11 @@ portable guides. Runtime behavior and record schemas remain those introduced in
 commit and completed checks; the [readiness page](Code-Review-and-Readiness)
 retains the prior runtime review and its evidence.
 
-Verified source: `7fd3823`. Both [main CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37235013883)
-and [Alpha1 CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37235013536)
-passed all six platform jobs (Windows, macOS, and Linux; Python 3.9 and 3.13).
+Historical verification recorded source `7fd3823`, with successful `main` CI
+run `37235013883` and `Alpha1` CI run `37235013536`, covering all six platform
+jobs (Windows, macOS, and Linux; Python 3.9 and 3.13). The original Actions run
+logs are no longer publicly available; these identifiers are retained as
+historical references.
 The local 143-test suite passed with five filesystem-dependent skips. Documentation
 checks covered 44 wiki Markdown files (42 content pages plus sidebar/footer),
 86 repository Markdown files, 793 local/wiki links
@@ -1220,8 +1222,9 @@ See [release policy](Release-Policy), [installation](Installation-and-Updates),
 
 Read [Agent X](Agent-X), [Agent Z](Agent-Z), and the [100 questions](Agent-Z-Questions).
 The original runtime release remains [v1.8.0-alpha.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.8.0-alpha.1)
-at source `82324bb`, with its successful [main CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232779154)
-and [Alpha1 CI](https://github.com/WayneTechLab/dotSYSTEMX/actions/runs/37232778862).
+at source `82324bb`, with recorded successful `main` CI run `37232779154` and
+`Alpha1` CI run `37232778862`. The original Actions run logs are no longer
+publicly available; these identifiers are retained as historical references.
 Its published artifacts and verification report remain unchanged.
 
 ## 1.7.0-alpha.1 — SYSTEMX PROJECTS
