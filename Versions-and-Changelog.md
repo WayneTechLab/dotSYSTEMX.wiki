@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.5** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)
+**Current alpha: 1.11.0-alpha.6** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a5`. `systemx --version` reports the external
+metadata spells this release `1.11.0a6`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,80 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## 1.11.0-alpha.6 — Documentation and media discovery — 2026-10-24
+
+This publication brings the reviewed README/manual and media-discovery updates
+into an exact template release. It connects the
+[public YouTube introduction](https://www.youtube.com/watch?v=-EM-T6uNQAs),
+[4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg),
+[original MP4, captions, and transcript](Introductory-Video), current setup
+examples, and release evidence. Four unavailable historical Actions run URLs
+were replaced by their original run IDs and explicit historical context.
+
+[![.SYSTEMX introduction poster showing portable project context and coordinated agent work.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg)](https://www.youtube.com/watch?v=-EM-T6uNQAs)
+
+[Watch the introduction](https://www.youtube.com/watch?v=-EM-T6uNQAs) ·
+[Download the 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg)
+
+There is no new runtime capability, agent authority, record schema, hosted
+service, or automatic update behavior. GitHub Actions remains disabled;
+maintainer validation runs locally. New installations remain pinned/manual by
+default, and updates preserve project-owned records and earlier snapshots.
+
+The introduction remains **media edition 1.0**, with an **alpha.5 feature
+reference**. Its original film has **ten animated scenes and ten MP4 chapter
+markers**, while YouTube provides **nine navigation chapters**. The film is
+**1920 × 1080 / 24 fps / 109.833333 seconds**; the separate poster is
+**3840 × 2160**. Large film assets stay in the immutable media release, outside
+the portable installer payload.
+
+[White paper edition 2.0](White-Paper) retains its **alpha.4 examined source** and
+**alpha.5 publication identity**. The four-part 4K field guide retains its
+**alpha.3 media edition** and exact bytes. Releasing the current template does
+not relabel or revise those earlier artifacts.
+
+The [published prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6)
+is release **423158780**, published **2026-10-25 05:05:53 UTC**
+(24 October, 22:05:53 PDT), with draft=false, prerelease=true, and immutable=true.
+Reviewed source **`f942daf38fc7f1661910912dbcf07faaec5ad7aa`** is named by
+`main`, `Alpha1`, and the annotated `v1.11.0-alpha.6` tag at publication.
+All six public assets were downloaded without authentication and matched the
+reviewed byte counts and SHA-256 digests below.
+
+Fresh macOS arm64 runs each completed the full **302-test suite: 297 passed,
+five skipped, zero failures/errors**, on **Python 3.9.6** (337.177 seconds) and
+**Python 3.14.5** (273.644 seconds). The five skipped cases require a
+case-sensitive filesystem. Ten separate publication-security tests passed on
+Python 3.12.14. Windows and Linux were not freshly run; these local checks are
+not a downstream production certification.
+
+Folder ZIP/wheel parity covers **237 portable files / 150 Markdown documents**.
+The **27 package/lifecycle commands** and **five remote-pin commands** completed
+with expected outcomes, including intended refusals. Logged uninstall/restore
+retained exact bytes for **478 files**; alpha.5-to-alpha.6 selection preserved
+**239 checked outer files** and **237 older cached-default files**, including
+custom project records and payloads. All eight stock bootstrap files required
+no replacement. See [Code review and readiness](Code-Review-and-Readiness) and the
+[public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/PUBLIC-REVIEW-1.11.0-alpha.6.json)
+for scope, commands, and remaining limits.
+
+The exact codeload tag ZIP is **18,337,363 bytes**, SHA-256
+`a50f0566c07f5a0c51b14a38bf6e3eb38b3c61d2953352304b186fa4fca0b464`.
+All **276 tracked source files** matched the reviewed commit. An explicitly
+pinned remote preview/install/status/offline-validation sequence passed with
+all 237 selected files exact. A wrong pin returned exit 2 before creating
+`.SYSTEMX` and preserved the owner marker. This codeload digest differs from
+the folder-only ZIP asset digest.
+
+| Published asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.6.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/dotSYSTEMX-1.11.0-alpha.6.zip) | 15,296,109 | `f2dd0b4687fcbe92efc59abe809aa00341886451e739a9271d8b486a0345b57f` |
+| [dotsystemx-1.11.0a6-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/dotsystemx-1.11.0a6-py3-none-any.whl) | 15,304,604 | `c124c17fb25f608fb0122aa9a88b6ae3579c0335f1041f673db5fed8c705d1bc` |
+| [SYSTEMX-Introduction-v1.0-poster-4K.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg) | 467,372 | `4a8a26911484695119d655d78e84fba07422f78a156eb20d21d67bf6e4148bc5` |
+| [SYSTEMX-White-Paper-v2.0.pdf](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-White-Paper-v2.0.pdf) | 1,130,293 | `def4d23341e1aabc6908cb02a330537af549f992b8fbe23151928ea6f8383771` |
+| [PUBLIC-REVIEW-1.11.0-alpha.6.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/PUBLIC-REVIEW-1.11.0-alpha.6.json) | 28,884 | `817c11ae5bfab73ac33793472fd1a00db920a99ee0713d031bce665aa6f6b083` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SHA256SUMS) | 862 | `160f2f54e456670604a12cf04c864cef10a8056be01f79391014c4d7bf93c8de` |
 
 ## Introduction media edition 1.0 — 2026-10-24
 
@@ -34,7 +108,8 @@ chapters; the original downloadable film retains its ten animated scenes and
 ten MP4 chapter markers. The published release assets and checksums are unchanged.
 
 This media publication changes no default instructions, runtime behavior, records,
-update policy, or installer version. The current template remains **1.11.0-alpha.5**;
+update policy, or installer version. At that media publication, the template
+remained **1.11.0-alpha.5**;
 white paper edition 2.0 and the alpha.3 four-part field guide retain their existing
 identities. Large media is distributed as release assets rather than portable
 installer payload. Exact asset checksums are linked from the media release.

@@ -1,6 +1,70 @@
 # Code review and readiness
 
-## Current publication review: 1.11.0-alpha.5 / paper edition 2.0
+## Current publication review: 1.11.0-alpha.6 / documentation and media discovery
+
+The [alpha.6 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6)
+publishes the current documentation/media-discovery changes as an exact template
+version. It adds no runtime capability or new schema. GitHub Actions remains
+disabled; release checks are run locally.
+
+GitHub release **423158780** was published **2026-10-25 05:05:53 UTC**
+(24 October, 22:05:53 PDT), with draft=false, prerelease=true, and immutable=true.
+Reviewed publication source is **`f942daf38fc7f1661910912dbcf07faaec5ad7aa`**;
+`main`, `Alpha1`, and the annotated `v1.11.0-alpha.6` tag resolved to it at
+publication. All six public assets were downloaded without authentication and
+matched their reviewed byte counts and SHA-256 digests. Exact identities are in
+[Versions and changelog](Versions-and-Changelog#1110-alpha6--documentation-and-media-discovery--2026-10-24)
+and the [public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/PUBLIC-REVIEW-1.11.0-alpha.6.json).
+
+The same complete repository suite was run independently under both interpreters
+on **macOS arm64**:
+
+| Python | Tests | Passed | Skipped | Failures / errors | Seconds |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 3.9.6 | 302 | 297 | 5 | 0 / 0 | 337.177 |
+| 3.14.5 | 302 | 297 | 5 | 0 / 0 | 273.644 |
+
+All five skips in each run require a case-sensitive filesystem unavailable on
+this test volume. These are repeated executions of the same suite, not distinct
+sets of tests. **Ten publication-security tests** passed separately on
+Python 3.12.14 with ReportLab 4.4.9 and Pillow 12.3.0. Those optional authoring
+libraries add no template runtime dependency. Windows and Linux were not freshly
+run for this release.
+
+Strict template/package validation covers **237 portable files / 150 Markdown
+documents**. Folder ZIP and wheel matched every manifest file, with no extra
+project files and zero package runtime dependencies. The **27 disposable local
+package/lifecycle commands** completed with expected outcomes: fresh source and
+separate-wheel-environment preview/install/status/validation, logged removal and
+byte-exact restore of **478 files**, and alpha.5-to-alpha.6 selection. That upgrade
+preserved **239 checked outer files**, all **237 older cached-default files**,
+and custom context, memory, ROOT, tasks, DATA, and notes. A pinned update refused
+without mutation. All **eight stock bootstrap files** were assessed and required
+no replacement; bootstrap refresh was a no-op.
+
+The exact codeload tag ZIP is **18,337,363 bytes**, SHA-256
+`a50f0566c07f5a0c51b14a38bf6e3eb38b3c61d2953352304b186fa4fca0b464`.
+All **276 tracked source files** matched reviewed Git blobs and the release
+stage. **Five remote-pin commands** completed with expected outcomes: preview,
+explicit-pin install, status, offline validation, and a wrong-pin refusal.
+The selected snapshot matched all 237 files with a manual current-version pin.
+The wrong pin returned exit 2 before creating `.SYSTEMX`, preserving the owner
+marker. The remote codeload pin is different from the folder-only ZIP checksum.
+
+These checks establish the bounded local/package/publication results above.
+They do not establish live model/provider execution, cloud deployment, measured
+token/cost/time savings, or downstream production readiness. Earlier results
+below remain attributed to the releases that ran them.
+
+The [introduction](Introductory-Video) retains media edition 1.0 and its alpha.5
+feature reference: ten animated scenes/MP4 chapters, nine YouTube chapters,
+a 1080p film, and a separate 4K poster. White paper edition 2.0 retains its
+alpha.4 examined source and alpha.5 publication release. The four-part raster
+field guide retains its alpha.3 media edition. Publication does not establish
+external CLI execution, provider writes, downstream production readiness, or
+measured token/cost/time savings.
+
+## Historical publication review: 1.11.0-alpha.5 / paper edition 2.0
 
 The [published immutable prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5)
 was read back through GitHub's API: release **418402174**, published

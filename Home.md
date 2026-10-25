@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.5](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.5).**
+**Current alpha: [1.11.0-alpha.6](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -31,7 +31,7 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 The narrated Blender introduction covers the records, Agent 0/X/Y/Z, Agent Alpha
 and ten AUTOBOT references, ROOT, `.SYSTEMXP`, DATA, tools, and preserved updates.
-Its media edition 1.0 is separate from the current alpha.5 template release.
+Its media edition 1.0 is separate from the template release number.
 The [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab) hosts the streaming copy; the
 GitHub release retains the original MP4, captions, and transcript.
 
@@ -177,14 +177,22 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.5**. This publication update adds
-[white paper edition 2.0](White-Paper), *Portable Project Coordination for
-AI-Assisted Work*: 24 pages, four original figures, a reproducible 30-command
-local walkthrough on Python 3.9/3.14, and a proposed evaluation. It examines the
-alpha.4 implementation and labels its input-token model hypothetical, without
-claiming measured savings. Application SDKs/business integrations remain
-host-owned; reusable template records stay generic. The ROOT-aware four-page
-artwork keeps its **1.11.0-alpha.3 media edition** and exact bytes.
+The current alpha tool is **1.11.0-alpha.6**. This documentation and media-discovery
+publication connects the [YouTube introduction](https://www.youtube.com/watch?v=-EM-T6uNQAs),
+[4K poster and original downloads](Introductory-Video), setup instructions, and
+current release evidence. It adds no runtime capability. The film has ten animated
+scenes and ten MP4 chapter markers; YouTube presents nine navigation chapters.
+The film is Full HD (1920 × 1080), while the separate poster is 4K (3840 × 2160).
+
+[White paper edition 2.0](White-Paper), *Portable Project Coordination for
+AI-Assisted Work*, remains a 24-page publication with four original figures,
+a reproducible 30-command local walkthrough on Python 3.9/3.14, and a proposed
+evaluation. It examines the alpha.4 implementation, was published with alpha.5,
+and labels its input-token model hypothetical, without claiming measured savings.
+The introduction retains its alpha.5 feature reference and separate media edition
+1.0. Application SDKs/business integrations remain host-owned; reusable template
+records stay generic. The ROOT-aware four-page artwork keeps its
+**1.11.0-alpha.3 media edition** and exact bytes.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
