@@ -4,6 +4,7 @@
 
 **1. Start here**
 
+- [Start with a Folder: 4K animated guide](Start-with-a-Folder)
 - [Introduction video and 4K poster](Introductory-Video)
 - [Advanced walkthrough: inside the coordination layer](Advanced-Walkthrough)
 - [Choose a workspace](Getting-Started)

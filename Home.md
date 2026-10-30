@@ -21,6 +21,22 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
 [Read white paper edition 2.0](White-Paper) · [Watch on YouTube](https://youtu.be/-EM-T6uNQAs)
 
+## Start with a Folder: the 4K story
+
+[![Start with a Folder: a paper-and-ink animated introduction to .SYSTEMX, its records, agents, and a community-garden teaching example.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-field-guide-poster-4k.jpg)](https://www.youtube.com/watch?v=k1-CQYZnSYM)
+
+[Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM) ·
+[9:55 native 4K film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-4K.mp4) ·
+[Chapters, SDH captions, and guide](Start-with-a-Folder) ·
+[4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-poster-4K.jpg)
+
+Follow a fictional community-garden website from a request through a failed check,
+a correction, review, and a saved next step. Thirty animated paper-and-ink scenes
+across 12 chapters explain the records, agents, ROOT, selected detail, project
+scopes, and recovery at a beginner's pace. The film is exactly 595 seconds at
+3840 × 2160 / 30 fps. Its local teaching fixture is not a deployed website or
+provider run. Media edition 3.0 leaves software alpha.6 and the earlier films intact.
+
 ## Watch the introduction
 
 [![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)

@@ -14,6 +14,29 @@ because the distribution manifest did not match
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
 
+## Start with a Folder — media edition 3.0
+
+[Start with a Folder](Start-with-a-Folder) is a beginner-paced paper-and-ink
+animated guide: **595 seconds / 9:55**, **3840 × 2160 / 30 fps**, **17,850 frames**,
+**30 scenes and 12 chapters**. It includes synthetic English narration, 120 SDH
+caption cues, a transcript, native 4K poster, notices, and metadata/checksums.
+[Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM).
+
+The local garden teaching example retains a deliberately failed hours check and
+a corrected rerun of the same checker. Its 31 local command invocations and two HTML files
+are synthetic evidence, not a real client, deployed application, provider run,
+or independent quality evaluation. Agent Z's sample retains 100 unknown answers;
+ROOT uses synthetic saved observations. No new model, connector, synchronization
+service, runtime capability, or software update is implied.
+
+The media release label is [`media-field-guide-v3.0`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-field-guide-v3.0).
+Software remains **1.11.0-alpha.6**; the film records source context
+`34bcaf85190d583f7e8eef0a0800d0f132ef7a05`. Media editions 1.0/2.0, white-paper
+edition 2.0, the software release, and alpha.3 field-guide artwork retain their
+separate identities. Large film/authoring assets stay outside portable defaults.
+GitHub Actions remains disabled. Publication and playback readback are separate
+from the completed local export and its technical checks.
+
 ## Advanced walkthrough media edition 2.0 — 2026-10-25
 
 [Inside the coordination layer](Advanced-Walkthrough) explains the implemented

@@ -102,6 +102,8 @@ measurement. See [evidence and acceptance](Evidence-and-Acceptance),
 [White paper](White-Paper) · [Visual Guide](Visual-Guide) ·
 [Four-part 4K field guide](Four-Part-System-Infographic)
 
+For the beginner-paced native 4K story, continue with **[Start with a Folder](Start-with-a-Folder)**, media edition 3.0. This film's original edition and publication history remain unchanged.
+
 Created by **Lucas (SatoshiUNO)**. A product of **Wayne Tech Lab LLC**.
 
 [Networks.Chat — portfolio](https://Networks.Chat) ·

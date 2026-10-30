@@ -158,6 +158,8 @@ and practice a small task before adopting advanced coordination. The
 [one-shot guide](One-Shot-Project-Guide) explains the larger project workflow;
 the [white paper](White-Paper) supplies the technical argument and its limits.
 
+For the beginner-paced native 4K story, continue with **[Start with a Folder](Start-with-a-Folder)**, media edition 3.0. This film's original edition and publication history remain unchanged.
+
 Created by **Lucas (SatoshiUNO)**. A product of **Wayne Tech Lab LLC**.
 
 [Networks.Chat — portfolio](https://Networks.Chat) ·

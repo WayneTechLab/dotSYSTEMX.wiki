@@ -8,6 +8,21 @@ pages. The diagrams below add text and record-flow explanations. Arrows describe
 responsibilities and evidence flow; opening an image does not start a worker or
 install transport. Use the exact command manuals for syntax and permissions.
 
+## Start with a Folder: native 4K animation
+
+[![Start with a Folder: a paper-and-ink animated introduction to .SYSTEMX, its records, agents, and a community-garden teaching example.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-field-guide-poster-4k.jpg)](https://www.youtube.com/watch?v=k1-CQYZnSYM)
+
+[Start with a Folder](Start-with-a-Folder) develops the four reference maps into
+**30 native animated scenes / 12 chapters / 595 seconds** of paper-and-ink
+storytelling at **3840 × 2160 / 30 fps**. A community-garden fixture makes one task's
+scope, failed check, corrected rerun, review, and checkpoint concrete. English
+SDH captions and a transcript accompany the film. The example is fictional/local;
+no deployed garden application, provider job, or automatic cross-chat sync is claimed.
+
+[Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM) ·
+[Film and caption downloads](Start-with-a-Folder) ·
+[Native 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-poster-4K.jpg)
+
 ## Animated introduction
 
 [![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
