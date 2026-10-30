@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.6](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6).**
+**Current alpha: [1.11.0-alpha.7](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7).**
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -19,53 +19,32 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.0](White-Paper) · [Watch on YouTube](https://youtu.be/-EM-T6uNQAs)
+[Read white paper edition 2.0](White-Paper) · [Watch The Guided Folder](Guided-Folder)
 
-## Start with a Folder: the 4K story
+## The Guided Folder: watch the project take shape
 
-[![Start with a Folder: a paper-and-ink animated introduction to .SYSTEMX, its records, agents, and a community-garden teaching example.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-field-guide-poster-4k.jpg)](https://www.youtube.com/watch?v=k1-CQYZnSYM)
+[![The Guided Folder: the .SYSTEMX folder, a garden task, and four system maps.](https://i.ytimg.com/vi/77ZUBxEciXk/maxresdefault.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk)
 
-[Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM) ·
-[9:55 native 4K film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-4K.mp4) ·
-[Chapters, SDH captions, and guide](Start-with-a-Folder) ·
-[4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-poster-4K.jpg)
+[Watch the eight-minute 4K walkthrough](https://www.youtube.com/watch?v=77ZUBxEciXk) ·
+[Guide, captions, and all 13 chapters](Guided-Folder) ·
+[Four distinct poster chapter links](Guided-Folder#visual-chapter-index-the-four-original-posters)
 
-Follow a fictional community-garden website from a request through a failed check,
-a correction, review, and a saved next step. Thirty animated paper-and-ink scenes
-across 12 chapters explain the records, agents, ROOT, selected detail, project
-scopes, and recovery at a beginner's pace. The film is exactly 595 seconds at
-3840 × 2160 / 30 fps. Its local teaching fixture is not a deployed website or
-provider run. Media edition 3.0 leaves software alpha.6 and the earlier films intact.
+Follow a fictional community-garden project into an illustrated auditorium.
+The four original system maps explain the goal, plan, canonical tasks, Agent
+0/X/Y/Z, ROOT, Agent Alpha, all ten AUTOBOT references, DATA, and named
+`.SYSTEMXP` scopes. English SDH captions accompany synthetic narration.
+The film describes implemented alpha.6 behavior; its garden and agent diagrams
+are educational illustrations, rather than a deployed app or recorded provider run.
+The preview is a YouTube-derived image; use the player for native 4K playback.
 
-## Watch the introduction
+<a id="start-with-a-folder-the-4k-story"></a>
+<a id="watch-the-introduction"></a>
+<a id="go-deeper-inside-the-coordination-layer"></a>
 
-[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
-
-[Watch the 1:50 introduction on YouTube](https://youtu.be/-EM-T6uNQAs) ·
-[Download the Full HD MP4](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
-[4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Chapters and film details](Introductory-Video)
-
-The narrated Blender introduction covers the records, Agent 0/X/Y/Z, Agent Alpha
-and ten AUTOBOT references, ROOT, `.SYSTEMXP`, DATA, tools, and preserved updates.
-Its media edition 1.0 is separate from the template release number.
-The [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab) hosts the streaming copy; the
-GitHub release retains the original MP4, captions, and transcript.
-
-## Go deeper: inside the coordination layer
-
-[![.SYSTEMX advanced walkthrough poster: the coordination layer, Agent 0/X/Y/Z/Alpha, ROOT, project memory, and scoped records.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)](https://www.youtube.com/watch?v=pLQu1JAZfRU)
-
-[Advanced walkthrough: chapters, evidence, and limits](Advanced-Walkthrough) ·
-[5:54 Full HD film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0.mp4) ·
-[Native 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)
-
-Eighteen animated scenes explain current alpha.6 coordination, app-native workers
-versus Agent Y's external CLI lane, ROOT observations, scoped projects, and
-preserved adoption. A 39-command local demonstration uses 20 inventory fixture
-files; it is not a production app or recorded provider/PR run. The input-context
-comparison includes setup overhead and an ordinary compact-handoff control,
-without claiming billed savings, model quality, or speed. Media edition 2.0 is
-separate from the software version and the original introduction.
+Earlier films remain available: [1:50 introduction](Introductory-Video),
+[5:54 technical walkthrough](Advanced-Walkthrough), and
+[9:55 Start with a Folder story](Start-with-a-Folder). Each retains its original
+media identity and implementation baseline.
 
 ## The complete system at a glance
 
@@ -209,12 +188,20 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.6**. This documentation and media-discovery
-publication connects the [YouTube introduction](https://www.youtube.com/watch?v=-EM-T6uNQAs),
-[4K poster and original downloads](Introductory-Video), setup instructions, and
-current release evidence. It adds no runtime capability. The film has ten animated
-scenes and ten MP4 chapter markers; YouTube presents nine navigation chapters.
-The film is Full HD (1920 × 1080), while the separate poster is 4K (3840 × 2160).
+The current alpha tool is **1.11.0-alpha.7**. This patch keeps the public source
+focused on reusable operating records, tools, published PDFs, and static image
+references. Film companions and paper/audio authoring data are separated from
+the current template tree after verified backup. Runtime behavior, blank records,
+portable paths, and adopted-file preservation remain unchanged. GitHub Actions
+stays disabled; checks and release verification are operator-controlled.
+
+[The Guided Folder](Guided-Folder) is the current eight-minute native 4K
+walkthrough, media edition 5.0, with English SDH captions and 13 YouTube chapters.
+It demonstrates **alpha.6 behavior**. Its four visual chapter links use the original
+static alpha.3 poster exports; the current software version does not relabel
+those images or make the educational garden a live provider/deployment result.
+Use [Versions and changelog](Versions-and-Changelog) for exact source, tag,
+archive pin, package identities, and publication evidence.
 
 [White paper edition 2.0](White-Paper), *Portable Project Coordination for
 AI-Assisted Work*, remains a 24-page publication with four original figures,

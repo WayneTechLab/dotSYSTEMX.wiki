@@ -1,6 +1,72 @@
 # Code review and readiness
 
-## Current publication review: 1.11.0-alpha.6 / documentation and media discovery
+## Current release review: 1.11.0-alpha.7 / clean public template source
+
+The alpha.7 source cleanup removes 26 approved film-companion and paper/audio
+authoring files from the current tree after verified backup. Runtime code, all
+12 runtime test modules, schemas, seeds, portable ignore policy, retained PDFs/
+images, and static provenance remain unchanged. The 237-file portable path set
+is preserved. Source pruning is separate from ordinary additive adoption;
+it does not delete historical releases or previously adopted local records.
+
+Reviewed source **`af3d213953a258c464f522f2586654aa687c274d`** is named by local and remote `main`/`Alpha1` and
+the annotated `v1.11.0-alpha.7` tag, object **`32d6993f0a3b9b0b0c5775ea1e5e86213258d48e`**. The public source ZIP
+matched all **265 committed files** against raw Git blobs. Its exact codeload
+identity is **20,125,938 bytes**, SHA-256
+`3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e`. That is the manager's remote archive pin, not the folder-only ZIP hash.
+Tag metadata was checked through authenticated GitHub CLI; the source archive
+was downloaded through an unauthenticated public codeload request. An earlier
+anonymous API quota refusal was retained as an operational attempt, not counted
+as a successful metadata check.
+
+| Python / scope | Run | Passed | Skipped | Failures / errors | Seconds |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 3.9.6 / macOS arm64 runtime suite | 302 | 297 | 5 | 0 / 0 | 552.025 |
+| 3.14.5 / macOS arm64 runtime suite | 302 | 297 | 5 | 0 / 0 | 421.496 |
+
+The five skips in each run need a case-sensitive filesystem. These are repeated
+runs of the same suite, not 604 distinct tests. No fresh Windows/Linux execution
+is claimed. The ten tests retired with the optional authoring component are
+separate from this unchanged runtime suite; no new authoring/PDF build is claimed.
+
+Manifest and package parity checks cover **237 files / 150 Markdown documents**,
+schema 2, exact file sets/bytes, 236 payload hashes plus manifest identity, ZIP
+CRC, wheel RECORD, MIT licensing, and zero wheel runtime dependencies. A
+**26-command local lifecycle run** verified fresh isolated offline installation,
+preview/apply/status/validation, logged removal and exact **478-file** recovery,
+pinned-update refusal, and alpha.6→alpha.7 selection. It preserved **239 adopted
+outer files**, custom context/memory/ROOT/tasks/DATA, and all **237 old cached
+defaults**; the new 237-file selected cache was exact. Eight stock bootstrap
+files were unchanged, requiring no refresh replacement.
+
+A separate **eight-command real remote-pin run** passed its intended outcomes:
+isolated venv, offline wheel installation, version, wrong-pin refusal, correct-pin
+preview/install, status, and offline validation. The deliberate wrong pin returned
+exit 2 with the actual mismatch message and no project mutation; the owner marker
+was exact. Correct retrieval preserved the host marker, selected/pinned alpha.7,
+manual update policy, an explicit-pin digest receipt, and all 237 cached files.
+
+The current [Guided Folder](Guided-Folder) film is media edition 5.0 and explains
+alpha.6 behavior. The four original maps retain alpha.3 media identity; the white
+paper retains its examined alpha.4/published alpha.5 identity. Recorded checks
+establish bounded source/package/install behavior, rather than model/provider
+execution, deployment, measured savings, or downstream production certification.
+
+The [alpha.7 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+is release **429014605**, published **2026-10-30 12:39:04 UTC**
+(05:39:04 PDT), with draft=false, prerelease=true, and immutable=true.
+GitHub's signed release attestation matched the annotated tag object and all
+four asset digests. Each individual asset-attestation check passed. All four
+public assets returned unauthenticated HTTP 200 downloads with byte counts and
+SHA-256 hashes identical to the reviewed final files. Exact package, public-review,
+and checksum identities are listed in [Versions and changelog](Versions-and-Changelog#1110-alpha7--clean-public-template-source--2026-10-30).
+The [public review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/PUBLIC-REVIEW-1.11.0-alpha.7.json)
+contains prepublication source/package evidence; provider publication was
+verified separately. GitHub Actions remains disabled; no workflow is added.
+
+<a id="current-publication-review-1110-alpha6--documentation-and-media-discovery"></a>
+
+## Historical publication review: 1.11.0-alpha.6 / documentation and media discovery
 
 The [alpha.6 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6)
 publishes the current documentation/media-discovery changes as an exact template

@@ -51,10 +51,12 @@ Python and operating-system combinations, validate wheel contents, and test a re
 from the built package before publishing a tagged release. Put release IDs and
 change history in [Versions and changelog](Versions-and-Changelog), leaving the
 README focused on public adoption and the current alpha notice.
-The publication builders anchor outputs to an opened POSIX directory and reject
-linked final paths. Build a separate draft; a published same-edition PDF cannot
-be replaced in place. Run the [publication security tests](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/tests/test_publication_security.py)
-when changing the white-paper tools.
+Current template source keeps published PDF/image references and reusable
+operating files. Film, audio, and paper-authoring tools belong to the separate
+production archive. The [historical alpha.5 publication security tests](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/tests/test_publication_security.py)
+describe the retired authoring component; they are not a current runtime test
+command. Build future publication drafts in their own workspace and preserve
+the exact identity of already published editions.
 
 ## Pull requests and bug reports
 

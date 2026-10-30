@@ -12,7 +12,7 @@ From the public Git repository:
 ```bash
 python3 -m venv .venv
 # Activate this environment using your platform's normal command, then:
-python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.6"
+python -m pip install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.7"
 python -I -B -m systemx setup --profile project
 python -I -B -m systemx install --target "/path/to/project" --profile project
 ```
@@ -31,7 +31,7 @@ Upgrading the Python package only updates that tool environment. Each project's
 default version and pin remain independent. `systemx update --target ...` selects
 project defaults under the [preservation contract](Installation-and-Updates).
 
-The public release ID `1.11.0-alpha.6` is spelled `1.11.0a6` in Python package
+The public release ID `1.11.0-alpha.7` is spelled `1.11.0a7` in Python package
 metadata and wheel filenames (PEP 440). They identify the same release.
 `systemx --version` shows both; `status --target ...` shows project defaults.
 The library and CLI are alpha APIs; review [release policy](Release-Policy)

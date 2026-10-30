@@ -1,5 +1,9 @@
 # .SYSTEMX — Start with a Folder
 
+**Current illustrated walkthrough:** [The Guided Folder](Guided-Folder)
+opens the four original system maps with 13 YouTube chapters. This page preserves
+its earlier film edition, chapter links, and historical feature baseline.
+
 **Start with a Folder** is a beginner-friendly, narrated paper-and-ink animation
 about keeping a project understandable across AI sessions. Follow a small
 community-garden website teaching example from its first request through a
@@ -145,7 +149,7 @@ checksums, and notices. Authoring dependencies, editable Blender files, render
 frames, and project recordings remain in the separate production package.
 GitHub Actions is not used for film production or this publication.
 
-[Repository media guide](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/media/start-with-a-folder)
+[Current PDF/image reference index](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/media/README.md). Film authoring and delivery companions are kept outside the current template source; the historical media release remains unchanged.
 
 ## Choose the next reference
 

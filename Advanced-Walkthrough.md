@@ -1,5 +1,9 @@
 # Advanced walkthrough: inside the coordination layer
 
+**Current illustrated walkthrough:** [The Guided Folder](Guided-Folder)
+opens the four original system maps with 13 YouTube chapters. This page preserves
+its earlier film edition, chapter links, and historical feature baseline.
+
 **Inside the coordination layer** is a **5 minute 54 second narrated technical
 walkthrough** of the implemented `.SYSTEMX` alpha.6 format. Eighteen animated
 Blender scenes explain the records, agent responsibilities, tools, task-list

@@ -3,13 +3,20 @@
 The current `.SYSTEMX` field guide is **four separate 3840 × 2160 pages**:
 one full-system overview followed by three detailed views. Read page 1 for the
 connections, then pages 2–4 for execution, reference routing, and storage/scope
-boundaries. Click any image to open its full-size export.
+boundaries. Click an image to watch its corresponding scene in
+[The Guided Folder](Guided-Folder); use the separate full-size JPEG link to
+inspect the original export.
 
 The refreshed edition depicts the **1.11.0-alpha.2 feature contract**, including
 ROOT planning/rules and observed task-list reconciliation, for the
 **1.11.0-alpha.3 media/manual release**. A diagram is a navigation aid, not
 proof of a running worker, a permission grant, or a deployed application.
 [First-time setup](First-Time-Setup) explains installation before use.
+
+The public [eight-minute 4K walkthrough](Guided-Folder) gives each of these four
+posters a distinct visual chapter entry. These wiki image links open the
+corrected YouTube scene starts; they do not control YouTube's own generated
+chapter-card images. The static diagrams keep their alpha.3 media identity.
 
 | Page | Read it to answer |
 | --- | --- |
@@ -22,9 +29,9 @@ proof of a running worker, a permission grant, or a deployed application.
 
 **Current artwork:** Complete system with ROOT.
 
-[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk&t=43)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Watch this scene at 00:43](https://www.youtube.com/watch?v=77ZUBxEciXk&t=43)
 
 **Text equivalent:** start with one authorized objective in one explicit scope.
 Global context and the Master Plan define accepted purpose and outcomes;
@@ -57,9 +64,9 @@ Provider completion does not accept a canonical task.
 
 **Current artwork:** Three TODO surfaces, one task authority.
 
-[![Agent 0 connects ROOT rules/planning to canonical tasks, authorized app or Agent Y CLI execution, X event evidence, Z review and acceptance. Retained harness and optional bot observations feed read-only delta; actual authorized tools and readback reconcile the selected scope.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+[![Agent 0 connects ROOT rules/planning to canonical tasks, authorized app or Agent Y CLI execution, X event evidence, Z review and acceptance. Retained harness and optional bot observations feed read-only delta; actual authorized tools and readback reconcile the selected scope.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk&t=68)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [Watch this scene at 01:08](https://www.youtube.com/watch?v=77ZUBxEciXk&t=68)
 
 **Text equivalent:** three surfaces meet through scoped task-ID bindings:
 canonical `WORK/TASKS.json`, an actual IDE/harness plan snapshot, and an optional
@@ -112,9 +119,9 @@ is harness-only; explicitly include a bot layer when one is actually used.
 
 **Current artwork:** ROOT planning and on-demand specialists.
 
-[![AGENTA routes selected reference requests to all ten named AUTOBOT functions. ROOT internal rules and milestone/tool-card references support the canonical task; Rules.MD holds selected project policy. Fingerprints reuse matching results without launching every specialist or creating a second TODO authority.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
+[![AGENTA routes selected reference requests to all ten named AUTOBOT functions. ROOT internal rules and milestone/tool-card references support the canonical task; Rules.MD holds selected project policy. Fingerprints reuse matching results without launching every specialist or creating a second TODO authority.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk&t=96)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [Watch this scene at 01:36](https://www.youtube.com/watch?v=77ZUBxEciXk&t=96)
 
 **Text equivalent:** ROOT defines internal rules and the planning/tool-card
 vocabulary below actual user and host instructions. `PLAN.json` links RTask
@@ -176,9 +183,9 @@ request, completion, reuse, and child-scope command examples.
 
 **Current artwork:** Scoped ROOT, DATA and the toolchain.
 
-[![One outer .SYSTEMX shares reviewed tools with named Project-A and Project-B .SYSTEMXP scopes. Each selected scope keeps separate ROOT rules/planning, canonical tasks, harness and optional bot observations, memory, AUTOBOTS and DATA. Eight local payload folders use default Git-ignore rules; real transport needs authorized tools and readback.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
+[![One outer .SYSTEMX shares reviewed tools with named Project-A and Project-B .SYSTEMXP scopes. Each selected scope keeps separate ROOT rules/planning, canonical tasks, harness and optional bot observations, memory, AUTOBOTS and DATA. Eight local payload folders use default Git-ignore rules; real transport needs authorized tools and readback.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk&t=124)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg)
+[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) · [Watch this scene at 02:04](https://www.youtube.com/watch?v=77ZUBxEciXk&t=124)
 
 **Text equivalent:** one outer installation provides selected standards, tooling,
 version policy, and a registry. Explicitly select the root or one named child:

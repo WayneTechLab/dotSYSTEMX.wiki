@@ -1,10 +1,10 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.6** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.6)
+**Current alpha: 1.11.0-alpha.7** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
 
 **Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
-metadata spells this release `1.11.0a6`. `systemx --version` reports the external
+metadata spells this release `1.11.0a7`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.
 Additive updates preserve existing project-owned files and earlier snapshots.
 
@@ -13,6 +13,91 @@ because the distribution manifest did not match
 `tests/test_agent_y.py` after a last-minute whitespace change. Do not install
 or select `1.9.0-alpha.1`. The tag is not being re-pointed; later corrected releases
 supersede it.
+
+## The Guided Folder — media edition 5.0
+
+[The Guided Folder](Guided-Folder) is the current public eight-minute native 4K
+animated walkthrough. It combines an educational garden task with an auditorium
+presentation of the four original system infographics. Synthetic English
+narration, English SDH captions, and **13 YouTube chapters** accompany the film.
+[Watch on YouTube](https://www.youtube.com/watch?v=77ZUBxEciXk). Its corrected chapter starts are **00:00, 00:27,
+00:43, 01:08, 01:36, 02:04, 02:32, 03:08, 04:01, 05:00, 05:40, 06:02,
+and 06:59**. The [visual chapter index](Guided-Folder#visual-chapter-index-the-four-original-posters)
+uses four distinct original poster links at 00:43, 01:08, 01:36, and 02:04;
+it does not claim to change YouTube's generated chapter-card preview images.
+
+The film demonstrates implemented **1.11.0-alpha.6** behavior. The community
+garden, provider graphics, and task transitions are educational illustrations,
+not evidence of a deployed app, live model, or external CLI/PR run. Its token
+illustration uses constructed input counts, without a measured billing, speed,
+quality, or universal savings claim. Media edition 5.0 does not relabel earlier
+films, the alpha.3 field-guide artwork, or white-paper edition 2.0.
+
+## 1.11.0-alpha.7 — Clean public template source — 2026-10-30
+
+This patch keeps the current public template focused on reusable operating
+records, tools, published PDF/image references, and professional adoption guides.
+It separates film companions and paper/audio authoring data after verified backup:
+**26 approved files** were removed from the current source tree, comprising
+16 film companions, nine optional authoring files, and their component-specific
+ten-test security module. The **302-test runtime suite and all 12 runtime test
+modules remain unchanged**. Historical GitHub media releases and previously
+adopted local files are preserved. The source patch changes 40 paths overall;
+14 modifications cover documentation, scoped repository ignore rules, version
+metadata, and regenerated distribution hashes. There is no new runtime capability,
+record schema, agent authority, or automatic-update behavior.
+
+Reviewed source **`af3d213953a258c464f522f2586654aa687c274d`** is named by local and remote `main`/`Alpha1` and
+annotated `v1.11.0-alpha.7`. The tag object is **`32d6993f0a3b9b0b0c5775ea1e5e86213258d48e`**. Every one of the
+**265 committed regular files** matched the public source ZIP byte-for-byte.
+The measured manager codeload archive is **20,125,938 bytes**, SHA-256
+`3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e`. This pin is distinct from the folder ZIP and wheel checksums.
+
+Each macOS arm64 runtime run completed **302 tests: 297 passed, five skipped,
+zero failures/errors**, on Python **3.9.6** (552.025 seconds) and **3.14.5**
+(421.496 seconds). The skips require a case-sensitive filesystem. Manifest and
+package checks retain **237 portable files / 150 Markdown documents**, with
+236 declared hashes plus the independently compared manifest itself. The wheel
+has zero runtime dependencies and declares MIT / Python 3.9+.
+
+The **26-command local lifecycle check** verified offline isolated wheel setup,
+preview/install/status/validation, exact **478-file** logged uninstall/restore,
+and a deliberate alpha.6→alpha.7 update preserving **239 adopted outer files**
+and all **237 older cached defaults**. The new selected 237-file cache was exact;
+a pinned update refused without mutation, and all eight stock bootstrap files
+were unchanged. A separate **eight-command real remote-pin check** completed
+with expected outcomes: isolated venv/wheel setup, version, deliberate wrong-pin
+refusal, correct-pin preview/install, status, and offline validation. The wrong
+pin returned exit 2 with the actual digest-mismatch diagnostic before `.SYSTEMX`
+creation, retaining the owner marker. Correct retrieval recorded an explicit
+current-version pin, manual updates, and exact selected-cache bytes.
+
+[The Guided Folder](Guided-Folder) supplies the current 4K film and four distinct
+poster chapter links. **Media edition 5.0 demonstrates alpha.6 behavior**; it adds
+no recorded model/provider execution or measured billing/speed/quality result.
+The original static maps remain alpha.3 media, while paper edition 2.0 retains
+its alpha.4 examined implementation and alpha.5 publication identity.
+
+The [published prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+is release **429014605**, published **2026-10-30 12:39:04 UTC**
+(30 October, 05:39:04 PDT), with **draft=false, prerelease=true, immutable=true**.
+GitHub's signed release attestation verified the annotated tag object and all
+four asset digests; each of the four individual asset-attestation checks passed.
+All four public assets were then downloaded without authentication with HTTP 200
+and matched their reviewed sizes and SHA-256 values exactly.
+
+| Release asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [dotSYSTEMX-1.11.0-alpha.7.zip](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/dotSYSTEMX-1.11.0-alpha.7.zip) | 15,280,018 | `682a298b3a57b64313f78935edcac0b0b9b4b98e43222c9cd380c96766a223c7` |
+| [dotsystemx-1.11.0a7-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/dotsystemx-1.11.0a7-py3-none-any.whl) | 15,300,021 | `f761d1351d555c3d143384a18f5a549ec2fe3173bf4421e578176a2f1c8cc1f3` |
+| [PUBLIC-REVIEW-1.11.0-alpha.7.json](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/PUBLIC-REVIEW-1.11.0-alpha.7.json) | 13,506 | `46c7c0e1856e79fe21059c0c7563893f5e7d7031cbfbf2a465fe8e66aef55a3e` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/SHA256SUMS) | 299 | `2478da773caadddc74e97d640f0f205d7600de757eef6df4aac9d16208b48b77` |
+
+The public review is prepublication source/package evidence; immutable state,
+attestations, and anonymous downloads were verified separately after publication.
+GitHub Actions remains disabled. These macOS/local/remote-install/publication
+checks do not establish downstream production readiness, a live provider result,
+or fresh Windows/Linux coverage. See [Code review and readiness](Code-Review-and-Readiness).
 
 ## Start with a Folder — media edition 3.0
 

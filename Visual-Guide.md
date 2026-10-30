@@ -8,51 +8,40 @@ pages. The diagrams below add text and record-flow explanations. Arrows describe
 responsibilities and evidence flow; opening an image does not start a worker or
 install transport. Use the exact command manuals for syntax and permissions.
 
-## Start with a Folder: native 4K animation
+## The Guided Folder: animated 4K walkthrough
 
-[![Start with a Folder: a paper-and-ink animated introduction to .SYSTEMX, its records, agents, and a community-garden teaching example.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-field-guide-poster-4k.jpg)](https://www.youtube.com/watch?v=k1-CQYZnSYM)
+[![The Guided Folder: an illustrated garden project and auditorium tour of the four system maps.](https://i.ytimg.com/vi/77ZUBxEciXk/maxresdefault.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk)
 
-[Start with a Folder](Start-with-a-Folder) develops the four reference maps into
-**30 native animated scenes / 12 chapters / 595 seconds** of paper-and-ink
-storytelling at **3840 × 2160 / 30 fps**. A community-garden fixture makes one task's
-scope, failed check, corrected rerun, review, and checkpoint concrete. English
-SDH captions and a transcript accompany the film. The example is fictional/local;
-no deployed garden application, provider job, or automatic cross-chat sync is claimed.
+[The Guided Folder](Guided-Folder) is an eight-minute native 4K educational film
+with English SDH captions and 13 YouTube chapters. It presents the four original
+infographics alongside concrete explanations of task authority, agent routing,
+ROOT observations, selected references, deliberate access, and project scopes.
+The garden is fictional; the diagrams do not claim a recorded external worker
+run or deployed application. Media edition 5.0 describes alpha.6 behavior.
 
-[Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM) ·
-[Film and caption downloads](Start-with-a-Folder) ·
-[Native 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-poster-4K.jpg)
+[Watch the public film](https://www.youtube.com/watch?v=77ZUBxEciXk) ·
+[Open the four-image visual chapter index](Guided-Folder#visual-chapter-index-the-four-original-posters) ·
+[All 13 chapter starts](Guided-Folder#all-13-chapters)
 
-## Animated introduction
+The chapter index uses four distinct existing 3840 × 2160 JPEG exports, each
+linked to its corresponding scene. These manual-owned links are separate from
+YouTube's platform-generated chapter-card previews. The film preview shown
+above is a 1280 × 720 YouTube derivative, while the film supports native 4K playback.
 
-[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
+<a id="start-with-a-folder-native-4k-animation"></a>
+<a id="animated-introduction"></a>
+<a id="advanced-animated-walkthrough"></a>
 
-[Watch on YouTube](https://youtu.be/-EM-T6uNQAs) ·
-[Download the 1:50 Full HD MP4](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
-[Download the 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Chapters and format](Introductory-Video)
+### Earlier animated guides
 
-The introduction animates the project records, agent responsibilities, ROOT
-observations, selected reference functions, DATA, and named project scopes.
-It complements the static field guide and its accessible text; its media edition
-1.0 does not relabel the existing alpha.3 field-guide artwork. Find the
-streaming copy on the [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab); the
-release downloads remain available independently.
+| Film | Original format and reference |
+| --- | --- |
+| [Introduction](Introductory-Video) | 1:50 / 1080p; media 1.0, alpha.5 feature baseline |
+| [Advanced walkthrough](Advanced-Walkthrough) | 5:54 / 1080p; media 2.0, alpha.6 technical workflow |
+| [Start with a Folder](Start-with-a-Folder) | 9:55 / native 4K; media 3.0, beginner-paced garden story |
 
-## Advanced animated walkthrough
-
-[![.SYSTEMX advanced walkthrough poster: the coordination layer, Agent 0/X/Y/Z/Alpha, ROOT, project memory, and scoped records.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)](https://www.youtube.com/watch?v=pLQu1JAZfRU)
-
-[Inside the coordination layer](Advanced-Walkthrough) is a **5:54 / 1080p / 24 fps**
-film with **18 native animated scenes** and a separate **native 4K poster**.
-It develops the records, Agent 0/X/Y/Z/Alpha, AUTOBOT, DATA, ROOT, `.SYSTEMXP`,
-profiles, tools, adoption, and evidence boundaries across four parts. The local
-CLI demonstration and constructed input-token comparison are clearly distinguished
-from the illustrative app/provider diagrams. No real external Codex job, PR run,
-native cloud connector, or continuous synchronization is claimed.
-
-[Film, captions, prompts, and evidence](Advanced-Walkthrough) ·
-[4K poster download](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg) ·
-[Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-advanced-v2.0)
+Their published media identities remain unchanged. Use the individual pages
+for original chapter tables, historical evidence, and exact scope boundaries.
 
 ## Four environment cards
 

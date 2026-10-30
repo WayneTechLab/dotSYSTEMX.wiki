@@ -4,6 +4,7 @@
 
 **1. Start here**
 
+- [The Guided Folder: 4K walkthrough and visual chapter index](Guided-Folder)
 - [Start with a Folder: 4K animated guide](Start-with-a-Folder)
 - [Introduction video and 4K poster](Introductory-Video)
 - [Advanced walkthrough: inside the coordination layer](Advanced-Walkthrough)
