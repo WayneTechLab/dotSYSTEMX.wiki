@@ -31,8 +31,8 @@ still requires a valid managed installation.
 
 Read [release policy](Release-Policy) before upgrading an older manager to beta.
 The tool version and each project's selected defaults version are independent.
-The current installation version is **1.11.0-beta.1**. The older `v1.9.0-alpha.1` was withdrawn and
-must not be installed. Review the [current beta prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
+The current installation version is **1.11.0-beta.2**. The older `v1.9.0-alpha.1` was withdrawn and
+must not be installed. Review the [current beta prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)
 and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
@@ -56,9 +56,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.11.0-beta.1` | Install the exact GitHub release |
+| `install --target PATH --version 1.11.0-beta.2` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.11.0-beta.1` | Select the exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.11.0-beta.2` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -68,7 +68,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-beta.1 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-beta.2 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -141,7 +141,7 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-beta.1 |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-beta.2 |
 | `tools-guide` or menu option 18 | Print the local CLI and Tools guide; no provider install, launch, or configuration |
 | Menu 19–21 | Agent Alpha/AUTOBOT, local DATA, and ROOT guides |
 | Menu 22–23 | Agent Beta status and setup preview |
@@ -149,6 +149,10 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | Menu 27–28 | Agenda/Access Matrix status and table |
 | Menu 29–30 | Local session service status and update/release guide |
 | Menu 31–32 | Scoped session settings/Rules hashes and public GitHub release/deployment counters |
+| Menu 33 | Read-only outer-scope Agent 0 roster |
+| Menu 34–36 | Onboarding status, first-time plan, and project-root instruction bridge preview |
+| Menu 37 | Read-only installed Agent Y CLI names; no authentication probe |
+| Menu 38 | Read-only Agenda settings and access decision-rule catalog |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -333,9 +337,12 @@ has the exact boundaries.
 | `agent-beta setup` / `bot-add BOT_NAME --kind bot` / `access-link BOT_NAME` | Preview/apply offline named BOT/DOT records and an existing reviewed decision reference |
 | `agent-1 setup` / `status` / `questions` / `check --profile all-in-one` | Guided first-run metadata and warning-only review; 20 categories of 20 questions |
 | `agent-1 env-inventory` / `env-sanitize` / `env-migrate` | Names-only dotenv review, sanitized example preview, and explicit hidden-input GitHub Actions secret path |
-| `agenda init` / `status` / `table` / `decision-add` | Blank settings and selected-scope Access Matrix decisions |
+| `onboard status [--provider ID] [--surface SURFACE]` | Read-only selected-scope Agent1/roster/provider navigation; installed-name result does not authenticate |
+| `onboard plan [--account-context personal\|enterprise] [--credential-consumer CONSUMER]` | Read-only first-time questions and credential-consumer boundary; optional `--env-file` requests Agent1 names-only review on supported hosts |
+| `onboard bridge [--apply --expected-sha256 SHA]` | Preview or exclusively create a fixed root `AGENTS.md` pointer to `.SYSTEMX/AGENTS.md`; preserve an existing file |
+| `agenda init` / `catalog` / `status` / `table` / `decision-add` | Fixed beta.2 setting and decision-rule catalog, selected-scope state, and reviewed decision preview/apply |
 | `agenda workbook-export` / `workbook-check` / `roles-upgrade` | Formula-free XLSX projection, drift check, and reviewed stock-row adoption |
-| `session-settings [--compact]` | Selected-scope role/status and rule-file hash packet |
+| `session-settings [--compact]` | Selected-scope role/status and Rules summary; full mode includes per-file hashes, compact mode an aggregate revision |
 | `service status` / `service start --stdio` | Capability report or explicitly started read-only JSON-lines session; no daemon |
 | `python3 -I -B .SYSTEMX/scripts/release_counters.py` | Read-only GitHub release and deployment observation; unknown stays unknown |
 
@@ -345,12 +352,24 @@ reconfiguration requires a full eight-answer preview and
 `--apply --replace-existing --expect-sha256`. Windows fails closed for those
 file operations and setup reconfiguration; metadata first-run
 setup/status/questions and advisory filename scan remain. See the exact
-[operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
-and [service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/SERVICE.md).
+[operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Setup/README.md)
+and [service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Setup/SERVICE.md).
+`onboard status` and `plan` are read-only, with text output by default and
+`--format json` for a structured packet. `onboard bridge` previews on every
+host; its apply form is restricted to the outer `.SYSTEMX` root and fails
+closed on Windows, where anchored directory handles are unavailable. It does
+not overwrite an existing root `AGENTS.md` or configure a provider. See
+[provider and harness onboarding](Provider-and-Harness-Onboarding).
+The onboarding catalog includes `sdk`, `ide`, and `cloud` surfaces and a
+`server-application` credential consumer. Codex SDK is application-managed;
+Kiro CLI/IDE/Web and AWS CLI are distinct host paths; Claude Code, OpenCode,
+BLACKBOX, Gemini CLI, Cursor Agent, and Aider are documented manual/discovery
+examples. A catalog row, executable-name result, or first-time plan is not an
+Agent Y execution adapter or account authorization.
 
 ## Agent X, Agent Y, and Agent Z
 
-The 1.11.0-beta.1 release includes Agent X, Agent Y, Agent Z, Agent Alpha,
+The 1.11.0-beta.2 release includes Agent X, Agent Y, Agent Z, Agent Alpha,
 Agent Beta, and Agent1 as distinct optional roles; their activation is explicit. Confirm the project's selected defaults are compatible
 before using these commands. Historical 1.8.9-alpha.1 installations have only
 the Agent X/Z interface.
@@ -477,7 +496,7 @@ If a push, PR create, ready, or close succeeds remotely but readback or the
 local job write fails, stop. Preserve the worktree and inspect the exact
 repository owner, base, branch, head SHA, PR identity, and state with read-only
 Git/GitHub queries. Reconcile the job and task manually before any retry; this
-alpha provides no `agent-y reconcile` command.
+beta provides no `agent-y reconcile` command.
 No command infers acceptance from an Agent Z score.
 
 ## Workflow concepts and transport boundaries
@@ -517,7 +536,7 @@ See [AUTOBOT examples and limits](AUTOBOT-and-Agent-Alpha) and
 
 ## ROOT planning and observed task delta
 
-These optional commands require compatible **1.11.0-beta.1** defaults.
+These optional commands require compatible **1.11.0-beta.2** defaults.
 `root init` previews; `--apply` creates missing records without replacing files.
 The detailed [ROOT guide](ROOT-Planning-and-Task-Delta) explains scope, vocabulary,
 status/acceptance boundaries, and examples.
@@ -526,6 +545,7 @@ status/acceptance boundaries, and examples.
 | --- | --- |
 | `root init [--apply]` | Preview/add missing ROOT seeds in the selected scope |
 | `root status` | Inspect selected records and bounded derived milestone task counts; no automatic milestone acceptance |
+| `root roster [--actor ACTOR] [--offset N] [--limit 1..50] [--decision-offset N] [--decision-limit 1..50]` | Read-only registered agent, AUTOBOT, BOT, native-subagent decision, and recorded CLI-channel navigation; no provider probe or grant |
 | `root packet [--task TASK_ID] [--limit N]` | Selected canonical task/request/node/card packet; 1–10 tasks, at most 64 KiB |
 | `root request --key KEY --kind rtask\|stask --title TEXT --source-ref REF [--parent REQUEST_ID] [--apply]` | Record origin or a bounded delegated request; STask names a parent |
 | `root node --key KEY --kind KIND --title TEXT --request REQUEST_ID [--parent NODE_ID] [--milestone M_ID] [--task TASK_ID] [--apply]` | Reference a milestone/wave/phase/group/task/subtask/action structure; repeat task references as needed |
@@ -547,7 +567,11 @@ it, revision agreement is still a caller-declared comparison rather than a
 remote verification. `--supersedes` retains a corrected binding's prior history.
 Default freshness is change-based; an optional delta age limit is not a polling
 or retry schedule. Local menu option **21** and `root-guide` print the ROOT guide
-without initializing records or invoking a provider.
+without initializing records or invoking a provider. Menu option **33** opens
+the read-only outer-scope [Agent 0 roster](Agent-0-Roster); registered children
+use `projects root roster --project NAME`. The roster also appears as a
+stock/generated workbook tab, with different sheet layouts described in the
+[roster guide](Agent-0-Roster).
 
 Repeat `--layer harness --layer bot` to assess both layers; omitted layers are
 explicitly `not_assessed`. Do not create a placeholder bot mapping for a project

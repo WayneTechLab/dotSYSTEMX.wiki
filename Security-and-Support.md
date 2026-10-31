@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current beta: [1.11.0-beta.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current beta: [1.11.0-beta.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
@@ -16,6 +16,11 @@ review aid, not an access-control mechanism. Verify the actual host and service
 permissions before a consequential action; role names, task ownership, and
 Agent Z scores do not confer them. The [System MAP](System-MAP) records where
 sources and evidence belong without storing credentials or a second task list.
+For the first provider handoff, [provider and harness onboarding](Provider-and-Harness-Onboarding)
+combines read-only Agent1 question counts, roster pointers, provider surfaces,
+and the intended credential consumer. It does not create a credential, link a
+GitHub Actions secret into a local `.env`, authenticate a provider, or grant an
+Access Matrix decision.
 
 For bugs, questions, and feature requests, use
 [GitHub Issues](https://github.com/WayneTechLab/dotSYSTEMX/issues).
@@ -37,7 +42,7 @@ or install an MCP server. A passing template check is not a production audit.
 
 This Agent Y guidance applies to 1.9.0-alpha.2 and later tooling; the older
 1.8.9-alpha.1 runner has no Agent Y commands.
-On native Windows, the alpha `agent-y run --apply` path refuses before
+On native Windows, the beta `agent-y run --apply` path refuses before
 starting a provider or worktree because process-tree timeout termination is
 unverified. This does not disable core Windows installation or record use.
 
@@ -87,10 +92,10 @@ with `git check-ignore` and investigate any previously committed private state.
 The check also applies when reading sidecars. Ignore rules cannot undo Git
 history, prevent force-adds, or protect an external full-folder copy. Non-Git
 Drive/chat scopes do not gain this Git check.
-Copilot may receive a temporary `.agent-y-packet.md` in its isolated worktree.
+Copilot or Muse Code may receive a temporary `.agent-y-packet.md` in its isolated worktree.
 It is removed after a normal return, but a crashed run can leave it there.
 Inspect retained worktrees before backup or disposal. Codex requests a
-worktree-write scope; Copilot and configured adapters have no equivalent OS
+worktree-write scope; Copilot, Muse Code, and configured adapters have no equivalent OS
 sandbox supplied by Agent Y. Post-run diff checks cannot undo an external
 side effect.
 If a provider rejects bounded/noninteractive permissions, stop and review the
@@ -208,13 +213,15 @@ with `-I -B -m systemx` so the first import is isolated. Library imports inherit
 the host application's Python trust environment. These guards do not
 authenticate those named source files, a publisher, or the host Python
 installation. Use a trusted interpreter and package installation. The optional
-white-paper tools also start isolated, accept only HTTPS and internal PDF links,
-and reject linked figure roots. On POSIX systems, they anchor output writes to
-an opened directory and reject linked final outputs; the legacy PDF builder
-also rejects hardlinked outputs. Native Windows publication fails closed until
-equivalent directory-descriptor protection is available. A published paper
-edition is preserved in place; build a separate draft before publishing a new
-edition. See the [research paper format](Research-Paper-Format).
+current white-paper builder is an authoring script outside the template runtime.
+It imports ReportLab and pypdf at startup and writes its PDF and provenance at
+fixed paths; it does not restart in isolated mode, anchor output replacement
+through directory handles, or preserve earlier editions on its own. Run it
+only from a reviewed source and Python environment in a separate draft copy;
+review manuscript links, generated files, and the diff before publication.
+Keep earlier editions in immutable Git releases. The historical edition 2.0
+authoring tools have their own documented behavior in
+[research paper format](Research-Paper-Format).
 Fresh setup refuses conflicting executable defaults;
 updating an older managed installation may require an explicit, backed-up
 [bootstrap refresh](Installation-and-Updates#select-lock-or-update-a-version).

@@ -1,7 +1,7 @@
 # Agent Y: CLI channels and pull-request handoffs
 
 > **Release status:** Agent Y remains available in the current
-> [1.11.0-beta.1 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
+> [1.11.0-beta.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
@@ -13,7 +13,7 @@ adds selected specialist context; it does not alter Agent Y PR authority gates.
 
 Agent Y is the optional **CLI channel** role (`agent.y`). Agent 0 can delegate one
 bounded, existing task to a chosen external CLI assistant, such as Codex CLI,
-Copilot CLI, or another provider actually installed on the user's machine.
+Copilot CLI, Muse Code CLI, or another provider actually installed on the user's machine.
 Agent Y keeps the provider run, isolated Git work, and GitHub pull-request (PR)
 handoff attributable to that task. The app or IDE running Agent 0 may also have
 its own subagents; those workers and an external CLI are different execution
@@ -25,26 +25,26 @@ records in the chosen root `.SYSTEMX` or child `.SYSTEMXP` scope. This does not
 run a CLI, open a PR, or rewrite existing records. The user or Agent 0 chooses
 a provider **per task**. There is no preferred model, hidden fallback provider,
 or automatic sharing of one provider's private context with another. For the
-built-in Codex/Copilot adapters, `prepare --model NAME` can request a model
+built-in Codex, Copilot, and Muse Code adapters, `prepare --model NAME` can request a model
 supported by the installed CLI and account. A configured adapter uses its
 reviewed `--arg` values for model selection. Report the model observed in the
 actual run when it matters to the task. Agent Y does not silently route across
 models after a failure.
 
-> **Alpha boundary:** The saved channel is a coordination record. Real execution
+> **Beta boundary:** The saved channel is a coordination record. Real execution
 > comes from the installed CLI, Git, GitHub CLI/API, and their existing permissions.
 > Verify which command, account, repository, branch, and checkout are active
 > before allowing writes. A task packet or draft PR is not proof that work ran or
 > met acceptance criteria.
 
-The controller has offline checks, but real Codex/Copilot provider execution
+The controller has offline checks, but real provider execution
 and GitHub write paths have not been exercised end to end for this prerelease.
 Treat the first authorized run in a project as a controlled trial with
 independent checks and remote-state readback.
 
 At `prepare`, the controller resolves the selected CLI to a canonical absolute
 regular executable and records its SHA-256, device, inode, and size in the
-ignored owner-only local sidecar. Built-in `codex` or `copilot` can be found
+ignored owner-only local sidecar. Built-in `codex`, `copilot`, or `muse` can be found
 through `PATH` at preparation; `run` uses the pinned absolute target even if
 `PATH` changes. A configured adapter needs the same reviewed absolute,
 unlinked `--command` at both `prepare` and `run`. If the executable has changed,
@@ -53,7 +53,7 @@ before launch. Review the new binary and prepare a new handoff. This binds the
 selected CLI file, not its interpreter, dependencies, or authentication. It
 does not remove the same-user check/launch race or create an OS sandbox.
 
-**Native Windows alpha limit:** `agent-y run Y-ID --apply` refuses before
+**Native Windows beta limit:** `agent-y run Y-ID --apply` refuses before
 starting a provider or creating a worktree because descendant-process
 termination has not been verified there. Provider detection, previews, and
 record inspection remain available. This Agent Y execution limit does not
@@ -93,7 +93,7 @@ sessions edit the same branch or project records at once.
 
 ```mermaid
 flowchart TD
-    A["Agent 0: selected scope and authorized task packet"] --> B["Agent Y: selected Codex, Copilot, or configured CLI"]
+    A["Agent 0: selected scope and authorized task packet"] --> B["Agent Y: selected Codex, Copilot, Muse, or configured CLI"]
     B --> C["Pinned executable; isolated worktree; controller scope/Git checks"]
     C --> D{"Zero exit, scoped commit, and draft-PR opt-in?"}
     D -->|Yes| E["Push absent owned branch; open draft PR"]
@@ -227,7 +227,7 @@ and clean checkout, then prepare a new branch and job. Already-run older jobs
 remain readable for PR readiness, closure, cleanup, and recovery under their
 normal gates. Do not copy another host's private sidecar to bypass identity
 checks.
-`copilot` also receives a temporary `.agent-y-packet.md` inside its isolated
+`copilot` and `muse` also receive a temporary `.agent-y-packet.md` inside their isolated
 worktree. The controller removes it after a normal return, but a crashed run
 may leave that task packet behind; inspect retained worktrees before recovery,
 backup, or disposal.
@@ -270,7 +270,7 @@ bash .SYSTEMX/SYSTEMX.sh agent-y abandon Y_RETURNED_ID \
   --reason "Reprepare with reviewed CLI" --apply
 ```
 
-Select `codex` or `copilot` only after `agent-y providers` shows the CLI installed
+Select `codex`, `copilot`, or `muse` only after `agent-y providers` shows the CLI installed
 and the account permissions are checked. A `configured` provider uses an
 explicit reviewed absolute executable: pass `--command ABSOLUTE_EXE` at
 `prepare` and again at `run --apply`, with repeatable `--arg VALUE` options
@@ -278,10 +278,26 @@ for that run. Preparation pins that same executable in the private sidecar;
 run rechecks it before launch and refuses replacement or drift. The provider
 listing cannot authenticate this adapter or decide
 whether its flags are safe. Keep tokens out of those arguments and the sidecar.
+The broader [first-time onboarding catalog](Provider-and-Harness-Onboarding)
+lists Kiro CLI, Grok Build, Claude Code, OpenCode, BLACKBOX, Gemini CLI,
+Cursor Agent, and Aider as manual discovery paths. Their installed names do
+not supply a reviewed noninteractive prompt contract or an Agent Y execution
+adapter. Do not route one through `configured` solely because its name appears;
+review its actual input, output, approvals, authentication, and side effects
+for the specific task and version first. AWS CLI is host infrastructure tooling,
+not an AI provider for Agent Y.
 Provider versions differ. If a selected CLI refuses the scoped permissions or
 noninteractive mode, stop and report that limit; do not automatically retry
 with broad all-tools access or silently switch providers.
-The Codex adapter requests a worktree-write scope. Copilot and configured
+The Codex adapter requests a worktree-write scope. Muse Code uses its source-tested
+`muse exec` prompt-file route and passes `--no-session-log` and
+`--contributor-mode off`; verify that an installed CLI honors those flags at
+the first authorized run. Its own workspace trust, login, approval, sandbox,
+and network settings still apply. It does not imply a verified Meta personal
+Muse connection. xAI
+Grok Build is a separate `grok` CLI without a reviewed Agent Y prompt adapter
+in this release. See [provider and harness onboarding](Provider-and-Harness-Onboarding)
+for the manual boundary. Copilot, Muse, and configured
 adapters do not gain an equivalent operating-system sandbox from Agent Y.
 The coordination-path guard also rejects `.SYSTEMX/ROOT/` and
 `.SYSTEMX/AUTOBOT/` as Agent Y edit scopes, with case-insensitive path comparison.
@@ -377,7 +393,7 @@ ledger as the only task-status authority.
 1. In Codex App or VS Code, Agent 0 reads the selected project's `.SYSTEMX`
    state and assigns `TASK-001`. App-native subagents may handle independent
    research or tests within the user's chosen worker ceiling.
-2. For a distinct code scope, Agent 0 selects **Codex CLI**, **Copilot CLI**, or
+2. For a distinct code scope, Agent 0 selects **Codex CLI**, **Copilot CLI**, **Muse Code CLI**, or
    another available CLI for this task. It supplies the task packet, observed
    base revision, branch name, checkout, allowed files, required checks, and PR
    opt-in/authority boundary to Agent Y.

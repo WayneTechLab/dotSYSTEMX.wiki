@@ -1,7 +1,7 @@
 # Agent Beta, Agent1, and Agenda
 
-> Source companion for the `1.11.0-beta.1` GitHub Wiki page. Verify the selected
-> release and command help before operating a project.
+Verify the selected release and project-local command help before operating
+a project.
 
 `.SYSTEMX` keeps one project task authority while offering three optional
 extensions:
@@ -10,7 +10,7 @@ extensions:
 | --- | --- | --- |
 | Agent Beta (`agent.b`) | Named BOT/DOT workspaces and canonical task references in `AGENTB/`; an `online-reference` may retain nonsecret provider/identity aliases and an access-decision reference. All current records remain offline. | A connected provider, synchronized remote workspace, model process, or credential permission. |
 | Agent1 (`agent.1`, `security-access`) | A guided local security/access assessment, safe credential-name inventory and migration plan, plus an explicitly started read-only stdio session. | A secret vault, GitHub admin role, automatic upload or rotation, permanent daemon, or task acceptance. |
-| Agent Alpha Agenda | Blank settings and access-matrix view for the selected project. | A scheduler or notification worker. Agent X owns observed events and due items. |
+| Agent Alpha Agenda | Ten fixed setting definitions and four access-decision states, with empty selected project options and decisions. | A scheduler or notification worker. Agent X owns observed events and due items. |
 
 Agent 0 remains the coordinator. `WORK/TASKS.json` remains the only task-status
 and acceptance record. Agent Y's CLI jobs, Agent Z's reviews, Agent X's event
@@ -30,15 +30,16 @@ Use the exact `.SYSTEMX` name. Choose the containing root or an explicitly
 registered `Projects/NAME/.SYSTEMXP` child; do not infer the scope from the
 last chat or current shell directory. The managed first-run command previews
 the installation and empty configuration before `--apply`. It installs no OS
-service or scheduler. See [First-Time Setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/FIRST-RUN.md)
-and the [operator setup page](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
+service or scheduler. See [First-Time Setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/FIRST-RUN.md)
+and the [operator setup page](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Setup/README.md)
 in the tagged beta source.
 
 An Agent1 first-run review asks for the project owner, host and OS, actual
 owner/guest roles, GitHub account and repository, permitted Actions use,
 credential **names** and destinations, suspected exposure, and backup/cleanup
 plan. Unknown answers remain unknown. Beta's online workspaces and Alpha's
-Agenda settings start blank and are opted into separately.
+Agenda have stock definitions, but selected options and decisions start empty
+and require separate review.
 
 ## Keep local and CI secrets separate
 
@@ -69,7 +70,7 @@ policy. `env-migrate` defaults to a newly issued credential intent. Reuse of
 an existing test credential requires `--credential-class existing-test` and
 `--ack-test-only`; this assertion does not verify rotation. No first-run action
 bulk uploads or removes a `.env` file. See the
-[security spec](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/docs/agent-beta-security-agenda.md#env-migration-and-rotation-sequence).
+[security spec](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/docs/agent-beta-security-agenda.md#env-migration-and-rotation-sequence).
 For an explicit repository or named-environment secret set, Agent1 verifies
 the active GitHub account's repository admin permission before hidden input.
 An owner/operator/guest setup label is descriptive; verified guest admins may
@@ -82,12 +83,26 @@ consumer. Organization secret writes are outside this beta CLI.
 A `.SYSTEMX` Access Matrix ships 20 standard role rows with `templateGrant:
 none` and `requiresReview: true`: seven agent roles, ten AUTOBOT references,
 and instance patterns for numeric workers, native subagents, and Agent Beta
-BOT/DOT workspaces. Its reviewed `decisions` array starts empty. Use
-`agenda status` to obtain `accessRevision` and `agenda decision-add` with that
+BOT/DOT workspaces. Its reviewed `decisions` array starts empty. The
+[Agenda settings catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/AUTOBOT/AGENDA-SETTINGS.json)
+defines ten `context_selection` choices, all initially `unset`; the
+[Access Decision Rules catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/GLOBAL/ACCESS-DECISION-RULES.json)
+defines `no-row`, `gap`, `denied`, and `reviewed-intent` without making a
+project decision. Inspect both definition files with
+`bash .SYSTEMX/SYSTEMX.sh agenda catalog`; inspect selected choices and
+revisions with `bash .SYSTEMX/SYSTEMX.sh agenda status`. On Windows PowerShell,
+use `pwsh -File .SYSTEMX/SYSTEMX.ps1 agenda catalog`. An `include` needs a
+same-scope reviewed-intent decision and a current Rules digest; `exclude` is
+an explicit reviewed choice. Neither state grants external access.
+
+Use `agenda status` to obtain `accessRevision` and `agenda decision-add` with that
 revision to preview or apply one selected-scope intent, denial, or gap. The
-checked-in XLSX shows the default rows; live CSV fields from `agenda table
---format csv` reflect scoped JSON records. An explicit `agenda workbook-export`
-writes a current, formula-free workbook under ignored `local/`, guarded by the
+decision `--action` must be nonempty; an empty value fails validation without
+saving a row. The
+checked-in XLSX has five stock sheets, including an Agent 0 roster; live CSV
+fields from `agenda table --format csv` reflect scoped JSON records and fixed catalogs. An explicit
+`agenda workbook-export` writes a current, formula-free six-sheet workbook,
+including an [Agent 0 roster](Agent-0-Roster) tab, under ignored `local/`, guarded by the
 source revision; `agenda workbook-check` detects drift. None is an OS or
 GitHub grant. An adopted older matrix can preview `agenda roles-upgrade` to
 add the stock role rows without replacing decisions, then apply it with the
@@ -120,11 +135,17 @@ bytes; that is a byte count, not a billed-token benchmark.
 The first Agent1 service is a short-lived stdio process. `service status`
 reports local capability; `service start --stdio` starts the protocol for a
 client that owns both pipes. It accepts fixed `ping`, `capabilities`, `assess`,
-and `stop` methods. It has no listening port, background installation, or
+`roster`, `settings`, `onboard`, and `stop` methods. `roster` is Agent 0's
+read-only local view; `settings` is the compact Rules summary/revision packet; `onboard`
+returns default first-time navigation without a caller-selected provider or
+dotenv path. It has no listening port, background installation, or
 secret-field input. An `assess` response is advisory local evidence, not proof
 of remote IAM, a working secret, or a running deployment. The
-[service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/SERVICE.md)
+[service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Setup/SERVICE.md)
 gives exact framing and limits at the selected beta release.
+The [Agent 0 toolchain I/O guide](Agent-0-Toolchain-IO) explains generic
+CLI/JSON-lines use and the separate host-integration boundary; this transport
+is neither MCP nor ACP.
 Host coverage: On macOS/Linux, dotenv and answer-file operations use
 anchored no-follow handles and a one-megabyte post-open bound. Reconfiguring an
 existing Agent1 setup requires the complete eight-answer preview, then
@@ -148,6 +169,6 @@ and records an inventory/receipt. `systemx audit --target PROJECT` checks only
 the selected project footprint. `systemx restore` previews and verifies a
 return into an empty slot. The folder operation does not remove a Python
 environment, GitHub secret, provider job, PR, cloud copy, or separately
-installed scheduler. The [operator uninstall page](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Uninstall/README.md)
-and [core uninstall guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/UNINSTALL.md)
+installed scheduler. The [operator uninstall page](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Uninstall/README.md)
+and [core uninstall guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/UNINSTALL.md)
 describe those scopes at the selected beta release.

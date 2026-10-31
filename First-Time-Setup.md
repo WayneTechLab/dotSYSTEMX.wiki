@@ -9,7 +9,12 @@ It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
 The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
-do not install or select that version. The commands below target `1.11.0-beta.1`.
+do not install or select that version. The commands below target `1.11.0-beta.2`.
+
+The [Agent 0 roster](Agent-0-Roster) shows the selected project's registered
+roles and named BOT/DOT records. The [provider and harness onboarding
+guide](Provider-and-Harness-Onboarding) connects that local view to the separate
+first-time checks for Agent1, an IDE, and a real external provider.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -47,7 +52,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.1"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.2"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -55,7 +60,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.1"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.2"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -170,6 +175,49 @@ the first accepted task and current focus through the [work workflow](https://gi
 Use focused context to avoid redundant loading; see [efficiency](Tokens-Cost-and-Time).
 Save the [uninstall/restore instructions](Uninstall-and-Cleanup) with the handoff.
 
+Before handing work to an external CLI, IDE worker, or online BOT, inspect the
+selected scope's roster and Agent1 setup questions. The roster is a read-only
+local index; its rows do not verify an account, secret, or permission. Agent1
+records nonsecret setup choices and advisory findings separately; reviewed
+access intent belongs in the [Access Matrix](Access-Matrix). From the
+containing project directory:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh root roster
+bash .SYSTEMX/SYSTEMX.sh onboard plan
+bash .SYSTEMX/SYSTEMX.sh agent-1 status
+bash .SYSTEMX/SYSTEMX.sh agent-1 setup
+bash .SYSTEMX/SYSTEMX.sh agent-y providers
+```
+
+On Windows PowerShell, use `pwsh -File .SYSTEMX/SYSTEMX.ps1` with each local
+subcommand. `onboard plan` shows five first-time choices: account context,
+surface, provider, credential consumer, and credential class. It also shows
+the Agent1 open-question count without connecting or starting anything.
+`agent-1 setup`
+previews its eight required answers; apply only
+after the exact account, repository, role, secret destinations, and rotation
+decision are reviewed. `agent-y providers` detects executable names, not login
+or permission. The [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+page gives the selected-scope security sequence; the [provider and harness
+onboarding guide](Provider-and-Harness-Onboarding) explains the distinct
+execution paths.
+
+For a specific first-time surface, select one catalog ID rather than treating
+all installed commands as interchangeable. These remain read-only plans:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh onboard plan --provider kiro-cli --surface cli
+bash .SYSTEMX/SYSTEMX.sh onboard plan --provider codex-sdk --surface sdk \
+  --credential-consumer server-application
+bash .SYSTEMX/SYSTEMX.sh onboard plan --provider kiro-web --surface cloud
+```
+
+Kiro CLI, Kiro IDE, Kiro Web, and AWS CLI have different host identities and
+permissions. The six additional coding CLI examples in the
+[provider guide](Provider-and-Harness-Onboarding)
+are manual discovery paths without Agent Y execution adapters.
+
 Menu option 13 opens this guide. Option 14 opens the removal guide. Selecting
 these guide entries makes no setup or removal changes.
 
@@ -254,7 +302,7 @@ started and does not install a background service.
 
 ## Optional Tier 2 and local DATA setup
 
-After selecting compatible **1.11.0-beta.1** defaults, preview optional
+After selecting compatible **1.11.0-beta.2** defaults, preview optional
 [AUTOBOT/Agent Alpha setup](AUTOBOT-and-Agent-Alpha) in the intended root or
 child, then explicitly apply it if needed. Alpha activation is separate from
 X/Y/Z `roles-init`. Populate only known project facts and retain existing bytes.

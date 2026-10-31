@@ -7,7 +7,11 @@ current five-page beta paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
 for Wayne Tech Lab LLC. It documents the `1.11.0-beta.1` record model,
 Agent Beta, Agent1, Agenda, the default-deny Access Matrix, release accounting,
 and measured limits. It does not claim a malware-clean device, operational
-secret consumer, live bot, or measured token savings.
+secret consumer, live bot, or measured token savings. Beta.2 retains this
+release-specific paper as the latest available edition. Its new
+[stock catalogs](Access-Matrix), [Agent 0 roster](Agent-0-Roster), and
+[provider onboarding](Provider-and-Harness-Onboarding) are documented in the
+current wiki rather than represented as content of the beta.1 paper.
 
 [Read the manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
 [Download the current PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·

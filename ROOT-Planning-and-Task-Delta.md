@@ -6,10 +6,10 @@ one project spans several execution surfaces or needs more planning detail than
 a milestone table. A small task can continue using the existing Master Plan and
 `WORK/TASKS.json` alone.
 
-This guide describes the **[1.11.0-beta.1 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)**; the prior alpha.7 interface remains historically tagged.
+This guide describes the **[1.11.0-beta.2 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)**; the prior alpha.7 interface remains historically tagged.
 Use a reviewed compatible selection; the wiki can describe features newer than
-your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/ROOT/SX-RULES.md)
-and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/ROOT/SX-MILESTONE.md)
+your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/ROOT/SX-RULES.md)
+and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/ROOT/SX-MILESTONE.md)
 are the fixed portable guides for that release. See
 [Versions and changelog](Versions-and-Changelog) for verification and publication evidence.
 
@@ -443,6 +443,17 @@ entire planning tree is not required context for every turn.
 [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots) ·
 [CLI and Tools](CLI-and-Tools)
 
+
+## Agent 0 roster navigation
+
+The beta.2 [Agent 0 roster](Agent-0-Roster) is a read-only selected-scope
+view of registered roles and instances, access-decision references, and
+recorded CLI channels. Use `bash .SYSTEMX/SYSTEMX.sh root roster` or menu
+option 33 for the outer scope. Use `projects root roster --project NAME`
+for a registered child. It does not initialize ROOT planning records,
+execute a task, verify provider rights, or accept work. Its workbook tab
+is a generated view; the canonical ledger and selected-scope records retain
+authority.
 
 ## ROOT in the four-part 4K field guide
 

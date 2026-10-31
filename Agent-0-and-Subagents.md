@@ -4,7 +4,11 @@ Agent 0 remains the canonical task coordinator when optional Agent Beta
 BOT/DOT workspaces or Agent1 reviews are present. A native subagent uses a
 host-assigned session identity and bounded assignment; a named Beta BOT is a
 separate offline workspace record. Neither becomes an Access Matrix grant or
-accepts `WORK/TASKS.json` status. See [the beta role guide](Agent-Beta-Agent1-and-Agenda).
+accepts `WORK/TASKS.json` status. See [the beta role guide](Agent-Beta-Agent1-and-Agenda) and the dedicated
+[Agent 0 roster](Agent-0-Roster). The roster lists selected-scope role and
+instance pointers read-only; it does not launch a worker or replace the task
+ledger. For local CLI and fixed stdio reads into a host-owned toolchain, see
+[Agent 0 and toolchain direct I/O](Agent-0-Toolchain-IO).
 
 Agent 0 is the coordinator recorded as `agent.0`. It can perform all work in a
 solo workflow or coordinate approved workers in an environment that supports
@@ -29,9 +33,12 @@ state. Connect the two deliberately:
 2. Follow its selected `START-HERE.md`. In a managed installation, read
    `INSTALLATION.json` to locate the selected cached defaults; keep project
    records in the outer `.SYSTEMX` directory.
-3. Merge the supplied [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
-   into the host repository's root `AGENTS.md` or the harness's equivalent if
-   needed. Preserve existing instructions and record this manual integration.
+3. Review the supplied [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
+   and the host's actual instruction-discovery rules. If the project-root
+   `AGENTS.md` is absent, `onboard bridge` can preview an optional fixed pointer
+   to `.SYSTEMX/AGENTS.md`; its guarded apply works only on supported hosts and
+   preserves an existing root file. Otherwise merge by hand without replacing
+   existing instructions. Record this integration so it can be reversed later.
    The installer does not add a root instruction file automatically.
 4. Ask the assistant to identify the instructions, selected version, project
    record paths, current objective, and next task it actually loaded.

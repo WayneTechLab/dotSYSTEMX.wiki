@@ -4,7 +4,7 @@ These four guides extend the [foundational four-part field guide](Four-Part-Syst
 Seven concise role cards and [seven detailed agent sheets](Detailed-Agent-Field-Guides)
 describe the registered agent roles. The diagrams explain
 file-backed responsibilities; they do not create processes or grant permissions.
-Read the [current manuals](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/CLI-TOOLS.md) before running a command.
+Read the [current manuals](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/CLI-TOOLS.md) before running a command.
 
 Each image is a standalone SVG with selectable text, a title and description,
 and one embedded generated art background. The 7680 × 4320 SVG canvas and
@@ -125,6 +125,6 @@ an account, or grants permission.
 Agent 0 and the user retain canonical task acceptance. A native harness
 subagent or a named BOT instance can be mapped to a TASK ID, but neither becomes
 one of these seven role registrations merely by appearing in a diagram or
-workbook. The [Access Matrix guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/ACCESS-AND-MAP.md) and
-[Agent Beta, Agent1, and Agenda specification](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/docs/agent-beta-security-agenda.md)
+workbook. The [Access Matrix guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/ACCESS-AND-MAP.md) and
+[Agent Beta, Agent1, and Agenda specification](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/docs/agent-beta-security-agenda.md)
 provide the operational details.

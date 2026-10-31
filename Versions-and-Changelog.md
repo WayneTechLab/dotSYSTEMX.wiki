@@ -1,12 +1,60 @@
 # Versions and changelog
 
-**Current beta prerelease: 1.11.0-beta.1** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
-· Python package `1.11.0b1`. Published 31 October 2026 at 09:44:52 UTC; reviewed source `10946a465f829409d66fba8cf3ca52f51b7207ac`.
+**Current beta prerelease: 1.11.0-beta.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)
+· Python package `1.11.0b2`. Published 2026-10-31 11:48:19 UTC as immutable prerelease
+ID 429902693; reviewed source `6da4fe2d67b68057b6a15756068e6188d1849767`.
 
 The beta is a prerelease of the continuing 1.11.0 line. Pin reviewed source,
 retain recoverable project backups, and validate in the adopted environment.
 Template checks do not certify a deployed application, device, provider account,
 or security posture. The alpha.7 section below remains its historical record.
+
+## 1.11.0-beta.2 — Agent 0 roster and provider onboarding — 2026-10-31
+
+The annotated tag object is `99a488e62e75e3994c55762101dc38991feabb68`;
+its peeled source and direct `main` both point to
+`6da4fe2d67b68057b6a15756068e6188d1849767`. The immutable GitHub
+prerelease is ID 429902693, published 2026-10-31 at 11:48:19 UTC.
+The tagged source ZIP is 13,843,206 bytes, SHA-256
+`e9d2cc7203fde3cb7a551eb22fadd0a882d643b2a9a302affda8e84b1e90141f`;
+304 tracked files, including 282 `.SYSTEMX` files, matched the reviewed
+source. On macOS, Python 3.14 and 3.11 each ran 406 tests, six skipped, with
+zero failures. The wheel, Access Matrix workbook, and SHA256SUMS were each
+downloaded and matched the published byte count and SHA-256 digest.
+The read-only GitHub release counter observed 34 published releases and zero
+deployment records after publication; these are provider records, not proof
+of a deployed application. Actions remains disabled for this repository.
+
+The beta.2 source adds ten fixed Agenda setting definitions and four
+Access Decision Rules states, surfaced through read-only `agenda catalog` and
+stock five-sheet and generated six-sheet workbook views. Selected Agenda options and access decisions remain
+empty by default; catalog entries do not activate an AUTOBOT or grant access.
+The read-only Agent 0 roster offers an outer- or child-scope navigation
+view, menu option 33, and a formula-free workbook tab. It maps registered
+agents, AUTOBOT references, named BOTs, CLI channels, and scoped decision
+references without launching a worker or proving external access. Beta.1
+paper and media retain their labeled baseline. The read-only first-time
+`onboard status` and `onboard plan` guide local Agent1, roster, provider-surface,
+and credential-consumer choices. An opt-in guarded `onboard bridge` can create
+one project-root `AGENTS.md` pointer only when absent. Codex CLI/IDE/SDK/DOT,
+Amazon Kiro CLI/IDE/Web and AWS CLI, xAI Grok Build/Bot, Meta Muse Code/personal
+Muse, Copilot, Claude Code, OpenCode, BLACKBOX, Gemini CLI, Cursor Agent, and
+Aider keep separate host account and execution boundaries. Muse Code adds a
+source-tested Agent Y adapter. Kiro CLI, Grok Build, and the six additional
+coding CLIs remain manual/discovery lanes pending separate adapter review;
+AWS CLI is infrastructure/account tooling outside Agent Y.
+No live provider account or task result is asserted by the catalog. GitHub
+Actions remains disabled for this repository.
+Agent 0's optional read-only stdio session now exposes fixed `roster`, compact
+`settings`, and default `onboard` methods alongside ping, capabilities,
+Agent1 assess, and stop. It is generic JSON-lines direct I/O; VS Code,
+Codex, Cursor, Kiro, and JetBrains integrations remain host-owned targets
+until separately registered and read back. No MCP/ACP or native IDE plugin is
+shipped by this release. See [Agent 0 toolchain I/O](Agent-0-Toolchain-IO).
+The security guide also corrects the current white-paper builder boundary:
+authoring stays outside the template runtime and needs a reviewed draft
+environment and output inspection; it does not gain isolated startup or
+anchored replacement from the runtime manager.
 
 ## 1.11.0-beta.1 — Agent Beta, Agent1, Agenda, and Access Matrix — 2026-10-31
 

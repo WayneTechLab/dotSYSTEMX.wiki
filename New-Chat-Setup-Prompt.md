@@ -6,7 +6,7 @@ paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
 > **Beta prerelease: review the selected version.** This prompt targets
-> `1.11.0-beta.1`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
+> `1.11.0-beta.2`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
 > manifest mismatch; do not install or select it. An exact release identifies
 > the defaults you chose. See [release policy](Release-Policy).
 
@@ -15,22 +15,22 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download tagged source, then extract `.SYSTEMX` | [Beta.1 source ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.1) |
-| Exact release and checksums | [Beta.1 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1) |
+| Download tagged source, then extract `.SYSTEMX` | [Beta.2 source ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.2) |
+| Exact release and checksums | [Beta.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
-`8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256`.
-The tagged source ZIP is 13,784,353 bytes and includes the whole repository.
+`e9d2cc7203fde3cb7a551eb22fadd0a882d643b2a9a302affda8e84b1e90141f`.
+The tagged source ZIP is 13,843,206 bytes and includes the whole repository.
 Verify this digest through a channel you trust before treating it as an
 independent pin; it differs from the published wheel and JPEG hashes.
 
-The ZIP contains a top-level `dotSYSTEMX-1.11.0-beta.1/` directory with
+The ZIP contains a top-level `dotSYSTEMX-1.11.0-beta.2/` directory with
 `.SYSTEMX/` inside it. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
 is the containing project directory, such as `C:\Projects\Example` or
@@ -52,20 +52,20 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.11.0-beta.1
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1
+Pinned release: 1.11.0-beta.2
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2
 
 The 1.9.0-alpha.1 tag is withdrawn; do not install it as a fallback.
 
 Remote manager codeload ZIP SHA-256 for this exact release:
-8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256
+e9d2cc7203fde3cb7a551eb22fadd0a882d643b2a9a302affda8e84b1e90141f
 
 Tagged source ZIP (extract its .SYSTEMX folder):
-https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.1
+https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.2
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -117,7 +117,17 @@ https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
    authority and generate its status views with the supplied tools.
    Creating a role record does not authorize spawning subagents.
 
-7. Validate the adopted project, inspect the Agent 0 context, and report
+7. Before external provider or BOT work, run the selected scope's read-only
+   `onboard plan`, `root roster`, and `agent-1 status` through the project-local
+   launcher. Ask for the actual personal/enterprise context, CLI/IDE/harness
+   surface, provider, credential consumer, and new or existing-test credential
+   intent. Report unresolved Agent1 questions. Do not request, print, or save
+   credential values in the chat, workbook, BOT record, or task packet. A
+   provider listing does not verify login or permission; applying Agent1 setup,
+   creating the optional root `AGENTS.md` pointer, or handing work to Agent Y
+   requires its own reviewed action.
+
+8. Validate the adopted project, inspect the Agent 0 context, and report
    the actual folder path, selected version, changes, operation-log
    location, unresolved questions, and next actionable step.
 
@@ -239,7 +249,7 @@ and this chat's read/write scope. Verify access and freshness before changes.
 ## Optional Tier 2 detail after setup
 
 ```text
-After selecting reviewed 1.11.0-beta.1 defaults, inspect AUTOBOT and local DATA
+After selecting reviewed 1.11.0-beta.2 defaults, inspect AUTOBOT and local DATA
 setup in the selected root or named child only. Preview separate Alpha
 initialization and preserve existing records when applying it. Populate only
 authorized project facts; leave unknown company/brand/design/research details

@@ -1,6 +1,39 @@
 # Code review and readiness
 
-## Current release review: 1.11.0-beta.1 / source and provider boundary
+## Current release review: 1.11.0-beta.2 / onboarding and access boundary
+
+The [immutable beta.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)
+pins direct `main` and peeled tag to `6da4fe2d67b68057b6a15756068e6188d1849767`.
+Its tagged source ZIP is 13,843,206 bytes, SHA-256
+`e9d2cc7203fde3cb7a551eb22fadd0a882d643b2a9a302affda8e84b1e90141f`;
+304 tracked files and all 282 `.SYSTEMX` files matched the reviewed source.
+On macOS, Python 3.14 and 3.11 each ran 406 tests, with six skipped and zero
+failures. The three downloaded release assets matched their published byte
+counts and SHA-256 digests. These are source, package, and local test receipts;
+they do not establish a downstream deployment or live provider task result.
+
+Beta.2 adds a read-only Agent 0 roster, ten fixed Agenda context definitions,
+four access-decision rule states, a first-time provider/Agent1 onboarding view,
+and an opt-in guarded root `AGENTS.md` pointer. The selected scope still has
+no active Agenda options or access decisions by default. Codex CLI/IDE/SDK/DOT,
+Amazon Kiro CLI/IDE/Web, AWS CLI, Grok Build/Bot, Muse Code/personal Muse,
+Copilot, six documented manual coding CLIs, and native subagents have
+different host and account boundaries. `onboard status` and `onboard plan`
+do not authenticate, run a provider, import a secret value, or grant access.
+The Muse Code Agent Y adapter requires a reviewed installed binary and its
+own workspace trust/login; no live Muse task outcome is asserted by this
+source review. GitHub Actions remains disabled for dotSYSTEMX itself, and
+the repository ships no workflow. Retain manual local test and package
+evidence by exact revision, then check the published asset digests after
+download. Agent1's host-specific limits and separate downstream acceptance
+gates below still apply.
+The optional fixed JSON-lines stdio transport adds read-only Agent 0 roster,
+compact settings, and default onboarding methods; the subprocess result is
+local protocol evidence. VS Code, Codex, Cursor, Kiro, JetBrains, MCP, and ACP
+host registrations are not included or verified. See
+[Agent 0 toolchain I/O](Agent-0-Toolchain-IO).
+
+## Historical release review: 1.11.0-beta.1 / source and provider boundary
 
 The beta source includes new Agent Beta, Agent1, Agenda, Access Matrix, setup,
 session, and release-counter paths. Its 20 Access Matrix role/pattern rows

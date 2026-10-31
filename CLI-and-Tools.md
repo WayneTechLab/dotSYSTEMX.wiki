@@ -24,7 +24,20 @@ and the [portable CLI/tools guide](https://github.com/WayneTechLab/dotSYSTEMX/bl
 The beta also exposes [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
 as separate opt-in record/review paths, plus [session settings](Command-Reference)
 and an [on-demand release/deployment counter](Release-and-Deployment-Counters).
-These add no background worker or provider permission.
+These add no background worker or provider permission. Beta.2 also adds a
+read-only [Agent 0 roster](Agent-0-Roster) and fixed Agenda/Access catalogs.
+`root roster` and local menu option **33** list selected-scope agents, AUTOBOT
+references, BOT/DOT instances, recorded CLI channels, and access-decision
+pointers; neither probes or starts an external provider. The read-only
+`onboard status` and `onboard plan` pair that roster with Agent1 setup status,
+its open-question count, and a provider navigation catalog. See
+[provider and harness onboarding](Provider-and-Harness-Onboarding).
+That catalog also lists Codex SDK, Amazon Kiro surfaces, AWS CLI, and six
+documented coding CLI examples for manual setup/discovery. It does not install
+those tools or add Agent Y execution adapters for them.
+For host-owned read-only process integration, see
+[Agent 0 and toolchain direct I/O](Agent-0-Toolchain-IO): project CLI and a
+fixed JSON-lines stdio session, without an MCP/ACP or IDE registration claim.
 
 ## Choose the entry point
 
@@ -35,7 +48,7 @@ These add no background worker or provider permission.
 | `powershell -File .SYSTEMX/SYSTEMX.ps1` | Local PowerShell launcher with the same record/menu interface | Exact `.SYSTEMX` path; an allowed existing execution environment |
 | App / IDE tools | Native worker/subagent creation, file changes, tool calls, permission and process controls | Authorized task, scope, files, budget, and harness capability |
 | Configured project tools | `check`, `dev`, `build`, `deploy`, doctor inspections | Explicit argument arrays in the selected scope's `project.json`; inspect `--dry-run` |
-| Agent Y provider CLI | One bounded separately selected Codex, Copilot, or configured provider run | Existing task, provider, repository, base, packet, paths, budget, and PR policy |
+| Agent Y provider CLI | One bounded separately selected Codex, Copilot, Muse Code, or configured provider run | Existing task, provider, repository, base, packet, paths, budget, and PR policy |
 | Git and GitHub CLI (`gh`) | Repository state/worktrees and authorized PR operations used by Agent Y | Actual repository/account and recorded lifecycle authority |
 | Drive/cloud/connector tools | Authorized access and snapshot transport | Real access, one record owner, conflict handling, saved revision/readback |
 
@@ -152,7 +165,7 @@ Accepted `done` enables a separately requested ready transition. Recorded
 cancellation enables close while preserving unmerged work. Cleanup requires an
 externally verified merge, acceptance, exact owned head, and retained archive.
 The provider runs with its host account's access; path/PR gates are not OS
-isolation. Native Windows Agent Y execution remains disabled in this alpha.
+isolation. Native Windows Agent Y execution remains disabled in this beta.
 Read [Agent Y](Agent-Y) before any applied provider/PR command and
 [Security and support](Security-and-Support) for the remaining boundaries.
 

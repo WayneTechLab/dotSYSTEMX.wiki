@@ -11,30 +11,38 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current beta: [1.11.0-beta.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1).** Source `10946a465f829409d66fba8cf3ca52f51b7207ac` (direct `main` and peeled tag).
+**Current beta: [1.11.0-beta.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2).** Source `6da4fe2d67b68057b6a15756068e6188d1849767` (direct `main` and peeled tag).
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
 do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
-[First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
+[First-time setup](First-Time-Setup) · [Agent 0 roster](Agent-0-Roster) ·
+[Agent 0 toolchain I/O](Agent-0-Toolchain-IO) ·
+[Provider and harness onboarding](Provider-and-Harness-Onboarding) ·
+[Copy a setup prompt](New-Chat-Setup-Prompt) ·
 [Read current white paper edition 2.1](White-Paper) · [Watch The Guided Folder](Guided-Folder)
 
 ## Current beta reference
 
-The beta adds [Agent Beta named BOT/DOT records, Agent1 advisory security and
-access review, and Agent Alpha Agenda](Agent-Beta-Agent1-and-Agenda). The
+The beta includes [Agent Beta named BOT/DOT records, Agent1 advisory security
+and access review, and Agent Alpha Agenda](Agent-Beta-Agent1-and-Agenda). The
 [Access Matrix](Access-Matrix) supplies 20 default-deny standard entries with
-no active decisions. [Four new guides and seven agent cards](Current-Visual-Guide)
-show the current roles. The [seven detailed agent infographics](Detailed-Agent-Field-Guides)
-add folder locations, example prompts, CLI families, flows, and boundaries. [Edition 2.1](White-Paper) is the current paper;
-[release/deployment counters](Release-and-Deployment-Counters) report observed
-GitHub records separately. The initial Agent1 service is manual stdio and does
-not install a background daemon. Retained local tests and public release readback:
-Two macOS 27.2 full suites each ran 373 tests (367 passed, six skipped)
-with Python 3.14.5 and 3.11.15. The 22 published assets match their recorded
-sizes and SHA-256 values after authenticated download.
+no active decisions, ten `unset` Agenda context definitions, and four
+access-decision rule states. The [Agent 0 roster](Agent-0-Roster) adds a
+read-only CLI/menu/workbook view; [provider and harness onboarding](Provider-and-Harness-Onboarding)
+pairs Agent1 setup status and open-question counts with distinct external Codex, Kiro, Grok,
+Muse, Copilot, SDK, IDE, BOT, and manual coding-CLI lanes. [Four new guides and seven agent cards](Current-Visual-Guide)
+show the beta.1 roles. The [seven detailed agent infographics](Detailed-Agent-Field-Guides)
+add folder locations, example prompts, CLI families, flows, and boundaries.
+[Edition 2.1](White-Paper) remains the beta.1 paper; the wiki covers beta.2
+additions. [Release/deployment counters](Release-and-Deployment-Counters)
+report observed GitHub records separately. The initial Agent1 service is
+manual stdio and does not install a background daemon. On macOS, Python 3.14
+and 3.11 each ran 406 tests, with six skipped and zero failures. The three
+release assets were downloaded and matched their published byte counts and
+SHA-256 digests; the tagged source ZIP was checked separately.
 GitHub Actions remains disabled in this repository.
 
 ## The Guided Folder: watch the project take shape
@@ -107,7 +115,10 @@ or another process with clear outcomes and evidence.
 | Start here | What you will learn |
 | --- | --- |
 | [Getting started](Getting-Started) | Choose a project, directory, Drive, or chat workspace |
+| [Agent 0 roster](Agent-0-Roster) | Find registered roles, named instances, setup paths, and external CLI boundaries |
+| [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) | Read local roster/settings/onboarding through project CLI or bounded stdio; review host integration targets |
 | [First-time setup](First-Time-Setup) | Preview installation, add project facts, and verify setup |
+| [Provider and harness onboarding](Provider-and-Harness-Onboarding) | Review Agent1 security and distinct external Codex, IDE, CLI, and BOT execution boundaries |
 | [One-shot project guide](One-Shot-Project-Guide) | Take a researched brief through a complete 20-page app or other deliverable |
 | [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots) | Coordinate authorized chats and workers against explicit record ownership |
 | [Daily workflow](Daily-Workflow) | Take a task from an objective to reviewed completion |
@@ -118,7 +129,7 @@ or another process with clear outcomes and evidence.
 For multiple projects or channels, use **SYSTEMX PROJECTS**:
 `.SYSTEMX/Projects/Project-A/.SYSTEMXP`. Each child keeps separate context,
 plans, work, status, sources, decisions, and agent memory. Never install another
-`.SYSTEMX` inside the outer folder. The public registry starts empty.
+`.SYSTEMX` inside the outer folder. The public project registry starts empty; each new scope's agent registry starts with Agent 0 only.
 [Create and select a child project](SYSTEMX-Projects).
 
 ## 2. Use the records consistently
@@ -138,6 +149,7 @@ plans, work, status, sources, decisions, and agent memory. Never install another
 | [Agent Z](Agent-Z) | Use the fixed 100-question peer review and compare evidence/revision deltas |
 | [100 review questions](Agent-Z-Questions) | Read the complete standard rubric |
 | [Agent 0 and subagents](Agent-0-and-Subagents) | Harness setup, bounded assignments, routing, logging, and review |
+| [Agent 0 roster](Agent-0-Roster) | Read-only role/instance navigation, menu and workbook views, and provider setup paths |
 | [Subagent processing](Subagent-Processing) | Follow a worker through dispatch, execution, evidence, review, and recovery |
 | [Advanced use cases](Advanced-Use-Cases) | Apply the format to features, incidents, research, shared folders, and multiple projects |
 | [Evidence and acceptance](Evidence-and-Acceptance) | Define what each check proves and when work is actually done |
@@ -204,9 +216,10 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current beta template is **1.11.0-beta.1** (Python package
-`1.11.0b1`). It adds the selected-scope BOT/DOT, Agent1, Agenda, and Access
-Matrix records and a manual local session helper. GitHub Actions remains
+The current beta template is **1.11.0-beta.2** (Python package
+`1.11.0b2`). It includes selected-scope BOT/DOT, Agent1, Agenda, Access
+Matrix records, a roster and provider onboarding view, and a manual local session
+helper. GitHub Actions remains
 disabled for this repository; maintainers retain local validation evidence.
 Published source and package receipts are recorded in
 [Versions and changelog](Versions-and-Changelog); deployment and adopter

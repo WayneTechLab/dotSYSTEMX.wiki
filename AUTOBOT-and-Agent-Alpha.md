@@ -1,9 +1,14 @@
 # AUTOBOT and Agent Alpha
 
-Beta Agenda is Agent Alpha's optional selected-scope settings table. Its
-`options` list starts empty, adds no schedule, and does not dispatch the ten
-AUTOBOT reference files. See [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
-and [Access Matrix](Access-Matrix) for the separate JSON/XLSX access records.
+Beta Agenda is Agent Alpha's optional selected-scope settings table. The
+stock `AUTOBOT/AGENDA-SETTINGS.json` catalog defines ten context choices, one
+for each fixed AUTOBOT reference. Each starts `unset`, so nothing is included
+automatically. The selected project's `AUTOBOT/AGENDA.json` `options` list
+starts empty. No catalog entry starts a schedule or dispatches a worker.
+`bash .SYSTEMX/SYSTEMX.sh agenda catalog` reads the definitions without
+changing selected state. See [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+and [Access Matrix](Access-Matrix) for the separate JSON/XLSX access records
+and decision rules.
 
 [Page 3 of the refreshed four-part 4K field guide](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots)
 shows AGENTA and all ten exact specialist files. [Page 1](Four-Part-System-Infographic#page-1--full-system-overview)

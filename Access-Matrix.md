@@ -34,12 +34,48 @@ built-in agent role.
 | ROLE-019 | `autobot.data` | none | required |
 | ROLE-020 | `autobot.archive` | none | required |
 
-The [released Access Matrix workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) is a copy of the standard review projection.
+The [beta.1 Access Matrix workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) preserves its original stock review projection. The [beta.2 workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.2/ACCESS-MATRIX.xlsx) adds fixed catalog and Agent 0 roster tabs; its 14,195 downloaded bytes matched SHA-256 `ef94cdcf73ddcdf37f3927c50b8fdcaf5745e2eb219fddf5ee4bb5de8c6fcb0d`.
+
+## Beta.2 decision-rule catalog
+
+The stock `GLOBAL/ACCESS-DECISION-RULES.json` defines four states. `no-row` is
+the initial state when no project decision exists; `gap`, `denied`, and
+`reviewed-intent` are reviewable recorded outcomes. A new decision names the
+actor, resource, action, environment, owner, evidence, and review time.
+`reviewed-intent` also requires a policy reference. The template records
+neither identity verification nor an external grant.
+
+The companion `AUTOBOT/AGENDA-SETTINGS.json` defines ten fixed context choices,
+one for each AUTOBOT reference. Every choice starts `unset`; explicit `exclude`
+records a reviewed choice, while `include` requires a same-scope
+`reviewed-intent` decision and a current Rules-file digest. No stock setting
+loads a Rules file automatically. Read both catalogs and the selected project's
+state separately:
+
+```bash
+bash .SYSTEMX/SYSTEMX.sh agenda catalog
+bash .SYSTEMX/SYSTEMX.sh agenda status
+bash .SYSTEMX/SYSTEMX.sh agenda table --format csv
+```
+
+The checked-in beta.2 stock workbook has five sheets: Access decisions
+(including the 20 default-deny role rows), Agenda options, Settings catalog,
+Decision rules, and Agent 0 roster. A generated selected-scope workbook has
+six formula-free sheets: role
+defaults, reviewed decisions, Agenda options, setting definitions, decision
+rules, and the [Agent 0 roster](Agent-0-Roster).
+The two catalog files are a fixed pair: a partial or altered pair fails
+validation. An adopted beta.1 scope with beta.2 defaults selected may show
+`distribution-preview` from `agenda catalog`; `agenda init` previews adding
+the missing pair without replacing its project-owned options or decisions.
+Applying it requires Agent Alpha active in that selected scope. See [first setup](Getting-Started) for
+the preview path.
 
 `GLOBAL/ACCESS-MATRIX.xlsx` is a human review projection of these defaults,
 not the active permission source. `agenda status` reports `accessRevision`;
 `agenda decision-add` previews one selected-scope intent, denial, or gap and
-requires that revision plus `--apply` to save. An explicit
+requires that revision plus `--apply` to save. Required fields, including
+the decision `--action`, must be nonempty; a validation error saves no row. An explicit
 `agenda workbook-export` writes a formula-free current projection in ignored
 `local/` after preview and `--expected-revision`; `agenda workbook-check`
 detects drift. `agenda roles-upgrade` can add the stock rows to an adopted older
@@ -49,9 +85,13 @@ matrix without replacing owner decisions. The optional
 The matrix cannot grant GitHub, OS, IDE, provider, or cloud permission. Check
 the actual account and controls at action time. [Agent Beta, Agent1, and
 Agenda](Agent-Beta-Agent1-and-Agenda) explains role records and the security
-boundary. The [current source catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
-and [operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
-give the exact schema and commands.
+boundary. The [beta.1 source role catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
+and [beta.1 operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
+retain their historical schema and commands. The beta.2 tagged
+[Agenda settings](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/AUTOBOT/AGENDA-SETTINGS.json),
+[Access Decision Rules](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/GLOBAL/ACCESS-DECISION-RULES.json),
+and [Access Matrix](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
+are the current stock records.
 
 
 The Access Matrix records **who is expected to do what, in which project scope,
