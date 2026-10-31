@@ -5,8 +5,8 @@ into another chat. Copy the prompt below, replace the three project fields, and
 paste it into your assistant. It works with an assistant that can write project
 files and includes a separate path for a chat without writable tools.
 
-> **Alpha: use at your own risk; may change daily.** This prompt targets
-> `1.11.0-alpha.7`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
+> **Beta prerelease: review the selected version.** This prompt targets
+> `1.11.0-beta.1`. The `1.9.0-alpha.1` tag was withdrawn after a distribution
 > manifest mismatch; do not install or select it. An exact release identifies
 > the defaults you chose. See [release policy](Release-Policy).
 
@@ -15,21 +15,23 @@ files and includes a separate path for a chat without writable tools.
 | Purpose | Link |
 | --- | --- |
 | Share this reusable setup prompt | [New Chat Setup Prompt](https://github.com/WayneTechLab/dotSYSTEMX/wiki/New-Chat-Setup-Prompt) |
-| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/.SYSTEMX/docs/FIRST-RUN.md) |
+| Authoritative instructions for this release | [START-HERE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/START-HERE.md) and [FIRST-RUN.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/FIRST-RUN.md) |
 | Wiki setup walkthrough (reference) | [First-Time Setup](First-Time-Setup) |
 | Repository or VS Code project root | [Project setup](Setup-Project) |
 | Windows, macOS, or Linux working directory | [Directory setup](Setup-Directory) |
 | Locally synchronized Google Drive folder | [Google Drive setup](Setup-Google-Drive) |
 | LLM chat with attachments or authorized tools | [LLM Chat Setup](Setup-LLM-Chat) |
-| Download only the operating folder | [`.SYSTEMX 1.11.0-alpha.7` ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/dotSYSTEMX-1.11.0-alpha.7.zip) |
-| Exact release and checksums | [Alpha.7 release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7) |
+| Download tagged source, then extract `.SYSTEMX` | [Beta.1 source ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.1) |
+| Exact release and checksums | [Beta.1 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1) |
 
 For this exact release, the raw GitHub codeload tag ZIP SHA-256 is
-`3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e`.
-That digest differs from the folder-only ZIP's checksum. Verify it through a
-channel you trust before treating it as an independent pin.
+`8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256`.
+The tagged source ZIP is 13,784,353 bytes and includes the whole repository.
+Verify this digest through a channel you trust before treating it as an
+independent pin; it differs from the published wheel and JPEG hashes.
 
-The ZIP contains a directory named exactly `.SYSTEMX`. Enable hidden-file display
+The ZIP contains a top-level `dotSYSTEMX-1.11.0-beta.1/` directory with
+`.SYSTEMX/` inside it. Enable hidden-file display
 if your file browser hides names beginning with a dot. The installation target
 is the containing project directory, such as `C:\Projects\Example` or
 `/home/me/projects/example`, rather than the `.SYSTEMX` directory or an OS root.
@@ -50,20 +52,20 @@ Initial objective: [WHAT THIS PROJECT SHOULD ACCOMPLISH]
 Public template:
 https://github.com/WayneTechLab/dotSYSTEMX
 
-Pinned release: 1.11.0-alpha.7
-https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7
+Pinned release: 1.11.0-beta.1
+https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1
 
 The 1.9.0-alpha.1 tag is withdrawn; do not install it as a fallback.
 
 Remote manager codeload ZIP SHA-256 for this exact release:
-3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e
+8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256
 
-Folder-only download:
-https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/dotSYSTEMX-1.11.0-alpha.7.zip
+Tagged source ZIP (extract its .SYSTEMX folder):
+https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.1
 
 Authoritative release instructions:
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/.SYSTEMX/START-HERE.md
-https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/.SYSTEMX/docs/FIRST-RUN.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/START-HERE.md
+https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/docs/FIRST-RUN.md
 
 Wiki walkthrough for reference:
 https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
@@ -71,7 +73,7 @@ https://github.com/WayneTechLab/dotSYSTEMX/wiki/First-Time-Setup
 1. Determine whether you have filesystem access, authorized workspace
    tools, or only chat access. Ask for the project location if it is
    missing and required. If you cannot read the versioned release instructions,
-   request the release ZIP or the relevant extracted files instead of guessing.
+   request the tagged source ZIP or the relevant extracted files instead of guessing.
 
 2. Treat dotSYSTEMX as the reusable public source template. Install its
    .SYSTEMX content into MY project. Keep my project facts, tasks, and
@@ -237,7 +239,7 @@ and this chat's read/write scope. Verify access and freshness before changes.
 ## Optional Tier 2 detail after setup
 
 ```text
-After selecting reviewed 1.11.0-alpha.7 defaults, inspect AUTOBOT and local DATA
+After selecting reviewed 1.11.0-beta.1 defaults, inspect AUTOBOT and local DATA
 setup in the selected root or named child only. Preview separate Alpha
 initialization and preserve existing records when applying it. Populate only
 authorized project facts; leave unknown company/brand/design/research details

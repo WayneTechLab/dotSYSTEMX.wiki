@@ -1,6 +1,6 @@
 # First-Time Setup
 
-> **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
+> **Beta prerelease: review the selected version.** See the [release policy](Release-Policy).
 
 This guide takes a new user from choosing a workspace to a project with a pinned
 `.SYSTEMX` installation, empty command configuration, and a clear next step.
@@ -9,7 +9,7 @@ It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
 The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
-do not install or select that version. The commands below target `1.11.0-alpha.7`.
+do not install or select that version. The commands below target `1.11.0-beta.1`.
 
 To have an assistant perform this setup, copy the [New Chat Setup Prompt](New-Chat-Setup-Prompt)
 and fill in the project name, location, and objective.
@@ -47,7 +47,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.7"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.1"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -55,7 +55,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.7"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.1"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -241,9 +241,20 @@ through a complete app or report. Use [shared workspaces, clouds, and bots](Shar
 when several chats or runtimes need the same scoped records. Confirm the canonical
 writer, actual access, selected version, and persistence before the first task.
 
+## Optional beta role and access setup
+
+After the base first run, [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+shows selected-scope first-run questions and review boundaries. Preview
+`agent-1 setup`, `agent-beta setup`, and `agenda init` separately before
+`--apply`. The stock Access Matrix has 20 reviewed role/pattern prompts but
+zero active decisions. On Windows, Agent1 dotenv/answer-file operations and
+existing-setup reconfiguration fail closed; use only the documented metadata
+setup/status/questions and advisory filename scan. Local stdio is explicitly
+started and does not install a background service.
+
 ## Optional Tier 2 and local DATA setup
 
-After selecting compatible **1.11.0-alpha.7** defaults, preview optional
+After selecting compatible **1.11.0-beta.1** defaults, preview optional
 [AUTOBOT/Agent Alpha setup](AUTOBOT-and-Agent-Alpha) in the intended root or
 child, then explicitly apply it if needed. Alpha activation is separate from
 X/Y/Z `roles-init`. Populate only known project facts and retain existing bytes.

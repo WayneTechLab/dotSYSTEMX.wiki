@@ -28,7 +28,7 @@ MP4, SRT captions, and narration transcript remain available as release download
 ## Continue with the advanced walkthrough
 
 The separate **[Inside the coordination layer](Advanced-Walkthrough)** film takes
-5:54 across 18 animated scenes to explain the current alpha.6 workflow in depth.
+5:54 across 18 animated scenes to explain the alpha.6-era workflow in depth.
 It includes a real 39-command local inventory fixture and a constructed
 input-context comparison with setup overhead and a compact-handoff control.
 The app-native and external-CLI diagrams remain illustrations, rather than

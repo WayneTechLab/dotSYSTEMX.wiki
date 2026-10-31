@@ -6,9 +6,9 @@ and [LLM chats](Setup-LLM-Chat). A profile describes location and persistence;
 it does not fork the task format, configure a stack, or start an agent runtime.
 Use `systemx setup --profile project` to print its setup URL and capabilities.
 
-The current installation version is **1.11.0-alpha.7**. The 1.9.0-alpha.1 tag
+The current installation version is **1.11.0-beta.1**. The 1.9.0-alpha.1 tag
 was withdrawn after a distribution mismatch and must not be installed. Review
-the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+the [current beta prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
 and its exact codeload tag ZIP digest before using the pinned remote examples below.
 
 For a guided first adoption, use [first-time setup](First-Time-Setup). The `first-run`
@@ -34,6 +34,11 @@ For installation as a command or importable package, see [the library guide](Lib
 On a fresh installation, an existing `.py`, `.sh`, or `.ps1` default with different
 content is a conflict. Preview and inspect it; setup will not silently preserve
 an incompatible executable beside the new managed defaults.
+
+The current beta's optional role setup remains separate from base installation.
+Use [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda) for
+selected-scope onboarding; installation creates no daemon, GitHub secret, or
+active Access Matrix decision.
 
 ## Ownership and layout
 
@@ -137,10 +142,10 @@ select the new defaults:
 ```bash
 systemx status --target "/path/to/project"
 systemx policy --target "/path/to/project" --pin none
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e --dry-run
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256 --dry-run
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256
 systemx policy --target "/path/to/project" --pin current
 ```
 
@@ -154,7 +159,7 @@ For a reviewed local source, use
 `systemx update --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"`
 after the bootstrap preview and explicit policy unlock shown above; preview it
 with `--dry-run` first, then pin the selected version again. Verify that this
-source's `.SYSTEMX/VERSION` is `1.11.0-alpha.7`. Omitting `--version`
+source's `.SYSTEMX/VERSION` is `1.11.0-beta.1`. Omitting `--version`
 on an unpinned update discovers the selected version's channel: stable versions
 select only final releases; alpha versions select newer published alpha or final
 releases. Discovery cannot silently downgrade a project. `--source` selects
@@ -193,17 +198,17 @@ For an exact remote release, `install`, `update`, and `first-run` accept a SHA-2
 pin for the **exact GitHub codeload tag ZIP** fetched by the manager:
 
 ```bash
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 "3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e" --dry-run
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 "3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e"
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 "8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256" --dry-run
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 "8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256"
 ```
 
 For any later version, replace the version and digest together, and unlock the
 current selection before changing versions. Obtain the digest from a separately
 trusted record. A checksum
 fetched from the same movable tag does not establish independent trust, and a
-`SHA256SUMS` entry for a separately built release archive or wheel is **not** the
+`SHA256SUMS.txt` entry for a separately built release archive or wheel is **not** the
 digest of the codeload ZIP. The manager checks the raw ZIP digest before parsing
 it. `INSTALLATION.json` records `explicit-pin` when the supplied digest matches
 and `observed-only` when no pin was supplied; local sources have no remote
@@ -235,7 +240,7 @@ In the check-only manager, the launcher reads release metadata at startup at
 most once per 24 hours after a successful check and **reports** a newer release.
 It never downloads the release archive or changes selected defaults, the pin,
 project-owned files, or the release cache during that check. A pinned project
-can enable notices without unpinning. An alpha project checks for alpha or
+can enable notices without unpinning. A beta project checks for published beta or
 final releases; a stable project checks only final releases. A new major version
 is reported for separate review. No process runs when SYSTEMX is closed. There
 are no OS scheduler, login, or Git hooks.

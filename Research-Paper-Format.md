@@ -1,8 +1,17 @@
 # Research paper format
 
-The `.SYSTEMX` white paper uses a reusable **branded MLA-style publication
-format**. [Edition 2.0](White-Paper), *Portable Project Coordination for
-AI-Assisted Work*, is the current paper. Its publication release, examined
+The current edition 2.1 is a five-page, selectable-text beta paper.
+[Current manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md),
+[metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json),
+and [builder](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/build_current_white_paper.py)
+are its versioned sources. The published PDF download is 20,669 bytes, SHA-256
+`8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`; its authenticated readback matched. Edition 2.0's MLA-style format, figures,
+24-page PDF, and builder below are a distinct historical publication.
+
+## Historical edition 2.0 format
+
+Historical [edition 2.0](White-Paper), *Portable Project Coordination for
+AI-Assisted Work*, uses a reusable **branded MLA-style publication format**. Its publication release, examined
 software baseline, and media editions remain separate identifiers.
 
 ## Publication identity

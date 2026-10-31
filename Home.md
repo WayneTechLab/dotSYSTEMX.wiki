@@ -7,11 +7,11 @@ Use this manual to install the folder, complete a first task, and maintain
 continuity across AI chats and agents. Start with the basics below; advanced
 coordination and operational details follow them.
 
-> **ALPHA — USE AT YOUR OWN RISK.** Experimental and subject to daily change.
+> **BETA PRERELEASE.** Interfaces and coverage remain under review.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current alpha: [1.11.0-alpha.7](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7).**
+**Current beta: [1.11.0-beta.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1).** Source `10946a465f829409d66fba8cf3ca52f51b7207ac` (direct `main` and peeled tag).
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -19,7 +19,23 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
 [First-time setup](First-Time-Setup) · [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.0](White-Paper) · [Watch The Guided Folder](Guided-Folder)
+[Read current white paper edition 2.1](White-Paper) · [Watch The Guided Folder](Guided-Folder)
+
+## Current beta reference
+
+The beta adds [Agent Beta named BOT/DOT records, Agent1 advisory security and
+access review, and Agent Alpha Agenda](Agent-Beta-Agent1-and-Agenda). The
+[Access Matrix](Access-Matrix) supplies 20 default-deny standard entries with
+no active decisions. [Four new guides and seven agent cards](Current-Visual-Guide)
+show the current roles. The [seven detailed agent infographics](Detailed-Agent-Field-Guides)
+add folder locations, example prompts, CLI families, flows, and boundaries. [Edition 2.1](White-Paper) is the current paper;
+[release/deployment counters](Release-and-Deployment-Counters) report observed
+GitHub records separately. The initial Agent1 service is manual stdio and does
+not install a background daemon. Retained local tests and public release readback:
+Two macOS 27.2 full suites each ran 373 tests (367 passed, six skipped)
+with Python 3.14.5 and 3.11.15. The 22 published assets match their recorded
+sizes and SHA-256 values after authenticated download.
+GitHub Actions remains disabled in this repository.
 
 ## The Guided Folder: watch the project take shape
 
@@ -46,13 +62,13 @@ Earlier films remain available: [1:50 introduction](Introductory-Video),
 [9:55 Start with a Folder story](Start-with-a-Folder). Each retains its original
 media identity and implementation baseline.
 
-## The complete system at a glance
+## Historical four-part system at a glance
 
 [![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
 [Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
 
-The **[four-part 4K field guide](Four-Part-System-Infographic)** starts with one
+The historical **[four-part 4K field guide](Four-Part-System-Infographic)** starts with one
 complete overview, then gives three detailed pages for Agent 0/X/Y/Z and CLI
 coordination, AGENTA with all ten AUTOBOTS, and DATA with named `.SYSTEMXP`
 projects. The refreshed artwork now includes ROOT internal rules/planning and
@@ -159,8 +175,8 @@ For an existing managed installation, preview the backed-up
 with the new external tool before selecting new defaults. Fresh setup stops on a
 conflicting preexisting executable default for review.
 The public distribution contains blank project records and only the `agent.0`
-role. Activate optional X/Y/Z records in a compatible selected version and
-populate your own project's copy. An empty ledger means no tasks have been
+role. Activate optional X/Y/Z, Alpha, Beta, or Agent1 records in a compatible
+selected version and populate your own project's copy. An empty ledger means no tasks have been
 recorded; it does not mean the project is complete.
 
 ## 4. Integrate and operate
@@ -188,12 +204,14 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current alpha tool is **1.11.0-alpha.7**. This patch keeps the public source
-focused on reusable operating records, tools, published PDFs, and static image
-references. Film companions and paper/audio authoring data are separated from
-the current template tree after verified backup. Runtime behavior, blank records,
-portable paths, and adopted-file preservation remain unchanged. GitHub Actions
-stays disabled; checks and release verification are operator-controlled.
+The current beta template is **1.11.0-beta.1** (Python package
+`1.11.0b1`). It adds the selected-scope BOT/DOT, Agent1, Agenda, and Access
+Matrix records and a manual local session helper. GitHub Actions remains
+disabled for this repository; maintainers retain local validation evidence.
+Published source and package receipts are recorded in
+[Versions and changelog](Versions-and-Changelog); deployment and adopter
+acceptance require separate evidence. The prior alpha.7 cleanup remains in the
+historical release record.
 
 [The Guided Folder](Guided-Folder) is the current eight-minute native 4K
 walkthrough, media edition 5.0, with English SDH captions and 13 YouTube chapters.
@@ -203,7 +221,7 @@ those images or make the educational garden a live provider/deployment result.
 Use [Versions and changelog](Versions-and-Changelog) for exact source, tag,
 archive pin, package identities, and publication evidence.
 
-[White paper edition 2.0](White-Paper), *Portable Project Coordination for
+[Historical white paper edition 2.0](White-Paper), *Portable Project Coordination for
 AI-Assisted Work*, remains a 24-page publication with four original figures,
 a reproducible 30-command local walkthrough on Python 3.9/3.14, and a proposed
 evaluation. It examines the alpha.4 implementation, was published with alpha.5,
@@ -216,7 +234,7 @@ records stay generic. The ROOT-aware four-page artwork keeps its
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
 
-The refreshed [four-page 4K field guide](Four-Part-System-Infographic) now depicts
+The historical [four-page 4K field guide](Four-Part-System-Infographic) depicts
 ROOT, `SX-RULES.md`, `SX-MILESTONE.md`, and observed task-list reconciliation
 alongside the existing agents, AUTOBOTS, DATA, and named projects. The
 [ROOT manual](ROOT-Planning-and-Task-Delta) supplies current Mermaid diagrams

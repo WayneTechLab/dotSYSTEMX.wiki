@@ -1,6 +1,9 @@
 # Visual Guide
 
-The current **[four-part 4K field guide](Four-Part-System-Infographic)** shows
+For the beta visual set, see [four current guides and seven agent role cards](Current-Visual-Guide).
+This page retains earlier film, field-guide, and record-flow baselines.
+
+The historical **[four-part 4K field guide](Four-Part-System-Infographic)** shows
 ROOT internal rules/planning, canonical task and harness/optional-bot TODO
 observations, Agent 0/X/Y/Z, AGENTA and all ten AUTOBOTS, DATA, CLI/tooling, and
 named `.SYSTEMXP` projects together. One overview page is followed by three detailed
@@ -127,7 +130,7 @@ links exact-byte metadata, native/export dimensions, and prompts. The images are
 The [alpha.5 4K poster](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
 and its [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Reference/cli-projects.md)
 remain available as a frozen Agent 0/X/Y/Z CLI/`.SYSTEMXP` baseline. The new
-four-part guide replaces it as the current overview and includes ROOT and
+four-part guide replaced it as the alpha.3 overview and includes ROOT and
 observed task-list reconciliation alongside Tier 2. Additive
 updates preserve older local media; they never delete an existing file merely
 because the latest template uses a different image name. The optional sibling
@@ -288,7 +291,7 @@ automatically reopens tasks, executes jobs, or repeats the pipeline.
 
 The brand is the standalone **`.SYSTEMX`** wordmark. Maintainer attribution stays
 separate in project information. The original imagegen logo remains current.
-The current [four-part field guide](Four-Part-System-Infographic) is generated
+The historical [four-part field guide](Four-Part-System-Infographic) is generated
 raster artwork with retained prompts, exact export metadata, and accessible
 text equivalents. Three focused workflow diagrams retain their examined
 Agent 0/X/Y/Z baseline as editable Mermaid sources, PNG previews and SVG exports
@@ -297,7 +300,7 @@ The live Tier 2 and scope diagrams on this page show Agent Alpha/AUTOBOT/DATA;
 the refreshed four-page series combines those responsibilities with ROOT
 planning/rules and observed harness/optional-bot task-list reconciliation.
 The earlier full-system poster, six-step illustration, and four environment
-cards retain their historical baselines. The current [edition 2.0 white
+cards retain their historical baselines. The historical [edition 2.0 white
 paper](White-Paper) examines alpha.4 with four original architecture,
 coordination, scope, and input-accounting figures. Its publication release is
 alpha.5; the four-page raster field guide retains media edition alpha.3.

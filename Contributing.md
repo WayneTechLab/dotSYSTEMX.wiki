@@ -1,6 +1,6 @@
 # Contributing
 
-This is an alpha project. Review the canonical [contribution guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/CONTRIBUTING.md), [release policy](Release-Policy), and
+This is a beta prerelease project. Review the canonical [contribution guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/CONTRIBUTING.md), [release policy](Release-Policy), and
 [security and support](Security-and-Support). `Alpha1` contains the integrated
 branch history; `main` remains the public default. Released tags are retained.
 Keep feature branches temporary and remove them once their work is included in
@@ -45,12 +45,14 @@ populated project records. Validate the extracted, tracked-file export before
 publication so ignored runtime artifacts are not shipped.
 
 Rebuild the distribution manifest after intentional source edits, then review it.
-Keep the blank-seed fingerprint review separate. GitHub Actions is disabled;
-maintainers run release checks locally and retain the evidence. Check applicable
+Keep the blank-seed fingerprint review separate. GitHub Actions remains disabled in this repository and no beta workflow is
+published. Maintainers run applicable local release checks and retain the
+evidence; see [the final beta review](Code-Review-and-Readiness) for the two
+373-test macOS suites and their six documented skips. Check applicable
 Python and operating-system combinations, validate wheel contents, and test a real installation
 from the built package before publishing a tagged release. Put release IDs and
 change history in [Versions and changelog](Versions-and-Changelog), leaving the
-README focused on public adoption and the current alpha notice.
+README focused on public adoption and the current beta prerelease notice.
 Current template source keeps published PDF/image references and reusable
 operating files. Film, audio, and paper-authoring tools belong to the separate
 production archive. The [historical alpha.5 publication security tests](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/docs/media/tests/test_publication_security.py)

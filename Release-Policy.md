@@ -1,6 +1,6 @@
-# Alpha release policy
+# Prerelease policy
 
-**.SYSTEMX is alpha. Use at your own risk. It may change daily.** Guidance,
+**.SYSTEMX is in beta prerelease. Review the exact version before use.** Guidance,
 interfaces, defaults, and compatibility may change during development. The MIT
 license provides the terms and warranty disclaimer. Passing template tests does
 not certify a downstream project for production. Keep recoverable backups and
@@ -8,8 +8,8 @@ test your workflows before adopting or updating.
 
 ## Branches and exact versions
 
-`main` is the default public template branch. `Alpha1` is the integration branch
-for this alpha series. Both contain the consolidated history of the earlier
+`main` is the default public template branch. `Alpha1` retains the integration history
+of the earlier alpha series. Both contain the consolidated history of the earlier
 template branches at the first alpha publication. Branches are moving references;
 use an exact release tag for repeatable installation. Keep only `main` and
 `Alpha1` as standing branches. Feature branches are temporary: after their work
@@ -18,8 +18,8 @@ them, remove the branch references. Their commits remain in history, and publish
 release tags remain available. The merged feature branches were cleaned up on
 2026-09-28.
 
-The current installation version is **1.11.0-alpha.7**, tagged
-[`v1.11.0-alpha.7`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+The current installation version is **1.11.0-beta.1**, tagged
+[`v1.11.0-beta.1`](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
 from the reviewed source recorded in [Versions and changelog](Versions-and-Changelog). The
 `v1.9.0-alpha.1` tag was withdrawn after a distribution mismatch; do not
 install it or use it as a fallback. The initial `v1.10.0-alpha.1` annotated
@@ -41,22 +41,23 @@ the reviewed commit. Daily development does not mean an automatic release every 
 Prior numeric versions and GitHub release labels are retained for compatibility.
 Those historical labels are not a production-readiness certification. The current
 development series is explicitly published as GitHub prereleases. There is no
-stable-release date, support SLA, or promise of compatibility throughout alpha.
+stable-release date, support SLA, or promise of compatibility throughout prerelease development.
 Changes should document migrations and preserve project-owned data.
 
 ## Pins and update channels
 
 - New projects are pinned to their chosen version and use manual updates.
-- An exact alpha tag or reviewed alpha source explicitly selects alpha defaults.
+- An exact prerelease tag or reviewed source explicitly selects those defaults.
 - Unpinned final-version projects discover only final releases. An alpha tag
   incorrectly labeled final on GitHub is refused by stable discovery.
-- Unpinned alpha projects discover published alpha and final releases, ordered
-  numerically: `alpha.2 < alpha.10 < final` for the same base version. A final
-  selected version returns the project to final-only discovery.
+- Unpinned prerelease projects discover candidates according to the selected
+  channel. The beta manager supports `alpha < beta < final` ordering and
+  published beta/final candidates for beta discovery. A final selection
+  returns the project to final-only discovery.
 - The check-only manager introduced in 1.8.8 uses opt-in `--auto on-start` to check
   release metadata at most once per 24 hours after a successful check and reports
   a newer version. It works while a project remains pinned. Startup never
-  downloads or selects a release. Alpha releases can change interfaces within a
+  downloads or selects a release. Prereleases can change interfaces within a
   major version, so review each version before manually selecting it.
 - An explicit manual selection that changes stock root bootstrap or launcher
   files requires an external reviewed tool and a backed-up `bootstrap-refresh`
@@ -99,32 +100,32 @@ As verified on 2026-10-07, the upstream GitHub repository has secret scanning,
 secret-scanning push protection, and Dependabot vulnerability alerts enabled.
 Automated Dependabot security updates remain disabled. An active branch
 ruleset blocks deletion and non-fast-forward pushes for `main` and `Alpha1`;
-it has no pull-request, review, or status-check requirement. GitHub Actions
-remains disabled, so maintainers must run and retain applicable local release
-checks. These settings reduce selected publication risks; they do not scan every
+it has no pull-request, review, or status-check requirement. GitHub Actions remains disabled for this repository, and the beta source
+contains no Actions workflow. Maintainers run and retain applicable local
+release checks. These settings reduce selected publication risks; they do not scan every
 secret, authenticate a publisher, or certify the template. A project created
 from this template must configure its own repository protections and checks.
 
-## Upgrade an existing project to alpha
+## Upgrade an existing project to the current beta
 
 Managers from 1.5.0 and earlier cannot parse alpha IDs. Upgrade the external
 tool environment first, from outside the project's `.SYSTEMX` folder. Use the
 interpreter belonging to that environment. The example below targets
-1.11.0-alpha.7. Verify the tag and the exact codeload ZIP digest through a
+1.11.0-beta.1. Verify the tag and the exact codeload ZIP digest through a
 channel you trust before the
 [manual update steps](Installation-and-Updates#select-lock-or-update-a-version).
 
 ```bash
-python -m pip --log dotsystemx-alpha-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-alpha.7"
+python -m pip --log dotsystemx-beta-install.log install --upgrade "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.1"
 systemx --version
 systemx status --target "/path/to/project"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX"
 systemx bootstrap-refresh --target "/path/to/project" --source "/path/to/reviewed-dotSYSTEMX/.SYSTEMX" --apply
 systemx policy --target "/path/to/project" --pin none --auto manual
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e --dry-run
-systemx update --target "/path/to/project" --version 1.11.0-alpha.7 \
-  --archive-sha256 3a2d946fb8ac986e036b65e241d8f6ed0d3fff3d2a902988b7b5884693c4165e
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256 --dry-run
+systemx update --target "/path/to/project" --version 1.11.0-beta.1 \
+  --archive-sha256 8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256
 systemx policy --target "/path/to/project" --pin current
 systemx run --target "/path/to/project" --offline -- validate
 systemx run --target "/path/to/project" --offline -- context --agent agent.0
@@ -158,7 +159,7 @@ be explicit and preserve source records and evidence. For removal, use the logge
 ## Public distribution and support
 
 GitHub hosts the source, template, wiki, versioned folder archive, and Python wheel.
-The [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+The [current beta prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
 lists its files and checksums. The library is not currently
 published to PyPI. No hosted application, background service, telemetry collector,
 or MCP server is deployed by the source distribution. Network
@@ -168,7 +169,7 @@ project commands can have their own effects and must be reviewed separately.
 For remote `install`, `update`, and `first-run`, an explicit `--version` can be
 paired with `--archive-sha256`. Supply the independently obtained digest of the
 **exact codeload tag ZIP** fetched by the manager. A wheel or separately built
-archive entry in the release's `SHA256SUMS` is a different byte stream. The manager
+archive entry in the release's `SHA256SUMS.txt` is a different byte stream. The manager
 checks the pin before ZIP parsing and records whether the digest was explicitly
 pinned or merely observed. The distribution manifest checks internal consistency;
 neither it nor a checksum fetched from that same movable tag independently
@@ -177,7 +178,9 @@ discovery reads only release metadata and never downloads or selects an archive.
 After reviewing the notice, perform an explicit update with a separately trusted
 digest.
 
-GitHub Actions is disabled for this repository and the workflow is removed.
+GitHub Actions is disabled for this repository, and no workflow is included
+in the beta source. Historical CI links describe earlier releases. Local
+validation and exact public release readback supply the beta evidence.
 Maintainers run release checks locally and attach resulting evidence to releases:
 
 ```bash

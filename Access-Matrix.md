@@ -1,17 +1,69 @@
 # Access Matrix
 
+## Beta selected-scope record model
+
+The canonical selected-scope record is `GLOBAL/ACCESS-MATRIX.json`. Its 20
+standard entries cover seven named agents, numeric workers, native harness
+subagents, Agent Beta BOT/DOT instances, and ten fixed AUTOBOT references. Each
+entry is a review prompt: `templateGrant: none` and `requiresReview: true`.
+The distributed `decisions` array is empty. Agent 1 is an opt-in use of
+`agent.1` only when that ID is free; the worker pattern covers other numeric
+workers. A named BOT or subagent gets a distinct instance identity, not a new
+built-in agent role.
+
+| Standard ID | Actor or pattern | Default | Review |
+| --- | --- | --- | --- |
+| ROLE-001 | `agent.0` | none | required |
+| ROLE-002 | `agent.1` | none | required |
+| ROLE-003 | `agent.a` | none | required |
+| ROLE-004 | `agent.b` | none | required |
+| ROLE-005 | `agent.x` | none | required |
+| ROLE-006 | `agent.y` | none | required |
+| ROLE-007 | `agent.z` | none | required |
+| ROLE-008 | `agent.numeric-worker` | none | required |
+| ROLE-009 | `native.subagent` | none | required |
+| ROLE-010 | `agentb.instance` | none | required |
+| ROLE-011 | `autobot.design` | none | required |
+| ROLE-012 | `autobot.soul` | none | required |
+| ROLE-013 | `autobot.memory` | none | required |
+| ROLE-014 | `autobot.rules` | none | required |
+| ROLE-015 | `autobot.research` | none | required |
+| ROLE-016 | `autobot.brand` | none | required |
+| ROLE-017 | `autobot.media` | none | required |
+| ROLE-018 | `autobot.tokens` | none | required |
+| ROLE-019 | `autobot.data` | none | required |
+| ROLE-020 | `autobot.archive` | none | required |
+
+The [released Access Matrix workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) is a copy of the standard review projection.
+
+`GLOBAL/ACCESS-MATRIX.xlsx` is a human review projection of these defaults,
+not the active permission source. `agenda status` reports `accessRevision`;
+`agenda decision-add` previews one selected-scope intent, denial, or gap and
+requires that revision plus `--apply` to save. An explicit
+`agenda workbook-export` writes a formula-free current projection in ignored
+`local/` after preview and `--expected-revision`; `agenda workbook-check`
+detects drift. `agenda roles-upgrade` can add the stock rows to an adopted older
+matrix without replacing owner decisions. The optional
+`GLOBAL/ACCESS-MATRIX.md` remains project narrative.
+
+The matrix cannot grant GitHub, OS, IDE, provider, or cloud permission. Check
+the actual account and controls at action time. [Agent Beta, Agent1, and
+Agenda](Agent-Beta-Agent1-and-Agenda) explains role records and the security
+boundary. The [current source catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
+and [operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
+give the exact schema and commands.
+
+
 The Access Matrix records **who is expected to do what, in which project scope,
 and under whose approval**. Fill it with facts from the adopted project's actual
 people, tool settings, operating-system permissions, service roles, and policies.
-The distributed `.SYSTEMX/GLOBAL/ACCESS-MATRIX.md` is blank; a child project can
-keep its own matrix at
-`.SYSTEMX/Projects/NAME/.SYSTEMXP/GLOBAL/ACCESS-MATRIX.md`.
-No sample row grants access.
+The distributed optional `.SYSTEMX/GLOBAL/ACCESS-MATRIX.md` narrative is blank; a child
+project can keep its own context under its selected `.SYSTEMXP/GLOBAL/` path.
+The JSON/XLSX standard rows above grant nothing.
 
 The matrix is a coordination and review record. It **does not grant, revoke, or
 authenticate permissions** in Codex, another AI harness, GitHub, a cloud account,
-the local OS, or a deployment service. A registered `agent.0`, `agent.x`,
-`agent.z`, or numeric worker is a record label, not a credential. Confirm the
+the local OS, or a deployment service. A registered role or worker is a record label, not a credential. Confirm the
 effective account and controls in the system where an action will occur.
 
 ## Record the applicable boundary

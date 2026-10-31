@@ -15,7 +15,9 @@
 - [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots)
 - [Use-case infographics: four environments](Use-Case-Infographics)
 - [Four-part system infographic](Four-Part-System-Infographic)
-- [Visual Guide](Visual-Guide)
+- [Current beta visual guide and seven agent cards](Current-Visual-Guide)
+- [Seven detailed agent field guides](Detailed-Agent-Field-Guides)
+- [Historical visual guide](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)
 - [Prompt cookbook](Prompt-Cookbook)
 
@@ -27,7 +29,8 @@
 - [Planning and memory](Planning-and-Memory)
 - [ROOT planning, rules, and task delta](ROOT-Planning-and-Task-Delta)
 - [System MAP](System-MAP)
-- [Access Matrix](Access-Matrix)
+- [Access Matrix: 20 standard entries](Access-Matrix)
+- [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
 - [Task workflow](Task-Workflow)
 - [Agent X: events and time](Agent-X)
 - [Agent Y: CLI and PR channels](Agent-Y)
@@ -66,11 +69,12 @@
 
 **5. Project information**
 
-- [White paper: edition 2.0](White-Paper)
+- [White paper: current edition 2.1](White-Paper)
 - [Research paper format](Research-Paper-Format)
 - [About and founder's note](About)
 - [Release policy](Release-Policy)
 - [Versions and changelog](Versions-and-Changelog)
+- [Release and deployment counters](Release-and-Deployment-Counters)
 - [Contributing](Contributing)
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·

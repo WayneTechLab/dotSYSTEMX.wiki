@@ -1,5 +1,11 @@
 # Shared workspaces, clouds, chats, and bots
 
+For a named BOT/DOT, the beta [Agent Beta record](Agent-Beta-Agent1-and-Agenda)
+keeps a separate `AGENTB/.SYSTEMXB-BOT_NAME` workspace and references an
+existing canonical task. It does not start an online provider session, grant
+repository access, or synchronize a remote account; verify the actual provider
+identity and transport before using one.
+
 ![Chats, bots, and subagents return scoped reports to one canonical writer. Verified records are published through the chosen transport and read by the next session.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png)
 
 **Diagram:** Many readers and scoped workers share a verified snapshot; one owner reconciles canonical writes. Transport and access are supplied by the environment.

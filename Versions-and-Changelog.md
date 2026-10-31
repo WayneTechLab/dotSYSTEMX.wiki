@@ -1,8 +1,92 @@
 # Versions and changelog
 
-**Current alpha: 1.11.0-alpha.7** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+**Current beta prerelease: 1.11.0-beta.1** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
+· Python package `1.11.0b1`. Published 31 October 2026 at 09:44:52 UTC; reviewed source `10946a465f829409d66fba8cf3ca52f51b7207ac`.
 
-**Use at your own risk; alpha may change daily.** Read [release policy](Release-Policy)
+The beta is a prerelease of the continuing 1.11.0 line. Pin reviewed source,
+retain recoverable project backups, and validate in the adopted environment.
+Template checks do not certify a deployed application, device, provider account,
+or security posture. The alpha.7 section below remains its historical record.
+
+## 1.11.0-beta.1 — Agent Beta, Agent1, Agenda, and Access Matrix — 2026-10-31
+
+The reusable beta template adds named BOT/DOT workspace records, Agent1's
+advisory 20-category/400-question instrument and local names-only credential
+review, Agent Alpha Agenda's empty settings, and 20 default-deny Access Matrix
+entries. Agent0 still owns canonical task acceptance. A named BOT record is
+offline metadata; the initial Agent1 helper is explicitly started read-only
+stdio, not an installed OS daemon. GitHub Actions secrets serve workflow jobs;
+a local runtime needs a separate local secret source. The selected project
+starts with no active Access Matrix decisions.
+
+The current white paper is edition 2.1, a five-page beta baseline; historical
+edition 2.0 keeps its alpha.4 examined version and alpha.5 PDF identity.
+Four current guides, seven concise role cards, and seven
+[detailed agent field guides](Detailed-Agent-Field-Guides) make 18 beta SVGs in
+source. The 18 matching 8K JPEG exports are separate release assets. The four
+retained 4K field-guide JPEGs keep their alpha.3 identity. The published source and release asset hashes match the reviewed inventory. No new video was
+produced. Earlier film/poster/media editions retain their original tags and
+technical baselines. Cleanup bundles and native art sources are in a separate
+private owner archive, not portable defaults or public release assets.
+
+[Feature guide](Agent-Beta-Agent1-and-Agenda) ·
+[Access Matrix](Access-Matrix) ·
+[Current visual guide](Current-Visual-Guide) ·
+[White paper](White-Paper) ·
+[On-demand release/deployment counters](Release-and-Deployment-Counters)
+
+### Exact release and checks
+
+| Evidence | Verified result |
+| --- | --- |
+| Main commit, annotated tag object, peeled tag commit | direct `main` and peeled tag `10946a465f829409d66fba8cf3ca52f51b7207ac`; annotated tag object `28afe0a4cb4052cd7c9e6551f223c1d367325f1d` |
+| GitHub release ID, immutable/prerelease flags, publication time | GitHub release 429845864; published 2026-10-31 09:44:52 UTC; draft=false, prerelease=true, immutable release |
+| Full local suite and package/build checks | Two macOS 27.2 suites: Python 3.14.5 and 3.11.15 each ran 373 tests, 367 passed, 6 skipped; release check: 272 distributed files / 156 Markdown; native Windows unverified |
+| Repository automation | GitHub Actions disabled; no beta workflow. Manual local checks and public artifact readback retained. |
+| Agent1 Windows/environment and secret-consumer behavior | macOS/Linux anchored no-follow handles and 1 MiB post-open bounds for dotenv/answer files; Windows fails closed for those operations and existing-setup reconfiguration; metadata setup/status/questions and advisory filename scan remain |
+| Public release assets | 22 asset names, byte sizes and SHA-256 match the manifest and authenticated download readback; full table below. |
+
+The [tagged source ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.1) is 13,784,353 bytes,
+SHA-256 `8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256`; all 292 files match the tagged source,
+including 272 portable `.SYSTEMX` files. It is distinct from the wheel and
+the 22 release assets. `SHA256SUMS.txt` covers the 21 other downloadable
+payloads and has its own checksum below. All 22 asset names, sizes, digests
+and authenticated downloads matched the reviewed manifest. GitHub Actions
+is disabled for this repository and no workflow is in the tag.
+
+| Published asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [ACCESS-MATRIX.xlsx](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) | 7,313 | `8274c27eae2ea38d3d83f3960ecf78f5518913caa127b2dc7d853ee5aafe8679` |
+| [dotsystemx-1.11.0b1-py3-none-any.whl](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/dotsystemx-1.11.0b1-py3-none-any.whl) | 12,938,678 | `5028f5e01b732f934bcccd1bfda579ef52200b5bb76a37743bd2c05cb627fa19` |
+| [SHA256SUMS.txt](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SHA256SUMS.txt) | 1,990 | `6f720fbbc3fff52715f19378b666f33b1f071d621ddb0c01673d870db87b7ee4` |
+| [systemx-agent-0-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-0-8k.jpg) | 2,821,967 | `65fdc8cfa9324f8969ebb046b93d880318eceab51927423522046435a2e9bf17` |
+| [systemx-agent-0-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-0-detail-8k.jpg) | 2,872,385 | `96971d13ad63bc430db5c08bfae5b730c351d5d6d3ba34a480d983ed22b2544e` |
+| [systemx-agent-1-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-1-8k.jpg) | 2,897,396 | `fc02c7a7618bdc09119db427a146582d91ef98cb77d43d00efbafe5ccba72788` |
+| [systemx-agent-1-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-1-detail-8k.jpg) | 2,977,400 | `f1f1705cc6ba0296fd66ca99f6c32677676d0888a77fc7a5b849324868c4ca66` |
+| [systemx-agent-alpha-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-alpha-8k.jpg) | 3,506,938 | `1ecb1348150bdcf3d21e3da200d207f32fb28bf09cb9220e759a8646f89eaaf8` |
+| [systemx-agent-alpha-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-alpha-detail-8k.jpg) | 3,063,439 | `5d7438a590ead0b8d19ab83e57115a43a61dc04883d000de6767eeb35098086d` |
+| [systemx-agent-beta-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-beta-8k.jpg) | 2,725,562 | `6e8203ae43a888d3ec4edd7db2f59c6014573478d0d61774c6890c83c997b609` |
+| [systemx-agent-beta-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-beta-detail-8k.jpg) | 2,783,306 | `8831056940ccb19676a4e40dfad52d1e99762d6850387fd1f1da0aa6b95f1860` |
+| [systemx-agent-x-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-x-8k.jpg) | 2,772,452 | `26eb1be283b2f777b68efb14ab6162af6f6fd61a388404c0ae9f144853bde505` |
+| [systemx-agent-x-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-x-detail-8k.jpg) | 2,607,849 | `d9eb960593ad83fe76364670a85ec86a00432e185ebaead887060a7041981bb0` |
+| [systemx-agent-y-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-y-8k.jpg) | 2,778,809 | `9424c299f061e950bc560e7ef968afac884279ae7cc18a03347af623405a53fe` |
+| [systemx-agent-y-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-y-detail-8k.jpg) | 2,826,598 | `8170c13a4ad76333d840bc5a046a501b9165f334e21257c28c8e12a792715ed5` |
+| [systemx-agent-z-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-z-8k.jpg) | 2,868,544 | `aeec87d65a76c320af2777552441d707fe1bbc6324d6a1af8b895aa89dbfd1a8` |
+| [systemx-agent-z-detail-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-z-detail-8k.jpg) | 2,632,738 | `9e3bf8f9855112990def4e4b5ed50ffe43a96cd2a20fd58261bdbafbc22a8182` |
+| [systemx-guide-access-matrix-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-guide-access-matrix-8k.jpg) | 2,790,777 | `a5c5b934932f200c56bf533ca8383600add358a4e5bf2ea638f376122b90ecff` |
+| [systemx-guide-bot-workspaces-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-guide-bot-workspaces-8k.jpg) | 2,830,948 | `8c7faef5222137a12c5a8c4a45ab533a1e4e1273c81b5232513084a5687bbee5` |
+| [systemx-guide-lifecycle-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-guide-lifecycle-8k.jpg) | 3,024,819 | `10a73904adaf6c77386c869d8ea17393b8c3085ac850a9d3521a5b5818b39afd` |
+| [systemx-guide-security-access-8k.jpg](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-guide-security-access-8k.jpg) | 3,138,168 | `bd06f9039d5cdb56d2468a824ab8a803faa2d99919d15a2897db65577578ff90` |
+| [SYSTEMX-White-Paper.pdf](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) | 20,669 | `8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79` |
+
+Publication does not mean an adopter's OS, repository, cloud
+account, bot, device, or service was verified.
+
+## Historical alpha.7 release record
+
+**Previous alpha: 1.11.0-alpha.7** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+
+**Historical alpha.7 guidance.** Read [release policy](Release-Policy)
 for maturity, exact pins, channels, and compatibility limits. Python package
 metadata spells this release `1.11.0a7`. `systemx --version` reports the external
 tool; `systemx status --target ...` reports the project's selected defaults.

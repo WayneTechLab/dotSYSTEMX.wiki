@@ -1,5 +1,10 @@
 # AUTOBOT and Agent Alpha
 
+Beta Agenda is Agent Alpha's optional selected-scope settings table. Its
+`options` list starts empty, adds no schedule, and does not dispatch the ten
+AUTOBOT reference files. See [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+and [Access Matrix](Access-Matrix) for the separate JSON/XLSX access records.
+
 [Page 3 of the refreshed four-part 4K field guide](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots)
 shows AGENTA and all ten exact specialist files. [Page 1](Four-Part-System-Infographic#page-1--full-system-overview)
 places the panel beside Agent 0/X/Y/Z, tools, DATA and named children. The command

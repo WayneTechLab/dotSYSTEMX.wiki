@@ -1,6 +1,31 @@
 # Code review and readiness
 
-## Current release review: 1.11.0-alpha.7 / clean public template source
+## Current release review: 1.11.0-beta.1 / source and provider boundary
+
+The beta source includes new Agent Beta, Agent1, Agenda, Access Matrix, setup,
+session, and release-counter paths. Its 20 Access Matrix role/pattern rows
+default to no grant, and the decisions list starts empty. The security
+instrument's 400 questions are unanswered by default. Local env inventory
+handles names, not secret values; a hidden-input GitHub Actions secret write
+requires explicit target and account review. The optional session is manual
+read-only stdio. See [feature and access guide](Agent-Beta-Agent1-and-Agenda).
+
+Evidence must identify the same released revision throughout the local suite,
+distribution manifest, portable ZIP/wheel, current paper, visuals, and
+public download readback. Current receipt slots:
+
+- Main/tag object/peeled commit: direct `main` and peeled tag `10946a465f829409d66fba8cf3ca52f51b7207ac`; tag object `28afe0a4cb4052cd7c9e6551f223c1d367325f1d`.
+- Local full-suite count and package/lifecycle result: macOS 27.2 Python 3.14.5 and resolved 3.11.15: each 373 tests, 367 passed, 6 skipped; release check 272 distributed files / 156 Markdown; wheel exact payload match.
+- Repository automation: GitHub Actions disabled; no beta workflow. Manual local evidence is retained.
+- Public release assets and exact downloaded SHA-256: 22 published assets matched exact name, size and SHA-256 on authenticated download; tagged source ZIP 13,784,353 bytes / `8ec1b845d071c697f6aa27b02ab44d7cb734648880046ca06ca5752345ddd256`.
+- Agent1 Windows/environment and secret-consumer behavior: macOS/Linux dotenv and answer files: anchored no-follow handles and 1 MiB post-open bounds; existing setup replace requires full eight-answer preview plus --apply --replace-existing --expect-sha256; Windows: those file operations and setup reconfiguration fail closed while metadata setup/status/questions/advisory filename scan remain.
+
+A local build or source tag does not prove downstream project
+installation, deployed service, local secret retrieval, live BOT execution,
+device cleanliness, or owner acceptance. [Release history](Versions-and-Changelog)
+keeps exact publication receipts and prior alpha reviews.
+
+## Historical release review: 1.11.0-alpha.7 / clean public template source
 
 The alpha.7 source cleanup removes 26 approved film-companion and paper/audio
 authoring files from the current tree after verified backup. Runtime code, all

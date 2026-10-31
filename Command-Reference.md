@@ -8,6 +8,15 @@ Selected child commands execute from `.SYSTEMX/Projects/NAME`, beside `.SYSTEMXP
 bash .SYSTEMX/SYSTEMX.sh --help
 ```
 
+Direct project role commands use the local launcher, for example
+`bash .SYSTEMX/SYSTEMX.sh agent-beta status` from the containing project root.
+On Windows PowerShell, use
+`pwsh -File .SYSTEMX/SYSTEMX.ps1 agent-beta status`. The installed `systemx`
+package CLI manages versioned installation and routes project commands only
+through `run --target PATH --offline -- COMMAND` or explicit
+`projects --target PATH -- COMMAND`; `systemx agent-beta` is not a direct
+package command.
+
 The compatibility launcher `.SYSTEMX/WSG-MENU.sh` accepts the same arguments.
 On native Windows, use `.SYSTEMX\SYSTEMX.ps1` with the same command and flags.
 For a managed installation, the package command `systemx run --target ... -- <command>`
@@ -20,10 +29,10 @@ still requires a valid managed installation.
 
 ## Installation and version management
 
-Read [release policy](Release-Policy) before upgrading an older manager to alpha.
+Read [release policy](Release-Policy) before upgrading an older manager to beta.
 The tool version and each project's selected defaults version are independent.
-The current installation version is **1.11.0-alpha.7**. The older `v1.9.0-alpha.1` was withdrawn and
-must not be installed. Review the [current alpha release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)
+The current installation version is **1.11.0-beta.1**. The older `v1.9.0-alpha.1` was withdrawn and
+must not be installed. Review the [current beta prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)
 and its independently verified codeload ZIP digest before remote installation.
 
 These commands belong to the `systemx` package CLI, also available through
@@ -47,9 +56,9 @@ before manager import; use a reviewed virtual environment's Python with
 | `restore --target PATH --backup PATH --apply` | Restore a verified backup only into an empty destination |
 | `setup --profile project` | Print a profile's setup URL and persistence model; also directory, drive, or chat |
 | `install --target PATH --profile project` | Install bundled defaults, append missing files, and pin the version |
-| `install --target PATH --version 1.11.0-alpha.7` | Install the exact GitHub release |
+| `install --target PATH --version 1.11.0-beta.1` | Install the exact GitHub release |
 | `install --target PATH --source PATH` | Install from a reviewed local distribution without downloading |
-| `update --target PATH --version 1.11.0-alpha.7` | Select the exact release after unlocking; preserve existing project files |
+| `update --target PATH --version 1.11.0-beta.1` | Select the exact release after unlocking; preserve existing project files |
 | `install`, `update`, or `first-run` with `--version VERSION --archive-sha256 DIGEST` | Pin the exact remote codeload ZIP digest before parsing; obtain it independently |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX` | Preview additions, replacements, and conflicts for eight stock root bootstrap and launcher files |
 | `bootstrap-refresh --target PATH --source /reviewed/new/.SYSTEMX --apply` | Add historically absent stock files and back up/replace recognized stock files; refuse customized or unrecognized files |
@@ -59,7 +68,7 @@ before manager import; use a reviewed virtual environment's Python with
 | `alias --target PATH --create` | Create the local link if needed; `--dry-run` previews without changing files |
 | `policy --target PATH --pin none` | Explicitly unlock the selected version |
 | `policy --target PATH --pin current` | Lock the current selection and reset startup checks to manual |
-| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-alpha.7 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
+| `policy --target PATH --auto on-start` | With a refreshed 1.11.0-beta.1 check-only root manager, report available releases at startup, even while pinned; never select one automatically |
 | `policy --target PATH --auto manual` | Disable startup checks without changing the version selection or pin |
 | `status --target PATH` | Verify and show defaults version, derived channel, pin, profile, selected archive digest receipt, and retained versions; no network |
 | `run --target PATH --offline -- status` | Run project task status using installed defaults without a network check |
@@ -71,7 +80,7 @@ before manager import; use a reviewed virtual environment's Python with
 Manager `status` describes the installation. Project `run ... -- status`
 describes the task ledger. New installs are pinned and manual. Omitting the
 version on an unpinned update uses the current selection's channel: final-version
-projects discover final releases; alpha projects can discover alpha and final
+projects discover final releases; beta projects can discover published beta and final
 releases according to the release policy. Read
 [Installation and updates](Installation-and-Updates) for retention, startup timing,
 major-version boundaries, and recovery. A dry run can download and verify a
@@ -132,8 +141,14 @@ be a new external path on the same filesystem. Preview makes no target changes;
 | `removal-guide` | Print uninstall/restore instructions; menu option 14 |
 | Menu option 15 | Print the SYSTEMX PROJECTS guide |
 | Menu option 16 | List registered projects |
-| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-alpha.7 |
+| Menu option 17 | Print Agent X/Y/Z guides in 1.11.0-beta.1 |
 | `tools-guide` or menu option 18 | Print the local CLI and Tools guide; no provider install, launch, or configuration |
+| Menu 19–21 | Agent Alpha/AUTOBOT, local DATA, and ROOT guides |
+| Menu 22–23 | Agent Beta status and setup preview |
+| Menu 24–26 | Agent1 setup status, first-run question preview, and All-In-One advisory check |
+| Menu 27–28 | Agenda/Access Matrix status and table |
+| Menu 29–30 | Local session service status and update/release guide |
+| Menu 31–32 | Scoped session settings/Rules hashes and public GitHub release/deployment counters |
 | `init` | Create `.SYSTEMX/project.json`; refuse to overwrite it. |
 | `status` | Print recorded task counts, open work, and registered role IDs. |
 | `context --agent agent.0` | Load current focus, shared context, master plan, project memory, selected agent notes, and relevant open-task summaries. |
@@ -306,10 +321,37 @@ The existing `systemx run --target PATH --offline -- projects ...` wrapper
 remains available. `projects` executes no command merely because a source URL,
 provider, or child record exists. See [SYSTEMX PROJECTS](SYSTEMX-Projects).
 
+## Beta role, security, Agenda, and context commands
+
+These commands use the selected root or an explicit `projects ... --project NAME`
+child. Preview mutating operations, inspect the selected scope/revision, then
+apply only the reviewed action. [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+has the exact boundaries.
+
+| Local command family | Use |
+| --- | --- |
+| `agent-beta setup` / `bot-add BOT_NAME --kind bot` / `access-link BOT_NAME` | Preview/apply offline named BOT/DOT records and an existing reviewed decision reference |
+| `agent-1 setup` / `status` / `questions` / `check --profile all-in-one` | Guided first-run metadata and warning-only review; 20 categories of 20 questions |
+| `agent-1 env-inventory` / `env-sanitize` / `env-migrate` | Names-only dotenv review, sanitized example preview, and explicit hidden-input GitHub Actions secret path |
+| `agenda init` / `status` / `table` / `decision-add` | Blank settings and selected-scope Access Matrix decisions |
+| `agenda workbook-export` / `workbook-check` / `roles-upgrade` | Formula-free XLSX projection, drift check, and reviewed stock-row adoption |
+| `session-settings [--compact]` | Selected-scope role/status and rule-file hash packet |
+| `service status` / `service start --stdio` | Capability report or explicitly started read-only JSON-lines session; no daemon |
+| `python3 -I -B .SYSTEMX/scripts/release_counters.py` | Read-only GitHub release and deployment observation; unknown stays unknown |
+
+On macOS/Linux, Agent1 dotenv and answer-file operations use anchored
+no-follow handles with a one-megabyte post-open bound. Existing setup
+reconfiguration requires a full eight-answer preview and
+`--apply --replace-existing --expect-sha256`. Windows fails closed for those
+file operations and setup reconfiguration; metadata first-run
+setup/status/questions and advisory filename scan remain. See the exact
+[operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
+and [service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/SERVICE.md).
+
 ## Agent X, Agent Y, and Agent Z
 
-The 1.11.0-alpha.7 release includes Agent X, Agent Y, Agent Z, and explicit
-three-role activation. Confirm the project's selected defaults are compatible
+The 1.11.0-beta.1 release includes Agent X, Agent Y, Agent Z, Agent Alpha,
+Agent Beta, and Agent1 as distinct optional roles; their activation is explicit. Confirm the project's selected defaults are compatible
 before using these commands. Historical 1.8.9-alpha.1 installations have only
 the Agent X/Z interface.
 
@@ -349,7 +391,7 @@ paths, and authority before applying. `prepare` previews without creating a
 worktree, running a CLI, pushing, or opening a PR. Repeat with `--apply` to save
 the channel and receive the returned `Y-...` ID.
 On native Windows, `agent-y run ID --apply` fails closed before provider or
-worktree mutation in this alpha; core installer/record commands and Agent Y
+worktree mutation in this prerelease; core installer/record commands and Agent Y
 read-only inspection are separate from that execution limit.
 `--branch NAME` is optional; inspect the generated branch name in the preview
 if omitted. Repeat `--allow-path REL` for each permitted repository path.
@@ -399,8 +441,8 @@ This example keeps the handoff local. For an explicitly authorized PR task, add
 of creating a second job. It opts into a push and **draft** PR only after a
 successful bounded CLI run. The PR can trigger Actions,
 webhooks, or spending rules in the **target** repository even though this
-template's GitHub Actions are disabled; inspect that repository before opting
-in. A CLI exit status and PR URL still require review of the actual diff/checks.
+template repository's GitHub Actions remains disabled; inspect the target
+repository before opting in. A CLI exit status and PR URL still require review of the actual diff/checks.
 Controller scope/Git checks do not replace configured project tests or prove
 application behavior.
 For a configured adapter, `prepare --provider configured` needs a reviewed
@@ -427,7 +469,7 @@ the handoff's `baseOid`. Review the changed base and prepare a new handoff; do
 not treat a stale accepted task record as an authorization to promote the PR.
 For a cancelled task, `pr-close Y_ID --reason TEXT --apply` closes its abandoned
 owned PR without deleting the branch or worktree. Agent Y does not
-automatically delete unmerged cancelled work in this alpha interface.
+automatically delete unmerged cancelled work in this prerelease interface.
 Re-read GitHub after each action. When no owned PR exists, none of these PR
 commands applies; unpublished local work retains its branch/worktree for
 reviewed manual handling.
@@ -475,7 +517,7 @@ See [AUTOBOT examples and limits](AUTOBOT-and-Agent-Alpha) and
 
 ## ROOT planning and observed task delta
 
-These optional commands require compatible **1.11.0-alpha.7** defaults.
+These optional commands require compatible **1.11.0-beta.1** defaults.
 `root init` previews; `--apply` creates missing records without replacing files.
 The detailed [ROOT guide](ROOT-Planning-and-Task-Delta) explains scope, vocabulary,
 status/acceptance boundaries, and examples.

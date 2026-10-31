@@ -1,5 +1,11 @@
 # Agent 0 and subagents
 
+Agent 0 remains the canonical task coordinator when optional Agent Beta
+BOT/DOT workspaces or Agent1 reviews are present. A native subagent uses a
+host-assigned session identity and bounded assignment; a named Beta BOT is a
+separate offline workspace record. Neither becomes an Access Matrix grant or
+accepts `WORK/TASKS.json` status. See [the beta role guide](Agent-Beta-Agent1-and-Agenda).
+
 Agent 0 is the coordinator recorded as `agent.0`. It can perform all work in a
 solo workflow or coordinate approved workers in an environment that supports
 delegation.

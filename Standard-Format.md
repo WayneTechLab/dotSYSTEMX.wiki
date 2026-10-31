@@ -1,6 +1,6 @@
 # .SYSTEMX format contract
 
-> **Alpha: use at your own risk; may change daily.** See the [release policy](Release-Policy).
+> **Beta prerelease: validate the selected version in your project.** See the [release policy](Release-Policy).
 
 SYSTEMX defines a reusable project operating format. It is a project-maintained
 convention, not a certification or an externally ratified industry standard.
@@ -29,7 +29,7 @@ and generated views described here; it does not execute an agent runtime.
 | Canonical file | Owns | Derived or supporting files |
 | --- | --- | --- |
 | `GLOBAL/CONTEXT.md` | Project identity, constraints, accepted sources | Project brief and architecture references |
-| `GLOBAL/ACCESS-MATRIX.md` | Project-owned description of actors, scoped actions, actual authority sources, and review freshness | [Access Matrix](Access-Matrix); no host permission grant |
+| `GLOBAL/ACCESS-MATRIX.json` | Canonical selected-scope reviewed intents, denials and gaps; 20 default-deny actor/pattern prompts | XLSX review projection and optional Markdown narrative; [Access Matrix](Access-Matrix) grants no host permission |
 | `PLAN/MASTER-PLAN.md` | Outcomes, milestones, acceptance, sequencing rationale | Task ID references |
 | `PLAN/MAP.md` | Project-owned pointers to source locations, system interfaces, trust boundaries, and evidence routes | [System MAP](System-MAP); accepted source hierarchy stays in Global context |
 | `ROOT/SX-RULES.md` / `ROOT/SX-MILESTONE.md` (optional) | Internal coordination conventions and planning/tool-card vocabulary | [ROOT planning and task delta](ROOT-Planning-and-Task-Delta) |
@@ -41,6 +41,8 @@ and generated views described here; it does not execute an agent runtime.
 | `MEMORY/PROJECT.md` | Verified durable facts, decisions, lessons | Dated session checkpoints |
 | `AUTOBOT/CATALOG.json` | Ten fixed specialist identities/functions and Agent Alpha coordinator | Selected specialist `.MD` documents and `AGENTA.MD` |
 | `AUTOBOT/REQUESTS.json` | Explicit detail request identity and retained completion evidence | Bounded context and selected freshness status |
+| `AUTOBOT/AGENDA.json` | Optional Agent Alpha selected-scope settings, blank by default | Read-only session settings; no timer or scheduler |
+| `AGENTB/BOTS.json` | Named BOT/DOT metadata and canonical task references | One `AGENTB/.SYSTEMXB-BOT_NAME` directory per instance; no provider session |
 | `DATA/.gitignore` | Default local payload exclusion policy | Exact tracked README scaffolds; `data audit` |
 | `project.json` | Explicit host-project commands | Empty `config/project.example.json` |
 | `INSTALLATION.json` (managed installs) | Selected defaults release, version pin, profile, update policy, fingerprints | Retained defaults under `.systemx/releases/<version>/` |

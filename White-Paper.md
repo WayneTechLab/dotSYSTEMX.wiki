@@ -1,6 +1,27 @@
 # .SYSTEMX white paper
 
-**Portable Project Coordination for AI-Assisted Work** is the current
+## Current edition 2.1 — beta source
+
+**.SYSTEMX: Portable Project Coordination for AI-Assisted Work** is the
+current five-page beta paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
+for Wayne Tech Lab LLC. It documents the `1.11.0-beta.1` record model,
+Agent Beta, Agent1, Agenda, the default-deny Access Matrix, release accounting,
+and measured limits. It does not claim a malware-clean device, operational
+secret consumer, live bot, or measured token savings.
+
+[Read the manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
+[Download the current PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·
+[Edition metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json) ·
+[Readiness](Code-Review-and-Readiness)
+
+The PDF is `20,669` bytes, SHA-256 `8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`;
+its published download matched these bytes. The direct `main` and peeled tag
+identify source `10946a465f829409d66fba8cf3ca52f51b7207ac`. The manuscript/PDF are release-specific;
+the earlier paper below keeps its own source, figures, and 24-page identity.
+
+## Historical edition 2.0 — alpha.4 examined baseline
+
+**Portable Project Coordination for AI-Assisted Work** is the historical
 **24-page illustrated technical white paper** for founders, technical leads,
 developers, researchers, and operators. It explains record authority,
 coordination, evidence, adoption, and a proposed evaluation of `.SYSTEMX`.
@@ -176,7 +197,7 @@ PDF/Markdown bytes. The separate erratum corrects its release-report citation
 without rewriting the original. Its 29 chapters, six figures, and 32 references
 describe that older publication only.
 
-The current source and new defaults distribute edition 2.0. Additive updates
+The immutable alpha.5 source and its defaults distributed edition 2.0. Additive updates
 preserve adopted older local files. Earlier publications remain in immutable
 tagged history. Edition 1.1 audio keeps its original label and does
 not narrate 2.0; a new recording requires its own transcript, completeness

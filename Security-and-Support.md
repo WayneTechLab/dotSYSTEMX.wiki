@@ -1,15 +1,16 @@
 # Security and support
 
-> **ALPHA — USE AT YOUR OWN RISK.** `.SYSTEMX` is experimental and may change daily.
+> **BETA PRERELEASE.** Review the exact release and your project environment.
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current alpha: [1.11.0-alpha.7](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-alpha.7)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current beta: [1.11.0-beta.1](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),
 and [uninstall and cleanup](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Uninstall-and-Cleanup).
-Use the [Access Matrix](Access-Matrix) to document the project's real actor,
+Use the [20-entry Access Matrix](Access-Matrix) and [Agent Beta, Agent1,
+and Agenda guide](Agent-Beta-Agent1-and-Agenda) to document the project's real actor,
 resource, operation, approval, and freshness boundaries. The matrix is a
 review aid, not an access-control mechanism. Verify the actual host and service
 permissions before a consequential action; role names, task ownership, and
@@ -132,16 +133,19 @@ create/ready/close action can succeed remotely before a readback or local write
 fails. Preserve the worktree and branch, inspect exact owner/base/head/PR state
 with read-only GitHub queries, and reconcile manually. Do not repeat an
 uncertain external action blindly; no automatic reconcile command exists in
-this alpha.
+this prerelease.
 
 ## Repository protection scope
 
-As verified on 2026-10-11, this upstream public repository has GitHub secret
+As verified on 2026-10-11, this upstream public repository had GitHub secret
 scanning, secret-scanning push protection, and Dependabot vulnerability alerts
-enabled. Automated Dependabot security updates and GitHub Actions are disabled.
+enabled; automated Dependabot security updates and GitHub Actions were disabled
+at that historical checkpoint. GitHub Actions remains disabled for this
+repository in beta, with no workflow in the source. Maintainers retain manual
+local release checks and public artifact readback.
 An active ruleset blocks deletion and non-fast-forward pushes on `main` and
 `Alpha1`; it does not require a pull request, approval, or status check. Local
-release verification therefore needs its own retained evidence. These
+release verification also needs its own retained evidence. These
 settings do not transfer automatically to repositories created from this
 template, and no scanning setting guarantees detection of every secret or
 vulnerability. Configure the adopted project's own protections and review

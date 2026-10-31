@@ -1,12 +1,14 @@
 # Agent Y: CLI channels and pull-request handoffs
 
-> **Release status:** Agent Y is included in the current 1.11.0-alpha.7
-> interface. Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
+> **Release status:** Agent Y remains available in the current
+> [1.11.0-beta.1 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.1). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
-The current [release review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/PUBLIC-REVIEW-1.11.0-alpha.7.json)
-identifies the exact source, checks, and inherited limits. Tier 2 Agent Alpha
+The beta [release review](Versions-and-Changelog) records the current source,
+checks, and inherited limits once publication receipts are complete.
+The [alpha.7 review](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.7/PUBLIC-REVIEW-1.11.0-alpha.7.json)
+remains the prior release's evidence. Tier 2 Agent Alpha
 adds selected specialist context; it does not alter Agent Y PR authority gates.
 
 Agent Y is the optional **CLI channel** role (`agent.y`). Agent 0 can delegate one
@@ -36,7 +38,7 @@ models after a failure.
 > met acceptance criteria.
 
 The controller has offline checks, but real Codex/Copilot provider execution
-and GitHub write paths have not been exercised end to end for this alpha.
+and GitHub write paths have not been exercised end to end for this prerelease.
 Treat the first authorized run in a project as a controlled trial with
 independent checks and remote-state readback.
 
@@ -304,16 +306,17 @@ handoff just to change its PR policy.
 worktree result, and returns the observed CLI/Git/PR outcome. Read its job state
 and GitHub after any interrupted or uncertain run before retrying.
 On native Windows, this applied run intentionally refuses before provider or
-worktree mutation in this alpha; use a verified supported host for CLI execution.
+worktree mutation in this prerelease; use a verified supported host for CLI execution.
 The controller's path and Git checks do not run or replace the project's
 acceptance tests. Require original test/check evidence in the task packet and
-review what actually ran before Agent 0 accepts the result. This alpha job
+review what actually ran before Agent 0 accepts the result. This prerelease job
 records CLI exit status, changed paths, commit/head and PR metadata. It does
 not retain provider stdout/stderr or test output. Agent 0 must run and cite
 independent project checks and use Agent X/Z records where relevant; a zero CLI
 exit code cannot certify application behavior.
 Opening a draft PR may trigger GitHub Actions, webhooks, or paid services in the
-**target repository**, even though dotSYSTEMX's own GitHub Actions are disabled.
+**target repository**, even though GitHub Actions is disabled in the
+dotSYSTEMX template repository.
 Inspect target-repository automation and cost rules before opting in. See
 GitHub's [workflow-trigger reference](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows)
 and [Actions billing guide](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
@@ -325,7 +328,7 @@ it, `pr-cleanup` verifies that remote outcome and exact ownership before
 cleaning up the owned task branch or worktree. A cancelled task can instead
 use `pr-close` with a reason to close its owned unmerged PR. That close retains
 the branch and worktree; Agent Y does not automatically delete unmerged
-cancelled work in this alpha interface. Unpublished local work likewise keeps
+cancelled work in this prerelease interface. Unpublished local work likewise keeps
 its sole branch/worktree for reviewed manual handling; Agent Y offers no
 automatic no-PR cleanup command.
 

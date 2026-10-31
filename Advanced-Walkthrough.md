@@ -140,8 +140,8 @@ above retains the exact navigation text.
 `1.11.0-alpha.6`, source `f942daf38fc7f1661910912dbcf07faaec5ad7aa`.
 The media label `media-advanced-v2.0` does not change the installer/defaults
 version, add runtime capabilities, or relabel earlier media or white-paper files.
-GitHub Actions remains disabled; film authoring and checks run outside the
-portable template.
+At the film's alpha.6 baseline, GitHub Actions was disabled; film authoring
+and checks ran outside the portable template.
 
 The media edition 2.0 release groups the original MP4, native 4K poster,
 English captions, narration, prompts, chapter list, context/demo fixture,

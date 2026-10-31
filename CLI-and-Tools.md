@@ -21,6 +21,11 @@ reviewed release before using them. The current wiki can change; a release's
 See [Installation and updates](Installation-and-Updates), [Command reference](Command-Reference),
 and the [portable CLI/tools guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/docs/CLI-TOOLS.md).
 
+The beta also exposes [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-and-Agenda)
+as separate opt-in record/review paths, plus [session settings](Command-Reference)
+and an [on-demand release/deployment counter](Release-and-Deployment-Counters).
+These add no background worker or provider permission.
+
 ## Choose the entry point
 
 | Entry point | What it does | What you must select |
