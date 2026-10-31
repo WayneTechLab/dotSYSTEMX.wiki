@@ -1,13 +1,44 @@
 # Versions and changelog
 
-**Current beta prerelease: 1.11.0-beta.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)
-· Python package `1.11.0b3`. Published 2026-10-31 12:33:22 UTC as immutable prerelease
-ID 429926230; reviewed source `e2475d968392a46b6ab5ecd9272d4d860c47ecac`.
+**Current beta prerelease: 1.11.0-beta.4** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4)
+· Python package `1.11.0b4`. Published 2026-10-31 13:13:22 UTC as immutable prerelease
+ID 429947174; reviewed source `da8c8050120aee1beebe0a90b7de01bb269b3538`.
 
 The beta is a prerelease of the continuing 1.11.0 line. Pin reviewed source,
 retain recoverable project backups, and validate in the adopted environment.
 Template checks do not certify a deployed application, device, provider account,
 or security posture. Earlier beta and alpha sections below remain their historical records.
+
+## 1.11.0-beta.4 — White paper edition 2.2 — 2026-10-31
+
+At publication, direct `main` and the peeled `v1.11.0-beta.4` tag resolved to
+`da8c8050120aee1beebe0a90b7de01bb269b3538`. The exact public
+[codeload tag ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.4)
+is 5,035,563 bytes, SHA-256 `3bf57ef2938815e801c7ca2959c8d9814f952f9a7e2ff8fa39b32fe79fc927de`.
+The release is an immutable public prerelease, not a downstream deployment.
+
+Edition 2.2 of the [white paper](White-Paper) examines the beta.4 template and
+updates the manuscript, selectable-text PDF, and metadata at their standard
+current-source paths. Edition 2.1 remains available at beta.1; edition 2.0
+remains available at alpha.5. The twelve current SVGs and separate 8K PNG pack
+were published at beta.3 and retain their original provenance. No new image,
+video, Blender project, or duplicate media is bundled for this paper release.
+
+Python 3.11.15 and 3.14.5 each passed 406 tests (six skipped). The 269-file wheel payload gate passed, and isolated installed-wheel first-run, validate, and doctor checks passed on both interpreters. See the [tagged release report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/docs/RELEASE-REPORT.md)
+for exact local test, wheel, and package checks. GitHub Actions remains disabled
+for this repository. These checks qualify only the reviewed template source
+and package on tested hosts; provider login, device state, adopter deployment,
+and owner acceptance require separate evidence.
+
+| Public asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [Edition 2.2 PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.4/SYSTEMX-White-Paper.pdf) | 27,182 | `6008ef999e329f19e0795995ecb7bd02a2915e8c6cf32fa39219447ead87ab12` |
+| [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.4/dotsystemx-1.11.0b4-py3-none-any.whl) | 4,182,214 | `1dd87d3b293f1412a3d8c79dfe2c8ad3e9e3da9f371b6eac7771c1989613c489` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.4/SHA256SUMS) | 298 | `75577069d606096809b5e403a1afcb6d03a55e0fac803685d48cce3627219fbf` |
+
+Published assets were downloaded and matched their release byte counts and
+SHA-256 checksums. The beta.3 8K graphics pack remains available from its
+original release.
 
 ## 1.11.0-beta.3 — Current visual atlas and media consolidation — 2026-10-31
 

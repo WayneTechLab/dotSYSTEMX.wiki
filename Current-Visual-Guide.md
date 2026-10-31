@@ -2,7 +2,7 @@
 
 The current public graphic set has **four system maps, seven detailed agent guides, and one combined atlas**. Each topic has one canonical SVG in the template. The art is illustrative; exact paths, commands and boundaries are selectable vector text with an adjacent [full text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md). The SVG canvas is 7680 × 4320; embedded generated art has its own smaller native resolution.
 
-These images explain the selected beta source. They do not start agents, authenticate providers, grant access, or prove deployment. Use the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/CLI-TOOLS.md) before running commands.
+These images explain the selected beta source. They do not start agents, authenticate providers, grant access, or prove deployment. Use the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/CLI-TOOLS.md) before running commands.
 
 ## Combined overview
 
@@ -70,4 +70,4 @@ Each role guide shows its record location, an example prompt, a CLI help route, 
 
 ## Historical editions
 
-The earlier [four-part alpha.3 posters](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics) and [beta.1 graphic set](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics) remain in immutable release history. They are not embedded as current graphics. The [edition 2.1 white paper](White-Paper) examines beta.1 and retains that research baseline.
+The earlier [four-part alpha.3 posters](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics) and [beta.1 graphic set](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics) remain in immutable release history. They are not embedded as current graphics. The [edition 2.2 white paper](White-Paper) examines beta.4; these illustrations retain their beta.3 art provenance.

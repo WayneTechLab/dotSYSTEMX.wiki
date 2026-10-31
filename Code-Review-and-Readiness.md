@@ -1,6 +1,21 @@
 # Code review and readiness
 
-## Current release review: 1.11.0-beta.3 / media, source and package boundary
+## Current release review: 1.11.0-beta.4 / white paper and source boundary
+
+The [public beta.4 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4)
+pinned direct `main` and the peeled tag to `da8c8050120aee1beebe0a90b7de01bb269b3538` at publication. The
+[tagged release report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/docs/RELEASE-REPORT.md)
+records 406 tests each on Python 3.11.15 and 3.14.5 with six skipped, an exact 269-file wheel payload match, and isolated installed-wheel first-run, validate, and doctor checks on both interpreters. The edition 2.2 [white paper](White-Paper)
+uses the current template as its examined baseline; its published PDF was
+checked against the source metadata and release asset digest. The beta.3 visual
+set remains the current artwork and is linked by its original release tag.
+GitHub Actions remains disabled in this repository.
+
+These checks qualify the reviewed source and paper on tested hosts. Provider
+login, native IDE registration, device security, downstream deployment, and
+owner acceptance require separate evidence.
+
+## Historical release review: 1.11.0-beta.3 / media, source and package boundary
 
 The [public beta.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)
 pins direct `main` and the peeled annotated tag to
@@ -15,15 +30,15 @@ first-run, selected-template validation, and doctor checks. All three published
 release assets matched their downloaded sizes and SHA-256 hashes. GitHub
 Actions remains disabled for this repository.
 
-The current media inventory is twelve SVGs: four system maps, seven agent
+The beta.3 media inventory was twelve SVGs: four system maps, seven agent
 guides, and one combined atlas. The verifier checked exact inventory,
 embedded-art and thumbnail hashes, declared dimensions, SVG safety, text
 bounds, and contrast; the minimum checked text contrast was 10.43:1. The
 separate 8K PNG pack contains twelve 7680 × 4320 exports but does not increase
 the native 1672 × 941 generated-art detail. Historical graphics remain in
 immutable tags and a separately verified owner archive. No film or Blender
-authoring files are distributed in the current source or wheel. The edition
-2.1 white paper still examines the beta.1 research baseline. Read the
+authoring files are distributed in the current source or wheel. At beta.3, the retained edition
+2.1 white paper examined the beta.1 research baseline. Read the
 [release report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/docs/RELEASE-REPORT.md)
 for individual checks and the [current visual guide](Current-Visual-Guide)
 for the twelve panels and text alternatives.

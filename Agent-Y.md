@@ -3,7 +3,7 @@
 [Open Agent Y's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-y).
 
 > **Release status:** Agent Y remains available in the current
-> [1.11.0-beta.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
+> [1.11.0-beta.4 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 

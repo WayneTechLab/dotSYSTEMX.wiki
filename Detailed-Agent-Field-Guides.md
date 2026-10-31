@@ -2,7 +2,7 @@
 
 These are the **single current graphics for each of seven agent roles**. Every SVG combines a generated illustration with exact vector labels for folder location, example prompt, CLI route, process, and boundary. The [current visual guide](Current-Visual-Guide) links the four system maps and combined atlas.
 
-For a selected project root, the examples below use `bash .SYSTEMX/SYSTEMX.sh`; on Windows use the reviewed PowerShell launcher for commands supported by that release. Read the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/CLI-TOOLS.md) for required arguments and platform limits. Text after a vertical bar on a graphic denotes choices, not one pasted command. A role record never starts a worker or grants access.
+For a selected project root, the examples below use `bash .SYSTEMX/SYSTEMX.sh`; on Windows use the reviewed PowerShell launcher for commands supported by that release. Read the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/CLI-TOOLS.md) for required arguments and platform limits. Text after a vertical bar on a graphic denotes choices, not one pasted command. A role record never starts a worker or grants access.
 
 ## Agent 0
 

@@ -7,7 +7,7 @@ useful work without losing the objective or repeatedly reconstructing the past.
 
 For practical instructions, begin with the [user manual](Home),
 [first-time setup](First-Time-Setup), and [daily workflow](Daily-Workflow).
-The current [edition 2.1 white paper](White-Paper) documents the beta record
+The current [edition 2.2 white paper](White-Paper) documents the beta record
 model and evidence limits. Historical edition 2.0 remains a 24-page alpha.4
 baseline with a hypothetical resource example, not measured savings.
 

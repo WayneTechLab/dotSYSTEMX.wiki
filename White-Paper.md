@@ -1,26 +1,43 @@
 # .SYSTEMX white paper
 
-## Edition 2.1 — beta.1 research baseline
+## Edition 2.2 — beta.4 examined baseline
 
 **.SYSTEMX: Portable Project Coordination for AI-Assisted Work** is the
-five-page beta.1 paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
-for Wayne Tech Lab LLC. It documents the `1.11.0-beta.1` record model,
-Agent Beta, Agent1, Agenda, the default-deny Access Matrix, release accounting,
-and measured limits. It does not claim a malware-clean device, operational
-secret consumer, live bot, or measured token savings. The paper remains the latest available edition while the current template has advanced beyond its examined beta.1 baseline. The template's newer
-[stock catalogs](Access-Matrix), [Agent 0 roster](Agent-0-Roster), and
-[provider onboarding](Provider-and-Harness-Onboarding) are documented in the
-current wiki rather than represented as content of the beta.1 paper.
+6-page current paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
+for Wayne Tech Lab LLC. It examines the `1.11.0-beta.4` portable template,
+its project record and agent model, first-run and host toolchain boundaries,
+Agenda and Access Matrix decisions, advisory security checks, release
+accounting, and evidence limits. The paper does not certify a device,
+provider account, downstream application, deployment, or measured token saving.
+Its source version and the public PDF identify one reviewed publication.
 
-[Read the manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
-[Download the edition 2.1 PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·
-[Edition metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json) ·
+[Read the edition 2.2 manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
+[Download the edition 2.2 PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.4/SYSTEMX-White-Paper.pdf) ·
+[Edition metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json) ·
 [Readiness](Code-Review-and-Readiness)
 
-The PDF is `20,669` bytes, SHA-256 `8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`;
-its published download matched these bytes. The direct `main` and peeled tag
-identify source `10946a465f829409d66fba8cf3ca52f51b7207ac`. The manuscript/PDF are release-specific;
-the earlier paper below keeps its own source, figures, and 24-page identity.
+The PDF is `27,182` bytes, SHA-256 `6008ef999e329f19e0795995ecb7bd02a2915e8c6cf32fa39219447ead87ab12`;
+its public release download matched those exact bytes. At publication, direct
+`main` and the peeled tag identified source `da8c8050120aee1beebe0a90b7de01bb269b3538`. Markdown is the selectable text
+alternative to the PDF, which is not tagged PDF/UA. The twelve current
+infographics were published separately at beta.3 and retain their art-source
+provenance in the [visual guide](Current-Visual-Guide).
+
+## Historical edition 2.1 — beta.1 examined baseline
+
+The five-page beta.1 paper was prepared 31 October 2026 and documents the
+then-current record model, Agent Beta, Agent1, Agenda, default-deny Access
+Matrix, release accounting, and evidence limits. It is preserved at its
+immutable source and release; later template features are documented in the
+current manual and edition 2.2.
+
+[Read the edition 2.1 manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
+[Download the edition 2.1 PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·
+[Edition 2.1 metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json)
+
+The edition 2.1 PDF is `20,669` bytes, SHA-256
+`8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`.
+Its reviewed source is `10946a465f829409d66fba8cf3ca52f51b7207ac`.
 
 ## Historical edition 2.0 — alpha.4 examined baseline
 
@@ -80,7 +97,7 @@ or verifier built, deployed, or accepted that application.
 
 ## Four figures explain authority and boundaries
 
-[Open the historical edition 2.0 architecture figure](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png). The edition 2.1 beta graphics are in the [visual guide](Current-Visual-Guide).
+[Open the historical edition 2.0 architecture figure](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png). The current beta.3 graphics, retained through beta.4, are in the [visual guide](Current-Visual-Guide).
 
 | Figure | What it explains | Editable source |
 | --- | --- | --- |

@@ -72,7 +72,7 @@
 
 **5. Project information**
 
-- [White paper: edition 2.1 beta.1 baseline](White-Paper)
+- [White paper: edition 2.2 beta.4 baseline](White-Paper)
 - [Research paper format](Research-Paper-Format)
 - [About and founder's note](About)
 - [Release policy](Release-Policy)

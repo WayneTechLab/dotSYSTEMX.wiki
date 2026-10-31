@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current beta: [1.11.0-beta.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3).** Source `e2475d968392a46b6ab5ecd9272d4d860c47ecac` (direct `main` and peeled tag).
+**Current beta: [1.11.0-beta.4](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4).** Published source `da8c8050120aee1beebe0a90b7de01bb269b3538` (peeled tag; direct `main` at publication).
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -22,7 +22,7 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) ·
 [Provider and harness onboarding](Provider-and-Harness-Onboarding) ·
 [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.1 (beta.1 baseline)](White-Paper) · [Watch The Guided Folder](Guided-Folder)
+[Read white paper edition 2.2 (beta.4 baseline)](White-Paper) · [Watch The Guided Folder](Guided-Folder)
 
 ## Current beta reference
 
@@ -33,7 +33,7 @@ no active decisions, ten `unset` Agenda context definitions, and four
 access-decision rule states. The [Agent 0 roster](Agent-0-Roster) adds a
 read-only CLI/menu/workbook view; [provider and harness onboarding](Provider-and-Harness-Onboarding)
 pairs Agent1 setup status and open-question counts with distinct external Codex, Kiro, Grok,
-Muse, Copilot, SDK, IDE, BOT, and manual coding-CLI lanes. [Four current maps and one combined atlas](Current-Visual-Guide) connect the beta record model; [seven individual agent guides](Detailed-Agent-Field-Guides) show folder locations, prompts, CLI routes, flows, and boundaries. [Edition 2.1](White-Paper) remains a beta.1 research baseline. [Release/deployment counters](Release-and-Deployment-Counters)
+Muse, Copilot, SDK, IDE, BOT, and manual coding-CLI lanes. [Four current maps and one combined atlas](Current-Visual-Guide) connect the beta record model; [seven individual agent guides](Detailed-Agent-Field-Guides) show folder locations, prompts, CLI routes, flows, and boundaries. [Edition 2.2](White-Paper) examines the beta.4 template; earlier editions retain their pinned baselines. [Release/deployment counters](Release-and-Deployment-Counters)
 report observed GitHub records separately. The initial Agent1 service is
 manual stdio and does not install a background daemon. Exact local checks,
 package digests, and public download readbacks are recorded in
@@ -73,7 +73,7 @@ media identity and implementation baseline.
 
 [Download the optional twelve-image 8K PNG pack](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.3/dotsystemx-1.11.0-beta.3-current-graphics-8k.zip). It is a separate release asset; its larger canvas does not add native detail to the generated illustrations.
 
-The **[four current maps](Four-Part-System-Infographic)** cover architecture, task/evidence flow, governance, and first-run/toolchain routing. This atlas combines their essential paths with all seven agent roles. Follow its [full text description](Current-Visual-Guide#combined-overview), then open each map or agent guide at full size. The older four-part posters remain linked from immutable alpha.3 history, without appearing as current artwork.
+The artwork was published with beta.3 and remains the current diagram set in beta.4. The **[four current maps](Four-Part-System-Infographic)** cover architecture, task/evidence flow, governance, and first-run/toolchain routing. This atlas combines their essential paths with all seven agent roles. Follow its [full text description](Current-Visual-Guide#combined-overview), then open each map or agent guide at full size. The older four-part posters remain linked from immutable alpha.3 history, without appearing as current artwork.
 
 Agent 0 coordinates task acceptance with the designated owner. Agent X records events/time, Agent Y carries an
 optional task-selected external CLI/PR handoff, Agent Z applies the fixed review,
@@ -205,7 +205,7 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current code is **1.11.0-beta.3** (Python package `1.11.0b3`). It includes
+The current code is **1.11.0-beta.4** (Python package `1.11.0b4`). It includes
 selected-scope BOT/DOT, Agent1, Agenda, Access Matrix records, a roster and
 provider onboarding view, a manual local session helper, and the twelve current
 SVG graphics. GitHub Actions remains

@@ -34,7 +34,7 @@ built-in agent role.
 | ROLE-019 | `autobot.data` | none | required |
 | ROLE-020 | `autobot.archive` | none | required |
 
-The [current beta.3 stock workbook](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/GLOBAL/ACCESS-MATRIX.xlsx) is part of the tagged source. Its 14,195 public downloaded bytes matched SHA-256 `ef94cdcf73ddcdf37f3927c50b8fdcaf5745e2eb219fddf5ee4bb5de8c6fcb0d`. The five-sheet bytes are unchanged from the [beta.2 workbook release asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.2/ACCESS-MATRIX.xlsx); the [beta.1 asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) preserves the earlier projection.
+The [current beta.4 stock workbook](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.4/.SYSTEMX/GLOBAL/ACCESS-MATRIX.xlsx) is part of the tagged source. Its 14,195 public downloaded bytes matched SHA-256 `ef94cdcf73ddcdf37f3927c50b8fdcaf5745e2eb219fddf5ee4bb5de8c6fcb0d`; these bytes were introduced with beta.3 and remain unchanged in beta.4. The five-sheet bytes are unchanged from the [beta.2 workbook release asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.2/ACCESS-MATRIX.xlsx); the [beta.1 asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) preserves the earlier projection.
 
 ## Beta.2 decision-rule catalog
 

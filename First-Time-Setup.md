@@ -9,7 +9,7 @@ It is a wiki walkthrough; for an exact installation, follow the selected
 release's versioned `.SYSTEMX/START-HERE.md` and `.SYSTEMX/docs/FIRST-RUN.md` if a
 wiki or README summary differs.
 The `1.9.0-alpha.1` tag was withdrawn after a distribution manifest mismatch;
-do not install or select that version. The commands below target `1.11.0-beta.3`.
+do not install or select that version. The commands below target `1.11.0-beta.4`.
 
 The [Agent 0 roster](Agent-0-Roster) shows the selected project's registered
 roles and named BOT/DOT records. The [provider and harness onboarding
@@ -52,7 +52,7 @@ macOS/Linux:
 ```bash
 python3 -m venv "$HOME/.venvs/dotsystemx"
 "$HOME/.venvs/dotsystemx/bin/python" -m pip --log "$HOME/dotsystemx-install.log" install \
-  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.3"
+  "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.4"
 "$HOME/.venvs/dotsystemx/bin/python" -I -B -m systemx --help
 ```
 
@@ -60,7 +60,7 @@ Windows PowerShell:
 
 ```powershell
 py -3 -m venv "$HOME\.venvs\dotsystemx"
-& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.3"
+& "$HOME\.venvs\dotsystemx\Scripts\python.exe" -m pip --log "$HOME\dotsystemx-install.log" install "git+https://github.com/WayneTechLab/dotSYSTEMX.git@v1.11.0-beta.4"
 & "$HOME\.venvs\dotsystemx\Scripts\python.exe" -I -B -m systemx --help
 ```
 
@@ -302,7 +302,7 @@ started and does not install a background service.
 
 ## Optional Tier 2 and local DATA setup
 
-After selecting compatible **1.11.0-beta.3** defaults, preview optional
+After selecting compatible **1.11.0-beta.4** defaults, preview optional
 [AUTOBOT/Agent Alpha setup](AUTOBOT-and-Agent-Alpha) in the intended root or
 child, then explicitly apply it if needed. Alpha activation is separate from
 X/Y/Z `roles-init`. Populate only known project facts and retain existing bytes.

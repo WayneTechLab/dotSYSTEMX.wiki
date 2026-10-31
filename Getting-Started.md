@@ -73,7 +73,7 @@ not usable login or permission. Check authentication and rights in the actual
 external system before a task handoff. Use [Agent 0 roster](Agent-0-Roster)
 for menu option 33 and the workbook tab; [Agent 0 and subagents](Agent-0-and-Subagents)
 for task ownership; [CLI and Tools](CLI-and-Tools) and [Agent Y](Agent-Y) for
-provider setup. The selected release's [installable roster guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/AGENT-0-ROSTER.md)
+provider setup. The selected release's [installable roster guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/AGENT-0-ROSTER.md)
 provides the exact child-scope route and command options.
 
 ## Record project choices

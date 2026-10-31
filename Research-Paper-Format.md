@@ -1,12 +1,23 @@
 # Research paper format
 
-The current edition 2.1 is a five-page, selectable-text beta paper.
-[Current manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md),
+The current edition 2.2 is a 6-page, selectable-text beta paper.
+[Current manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md),
+[metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json),
+[builder](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/build_current_white_paper.py),
+and [published PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.4/SYSTEMX-White-Paper.pdf)
+form one reviewed edition. The public PDF is 27,182 bytes, SHA-256
+`6008ef999e329f19e0795995ecb7bd02a2915e8c6cf32fa39219447ead87ab12`; its download was checked against these exact bytes.
+Markdown is the text alternative. The PDF is selectable and linked, but not
+tagged PDF/UA.
+
+Historical [edition 2.1](White-Paper) is the five-page beta.1 paper:
+[manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md),
 [metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json),
-and [builder](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/build_current_white_paper.py)
-are its versioned sources. The published PDF download is 20,669 bytes, SHA-256
-`8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`; its authenticated readback matched. Edition 2.0's MLA-style format, figures,
-24-page PDF, and builder below are a distinct historical publication.
+and [PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf).
+Its PDF is 20,669 bytes, SHA-256
+`8c281616a492fd9c754aff84d9be7e766af2f47401497a536c857b973299ae79`.
+Edition 2.0's MLA-style format, figures, 24-page PDF, and builder below are a
+distinct historical publication.
 
 ## Historical edition 2.0 format
 
@@ -93,9 +104,10 @@ external links, bounds, metadata, package limits, and evidence scope. Passing a
 local walkthrough does not establish live application acceptance, cloud sync,
 productivity, or production security.
 
-New published editions use new filenames. Keep the latest paper active, retain
-older editions at immutable tags, and freeze PDF/manuscript/figure/metadata
-hashes after review. Rebuilds may change dates, document IDs, fonts, or dependency
+Publish each new edition under a new immutable release tag. The standard
+current-source filenames may repeat across tags; each tag keeps the manuscript,
+PDF, builder, and metadata of its own edition. Keep the latest paper active,
+retain older editions at immutable tags, and freeze exact hashes after review. Rebuilds may change dates, document IDs, fonts, or dependency
 output despite similar appearance. Published PDF paths are reserved; inspect
 archived editions through their explicit source and separate draft output.
 
