@@ -26,9 +26,9 @@ defaults while keeping their own records.
 
 ## ChatGPT + Google Drive
 
-[![ChatGPT + Google Drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
+[![ChatGPT + Google Drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
 
 ### Workflow
 
@@ -74,9 +74,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex + GitHub / main project
 
-[![Codex + GitHub / main project: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
+[![Codex + GitHub / main project: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
 
 ### Workflow
 
@@ -122,9 +122,9 @@ not a built-in integration or third-party endorsement.
 
 ## Dots / Codex Cloud
 
-[![Dots / Codex Cloud: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
+[![Dots / Codex Cloud: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
 
 ### Workflow
 
@@ -170,9 +170,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex / Copilot CLI + local drive
 
-[![Codex / Copilot CLI + local drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
+[![Codex / Copilot CLI + local drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
+[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
 
 ### Workflow
 

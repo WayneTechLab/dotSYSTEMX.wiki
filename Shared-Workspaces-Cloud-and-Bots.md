@@ -1,6 +1,6 @@
 # Shared workspaces, clouds, chats, and bots
 
-![Chats, bots, and subagents return scoped reports to one canonical writer. Verified records are published through the chosen transport and read by the next session.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png)
+![Chats, bots, and subagents return scoped reports to one canonical writer. Verified records are published through the chosen transport and read by the next session.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png)
 
 **Diagram:** Many readers and scoped workers share a verified snapshot; one owner reconciles canonical writes. Transport and access are supplied by the environment.
 

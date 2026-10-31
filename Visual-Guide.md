@@ -166,7 +166,7 @@ is a record scope, never a nested installation. [Tool map](CLI-and-Tools).
 
 ## Shared context, work, time, and review
 
-![A researched brief and Global/Master Plan guide Agent 0. App workers or an optional Agent Y CLI return bounded work for independent project checks. Agent X records time and evidence; Agent Z reviews 100 questions; Agent 0/user accepts or saves a concrete next action.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png)
+![A researched brief and Global/Master Plan guide Agent 0. App workers or an optional Agent Y CLI return bounded work for independent project checks. Agent X records time and evidence; Agent Z reviews 100 questions; Agent 0/user accepts or saves a concrete next action.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.png)
 
 **Text equivalent:** keep the researched objective and constraints in shared
 context; Agent 0 selects and integrates bounded work; the harness supplies actual
@@ -184,7 +184,7 @@ or an automatic endless work loop. [Turn protocol](One-Shot-Project-Guide#6-keep
 
 ## From a researched brief to delivery
 
-![Six waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, and authorized delivery. Agent X records time/evidence; Agent 0 maintains canonical state.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png)
+![Six waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, and authorized delivery. Agent X records time/evidence; Agent 0 maintains canonical state.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png)
 
 **Text equivalent:** this earlier illustration labels six delivery segments as
 “waves”: research the brief, verify foundations/contracts, perform independent
@@ -204,7 +204,7 @@ research and execution prompts, acceptance gates, and alternative project types.
 
 ## Multiple chats and bots, one record authority
 
-![Chats, bots, optional Agent Y CLI, VMs, and subagents return scoped results to Agent 0. One selected record authority holds context, tasks, X events, Y handoffs, and Z reviews; authorized transport and readback supply the next snapshot.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png)
+![Chats, bots, optional Agent Y CLI, VMs, and subagents return scoped results to Agent 0. One selected record authority holds context, tasks, X events, Y handoffs, and Z reviews; authorized transport and readback supply the next snapshot.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png)
 
 **Text equivalent:** several readers/workers can use a selected snapshot. One
 owner reconciles accepted changes to each canonical record scope. Git, Drive,
@@ -305,9 +305,9 @@ alpha.5; the four-page raster field guide retains media edition alpha.3.
 | Diagram | Source / explanation | Export |
 | --- | --- | --- |
 | Current four-part system field guide | [Four pages, accessible detail and provenance](Four-Part-System-Infographic) | [Overview](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Agent coordination](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [AUTOBOT panel](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [DATA/projects](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) |
-| Shared-context coordination, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-coordination.png) |
-| Project waves, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png) |
-| Shared workspace, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-shared-workspace.png) |
+| Shared-context coordination, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.png) |
+| Project waves, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png) |
+| Shared workspace, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png) |
 
 Text equivalents and alt text accompany the diagrams. Color is not the sole
 indicator of meaning. Mermaid source also remains readable when a viewer cannot

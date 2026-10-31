@@ -1,6 +1,6 @@
 # From one research brief to a completed project
 
-![Six project waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, then authorized delivery. Agent 0 coordinates and Agent X records time and evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-project-waves.png)
+![Six project waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, then authorized delivery. Agent 0 coordinates and Agent X records time and evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png)
 
 **Diagram:** Each wave has an acceptance gate. Parallel work follows accepted shared contracts; delivery needs actual target evidence.
 

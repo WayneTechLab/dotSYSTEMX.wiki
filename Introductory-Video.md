@@ -8,7 +8,7 @@ its earlier film edition, chapter links, and historical feature baseline.
 to `.SYSTEMX`: portable project memory, explicit agent responsibilities, and
 reviewed progress across sessions.
 
-[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/main/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
+[![.SYSTEMX introduction poster: portable context, durable progress, and an animated project core.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-intro-poster-4k.jpg)](https://youtu.be/-EM-T6uNQAs)
 
 [Watch on YouTube](https://youtu.be/-EM-T6uNQAs) ·
 [Download the original Full HD MP4](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-intro-v1.0/SYSTEMX-Introduction-v1.0.mp4) ·
