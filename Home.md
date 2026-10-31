@@ -11,7 +11,7 @@ coordination and operational details follow them.
 > Pin reviewed defaults, retain recoverable backups, and validate them in your
 > project. See [Release policy](Release-Policy) and [Versions and changelog](Versions-and-Changelog).
 
-**Current beta: [1.11.0-beta.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2).** Source `6da4fe2d67b68057b6a15756068e6188d1849767` (direct `main` and peeled tag).
+**Current beta: [1.11.0-beta.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3).** Source `e2475d968392a46b6ab5ecd9272d4d860c47ecac` (direct `main` and peeled tag).
 Use its exact versioned instructions for an installation; the wiki is a
 changeable manual.
 The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
@@ -22,7 +22,7 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) ·
 [Provider and harness onboarding](Provider-and-Harness-Onboarding) ·
 [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read current white paper edition 2.1](White-Paper) · [Watch The Guided Folder](Guided-Folder)
+[Read white paper edition 2.1 (beta.1 baseline)](White-Paper) · [Watch The Guided Folder](Guided-Folder)
 
 ## Current beta reference
 
@@ -33,21 +33,16 @@ no active decisions, ten `unset` Agenda context definitions, and four
 access-decision rule states. The [Agent 0 roster](Agent-0-Roster) adds a
 read-only CLI/menu/workbook view; [provider and harness onboarding](Provider-and-Harness-Onboarding)
 pairs Agent1 setup status and open-question counts with distinct external Codex, Kiro, Grok,
-Muse, Copilot, SDK, IDE, BOT, and manual coding-CLI lanes. [Four new guides and seven agent cards](Current-Visual-Guide)
-show the beta.1 roles. The [seven detailed agent infographics](Detailed-Agent-Field-Guides)
-add folder locations, example prompts, CLI families, flows, and boundaries.
-[Edition 2.1](White-Paper) remains the beta.1 paper; the wiki covers beta.2
-additions. [Release/deployment counters](Release-and-Deployment-Counters)
+Muse, Copilot, SDK, IDE, BOT, and manual coding-CLI lanes. [Four current maps and one combined atlas](Current-Visual-Guide) connect the beta record model; [seven individual agent guides](Detailed-Agent-Field-Guides) show folder locations, prompts, CLI routes, flows, and boundaries. [Edition 2.1](White-Paper) remains a beta.1 research baseline. [Release/deployment counters](Release-and-Deployment-Counters)
 report observed GitHub records separately. The initial Agent1 service is
-manual stdio and does not install a background daemon. On macOS, Python 3.14
-and 3.11 each ran 406 tests, with six skipped and zero failures. The three
-release assets were downloaded and matched their published byte counts and
-SHA-256 digests; the tagged source ZIP was checked separately.
-GitHub Actions remains disabled in this repository.
+manual stdio and does not install a background daemon. Exact local checks,
+package digests, and public download readbacks are recorded in
+[Versions and changelog](Versions-and-Changelog). GitHub Actions remains
+disabled in this repository.
 
 ## The Guided Folder: watch the project take shape
 
-[![The Guided Folder: the .SYSTEMX folder, a garden task, and four system maps.](https://i.ytimg.com/vi/77ZUBxEciXk/maxresdefault.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk)
+[Watch The Guided Folder on YouTube](https://www.youtube.com/watch?v=77ZUBxEciXk).
 
 [Watch the eight-minute 4K walkthrough](https://www.youtube.com/watch?v=77ZUBxEciXk) ·
 [Guide, captions, and all 13 chapters](Guided-Folder) ·
@@ -59,7 +54,7 @@ The four original system maps explain the goal, plan, canonical tasks, Agent
 `.SYSTEMXP` scopes. English SDH captions accompany synthetic narration.
 The film describes implemented alpha.6 behavior; its garden and agent diagrams
 are educational illustrations, rather than a deployed app or recorded provider run.
-The preview is a YouTube-derived image; use the player for native 4K playback.
+Use the YouTube player for native 4K playback; this page does not embed its older thumbnail.
 
 <a id="start-with-a-folder-the-4k-story"></a>
 <a id="watch-the-introduction"></a>
@@ -70,20 +65,17 @@ Earlier films remain available: [1:50 introduction](Introductory-Video),
 [9:55 Start with a Folder story](Start-with-a-Folder). Each retains its original
 media identity and implementation baseline.
 
-## Historical four-part system at a glance
+## Current system atlas
 
-[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+![Current .SYSTEMX atlas joining four system maps and seven agent roles around one canonical task ledger](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-atlas.svg)
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+[Open the full-size atlas](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-atlas.svg) · [Read the complete text description](Current-Visual-Guide#combined-overview)
 
-The historical **[four-part 4K field guide](Four-Part-System-Infographic)** starts with one
-complete overview, then gives three detailed pages for Agent 0/X/Y/Z and CLI
-coordination, AGENTA with all ten AUTOBOTS, and DATA with named `.SYSTEMXP`
-projects. The refreshed artwork now includes ROOT internal rules/planning and
-SYSTEMX/harness/optional-bot TODO observations and reconciliation. Each page has a separate full-size download and accessible text.
-The panel connects shared context, plan, tasks, evidence, tools, and scoped memory.
+[Download the optional twelve-image 8K PNG pack](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.3/dotsystemx-1.11.0-beta.3-current-graphics-8k.zip). It is a separate release asset; its larger canvas does not add native detail to the generated illustrations.
 
-Agent 0 retains task acceptance. Agent X records events/time, Agent Y carries an
+The **[four current maps](Four-Part-System-Infographic)** cover architecture, task/evidence flow, governance, and first-run/toolchain routing. This atlas combines their essential paths with all seven agent roles. Follow its [full text description](Current-Visual-Guide#combined-overview), then open each map or agent guide at full size. The older four-part posters remain linked from immutable alpha.3 history, without appearing as current artwork.
+
+Agent 0 coordinates task acceptance with the designated owner. Agent X records events/time, Agent Y carries an
 optional task-selected external CLI/PR handoff, Agent Z applies the fixed review,
 and **Agent Alpha / AGENTA** routes selected detail from Design, Soul, Memory,
 Rules, Research, Brand, Media, Tokens, Data, and Archive. These reference roles
@@ -95,10 +87,7 @@ explains the eight payload folders, exact tracked scaffolds, sampled Git-ignore
 audit, and privacy limits. Root and named child panels/data stay separate.
 Use [CLI and Tools](CLI-and-Tools) to select the command, defaults, and scope.
 
-[Four environment cards](Use-Case-Infographics) cover ChatGPT + Drive,
-Codex + GitHub, Dots / Codex Cloud, and a local CLI. Their earlier artwork retains
-its stated baseline; the refreshed four-part field guide includes ROOT together
-with the Tier 2 panel and existing agent/tooling boundaries.
+[Four historical environment workflows](Use-Case-Infographics) cover ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, and a local CLI. Their alpha.7 cards are archive links; the [current onboarding map](Current-Visual-Guide#map-4) shows the present host/toolchain boundary.
 
 ## 1. Understand the working model
 
@@ -216,10 +205,10 @@ Read [About .SYSTEMX and the founder's note](About) for the origin of DOT SYSTEM
 its connection to the larger Firebase/Google Cloud template, and its long-term
 goal. [Contributing](Contributing) explains how to improve this public standard.
 
-The current beta template is **1.11.0-beta.2** (Python package
-`1.11.0b2`). It includes selected-scope BOT/DOT, Agent1, Agenda, Access
-Matrix records, a roster and provider onboarding view, and a manual local session
-helper. GitHub Actions remains
+The current code is **1.11.0-beta.3** (Python package `1.11.0b3`). It includes
+selected-scope BOT/DOT, Agent1, Agenda, Access Matrix records, a roster and
+provider onboarding view, a manual local session helper, and the twelve current
+SVG graphics. GitHub Actions remains
 disabled for this repository; maintainers retain local validation evidence.
 Published source and package receipts are recorded in
 [Versions and changelog](Versions-and-Changelog); deployment and adopter
@@ -241,13 +230,13 @@ evaluation. It examines the alpha.4 implementation, was published with alpha.5,
 and labels its input-token model hypothetical, without claiming measured savings.
 The introduction retains its alpha.5 feature reference and separate media edition
 1.0. Application SDKs/business integrations remain host-owned; reusable template
-records stay generic. The ROOT-aware four-page artwork keeps its
-**1.11.0-alpha.3 media edition** and exact bytes.
+records stay generic. The historical ROOT-aware four-page artwork keeps its
+**1.11.0-alpha.3 media edition** and exact bytes in that tag.
 `WORK/TASKS.json` retains canonical status and acceptance. ROOT initializes
 independently in outer and selected child scopes, compares retained snapshots,
 and starts no provider or synchronization service.
 
-The historical [four-page 4K field guide](Four-Part-System-Infographic) depicts
+The historical [four-page 4K field guide](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics) depicts
 ROOT, `SX-RULES.md`, `SX-MILESTONE.md`, and observed task-list reconciliation
 alongside the existing agents, AUTOBOTS, DATA, and named projects. The
 [ROOT manual](ROOT-Planning-and-Task-Delta) supplies current Mermaid diagrams

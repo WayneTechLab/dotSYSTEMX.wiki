@@ -34,7 +34,7 @@ built-in agent role.
 | ROLE-019 | `autobot.data` | none | required |
 | ROLE-020 | `autobot.archive` | none | required |
 
-The [beta.1 Access Matrix workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) preserves its original stock review projection. The [beta.2 workbook](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.2/ACCESS-MATRIX.xlsx) adds fixed catalog and Agent 0 roster tabs; its 14,195 downloaded bytes matched SHA-256 `ef94cdcf73ddcdf37f3927c50b8fdcaf5745e2eb219fddf5ee4bb5de8c6fcb0d`.
+The [current beta.3 stock workbook](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/GLOBAL/ACCESS-MATRIX.xlsx) is part of the tagged source. Its 14,195 public downloaded bytes matched SHA-256 `ef94cdcf73ddcdf37f3927c50b8fdcaf5745e2eb219fddf5ee4bb5de8c6fcb0d`. The five-sheet bytes are unchanged from the [beta.2 workbook release asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.2/ACCESS-MATRIX.xlsx); the [beta.1 asset](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/ACCESS-MATRIX.xlsx) preserves the earlier projection.
 
 ## Beta.2 decision-rule catalog
 
@@ -58,7 +58,7 @@ bash .SYSTEMX/SYSTEMX.sh agenda status
 bash .SYSTEMX/SYSTEMX.sh agenda table --format csv
 ```
 
-The checked-in beta.2 stock workbook has five sheets: Access decisions
+The checked-in stock workbook has five sheets: Access decisions
 (including the 20 default-deny role rows), Agenda options, Settings catalog,
 Decision rules, and Agent 0 roster. A generated selected-scope workbook has
 six formula-free sheets: role
@@ -87,10 +87,10 @@ the actual account and controls at action time. [Agent Beta, Agent1, and
 Agenda](Agent-Beta-Agent1-and-Agenda) explains role records and the security
 boundary. The [beta.1 source role catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
 and [beta.1 operator setup](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/Setup/README.md)
-retain their historical schema and commands. The beta.2 tagged
-[Agenda settings](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/AUTOBOT/AGENDA-SETTINGS.json),
-[Access Decision Rules](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/GLOBAL/ACCESS-DECISION-RULES.json),
-and [Access Matrix](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
+retain their historical schema and commands. The beta.3 tagged
+[Agenda settings](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/AUTOBOT/AGENDA-SETTINGS.json),
+[Access Decision Rules](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/GLOBAL/ACCESS-DECISION-RULES.json),
+and [Access Matrix](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/GLOBAL/ACCESS-MATRIX.json)
 are the current stock records.
 
 

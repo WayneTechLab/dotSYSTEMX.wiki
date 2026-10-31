@@ -1,6 +1,38 @@
 # Code review and readiness
 
-## Current release review: 1.11.0-beta.2 / onboarding and access boundary
+## Current release review: 1.11.0-beta.3 / media, source and package boundary
+
+The [public beta.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)
+pins direct `main` and the peeled annotated tag to
+`e2475d968392a46b6ab5ecd9272d4d860c47ecac`. The tagged source ZIP is
+5,029,999 bytes, SHA-256
+`078ffd03b4d32dd8ae1657daf7d35b7357efecd99ae06e6e4cb615751daec642`.
+The distribution manifest covers 269 portable files and 155 Markdown
+documents. Python 3.14.5 and 3.11.15 each ran 406 macOS tests with six
+skipped and no failures. The clean wheel passed a complete source/manifest
+payload comparison; isolated installations on both interpreters passed
+first-run, selected-template validation, and doctor checks. All three published
+release assets matched their downloaded sizes and SHA-256 hashes. GitHub
+Actions remains disabled for this repository.
+
+The current media inventory is twelve SVGs: four system maps, seven agent
+guides, and one combined atlas. The verifier checked exact inventory,
+embedded-art and thumbnail hashes, declared dimensions, SVG safety, text
+bounds, and contrast; the minimum checked text contrast was 10.43:1. The
+separate 8K PNG pack contains twelve 7680 × 4320 exports but does not increase
+the native 1672 × 941 generated-art detail. Historical graphics remain in
+immutable tags and a separately verified owner archive. No film or Blender
+authoring files are distributed in the current source or wheel. The edition
+2.1 white paper still examines the beta.1 research baseline. Read the
+[release report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/docs/RELEASE-REPORT.md)
+for individual checks and the [current visual guide](Current-Visual-Guide)
+for the twelve panels and text alternatives.
+
+These checks qualify this source and package on the tested hosts. Provider
+login, native IDE or MCP/ACP registration, device security, downstream
+deployment, and owner acceptance require separate evidence.
+
+## Historical release review: 1.11.0-beta.2 / onboarding and access boundary
 
 The [immutable beta.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)
 pins direct `main` and peeled tag to `6da4fe2d67b68057b6a15756068e6188d1849767`.
@@ -43,9 +75,9 @@ handles names, not secret values; a hidden-input GitHub Actions secret write
 requires explicit target and account review. The optional session is manual
 read-only stdio. See [feature and access guide](Agent-Beta-Agent1-and-Agenda).
 
-Evidence must identify the same released revision throughout the local suite,
-distribution manifest, portable ZIP/wheel, current paper, visuals, and
-public download readback. Current receipt slots:
+For that beta.1 review, evidence had to identify the same released revision
+throughout the local suite, distribution manifest, portable ZIP/wheel,
+beta.1 paper, visuals, and public download readback. Its receipt slots were:
 
 - Main/tag object/peeled commit: direct `main` and peeled tag `10946a465f829409d66fba8cf3ca52f51b7207ac`; tag object `28afe0a4cb4052cd7c9e6551f223c1d367325f1d`.
 - Local full-suite count and package/lifecycle result: macOS 27.2 Python 3.14.5 and resolved 3.11.15: each 373 tests, 367 passed, 6 skipped; release check 272 distributed files / 156 Markdown; wheel exact payload match.
@@ -290,9 +322,9 @@ validation. Its selected new 228-file defaults cache omits the bundle and test
 module, while **36 checked outer files** retain their exact bytes: 31 retired
 reference files, including owner/custom content, plus five canonical/payload
 files. All **259 files in the older cached snapshot** also remain unchanged.
-Every current media file matches the alpha.3 image/document bytes.
+Every media file current in that alpha.4 release matched the alpha.3 image/document bytes.
 
-The current four-page graphic bytes retain **1.11.0-alpha.3 media edition** and
+The then-current four-page graphic bytes retain **1.11.0-alpha.3 media edition** and
 **alpha.2 feature baseline**. Historical release counts/checksums remain below
 with generic descriptions of removed host-integration history. Additive updates
 preserve existing adopted local files; removal from the public template is not

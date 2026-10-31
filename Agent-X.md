@@ -1,5 +1,7 @@
 # Agent X: events, time, and schedule tracking
 
+[Open Agent X's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-x).
+
 Agent X is the standard **event-time** role (`agent.x`). It connects observed
 human, agent, bot, and automation activity to the selected project's work without
 becoming another task coordinator. Agent 0 still routes work and accepts results.

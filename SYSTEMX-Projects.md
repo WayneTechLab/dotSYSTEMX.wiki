@@ -5,10 +5,9 @@ each selected scope's ROOT planning/rules and canonical task/external item
 observations. A child's task IDs and mirror bindings remain local; shared tools
 do not synchronize parent, child, and sibling TODOs.
 
-[Page 4 of the four-part 4K field guide](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
-illustrates one outer installation and named Project-A/Project-B `.SYSTEMXP`
-scopes, with independent optional AUTOBOT and DATA records. The
-[overview page](Four-Part-System-Infographic#page-1--full-system-overview) connects
+[Map 1 of the current four-map guide](Four-Part-System-Infographic#map-1)
+illustrates one outer installation and a named `.SYSTEMXP` child with independent project records. The
+[architecture map](Four-Part-System-Infographic#map-1) connects
 those scopes to Agent 0/X/Y/Z and Agent Alpha.
 
 Use **`.SYSTEMX/Projects/Project-A/.SYSTEMXP`** to track multiple projects,

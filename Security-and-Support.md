@@ -4,7 +4,7 @@
 > Pin a reviewed release, keep recoverable backups, and validate it in your project.
 > Template checks do not certify production readiness. See [release policy](Release-Policy).
 
-**Current beta: [1.11.0-beta.2](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
+**Current beta: [1.11.0-beta.3](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)** · [Alpha1 branch](https://github.com/WayneTechLab/dotSYSTEMX/tree/Alpha1)
 
 Start with [first-time setup](First-Time-Setup),
 [release policy](https://github.com/WayneTechLab/dotSYSTEMX/wiki/Release-Policy),

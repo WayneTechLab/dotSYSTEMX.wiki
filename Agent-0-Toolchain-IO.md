@@ -7,8 +7,8 @@ acceptance. These routes expose saved pointers and advisory status; they do
 not create a worker, authenticate a provider, grant access, run a coding CLI,
 or sync a cloud Bot.
 
-The tagged [toolchain I/O protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/TOOLCHAIN-IO.md)
-and [service implementation](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/scripts/session_service.py)
+The tagged [toolchain I/O protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/TOOLCHAIN-IO.md)
+and [service implementation](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/scripts/session_service.py)
 define this beta.2 route.
 
 ## Direct CLI and structured output
@@ -81,8 +81,8 @@ device acceptance. Results can contain the selected local path, project
 names, and task metadata; review them before forwarding a packet to an
 external model or another account.
 
-The [versioned service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/Setup/SERVICE.md)
-and [versioned toolchain guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/TOOLCHAIN-IO.md)
+The [versioned service protocol](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/Setup/SERVICE.md)
+and [versioned toolchain guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/TOOLCHAIN-IO.md)
 are the release authorities for invocation and limits. The
 [Agent 0 roster](Agent-0-Roster) and [provider onboarding](Provider-and-Harness-Onboarding)
 explain the values and external access boundary.

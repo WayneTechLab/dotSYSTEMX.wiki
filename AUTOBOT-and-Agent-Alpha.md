@@ -1,5 +1,7 @@
 # AUTOBOT and Agent Alpha
 
+[Open Agent Alpha's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-alpha).
+
 Beta Agenda is Agent Alpha's optional selected-scope settings table. The
 stock `AUTOBOT/AGENDA-SETTINGS.json` catalog defines ten context choices, one
 for each fixed AUTOBOT reference. Each starts `unset`, so nothing is included
@@ -10,8 +12,8 @@ changing selected state. See [Agent Beta, Agent1, and Agenda](Agent-Beta-Agent1-
 and [Access Matrix](Access-Matrix) for the separate JSON/XLSX access records
 and decision rules.
 
-[Page 3 of the refreshed four-part 4K field guide](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots)
-shows AGENTA and all ten exact specialist files. [Page 1](Four-Part-System-Infographic#page-1--full-system-overview)
+[Map 3 of the current four-map guide](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots)
+shows Agent Alpha, Agenda and the ten reference functions. [Map 1](Four-Part-System-Infographic#page-1--full-system-overview)
 places the panel beside Agent 0/X/Y/Z, tools, DATA and named children. The command
 and authority rules below remain the detailed contract.
 

@@ -9,7 +9,7 @@ walkthrough** of the implemented `.SYSTEMX` alpha.6 format. Eighteen animated
 Blender scenes explain the records, agent responsibilities, tools, task-list
 observations, scoped projects, preservation, and evidence boundaries.
 
-[![.SYSTEMX advanced walkthrough poster: the coordination layer, Agent 0/X/Y/Z/Alpha, ROOT, project memory, and scoped records.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg)](https://www.youtube.com/watch?v=pLQu1JAZfRU)
+[Watch the historical advanced walkthrough](https://www.youtube.com/watch?v=pLQu1JAZfRU) · [Open its archived poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-advanced-v2.0/SYSTEMX-Advanced-Walkthrough-v2.0-poster-4K.jpg).
 
 [Watch on YouTube](https://www.youtube.com/watch?v=pLQu1JAZfRU) · [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab)
 
@@ -44,7 +44,7 @@ history remain unchanged.
 | 3. Selected reference detail | Agent Alpha and ten AUTOBOT functions; owner-managed DATA with explicit access boundaries | [AUTOBOT](AUTOBOT-and-Agent-Alpha), [DATA](Local-DATA-Storage), [Access Matrix](Access-Matrix) |
 | 4. Projects, tools, and measurement | Independent `.SYSTEMXP` scopes, setup profiles, input-context accounting, preserved updates, and a real local fixture | [SYSTEMX PROJECTS](SYSTEMX-Projects), [CLI and Tools](CLI-and-Tools), [installation](Installation-and-Updates), [tokens and cost](Tokens-Cost-and-Time) |
 
-The [four-part 4K field guide](Four-Part-System-Infographic) supplies the static
+The [archived alpha.3 four-part 4K field guide](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics) supplies the static
 reference layouts. Its alpha.3 media identity is separate from this film edition.
 
 ## Read the demonstrations correctly

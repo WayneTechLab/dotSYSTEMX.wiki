@@ -1,156 +1,121 @@
 # Detailed agent field guides
 
-These seven detailed sheets complement the [four current guides and seven
-concise role cards](Current-Visual-Guide). Each SVG is a stock beta source
-asset; the matching 8K JPEG is a separate GitHub release download. All seven 8K JPEG release assets matched their recorded byte sizes and
-SHA-256 values on authenticated download; see [release checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SHA256SUMS.txt). The original four 4K field-guide JPEGs
-retain their alpha.3 identity.
+These are the **single current graphics for each of seven agent roles**. Every SVG combines a generated illustration with exact vector labels for folder location, example prompt, CLI route, process, and boundary. The [current visual guide](Current-Visual-Guide) links the four system maps and combined atlas.
 
-| Agent | Stock SVG | Separate 8K JPEG |
-| --- | --- | --- |
-| Agent 0 | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-0-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-0-detail-8k.jpg) |
-| Agent X | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-x-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-x-detail-8k.jpg) |
-| Agent Y | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-y-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-y-detail-8k.jpg) |
-| Agent Z | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-z-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-z-detail-8k.jpg) |
-| Agent Alpha | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-alpha-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-alpha-detail-8k.jpg) |
-| Agent Beta | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-beta-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-beta-detail-8k.jpg) |
-| Agent1 | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-1-detail.svg) | [JPEG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/systemx-agent-1-detail-8k.jpg) |
+For a selected project root, the examples below use `bash .SYSTEMX/SYSTEMX.sh`; on Windows use the reviewed PowerShell launcher for commands supported by that release. Read the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/CLI-TOOLS.md) for required arguments and platform limits. Text after a vertical bar on a graphic denotes choices, not one pasted command. A role record never starts a worker or grants access.
 
-These seven diagrams provide readable folder, prompt, CLI, process, and boundary text for
-the second .SYSTEMX infographic set. Each SVG has a 7680 × 4320 canvas with exact vector
-labels. The generated artwork has fewer native pixels; the canvas size does not create
-native 8K illustration detail. The record locations below are relative to an adopted project root.
+## Agent 0
 
-From the project root on macOS/Linux, run `bash .SYSTEMX/SYSTEMX.sh ROLE --help`.
-On Windows, run `pwsh -File .SYSTEMX/SYSTEMX.ps1 ROLE --help`. The installed
-`systemx` package entry point does not expose these agent commands. In each SVG
-panel, the first line is a copyable help command; `|` separates alternative
-subcommands and is **not** a shell operator to paste. Replace `--help` with one
-chosen subcommand and its required arguments. Preview first; `--apply` is explicit
-where supported.
-This repository has GitHub Actions disabled and includes no workflow.
+![Agent 0 guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-0.svg)
 
-## AGENT 0
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-0.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-0-detail.svg) — Project coordination and owner acceptance.
-
-**Record location:** `.SYSTEMX/AGENTS/agent.0/`; `.SYSTEMX/ROOT/`.
+**Record location:** `.SYSTEMX/AGENTS/agent.0/` and `.SYSTEMX/ROOT/`
 
 **Example prompt:** “Plan this task, assign one owner, collect evidence, then ask me to review acceptance.”
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh root --help`.
-
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh root --help`; `Choose: init | status | packet | request`; `node | bind | observe | delta | card`; `Tasks: task-add | task-set`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh root roster`
 
 **Process:** Select scope → Add task → Route work → Review evidence → Owner accepts.
 
-**Boundary:** Agent 0 owns canonical task coordination and integration. A task is accepted only by the designated owner; a card is evidence, not permission.
+**Boundary:** Agent 0 coordinates canonical tasks; the designated owner accepts. A roster row is not authentication or permission.
 
-## AGENT X
+## Agent X
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-x-detail.svg) — Event history, timing, and due-item records.
+![Agent X guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-x.svg)
 
-**Record location:** `.SYSTEMX/AGENTS/agent.x/`.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-x.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Example prompt:** “Record this observed check and its time. Show what is due, then close the record when reviewed.”
+**Record location:** `.SYSTEMX/AGENTS/agent.x/` and selected `EVENTS/` records
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-x --help`.
+**Example prompt:** “Record this observed check and its time. Show what is due.”
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-x --help`; `Choose: event | list | schedule | due`; `close | validate`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh agent-x --help`
 
 **Process:** Observe → Record event → Inspect due → Close record → Agent 0 reviews.
 
-**Boundary:** Agent X records history and due status; it does not run a scheduler. A due item does not send a notification or perform an external action.
+**Boundary:** Agent X records events and due items; it does not execute a schedule or send notifications.
 
-## AGENT Y
+## Agent Y
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-y-detail.svg) — Bounded CLI work and pull-request handoff.
+![Agent Y guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-y.svg)
 
-**Record location:** `.SYSTEMX/AGENTS/agent.y/`.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-y.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Example prompt:** “Prepare one assigned task for an installed CLI. Return branch or PR evidence for review; do not merge.”
+**Record location:** `.SYSTEMX/AGENTS/agent.y/`
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-y --help`.
+**Example prompt:** “Prepare one assigned task for an installed CLI. Return branch or PR evidence; do not merge.”
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-y --help`; `Choose: providers | prepare | list | run`; `show | validate | pr-ready | recover`; `abandon | pr-cleanup | pr-close`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh agent-y --help`
 
-**Process:** Assign task → Prepare lane → Run bounded → PR handoff → Recover / clean.
+**Process:** Assign task → Select provider → Prepare lane → Run bounded → Review handoff.
 
-**Boundary:** Agent Y uses host permissions and a selected installed CLI. A PR handoff grants no merge authority or canonical task acceptance.
+**Boundary:** Agent Y uses host permissions. A branch or draft PR does not grant merge or task-acceptance authority.
 
-Native Windows `agent-y run --apply` is disabled in this beta pending
-process-termination verification.
+## Agent Z
 
-## AGENT Z
+![Agent Z guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-z.svg)
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-z-detail.svg) — Fixed, versioned evidence review.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-z.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Record location:** `.SYSTEMX/AGENTS/agent.z/`.
+**Record location:** `.SYSTEMX/AGENTS/agent.z/` and selected `REVIEWS/` records
 
-**Example prompt:** “Review this evidence against the fixed policy. Score only supported answers and show the delta.”
+**Example prompt:** “Review this evidence against the fixed policy. Show unsupported answers and the delta.”
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-z --help`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh agent-z --help`
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-z --help`; `Choose: policy | prepare | score`; `compare | validate`.
+**Process:** Receive evidence → Prepare → Score policy → Compare delta → Advise owner.
 
-**Process:** Evidence packet → Prepare → Score policy → Compare delta → Advise owner.
+**Boundary:** The fixed 100-question scorecard is advisory evidence, not certification or task acceptance.
 
-**Boundary:** Agent Z asks 100 fixed questions across 10 categories. A scorecard is advisory evidence; it does not accept a task.
+## Agent Alpha
 
-## AGENT ALPHA
+![Agent Alpha guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-alpha.svg)
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-alpha-detail.svg) — AUTOBOT references and optional Agenda settings.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-alpha.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Record location:** `.SYSTEMX/AGENTS/agent.a/`; `.SYSTEMX/AUTOBOT/`.
+**Record location:** `.SYSTEMX/AGENTS/agent.a/` and `.SYSTEMX/AUTOBOT/`
 
-**Example prompt:** “Find the relevant AUTOBOT reference for this task. Keep Agenda empty unless I choose a setting.”
+**Example prompt:** “Find only the relevant reference for this task; leave Agenda unset until I choose.”
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-a --help`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh autobot --help` and `agenda --help`
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-a --help`; `Choose: init | list | context | request`; `complete | status`; `bash .SYSTEMX/SYSTEMX.sh agenda --help`.
+**Process:** Select reference → Request context → Reuse result → Inspect Agenda → Share status.
 
-**Process:** Select reference → Request context → Complete → Agenda optional → Share status.
+**Boundary:** Ten reference functions do not create extra workers or a scheduler; Agenda choices start unset.
 
-**Boundary:** Agent Alpha routes up to ten bounded reference functions. Agenda defaults to empty; no worker or scheduler starts automatically.
+## Agent Beta
 
-## AGENT BETA
+![Agent Beta guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-beta.svg)
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-beta-detail.svg) — Named BOT and DOT workspace records.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-beta.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Record location:** `.SYSTEMX/AGENTB/`; `.SYSTEMX/AGENTB/.SYSTEMXB-BOT_NAME/`.
+**Record location:** `.SYSTEMX/AGENTB/.SYSTEMXB-BOT_NAME/` after explicit setup
 
-**Example prompt:** “Set up a named workspace for Atlas. Link only reviewed access intent to one task.”
+**Example prompt:** “Set up one named BOT/DOT record and link reviewed intent to one task.”
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-beta --help`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh agent-beta --help`
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-beta --help`; `Choose: setup | bot-add | access-link`; `assign | status | validate`.
+**Process:** Set up → Name workspace → Review identity → Link task → Agent 0 reviews.
 
-**Process:** Set up → Add named bot → Review link → Assign task → Validate → Agent 0 reviews.
+**Boundary:** The folder remains offline; it does not log in, start a provider, or grant access.
 
-**Boundary:** The named folder records scope and task references only. It does not log in, launch a provider, or grant OS or API access.
+## Agent1
 
-## AGENT 1
+![Agent1 guide showing folder location, example prompt, CLI, process and boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-1.svg)
 
-[Open the detailed SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics/systemx-agent-1-detail.svg) — Advisory security and access assessment.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-1.svg) · [Versioned text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md)
 
-**Record location:** `.SYSTEMX/SECURITY/AGENT1/`; `.SYSTEMX/AGENTS/agent.1/`.
+**Record location:** `.SYSTEMX/SECURITY/AGENT1/` and `.SYSTEMX/AGENTS/agent.1/`
 
-**Example prompt:** “Review security evidence and inventory .env names only. Suggest rotations; do not print credential values.”
+**Example prompt:** “Review security evidence and .env names only; never print credential values.”
 
-**CLI help:** `bash .SYSTEMX/SYSTEMX.sh agent-1 --help`.
+**CLI route:** `bash .SYSTEMX/SYSTEMX.sh agent-1 --help`
 
-**Command panel:** `bash .SYSTEMX/SYSTEMX.sh agent-1 --help`; `Choose: setup | questions | check | review`; `status | env-inventory | env-sanitize`; `env-migrate`.
+**Process:** Select scope → Answer questions → Check signals → Preview migration → Advise owner.
 
-**Process:** Set up → Ask 400 → Check → Review → Preview env → Advise owner.
+**Boundary:** Twenty categories × twenty questions and ten event buckets are advisory; no device-clean guarantee.
 
-**Boundary:** Twenty categories and ten event buckets yield advisory findings. Actions is disabled here. No device-clean claim or live secret write is made.
+## Earlier media
 
-On native Windows, metadata first setup, status, questions, and
-warning-only filename checks remain available. Dotenv inventory,
-sanitize, and migrate; answer-file review; and setup reconfiguration
-fail closed. Actions remains disabled in this repository.
-
-Agent Beta's named folder and Agent 1's `agent.1` record are generated local state;
-neither is a second portable source copy. The Access Matrix records reviewed intent and
-does not grant OS or provider permission. Agent 1's `.env` commands use names-only shared
-records; sensitive file operations fail closed on native Windows in this beta.
+The previous [beta.1 role cards and detail sheets](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics) remain available as an immutable historical edition. Those graphics are not embedded in the current manual.

@@ -1,19 +1,17 @@
 # Visual Guide
 
-For the beta visual set, see [four current guides and seven agent role cards](Current-Visual-Guide).
-This page retains earlier film, field-guide, and record-flow baselines.
+For the current public graphic set, see [four system maps, seven detailed agent guides, and one atlas](Current-Visual-Guide). This page retains the record-flow explanations and links to historical films without embedding their old artwork.
 
-The historical **[four-part 4K field guide](Four-Part-System-Infographic)** shows
+The current **[four-map field guide](Four-Part-System-Infographic)** shows
 ROOT internal rules/planning, canonical task and harness/optional-bot TODO
 observations, Agent 0/X/Y/Z, AGENTA and all ten AUTOBOTS, DATA, CLI/tooling, and
-named `.SYSTEMXP` projects together. One overview page is followed by three detailed
-pages. The diagrams below add text and record-flow explanations. Arrows describe
+named `.SYSTEMXP` projects together. The current maps separate architecture, task flow, governance, and onboarding. The diagrams below add text and record-flow explanations. Arrows describe
 responsibilities and evidence flow; opening an image does not start a worker or
 install transport. Use the exact command manuals for syntax and permissions.
 
 ## The Guided Folder: animated 4K walkthrough
 
-[![The Guided Folder: an illustrated garden project and auditorium tour of the four system maps.](https://i.ytimg.com/vi/77ZUBxEciXk/maxresdefault.jpg)](https://www.youtube.com/watch?v=77ZUBxEciXk)
+[Watch The Guided Folder on YouTube](https://www.youtube.com/watch?v=77ZUBxEciXk).
 
 [The Guided Folder](Guided-Folder) is an eight-minute native 4K educational film
 with English SDH captions and 13 YouTube chapters. It presents the four original
@@ -23,13 +21,10 @@ The garden is fictional; the diagrams do not claim a recorded external worker
 run or deployed application. Media edition 5.0 describes alpha.6 behavior.
 
 [Watch the public film](https://www.youtube.com/watch?v=77ZUBxEciXk) ·
-[Open the four-image visual chapter index](Guided-Folder#visual-chapter-index-the-four-original-posters) ·
+[Read the historical four-poster chapter index](Guided-Folder#visual-chapter-index-the-four-original-posters) ·
 [All 13 chapter starts](Guided-Folder#all-13-chapters)
 
-The chapter index uses four distinct existing 3840 × 2160 JPEG exports, each
-linked to its corresponding scene. These manual-owned links are separate from
-YouTube's platform-generated chapter-card previews. The film preview shown
-above is a 1280 × 720 YouTube derivative, while the film supports native 4K playback.
+The historical chapter index links four distinct alpha.3 poster exports to their corresponding scenes. The current map set is separate. YouTube supplies its own chapter-card previews; use its player for native 4K playback.
 
 <a id="start-with-a-folder-native-4k-animation"></a>
 <a id="animated-introduction"></a>
@@ -48,9 +43,7 @@ for original chapter tables, historical evidence, and exact scope boundaries.
 
 ## Four environment cards
 
-[Use-case infographics](Use-Case-Infographics) provides separate 4K cards and
-step-by-step text for ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, and
-Codex / Copilot CLI on a local drive. The source assets travel in `.SYSTEMX/MEDIA`.
+[Use-case infographics](Use-Case-Infographics) preserves four alpha.7 workflow explanations for ChatGPT + Drive, Codex + GitHub, Dots / Codex Cloud, and Codex / Copilot CLI on a local drive. Their images remain in immutable history. The [current onboarding map](Current-Visual-Guide#map-4) covers present provider boundaries.
 
 ## Tier 2: AUTOBOT detail and local DATA
 
@@ -92,11 +85,13 @@ connect them to the panel. Root/child panels and DATA never inherit each other.
 See [AUTOBOT and Agent Alpha](AUTOBOT-and-Agent-Alpha) and
 [Local DATA storage](Local-DATA-Storage).
 
-## Full-system overview
+<a id="full-system-overview"></a>
 
-[![One selected .SYSTEMX or named .SYSTEMXP connects ROOT internal rules/planning, canonical tasks, observed harness and optional bot TODOs, Agent 0/X/Y/Z, AGENTA and ten AUTOBOTS, local DATA and scoped memory. Read-only delta informs authorized reconciliation and readback; provider completion never accepts a task.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+## Current system atlas
 
-[Open / download the full 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg)
+![Current .SYSTEMX atlas of scope, task authority, governance, host I/O and seven agent roles](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-atlas.svg)
+
+[Open the full-size atlas](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-atlas.svg) · [Read its full description](Current-Visual-Guide#combined-overview)
 
 [Read all four pages and their text equivalents](Four-Part-System-Infographic).
 The overview connects one explicit scope, Global context, Master Plan, canonical
@@ -106,9 +101,9 @@ need not carry every implementation limit in small type.
 
 | Detail page | What it explains |
 | --- | --- |
-| [2. Agent coordination and TODO reconciliation](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling) | Bounded task assignment, app workers versus external CLI, actual checks, X evidence, Z review, acceptance and checkpoint |
-| [3. ROOT planning, AGENTA, and ten AUTOBOTS](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) | Exact files, specialist responsibilities, selected requests, fingerprints, result reuse, context bounds and authority |
-| [4. Scoped ROOT, DATA, and the toolchain](Four-Part-System-Infographic#page-4--data-and-named-project-scopes) | Eight payload folders, tracked scaffold policy, audit limits, explicit root/child routing, versions and recovery |
+| [2. Task and evidence cycle](Four-Part-System-Infographic#map-2) | Bounded task assignment, app workers versus external CLI, actual checks, X evidence, Z review, acceptance and checkpoint |
+| [3. Governance and access](Four-Part-System-Infographic#map-3) | Agenda and Access Matrix defaults, Agent Beta named records, Agent1 advisory review, and authority limits |
+| [4. First run and toolchain](Four-Part-System-Infographic#map-4) | Setup preview, explicit root/child routing, host-owned CLI or stdio I/O, local DATA, and release boundaries |
 
 **Text equivalent:** Agent 0 owns the plan, integration, canonical task ledger,
 and acceptance within user authority. The harness supplies running agents and
@@ -121,19 +116,13 @@ outer defaults/tools but keep separate facts, tasks, memory, panel and payloads.
 No arrow grants permission, merges a PR, synchronizes a cloud folder, or starts
 an automatic review/rebuild loop.
 
-The [four-part guide's provenance section](Four-Part-System-Infographic#export-provenance-and-reading-limits)
-links exact-byte metadata, native/export dimensions, and prompts. The images are
-3840 × 2160 exports; canvas size does not establish native generated detail.
+The [current provenance record](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/ASSETS.json) lists exact bytes and art-source dimensions. The 7680 × 4320 SVG canvas keeps vector labels crisp; it does not add native raster detail.
 
 ### Historical CLI and project poster
 
 The [alpha.5 4K poster](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Infographics/systemx-cli-projects-4k.jpg)
 and its [text equivalent](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.9.0-alpha.5/.SYSTEMX/MEDIA/Reference/cli-projects.md)
-remain available as a frozen Agent 0/X/Y/Z CLI/`.SYSTEMXP` baseline. The new
-four-part guide replaced it as the alpha.3 overview and includes ROOT and
-observed task-list reconciliation alongside Tier 2. Additive
-updates preserve older local media; they never delete an existing file merely
-because the latest template uses a different image name. The optional sibling
+remain available as a frozen Agent 0/X/Y/Z CLI/`.SYSTEMXP` baseline. The current four-map guide updates that conceptual view for the beta record model. Historical art remains in immutable tags and a private archive, while the portable template carries one current graphic per topic. The optional sibling
 `.systemx → .SYSTEMX` alias remains distinct from the internal `.SYSTEMX/.systemx/`
 managed cache. [Exact case and alias](Exact-Case-and-Alias).
 
@@ -169,7 +158,9 @@ is a record scope, never a nested installation. [Tool map](CLI-and-Tools).
 
 ## Shared context, work, time, and review
 
-![A researched brief and Global/Master Plan guide Agent 0. App workers or an optional Agent Y CLI return bounded work for independent project checks. Agent X records time and evidence; Agent Z reviews 100 questions; Agent 0/user accepts or saves a concrete next action.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.png)
+![Current task and evidence cycle with Agent 0, X, Y, Z and owner acceptance](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-task-cycle.svg)
+
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-task-cycle.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#map-2)
 
 **Text equivalent:** keep the researched objective and constraints in shared
 context; Agent 0 selects and integrates bounded work; the harness supplies actual
@@ -187,18 +178,18 @@ or an automatic endless work loop. [Turn protocol](One-Shot-Project-Guide#6-keep
 
 ## From a researched brief to delivery
 
-![Six waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, and authorized delivery. Agent X records time/evidence; Agent 0 maintains canonical state.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png)
+![Current first-run and toolchain map from preview to selected scope and release](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-onboarding.svg)
 
-**Text equivalent:** this earlier illustration labels six delivery segments as
-“waves”: research the brief, verify foundations/contracts, perform independent
-scoped tasks, integrate user journeys, verify/review, then deliver within
-authority and check the actual target. Each transition requires its agreed
-evidence. The current planning vocabulary uses milestone → wave → phase → task;
-a wave groups related phases, while a ready execution batch contains concurrent
-non-conflicting tasks. The old artwork does not prescribe six levels or counts.
-Agent X records events throughout; Agent 0 owns plan/task consistency. An
-independent eligible task may use Agent Y’s selected CLI lane under the same
-scope, concurrency, cost, and acceptance limits as the app’s workers.
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-onboarding.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#map-4)
+
+**Text equivalent:** preview a reviewed template install and explicitly select
+the root project or one registered child. Inspect first-time setup status,
+provider choices, Agent1 questions, and the Agent 0 roster. A host may use the
+selected CLI or start the bounded read-only JSON-lines session; this template
+does not install a native IDE extension, MCP/ACP bridge, or background daemon.
+Keep local DATA outside portable code by default. A source tag, package, or
+release counter needs separate downstream deployment and owner-acceptance
+evidence.
 
 Optional ROOT `root node` records planning structure without duplicating
 canonical task state. See [ROOT planning and task delta](ROOT-Planning-and-Task-Delta).
@@ -207,7 +198,9 @@ research and execution prompts, acceptance gates, and alternative project types.
 
 ## Multiple chats and bots, one record authority
 
-![Chats, bots, optional Agent Y CLI, VMs, and subagents return scoped results to Agent 0. One selected record authority holds context, tasks, X events, Y handoffs, and Z reviews; authorized transport and readback supply the next snapshot.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png)
+![Current governance map of Agenda, Access Matrix, Beta workspaces and Agent1 review](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-governance.svg)
+
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-governance.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#map-3)
 
 **Text equivalent:** several readers/workers can use a selected snapshot. One
 owner reconciles accepted changes to each canonical record scope. Git, Drive,
@@ -289,33 +282,9 @@ automatically reopens tasks, executes jobs, or repeats the pipeline.
 
 ## Diagram sources, downloads, and accessibility
 
-The brand is the standalone **`.SYSTEMX`** wordmark. Maintainer attribution stays
-separate in project information. The original imagegen logo remains current.
-The historical [four-part field guide](Four-Part-System-Infographic) is generated
-raster artwork with retained prompts, exact export metadata, and accessible
-text equivalents. Three focused workflow diagrams retain their examined
-Agent 0/X/Y/Z baseline as editable Mermaid sources, PNG previews and SVG exports
-in the repository's [asset directory](https://github.com/WayneTechLab/dotSYSTEMX/tree/main/docs/assets).
-The live Tier 2 and scope diagrams on this page show Agent Alpha/AUTOBOT/DATA;
-the refreshed four-page series combines those responsibilities with ROOT
-planning/rules and observed harness/optional-bot task-list reconciliation.
-The earlier full-system poster, six-step illustration, and four environment
-cards retain their historical baselines. The historical [edition 2.0 white
-paper](White-Paper) examines alpha.4 with four original architecture,
-coordination, scope, and input-accounting figures. Its publication release is
-alpha.5; the four-page raster field guide retains media edition alpha.3.
+The [current visual guide](Current-Visual-Guide) links the four maps, seven agent sheets, atlas, and [full text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md). SVGs declare `<title>` and `<desc>` and contain selectable operational labels. Every complex image on this page has adjacent text and a full-size link. Color alone does not convey a role or decision.
 
-| Diagram | Source / explanation | Export |
-| --- | --- | --- |
-| Current four-part system field guide | [Four pages, accessible detail and provenance](Four-Part-System-Infographic) | [Overview](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-01-overview-4k.jpg) · [Agent coordination](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg) · [AUTOBOT panel](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-03-autobot-panel-4k.jpg) · [DATA/projects](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-04-data-projects-4k.jpg) |
-| Shared-context coordination, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-coordination.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-coordination.png) |
-| Project waves, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-project-waves.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png) |
-| Shared workspace, earlier four-role baseline | [Mermaid](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.mmd) | [SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.svg) · [PNG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png) |
-
-Text equivalents and alt text accompany the diagrams. Color is not the sole
-indicator of meaning. Mermaid source also remains readable when a viewer cannot
-render it. Update the diagram, explanation, and exports together when behavior
-changes. [GitHub's diagram documentation](https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
+Earlier Mermaid, PNG and JPEG media remain available in [immutable alpha.7 source](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.7/docs/assets), [alpha.3 posters](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics), and the [beta.1 visual edition](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.1/.SYSTEMX/MEDIA/Infographics). They are not embedded as current graphics. This page's live Mermaid blocks remain text-readable diagrams of the concepts; current source manuals govern commands and permissions.
 
 ## Four-role delivery gates
 

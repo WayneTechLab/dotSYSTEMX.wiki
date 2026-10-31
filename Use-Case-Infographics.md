@@ -1,34 +1,14 @@
-# Use-case infographics
+# Use-case infographics (historical workflows)
 
-Four standalone .SYSTEMX cards cover ChatGPT with Google Drive, Codex with GitHub,
-Dots / Codex Cloud, and Codex / Copilot CLI with a local drive. Each applies the
-same context → work → evidence → review → checkpoint pattern to a different
-execution environment. Pick the card matching where the tools actually run.
-These four environment cards retain their historical Agent 0/X/Z artwork.
-For the complete current structure, use the separate **[four-part system
-infographic](Four-Part-System-Infographic)**: overview, agent/CLI coordination,
-ROOT planning/rules and observed task-list reconciliation, AGENTA plus ten
-AUTOBOTS, and DATA with named `.SYSTEMXP` scopes. The environment
-cards below remain useful execution examples; they are not the new four-page
-system series. Their text applies the current role boundaries to each environment.
-No illustration establishes a live CLI/PR run.
+These four alpha.7 environment cards and examples cover ChatGPT + Google Drive, Codex + GitHub, Dots / Codex Cloud, and a local coding CLI. Their archived 4K exports remain linked below, not embedded as current product graphics. They explain the context → work → evidence → review → checkpoint pattern at their stated baseline. Use the [current four maps](Four-Part-System-Infographic) and [provider onboarding](Provider-and-Harness-Onboarding) for beta behavior, scope selection and host boundaries.
 
-The 3840 × 2160 environment-card downloads are resized JPEG exports. Only selected
-4K outputs appear in the current media library. Native sources remain in the
-historical release; upscaling does not add native detail. The
-[media library](https://github.com/WayneTechLab/dotSYSTEMX/blob/main/.SYSTEMX/MEDIA/README.md)
-records dimensions, checksums, exact prompts and offline text guides.
-
-The [CLI and Tools](CLI-and-Tools) guide separates management commands, reviewed
-local launchers, app-native workers, configured project commands, and the
-external provider lane. Children share one outer installation and selected
-defaults while keeping their own records.
+An image or workflow example does not prove a live provider run, PR, cloud synchronization or deployment. The [CLI and Tools](CLI-and-Tools) guide identifies the command and credential consumer actually in use.
 
 ## ChatGPT + Google Drive
 
-[![ChatGPT + Google Drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
+This workflow retains its alpha.7 art baseline; the [current onboarding map](Current-Visual-Guide#map-4) shows the newer host/toolchain boundary.
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
+[Archived alpha.7 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/chatgpt-google-drive-4k.jpg)
 
 ### Workflow
 
@@ -74,9 +54,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex + GitHub / main project
 
-[![Codex + GitHub / main project: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
+This workflow retains its alpha.7 art baseline; the [current onboarding map](Current-Visual-Guide#map-4) shows the newer host/toolchain boundary.
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
+[Archived alpha.7 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-github-main-4k.jpg)
 
 ### Workflow
 
@@ -122,9 +102,9 @@ not a built-in integration or third-party endorsement.
 
 ## Dots / Codex Cloud
 
-[![Dots / Codex Cloud: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
+This workflow retains its alpha.7 art baseline; the [current onboarding map](Current-Visual-Guide#map-4) shows the newer host/toolchain boundary.
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
+[Archived alpha.7 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/dots-codex-cloud-4k.jpg)
 
 ### Workflow
 
@@ -170,9 +150,9 @@ not a built-in integration or third-party endorsement.
 
 ## Codex / Copilot CLI + local drive
 
-[![Codex / Copilot CLI + local drive: context, execution, agent review and saved handoff.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
+This workflow retains its alpha.7 art baseline; the [current onboarding map](Current-Visual-Guide#map-4) shows the newer host/toolchain boundary.
 
-[4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
+[Archived alpha.7 4K JPEG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/.SYSTEMX/MEDIA/Infographics/codex-copilot-cli-local-4k.jpg)
 
 ### Workflow
 

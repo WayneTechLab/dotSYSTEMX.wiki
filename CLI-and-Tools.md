@@ -1,11 +1,10 @@
 # CLI and Tools
 
-[Page 2 of the four-part 4K field guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
+[Map 2 of the current four-map guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
 separates management CLI/local launchers, app-native workers, Agent Y's external
-CLI lane, project checks and Agent 0/X/Y/Z responsibilities. The refreshed
-artwork also connects ROOT rules/planning and observed SYSTEMX/harness/optional bot TODOs: read-only delta informs an authorized reconciliation and readback.
-[Page 3](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) adds
-on-demand AGENTA context; [page 4](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
+CLI lane, project checks and Agent 0/X/Y/Z responsibilities. The current maps also connect ROOT rules/planning and observed SYSTEMX/harness/optional bot TODOs: read-only delta informs an authorized reconciliation and readback.
+[Map 3](Four-Part-System-Infographic#page-3--agenta-and-the-ten-autobots) adds
+on-demand AGENTA context; [map 4](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
 shows the shared outer tools and selected child records.
 
 `.SYSTEMX` is the shared project format. The optional **`systemx` CLI** selects

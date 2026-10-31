@@ -10,6 +10,7 @@ For Codex/DOT, Amazon Kiro, another coding CLI, an IDE harness, or a named
 online BOT, follow the
 [provider and harness onboarding](Provider-and-Harness-Onboarding) sequence
 alongside Agent1's access and secret review.
+The [current system atlas](Current-Visual-Guide#combined-overview), [four maps](Four-Part-System-Infographic), and [seven detailed agent guides](Detailed-Agent-Field-Guides) show the record paths, CLI routes, and authority boundaries before first use.
 Once installed, record the project's actual routes in the [System MAP](System-MAP)
 and verified action boundaries in the [Access Matrix](Access-Matrix).
 
@@ -72,7 +73,7 @@ not usable login or permission. Check authentication and rights in the actual
 external system before a task handoff. Use [Agent 0 roster](Agent-0-Roster)
 for menu option 33 and the workbook tab; [Agent 0 and subagents](Agent-0-and-Subagents)
 for task ownership; [CLI and Tools](CLI-and-Tools) and [Agent Y](Agent-Y) for
-provider setup. The selected release's [installable roster guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/docs/AGENT-0-ROSTER.md)
+provider setup. The selected release's [installable roster guide](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/docs/AGENT-0-ROSTER.md)
 provides the exact child-scope route and command options.
 
 ## Record project choices

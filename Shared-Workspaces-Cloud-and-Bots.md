@@ -6,7 +6,9 @@ existing canonical task. It does not start an online provider session, grant
 repository access, or synchronize a remote account; verify the actual provider
 identity and transport before using one.
 
-![Chats, bots, and subagents return scoped reports to one canonical writer. Verified records are published through the chosen transport and read by the next session.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-shared-workspace.png)
+![Current governance map separating bot workspaces, references, security review and external access](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-governance.svg)
+
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-governance.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#map-3)
 
 **Diagram:** Many readers and scoped workers share a verified snapshot; one owner reconciles canonical writes. Transport and access are supplied by the environment.
 

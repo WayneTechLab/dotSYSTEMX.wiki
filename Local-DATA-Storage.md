@@ -5,9 +5,9 @@ beside scoped ROOT planning/rules and task-list observations. DATA holds payload
 rather than a second canonical TODO; its pointers do not upload or synchronize
 those bytes with a harness or bot.
 
-[Page 4 of the four-part 4K field guide](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
-shows all eight DATA folders and separate root/child records.
-[Page 1](Four-Part-System-Infographic#page-1--full-system-overview) connects storage
+[Map 4 of the current four-map guide](Four-Part-System-Infographic#page-4--data-and-named-project-scopes)
+shows the local DATA boundary and separate root/child records.
+[Map 1](Four-Part-System-Infographic#page-1--full-system-overview) connects storage
 to the agent and reference tiers. The audit and privacy limits below apply to
 every illustrated path.
 

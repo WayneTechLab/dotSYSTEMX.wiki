@@ -6,7 +6,7 @@
 
 - [The Guided Folder: 4K walkthrough and visual chapter index](Guided-Folder)
 - [Start with a Folder: 4K animated guide](Start-with-a-Folder)
-- [Introduction video and 4K poster](Introductory-Video)
+- [Introduction video and archived poster](Introductory-Video)
 - [Advanced walkthrough: inside the coordination layer](Advanced-Walkthrough)
 - [Choose a workspace](Getting-Started)
 - [Agent 0 roster: roles, bots, and CLI paths](Agent-0-Roster)
@@ -16,11 +16,11 @@
 - [Daily workflow](Daily-Workflow)
 - [One-shot project guide](One-Shot-Project-Guide)
 - [Shared workspaces, clouds, and bots](Shared-Workspaces-Cloud-and-Bots)
-- [Use-case infographics: four environments](Use-Case-Infographics)
-- [Four-part system infographic](Four-Part-System-Infographic)
-- [Current beta visual guide and seven agent cards](Current-Visual-Guide)
-- [Seven detailed agent field guides](Detailed-Agent-Field-Guides)
-- [Historical visual guide](Visual-Guide)
+- [Historical use-case workflows](Use-Case-Infographics)
+- [Four current system maps](Four-Part-System-Infographic)
+- [Current maps, seven agent guides, and atlas](Current-Visual-Guide)
+- [Agent guide text and CLI flows](Detailed-Agent-Field-Guides)
+- [Visual guide and historical diagrams](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)
 - [Prompt cookbook](Prompt-Cookbook)
 
@@ -72,7 +72,7 @@
 
 **5. Project information**
 
-- [White paper: current edition 2.1](White-Paper)
+- [White paper: edition 2.1 beta.1 baseline](White-Paper)
 - [Research paper format](Research-Paper-Format)
 - [About and founder's note](About)
 - [Release policy](Release-Policy)

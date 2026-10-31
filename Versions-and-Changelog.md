@@ -1,13 +1,57 @@
 # Versions and changelog
 
-**Current beta prerelease: 1.11.0-beta.2** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)
-· Python package `1.11.0b2`. Published 2026-10-31 11:48:19 UTC as immutable prerelease
-ID 429902693; reviewed source `6da4fe2d67b68057b6a15756068e6188d1849767`.
+**Current beta prerelease: 1.11.0-beta.3** · [GitHub prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)
+· Python package `1.11.0b3`. Published 2026-10-31 12:33:22 UTC as immutable prerelease
+ID 429926230; reviewed source `e2475d968392a46b6ab5ecd9272d4d860c47ecac`.
 
 The beta is a prerelease of the continuing 1.11.0 line. Pin reviewed source,
 retain recoverable project backups, and validate in the adopted environment.
 Template checks do not certify a deployed application, device, provider account,
-or security posture. The alpha.7 section below remains its historical record.
+or security posture. Earlier beta and alpha sections below remain their historical records.
+
+## 1.11.0-beta.3 — Current visual atlas and media consolidation — 2026-10-31
+
+Direct `main` and the peeled `v1.11.0-beta.3` tag both resolve to
+`e2475d968392a46b6ab5ecd9272d4d860c47ecac`; the annotated tag object is
+`b2de06a79bcfd21e54097ff3f6bfdae97051feba`. The exact public
+[codeload tag ZIP](https://codeload.github.com/WayneTechLab/dotSYSTEMX/zip/refs/tags/v1.11.0-beta.3)
+is 5,029,999 bytes, SHA-256
+`078ffd03b4d32dd8ae1657daf7d35b7357efecd99ae06e6e4cb615751daec642`.
+The release is a public, immutable prerelease, not a downstream deployment.
+
+The portable template now contains **four current system maps, seven detailed
+agent guides, and one combined atlas**: exactly twelve SVGs and 4,810,816
+total graphic bytes. Each topic has one current infographic. The atlas embeds
+thumbnails bound to the final eleven individual panels. SVG labels and text
+remain vector; embedded illustrations originated at 1672 × 941 pixels, so a
+7680 × 4320 SVG canvas or PNG export does not add native illustration detail.
+Older posters and overlapping role cards remain at historical tags and in a
+verified owner archive. No video, Blender project, narration, or raw generated
+master is distributed in the current source or wheel. The retained white paper
+is edition 2.1 and examines beta.1.
+
+The distribution manifest checks **269 portable files, including 155 Markdown
+documents**. On macOS, Python 3.14.5 and 3.11.15 each ran 406 tests with six
+skipped and zero failures. The clean wheel matched all 269 package files against
+the source and manifest; fresh isolated installations on both interpreters
+passed first-run, selected-template validation, and doctor checks. The SVG
+verifier checked the exact twelve-file inventory, embedded art, atlas
+thumbnails, text bounds, metadata, and absence of video files. All printed
+agent CLI examples returned successfully. GitHub Actions remains disabled for
+this repository. These checks do not validate an adopter's live provider,
+device, account, application deployment, or acceptance. See the
+[tagged release report](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/docs/RELEASE-REPORT.md)
+and [current visual guide](Current-Visual-Guide).
+
+| Public asset | Bytes | SHA-256 |
+| --- | ---: | --- |
+| [Python wheel](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.3/dotsystemx-1.11.0b3-py3-none-any.whl) | 4,176,540 | `bbc9d09be2c7e5af1db8e576bd8c72486fa39d66de86a5fb95e48c8be0f7955c` |
+| [Twelve-graphic 8K PNG export pack](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.3/dotsystemx-1.11.0-beta.3-current-graphics-8k.zip) | 79,293,582 | `4c806cfe6279c24440d476f4022090bf192e65d5341832ec2ea24412c8a66c3f` |
+| [SHA256SUMS](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.3/SHA256SUMS) | 218 | `3dfc95563ab7ee40782e062a482ff465791540508dafe4c74727ea54869dad7a` |
+
+All three assets were downloaded from the published release; their sizes and
+SHA-256 hashes matched the GitHub release metadata and checksum file. The
+8K pack is a separate publication download, outside the portable source.
 
 ## 1.11.0-beta.2 — Agent 0 roster and provider onboarding — 2026-10-31
 
@@ -67,13 +111,13 @@ stdio, not an installed OS daemon. GitHub Actions secrets serve workflow jobs;
 a local runtime needs a separate local secret source. The selected project
 starts with no active Access Matrix decisions.
 
-The current white paper is edition 2.1, a five-page beta baseline; historical
-edition 2.0 keeps its alpha.4 examined version and alpha.5 PDF identity.
-Four current guides, seven concise role cards, and seven
-[detailed agent field guides](Detailed-Agent-Field-Guides) make 18 beta SVGs in
-source. The 18 matching 8K JPEG exports are separate release assets. The four
-retained 4K field-guide JPEGs keep their alpha.3 identity. The published source and release asset hashes match the reviewed inventory. No new video was
-produced. Earlier film/poster/media editions retain their original tags and
+At beta.1, the white paper became edition 2.1, a five-page beta baseline;
+historical edition 2.0 keeps its alpha.4 examined version and alpha.5 PDF identity.
+Four guides, seven concise role cards, and seven detailed agent sheets made 18
+beta.1 SVGs in that tagged source. The 18 matching 8K JPEG exports are separate
+beta.1 release assets. The four retained 4K field-guide JPEGs keep their alpha.3
+identity. The published source and release asset hashes match the reviewed
+inventory. No new video was produced. Earlier film/poster/media editions retain their original tags and
 technical baselines. Cleanup bundles and native art sources are in a separate
 private owner archive, not portable defaults or public release assets.
 
@@ -164,6 +208,8 @@ not evidence of a deployed app, live model, or external CLI/PR run. Its token
 illustration uses constructed input counts, without a measured billing, speed,
 quality, or universal savings claim. Media edition 5.0 does not relabel earlier
 films, the alpha.3 field-guide artwork, or white-paper edition 2.0.
+
+<a id="1110-alpha7--clean-public-template-source--2026-10-30"></a>
 
 ## 1.11.0-alpha.7 — Clean public template source — 2026-10-30
 
@@ -287,6 +333,8 @@ metadata, and checksums. File identities
 and local verification scope are recorded in its metadata. The release label is
 separate from the software version and does not certify a downstream project.
 
+<a id="1110-alpha6--documentation-and-media-discovery--2026-10-24"></a>
+
 ## 1.11.0-alpha.6 — Documentation and media discovery — 2026-10-24
 
 This publication brings the reviewed README/manual and media-discovery updates
@@ -297,7 +345,7 @@ into an exact template release. It connects the
 examples, and release evidence. Four unavailable historical Actions run URLs
 were replaced by their original run IDs and explicit historical context.
 
-[![.SYSTEMX introduction poster showing portable project context and coordinated agent work.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg)](https://www.youtube.com/watch?v=-EM-T6uNQAs)
+[Open the archived alpha.6 introduction poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg) · [Watch its film](https://www.youtube.com/watch?v=-EM-T6uNQAs).
 
 [Watch the introduction](https://www.youtube.com/watch?v=-EM-T6uNQAs) ·
 [Download the 4K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-alpha.6/SYSTEMX-Introduction-v1.0-poster-4K.jpg)
@@ -386,6 +434,8 @@ remained **1.11.0-alpha.5**;
 white paper edition 2.0 and the alpha.3 four-part field guide retain their existing
 identities. Large media is distributed as release assets rather than portable
 installer payload. Exact asset checksums are linked from the media release.
+
+<a id="1110-alpha5--white-paper-edition-20--2026-10-20"></a>
 
 ## 1.11.0-alpha.5 — White paper edition 2.0 — 2026-10-20
 
@@ -490,7 +540,7 @@ immutable=true. Its target is reviewed source
   and numerical verification evidence remain attributed to their original
   immutable releases; the current manual does not advertise those old bundles.
 - Preserve the core Agent 0/X/Y/Z/Alpha, ROOT, AUTOBOT, DATA, `.SYSTEMXP`, and
-  reviewed local toolchain contracts. The four current images retain media
+  reviewed local toolchain contracts. The four images current in that alpha.4 release retain media
   edition **1.11.0-alpha.3**, feature baseline alpha.2, and their exact bytes.
 - Keep ordinary updates additive. Existing adopted reference files remain until
   their owner reviews a move/removal; template cleanup never authorizes deleting
@@ -518,7 +568,7 @@ validation. Its selected new 228-file defaults cache omits the bundle and test
 module, while **36 checked outer files** retain their exact bytes: 31 retired
 reference files, including owner/custom content, plus five canonical/payload
 files. All **259 files in the older cached snapshot** also remain unchanged.
-Every current media file matches the alpha.3 image/document bytes.
+Every media file current in that alpha.4 release matched the alpha.3 image/document bytes.
 
 Reviewed source: `e086ba15a1e70c6b585b8f12a703defc5c984b2c`.
 At publication, `main`, `Alpha1`, and annotated `v1.11.0-alpha.4` resolved

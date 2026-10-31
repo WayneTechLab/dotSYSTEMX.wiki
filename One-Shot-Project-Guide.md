@@ -1,6 +1,8 @@
 # From one research brief to a completed project
 
-![Six project waves: research, foundation, scoped app workers or optional Agent Y CLI, integration, verification and Agent Z review, then authorized delivery. Agent 0 coordinates and Agent X records time and evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-project-waves.png)
+![Current task and evidence cycle from an objective to owner review](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-task-cycle.svg)
+
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-map-task-cycle.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#map-2)
 
 **Diagram:** Each wave has an acceptance gate. Parallel work follows accepted shared contracts; delivery needs actual target evidence.
 

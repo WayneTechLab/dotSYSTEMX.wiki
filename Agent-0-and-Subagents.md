@@ -1,5 +1,7 @@
 # Agent 0 and subagents
 
+[Open Agent 0's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-0).
+
 Agent 0 remains the canonical task coordinator when optional Agent Beta
 BOT/DOT workspaces or Agent1 reviews are present. A native subagent uses a
 host-assigned session identity and bounded assignment; a named Beta BOT is a
@@ -33,7 +35,7 @@ state. Connect the two deliberately:
 2. Follow its selected `START-HERE.md`. In a managed installation, read
    `INSTALLATION.json` to locate the selected cached defaults; keep project
    records in the outer `.SYSTEMX` directory.
-3. Review the supplied [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
+3. Review the supplied [agent entry-point template](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/templates/AGENT-ENTRYPOINT.md)
    and the host's actual instruction-discovery rules. If the project-root
    `AGENTS.md` is absent, `onboard bridge` can preview an optional fixed pointer
    to `.SYSTEMX/AGENTS.md`; its guarded apply works only on supported hosts and

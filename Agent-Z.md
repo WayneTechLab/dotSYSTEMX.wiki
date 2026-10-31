@@ -1,5 +1,7 @@
 # Agent Z: repeatable evidence review
 
+[Open Agent Z's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-z).
+
 Agent Z is the standard **review** role (`agent.z`). It is a structured peer
 review of a prompt, task, change, or project. Agent 0 coordinates work; Agent X
 tracks time and events; Agent Y can return an external CLI task and draft-PR

@@ -1,20 +1,19 @@
 # .SYSTEMX white paper
 
-## Current edition 2.1 — beta source
+## Edition 2.1 — beta.1 research baseline
 
 **.SYSTEMX: Portable Project Coordination for AI-Assisted Work** is the
-current five-page beta paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
+five-page beta.1 paper, prepared 31 October 2026 by Lucas (SatoshiUNO)
 for Wayne Tech Lab LLC. It documents the `1.11.0-beta.1` record model,
 Agent Beta, Agent1, Agenda, the default-deny Access Matrix, release accounting,
 and measured limits. It does not claim a malware-clean device, operational
-secret consumer, live bot, or measured token savings. Beta.2 retains this
-release-specific paper as the latest available edition. Its new
+secret consumer, live bot, or measured token savings. The paper remains the latest available edition while the current template has advanced beyond its examined beta.1 baseline. The template's newer
 [stock catalogs](Access-Matrix), [Agent 0 roster](Agent-0-Roster), and
 [provider onboarding](Provider-and-Harness-Onboarding) are documented in the
 current wiki rather than represented as content of the beta.1 paper.
 
 [Read the manuscript](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.md) ·
-[Download the current PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·
+[Download the edition 2.1 PDF](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/v1.11.0-beta.1/SYSTEMX-White-Paper.pdf) ·
 [Edition metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.1/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json) ·
 [Readiness](Code-Review-and-Readiness)
 
@@ -81,7 +80,7 @@ or verifier built, deployed, or accepted that application.
 
 ## Four figures explain authority and boundaries
 
-[![Edition 2.0 architecture schematic showing canonical context, plan and task authority, supporting agent roles, and the host execution boundary.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png)
+[Open the historical edition 2.0 architecture figure](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-01-architecture.png). The edition 2.1 beta graphics are in the [visual guide](Current-Visual-Guide).
 
 | Figure | What it explains | Editable source |
 | --- | --- | --- |
@@ -91,7 +90,7 @@ or verifier built, deployed, or accepted that application.
 | [4. Illustrative input accounting](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-04-evidence.png) | Declared hypothetical assumptions separate selected context and coordination overhead; no measured savings are reported. | [SVG](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-alpha.5/.SYSTEMX/MEDIA/White-Paper/figures/paper2-04-evidence.svg) |
 
 These original publication figures are separate from the raster
-[four-part 4K field guide](Four-Part-System-Infographic), which retains its
+[archived alpha.3 four-part 4K field guide](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics), which retains its
 alpha.3 media edition and export provenance. Captions distinguish implementation
 schematics from mathematical illustration.
 

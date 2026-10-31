@@ -127,7 +127,7 @@ Agent Y CLI names separately from this broader onboarding catalog.
 | [Cursor Agent](https://cursor.com/docs/cli/overview) | `cursor-agent` | Manual/discovery CLI whose current command is `agent`; a generic `agent` on PATH does not prove Cursor identity. Separate from the Cursor IDE host; no Agent Y adapter. |
 | [Aider](https://aider.chat/docs/install.html) | `aider` | Manual/discovery `aider` CLI; no Agent Y execution adapter. Review its model keys and automatic commit behavior; keep credentials out of command-line examples and logs. |
 
-The tagged [provider catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/scripts/onboarding.py)
+The tagged [provider catalog](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/scripts/onboarding.py)
 is the release baseline for these provider IDs, surfaces, and executable-name
 checks. The official setup links above describe the separate host tools.
 

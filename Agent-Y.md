@@ -1,7 +1,9 @@
 # Agent Y: CLI channels and pull-request handoffs
 
+[Open Agent Y's current folder, prompt, CLI, and process guide](Detailed-Agent-Field-Guides#agent-y).
+
 > **Release status:** Agent Y remains available in the current
-> [1.11.0-beta.2 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
+> [1.11.0-beta.3 prerelease](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3). Earlier 1.8.9-alpha.1 installations do not contain `agent-y`
 > commands. Select a verified exact release; see
 > [Versions and changelog](Versions-and-Changelog).
 
@@ -443,11 +445,13 @@ reviewed changes. See [shared workspaces](Shared-Workspaces-Cloud-and-Bots),
 
 ## See Agent Y in the complete system
 
-[![Agent 0 uses ROOT internal rules/planning, canonical task IDs and observed harness or optional bot TODOs to coordinate scoped app workers or Agent Y CLI. Read-only delta informs authorized reconciliation/readback; X records events, Z reviews, AGENTA supplies selected context, and Agent 0/user accepts.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics/systemx-field-guide-02-agent-coordination-4k.jpg)
+![Agent Y guide showing one selected CLI task, bounded handoff, and no merge or acceptance authority](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-y.svg)
 
-[Page 2 of the four-part field guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
+[Open full-size SVG](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-agent-y.svg) · [Read full text](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md#agent-y)
+
+[Map 2 of the current four-map guide](Four-Part-System-Infographic#page-2--agent-coordination-and-cli-tooling)
 shows Agent Y beside the other execution and review responsibilities. The
-[overview](Four-Part-System-Infographic#page-1--full-system-overview) connects
+[architecture map](Four-Part-System-Infographic#page-1--full-system-overview) connects
 the lane to Global context, Master Plan, ROOT internal rules/planning, canonical
 work, observed harness/optional-bot TODOs, AGENTA/AUTOBOT, DATA, and named
 `.SYSTEMXP` children. A diagram is a record/authority map; actual

@@ -9,7 +9,7 @@ about keeping a project understandable across AI sessions. Follow a small
 community-garden website teaching example from its first request through a
 failed check, a correction, review, and a saved next step.
 
-[![Start with a Folder: a paper-and-ink animated introduction to .SYSTEMX, its records, agents, and a community-garden teaching example.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-field-guide-poster-4k.jpg)](https://www.youtube.com/watch?v=k1-CQYZnSYM)
+[Watch the historical film](https://www.youtube.com/watch?v=k1-CQYZnSYM) · [Open its archived poster](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-alpha.7/docs/assets/systemx-field-guide-poster-4k.jpg).
 
 [Watch on YouTube](https://www.youtube.com/watch?v=k1-CQYZnSYM) ·
 [Download the original 4K film](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-field-guide-v3.0/SYSTEMX-Start-with-a-Folder-v3.0-4K.mp4) ·
@@ -58,7 +58,7 @@ The exact folder name is **`.SYSTEMX`**, with the leading dot and uppercase lett
 | DATA and `.SYSTEMXP` | Owner-managed payloads and independent named project records | [DATA](Local-DATA-Storage), [SYSTEMX PROJECTS](SYSTEMX-Projects) |
 | Reviewed versions and recovery | Manual selection, optional notices, retained records, backups, and receipts | [Installation](Installation-and-Updates), [uninstall and cleanup](Uninstall-and-Cleanup) |
 
-The [four-part 4K field guide](Four-Part-System-Infographic) supplies the static
+The [archived alpha.3 four-part 4K field guide](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-alpha.3/.SYSTEMX/MEDIA/Infographics) supplies the static
 reference maps behind this film's unfolding explanation. Its original artwork
 and alpha.3 media identity remain intact.
 

@@ -6,10 +6,10 @@ one project spans several execution surfaces or needs more planning detail than
 a milestone table. A small task can continue using the existing Master Plan and
 `WORK/TASKS.json` alone.
 
-This guide describes the **[1.11.0-beta.2 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.2)**; the prior alpha.7 interface remains historically tagged.
+This guide describes the **[1.11.0-beta.3 interface](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.3)**; the prior alpha.7 interface remains historically tagged.
 Use a reviewed compatible selection; the wiki can describe features newer than
-your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/ROOT/SX-RULES.md)
-and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.2/.SYSTEMX/ROOT/SX-MILESTONE.md)
+your installed defaults. The versioned [SX-RULES.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/ROOT/SX-RULES.md)
+and [SX-MILESTONE.md](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/ROOT/SX-MILESTONE.md)
 are the fixed portable guides for that release. See
 [Versions and changelog](Versions-and-Changelog) for verification and publication evidence.
 
@@ -455,12 +455,11 @@ execute a task, verify provider rights, or accept work. Its workbook tab
 is a generated view; the canonical ledger and selected-scope records retain
 authority.
 
-## ROOT in the four-part 4K field guide
+## ROOT in the current system maps
 
-The refreshed [four-part infographic](Four-Part-System-Infographic) shows this
+The [current four-map guide](Four-Part-System-Infographic) shows this
 layer together with Agent 0/X/Y/Z, AGENTA, all ten AUTOBOTS, DATA, and named
-`.SYSTEMXP` scopes. The overview identifies internal rules/planning and the three
-task surfaces; the detailed pages trace selected evidence and context routing.
+`.SYSTEMXP` scopes. The architecture and task-cycle maps identify internal rules/planning and retained task observations, then trace selected evidence and context routing.
 Read the accompanying text for exact file paths and limits. The pictures show a
 coordination workflow: local observations → read-only delta → Agent 0's
 authorized tool action → external readback. They do not install an IDE/cloud
