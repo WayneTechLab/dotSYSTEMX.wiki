@@ -4,6 +4,10 @@ The current public graphic set has **four system maps, seven detailed agent guid
 
 These images explain the selected beta source. They do not start agents, authenticate providers, grant access, or prove deployment. Use the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/CLI-TOOLS.md) before running commands.
 
+## Watch the current source explained
+
+[Watch the beta.4 film](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Read its chapter and scene guide](Beta-Video-Guide) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md). The film animates this twelve-image library around a fictional task. Its software baseline is `v1.11.0-beta.4`; the illustrations keep their beta.3 asset provenance. Use the full-size panels and text companion for exact commands and authority boundaries. The film does not demonstrate a live provider, device security, or downstream deployment.
+
 ## Combined overview
 
 ![Combined atlas of four system maps and seven agent roles, converging on one canonical task ledger and reviewed evidence.](https://raw.githubusercontent.com/WayneTechLab/dotSYSTEMX/v1.11.0-beta.3/.SYSTEMX/MEDIA/Infographics/systemx-atlas.svg)

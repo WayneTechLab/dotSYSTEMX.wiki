@@ -44,6 +44,17 @@ development series is explicitly published as GitHub prereleases. There is no
 stable-release date, support SLA, or promise of compatibility throughout prerelease development.
 Changes should document migrations and preserve project-owned data.
 
+## Media editions and software identity
+
+A hosted film or separately named `media-*` release may explain an exact
+software tag without changing that tag, the Python wheel, installed defaults,
+or the white-paper edition. Keep the media URL, caption/transcript assets,
+source baseline, release-asset checksums, and publication time attached to the
+film's own identity. The wiki and `main` README are moving discovery surfaces;
+installers should pin the exact reviewed software tag. A later change to a
+hashed portable `.SYSTEMX` file requires a new software release and a reviewed
+distribution manifest, not a silent rewrite under the existing beta.4 label.
+
 ## Pins and update channels
 
 - New projects are pinned to their chosen version and use manual updates.

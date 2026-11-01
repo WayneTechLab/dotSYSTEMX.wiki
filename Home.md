@@ -22,7 +22,7 @@ do not install it. See [Versions and changelog](Versions-and-Changelog).
 [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) ·
 [Provider and harness onboarding](Provider-and-Harness-Onboarding) ·
 [Copy a setup prompt](New-Chat-Setup-Prompt) ·
-[Read white paper edition 2.2 (beta.4 baseline)](White-Paper) · [Watch The Guided Folder](Guided-Folder)
+[Read white paper edition 2.2 (beta.4 baseline)](White-Paper) · [Watch the beta video](Beta-Video-Guide)
 
 ## Current beta reference
 
@@ -40,27 +40,28 @@ package digests, and public download readbacks are recorded in
 [Versions and changelog](Versions-and-Changelog). GitHub Actions remains
 disabled in this repository.
 
-## The Guided Folder: watch the project take shape
+## Watch the beta.4 explainer
 
-[Watch The Guided Folder on YouTube](https://www.youtube.com/watch?v=77ZUBxEciXk).
+[Watch .SYSTEMX Beta.4 Explained on YouTube](https://www.youtube.com/watch?v=5A3k_sLzovU) ·
+[Chapter and scene guide](Beta-Video-Guide) ·
+[Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) ·
+[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt)
 
-[Watch the eight-minute 4K walkthrough](https://www.youtube.com/watch?v=77ZUBxEciXk) ·
-[Guide, captions, and all 13 chapters](Guided-Folder) ·
-[Four distinct poster chapter links](Guided-Folder#visual-chapter-index-the-four-original-posters)
+The hosted film follows one illustrative release-guide task through selected
+scope, first run, canonical task status, role handoffs, evidence review,
+Agenda and Access Matrix defaults, advisory security checks, and direct
+host-owned CLI/IDE access. It explains the immutable `v1.11.0-beta.4` source
+and white-paper edition 2.2. No illustrated provider screen, BOT workspace,
+access row, or task completion is a live integration or deployment receipt.
 
-Follow a fictional community-garden project into an illustrated auditorium.
-The four original system maps explain the goal, plan, canonical tasks, Agent
-0/X/Y/Z, ROOT, Agent Alpha, all ten AUTOBOT references, DATA, and named
-`.SYSTEMXP` scopes. English SDH captions accompany synthetic narration.
-The film describes implemented alpha.6 behavior; its garden and agent diagrams
-are educational illustrations, rather than a deployed app or recorded provider run.
-Use the YouTube player for native 4K playback; this page does not embed its older thumbnail.
+The earlier [Guided Folder film](Guided-Folder) remains available with its
+original alpha.6 feature baseline and alpha.3 poster history.
 
 <a id="start-with-a-folder-the-4k-story"></a>
 <a id="watch-the-introduction"></a>
 <a id="go-deeper-inside-the-coordination-layer"></a>
 
-Earlier films remain available: [1:50 introduction](Introductory-Video),
+Earlier films remain available: [The Guided Folder](Guided-Folder), [1:50 introduction](Introductory-Video),
 [5:54 technical walkthrough](Advanced-Walkthrough), and
 [9:55 Start with a Folder story](Start-with-a-Folder). Each retains its original
 media identity and implementation baseline.
@@ -215,11 +216,12 @@ Published source and package receipts are recorded in
 acceptance require separate evidence. The prior alpha.7 cleanup remains in the
 historical release record.
 
-[The Guided Folder](Guided-Folder) is the current eight-minute native 4K
-walkthrough, media edition 5.0, with English SDH captions and 13 YouTube chapters.
-It demonstrates **alpha.6 behavior**. Its four visual chapter links use the original
-static alpha.3 poster exports; the current software version does not relabel
-those images or make the educational garden a live provider/deployment result.
+[The beta video guide](Beta-Video-Guide) follows the current beta.4
+record model through one fictional task, with its source and authority limits
+stated beside each chapter. [The Guided Folder](Guided-Folder) remains a
+historical eight-minute 4K walkthrough, media edition 5.0, with English SDH
+captions and 13 YouTube chapters. It demonstrates **alpha.6 behavior** and
+links the original static alpha.3 posters without relabeling their identity.
 Use [Versions and changelog](Versions-and-Changelog) for exact source, tag,
 archive pin, package identities, and publication evidence.
 

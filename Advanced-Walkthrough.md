@@ -1,7 +1,8 @@
 # Advanced walkthrough: inside the coordination layer
 
-**Current illustrated walkthrough:** [The Guided Folder](Guided-Folder)
-opens the four original system maps with 13 YouTube chapters. This page preserves
+**Current beta.4 film:** [Watch the source explainer](Beta-Video-Guide).
+The historical [Guided Folder film](Guided-Folder) opens four original system
+maps with 13 YouTube chapters. This page preserves
 its earlier film edition, chapter links, and historical feature baseline.
 
 **Inside the coordination layer** is a **5 minute 54 second narrated technical

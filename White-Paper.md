@@ -16,6 +16,8 @@ Its source version and the public PDF identify one reviewed publication.
 [Edition metadata](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/White-Paper/SYSTEMX-White-Paper.json) ·
 [Readiness](Code-Review-and-Readiness)
 
+[Watch the beta.4 source explainer](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Read its chapter and scene guide](Beta-Video-Guide). The film is a teaching companion to this paper; it does not change the paper's edition, tested source revision, or evidentiary limits.
+
 The PDF is `27,182` bytes, SHA-256 `6008ef999e329f19e0795995ecb7bd02a2915e8c6cf32fa39219447ead87ab12`;
 its public release download matched those exact bytes. At publication, direct
 `main` and the peeled tag identified source `da8c8050120aee1beebe0a90b7de01bb269b3538`. Markdown is the selectable text

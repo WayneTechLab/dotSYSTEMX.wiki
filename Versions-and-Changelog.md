@@ -9,6 +9,17 @@ retain recoverable project backups, and validate in the adopted environment.
 Template checks do not certify a deployed application, device, provider account,
 or security posture. Earlier beta and alpha sections below remain their historical records.
 
+## Current hosted beta.4 explainer — separate media edition
+
+[Watch the public film](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Chapter and source guide](Beta-Video-Guide) · [Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) · [English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt).
+
+This film explains the existing `v1.11.0-beta.4` source, white-paper edition
+2.2, and twelve current diagrams from the beta.3 visual edition. It does not
+change the immutable software tag, Python package, paper, or graphic asset
+identities. The task and provider screens are illustrations; they do not prove
+a live integration, security result, deployment, or measured token savings.
+The hosted media and its asset checksums have their own publication receipt.
+
 ## 1.11.0-beta.4 — White paper edition 2.2 — 2026-10-31
 
 At publication, direct `main` and the peeled `v1.11.0-beta.4` tag resolved to
@@ -223,7 +234,7 @@ supersede it.
 
 ## The Guided Folder — media edition 5.0
 
-[The Guided Folder](Guided-Folder) is the current public eight-minute native 4K
+[The Guided Folder](Guided-Folder) is a historical eight-minute native 4K
 animated walkthrough. It combines an educational garden task with an auditorium
 presentation of the four original system infographics. Synthetic English
 narration, English SDH captions, and **13 YouTube chapters** accompany the film.
@@ -281,7 +292,7 @@ pin returned exit 2 with the actual digest-mismatch diagnostic before `.SYSTEMX`
 creation, retaining the owner marker. Correct retrieval recorded an explicit
 current-version pin, manual updates, and exact selected-cache bytes.
 
-[The Guided Folder](Guided-Folder) supplies the current 4K film and four distinct
+[The Guided Folder](Guided-Folder) preserves a historical 4K film and four distinct
 poster chapter links. **Media edition 5.0 demonstrates alpha.6 behavior**; it adds
 no recorded model/provider execution or measured billing/speed/quality result.
 The original static maps remain alpha.3 media, while paper edition 2.0 retains

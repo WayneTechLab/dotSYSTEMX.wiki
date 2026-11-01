@@ -1,7 +1,8 @@
 # .SYSTEMX — Start with a Folder
 
-**Current illustrated walkthrough:** [The Guided Folder](Guided-Folder)
-opens the four original system maps with 13 YouTube chapters. This page preserves
+**Current beta.4 film:** [Watch the source explainer](Beta-Video-Guide).
+The historical [Guided Folder film](Guided-Folder) opens four original system
+maps with 13 YouTube chapters. This page preserves
 its earlier film edition, chapter links, and historical feature baseline.
 
 **Start with a Folder** is a beginner-friendly, narrated paper-and-ink animation
