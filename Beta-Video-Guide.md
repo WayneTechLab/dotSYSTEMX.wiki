@@ -1,31 +1,57 @@
-# .SYSTEMX Beta.4 Explained — video and source guide
+# .SYSTEMX Beta.4 — The Complete Project Workflow
 
-[Watch the public video](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Source release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4) · [Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) · [English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) · [Poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Poster.jpg)
+[Watch the public 4K film](https://www.youtube.com/watch?v=uCJ_o-3BsRg) · [Source release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/v1.11.0-beta.4) · [Media edition 2.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v2.0) · [English SRT](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt) · [English VTT](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.vtt) · [Descriptive transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Descriptive-Transcript.md) · [Poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Poster.jpg)
 
-This hosted explainer follows one **fictional** task through the portable
-`.SYSTEMX` record model. It explains software `1.11.0-beta.4`, Python package
-`1.11.0b4`, white-paper edition 2.2, and the twelve current SVGs whose art was
-published with beta.3. The [source tag](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.4) pins the implementation; this film has a separate media identity and does not update the software package. Read the [white paper](White-Paper), [current visual guide](Current-Visual-Guide), and [first-time setup](First-Time-Setup) for the full references.
+[![A blue .SYSTEMX project folder with connected-record orbits, introducing the beta workflow.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Poster.jpg)](https://www.youtube.com/watch?v=uCJ_o-3BsRg)
 
-## Chapter and scene map
+The **10:55.333 4K product film** follows one fictional task through the
+portable `.SYSTEMX` record model. An eight-second opening combines an earlier
+Wayne Tech Lab producer-brand excerpt with new Blender folder/orbit animation.
+The twenty-three narrated scenes then use full-screen original maps, focused
+current diagrams, large file views, actual isolated CLI captures, and animated
+process paths. Eleven chapters and **133 English caption cues** accompany the
+narration; a descriptive transcript supplies important unspoken text and
+diagram relationships.
 
-The authored film has 23 scenes under eleven chapters. The final YouTube player
-provides the verified chapter times; this guide uses labels so a later edit
-cannot leave incorrect timestamps here.
+The film explains software `1.11.0-beta.4`, Python package `1.11.0b4`,
+white-paper edition 2.2, and the twelve current SVG guides whose art was
+published with beta.3. The new engineering master below is a **separate media
+companion**. The [source tag](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.4)
+pins the implementation; media edition 2.0 does not update the software package.
 
-| Chapter | Authored scenes | What the film explains | Source route |
-| --- | --- | --- | --- |
-| The problem | S01–S02 | A project handoff needs objective, task, and evidence in one reviewable place | [Overview](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/README.md) |
-| Architecture | S03–S04 | Context, plan, canonical tasks, focus, memory, and explicit child scope | [Architecture map](Current-Visual-Guide#1-architecture-and-selected-scope) |
-| First run | S05–S06 | Version-pinned preview, reviewed apply, provider/credential questions | [First-Time Setup](First-Time-Setup) |
-| Worked example | S07–S08 | Fictional TASK-001, acceptance criteria, six task states, evidence | [Task Workflow](Task-Workflow) |
-| Agent roles | S09–S12 | Agent 0 coordinates; X records time; Y uses one selected CLI; Z reviews supplied evidence | [Detailed agent guides](Detailed-Agent-Field-Guides) |
-| Context and governance | S13–S15 | Alpha chooses AUTOBOT references; Agenda is unset; Access Matrix starts default-deny | [Access Matrix](Access-Matrix) |
-| Optional workspaces | S16 | Beta records an offline named BOT/DOT workspace | [Agent Beta and Agenda](Agent-Beta-Agent1-and-Agenda) |
-| Security and secrets | S17–S18 | Agent1 advisory questions, local key-name inventory, distinct secret consumers | [Security and Support](Security-and-Support) |
-| Host toolchain | S19–S20 | Direct CLI or bounded read-only stdio, with host-owned IDE and provider execution | [Agent 0 Toolchain I/O](Agent-0-Toolchain-IO) |
-| Evidence | S21–S22 | Source/package versus adopter acceptance, and four maps plus seven guides plus atlas | [Visual guide](Current-Visual-Guide) |
-| Start here | S23 | Pin the reviewed beta, select one project, and begin with one bounded task | [Getting Started](Getting-Started) |
+## Chapters and scenes
+
+| Start | Chapter | Authored scenes | What the film explains | Source route |
+| --- | --- | --- | --- | --- |
+| 00:00 | Opening and the problem | P00, S01–S02 | A project handoff needs objective, task, and evidence in one reviewable place | [Overview](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/README.md) |
+| 00:55 | Architecture | S03–S04 | Context, plan, canonical tasks, focus, memory, and explicit child scope | [Architecture map](Current-Visual-Guide#1-architecture-and-selected-scope) |
+| 01:46 | First run | S05–S06 | Version-pinned preview, reviewed apply, provider/credential questions | [First-Time Setup](First-Time-Setup) |
+| 02:44 | Worked example | S07–S08 | Fictional TASK-001, acceptance criteria, six task states, and evidence | [Task Workflow](Task-Workflow) |
+| 03:40 | Agent roles | S09–S12 | Agent 0 coordinates; X records time; Y uses one selected CLI; Z reviews supplied evidence | [Detailed agent guides](Detailed-Agent-Field-Guides) |
+| 05:29 | Context and governance | S13–S15 | Alpha selects AUTOBOT references; Agenda is unset; Access Matrix starts default-deny | [Access Matrix](Access-Matrix) |
+| 06:53 | Optional workspaces | S16 | Beta records an offline named BOT/DOT workspace | [Agent Beta and Agenda](Agent-Beta-Agent1-and-Agenda) |
+| 07:20 | Security and secrets | S17–S18 | Agent1 advice, local key-name inventory, and distinct secret consumers | [Security and Support](Security-and-Support) |
+| 08:27 | Host toolchain | S19–S20 | Direct CLI or bounded read-only stdio, with host-owned IDE/provider execution | [Agent 0 Toolchain I/O](Agent-0-Toolchain-IO) |
+| 09:27 | Evidence | S21–S22 | Source/package versus adopter acceptance; original four, current library, and new master map | [Current visual guide](Current-Visual-Guide) |
+| 10:25 | Start here | S23 | Pin the reviewed beta, select one project, and begin with one bounded task | [Getting Started](Getting-Started) |
+
+Times are rounded down to the displayed YouTube chapter second; the export is
+19,660 frames at 30 fps. The eight-second opening is part of the first chapter.
+
+## Engineering master companion
+
+[Open the full 8K PNG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map.svg) · [Reading-order text](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-Text.md) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
+
+The native **7680 × 4320** map follows the original four maps' white/blue
+engineering layout and role colors. Its request-to-checkpoint work loop
+connects exact canonical files, seven role responsibilities, owner decision,
+rework, host execution, and returned evidence. The text companion lists all
+twenty Access Matrix actor rows and ten unset Agenda entries. The film shows
+the whole map for orientation, then a native owner-review detail crop.
+
+The original twelve-template-guide count remains four system maps, seven
+agent sheets, and one atlas. Their generated illustration and vector-label
+provenance remains in the [current visual guide](Current-Visual-Guide).
 
 ## One example you can try
 
@@ -46,31 +72,55 @@ run. Inspect the preview before any apply:
 systemx first-run --target "$PWD" --profile project --version 1.11.0-beta.4
 ```
 
-The [exact tagged instructions](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/README.md) cover installation, verification, Windows PowerShell, and managed updates. A selected project supplies its own real facts, permissions, and acceptance criteria.
+The [exact tagged instructions](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/README.md)
+cover installation, verification, Windows PowerShell, and managed updates.
+A selected project supplies its own facts, permissions, and acceptance criteria.
 
-## What the film does and does not demonstrate
+## Source, local captures, and authority
 
-The animation illustrates files, commands, records, and decision points. It is
-not a recorded run of Codex, Muse, Grok, Kiro, Cursor, an IDE extension, a
-cloud deployment, or a malware scan. Agent 0 is a coordinator role; X records
-events but does not execute schedules; Y handles a selected CLI handoff but
-does not merge or accept; Z scores supplied evidence; Alpha selects reference
-files; Beta's named workspace stays offline; Agent1 reports advisory findings.
-The stock Access Matrix has 20 rows with no template grant and no project
-decisions. Ten Agenda setting definitions are present, all effectively unset.
-A reviewed row is recorded intent and does not grant OS, GitHub, IDE, or cloud
-permissions. GitHub Actions was disabled for the public source at beta.4
-qualification. The film does not establish an adopter's account state, device
-security, installed host behavior, deployment, or measured token savings.
+The diagrams illustrate records, commands, and decisions. Readable local CLI
+excerpts were captured in an isolated copy with a fictional TASK-001; they
+are not a recorded Codex, Muse, Grok, Kiro, Cursor, cloud-deployment, or
+malware-scan result. Agent 0 coordinates; X records events; Y handles a selected
+CLI handoff; Z reviews supplied evidence; Alpha selects references; Beta records
+named workspaces; Agent1 reports advisory findings.
 
-The visible twelve-image library has four system maps, seven detailed agent
-sheets, and one atlas. The SVGs declare a 7680 × 4320 canvas with selectable
-vector labels; generated illustration inside came from smaller native artwork.
-Open the [full-size panels](Current-Visual-Guide) and
-[reading-order text alternative](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/MEDIA/Reference/visual-guide.md) for small print, commands, and exact authority boundaries.
+The stock Access Matrix has twenty rows with no template grant and no project
+decisions. Ten Agenda setting definitions remain effectively unset. Recorded
+intent does not grant OS, GitHub, IDE, or cloud permissions. Local credential
+sources and GitHub Actions workflow secrets are distinct consumers. Unknown
+security results are not a pass. GitHub Actions was disabled for the public
+source at beta.4 qualification.
 
-## Publication and reuse
+The film does not establish an adopter's account state, device security,
+installed host behavior, deployment, owner acceptance, or measured token savings.
+Use the [white paper](White-Paper), [first-time setup](First-Time-Setup), and
+exact tagged CLI manual for the implementation contract.
 
-[Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) · [Asset checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SHA256SUMS.txt) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) · [English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt). Verify the hosted player, captions, chapter labels, downloads, and release hashes against the final export before relying on them. Source files and Blender production masters remain in the separately managed owner archive; the reusable repository carries no video or render cache. Earlier films retain their original identities: [The Guided Folder](Guided-Folder), [Start with a Folder](Start-with-a-Folder), [advanced walkthrough](Advanced-Walkthrough), and [introduction](Introductory-Video).
+## Accessibility and reuse
 
-**Next step:** [Use the template](https://github.com/WayneTechLab/dotSYSTEMX/generate), [follow first-time setup](First-Time-Setup), and review the [white paper](White-Paper) before adopting the beta in your project.
+The release provides English SRT/VTT captions and a descriptive transcript.
+The external MP4 also includes a selectable English caption track. Large
+reading shots and source-map detail crops support ordinary player viewing;
+download the full map and text companion for dense reference labels.
+Production sources were reviewed for text fit, contrast tokens, caption
+clearance, meaningful connections, and representative 1080p readability.
+These checks are bounded production evidence, not an ADA or full WCAG
+certification of every host/player configuration.
+
+Source files, Blender masters, narration, and render cache remain in the
+separately managed owner archive. The reusable repository carries no movie.
+Verify download bytes against the release checksums.
+
+## Earlier film editions
+
+The [first beta.4 explainer, 10:47](https://www.youtube.com/watch?v=5A3k_sLzovU) and
+[media edition 1.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) remain available as historical publications.
+The remake preserves their software baseline and retained narration while
+changing the visual treatment and adding the opening. Earlier editions retain
+their identities: [The Guided Folder](Guided-Folder),
+[Start with a Folder](Start-with-a-Folder),
+[advanced walkthrough](Advanced-Walkthrough), and [introduction](Introductory-Video).
+
+**Next step:** [Use the template](https://github.com/WayneTechLab/dotSYSTEMX/generate),
+[follow first-time setup](First-Time-Setup), and review the [white paper](White-Paper).

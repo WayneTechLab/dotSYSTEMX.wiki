@@ -40,22 +40,30 @@ package digests, and public download readbacks are recorded in
 [Versions and changelog](Versions-and-Changelog). GitHub Actions remains
 disabled in this repository.
 
-## Watch the beta.4 explainer
 
-[Watch .SYSTEMX Beta.4 Explained on YouTube](https://www.youtube.com/watch?v=5A3k_sLzovU) ·
-[Chapter and scene guide](Beta-Video-Guide) ·
-[Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) ·
-[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt)
+## Watch the beta.4 product film
 
-The hosted film follows one illustrative release-guide task through selected
-scope, first run, canonical task status, role handoffs, evidence review,
-Agenda and Access Matrix defaults, advisory security checks, and direct
-host-owned CLI/IDE access. It explains the immutable `v1.11.0-beta.4` source
-and white-paper edition 2.2. No illustrated provider screen, BOT workspace,
-access row, or task completion is a live integration or deployment receipt.
+[Watch .SYSTEMX Beta.4 — The Complete Project Workflow](https://www.youtube.com/watch?v=uCJ_o-3BsRg) ·
+[Chapter and scene guide](Beta-Video-Guide) · [Descriptive transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Descriptive-Transcript.md) ·
+[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt) · [8K engineering master](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png)
 
-The earlier [Guided Folder film](Guided-Folder) remains available with its
-original alpha.6 feature baseline and alpha.3 poster history.
+The **10:55 4K film** opens with Blender folder animation, then follows one
+fictional release-guide task through selected scope, first run, canonical
+task status, role handoffs, evidence, governance, and host-owned CLI/IDE
+access. Original maps appear full screen before readable detail views;
+captured local CLI excerpts and animated decision paths explain the workflow.
+Eleven chapters and 133 English caption cues support review.
+
+It explains immutable `v1.11.0-beta.4` and white-paper edition 2.2.
+The [new engineering master](Current-Visual-Guide#engineering-master-companion)
+is a separate media companion to the twelve canonical template guides.
+The isolated sample task and diagrams do not prove provider execution,
+device security, deployment, or owner acceptance.
+
+The [earlier 10:47 beta film](https://www.youtube.com/watch?v=5A3k_sLzovU) and
+[media edition 1.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) remain historical. The earlier
+[Guided Folder film](Guided-Folder) keeps its alpha.6 baseline and alpha.3
+poster history.
 
 <a id="start-with-a-folder-the-4k-story"></a>
 <a id="watch-the-introduction"></a>

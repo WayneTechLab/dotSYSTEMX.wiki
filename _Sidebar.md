@@ -4,7 +4,7 @@
 
 **1. Start here**
 
-- [Current beta video: chapter and scene guide](Beta-Video-Guide)
+- [Current beta product film: chapters and scenes](Beta-Video-Guide)
 - [The Guided Folder: historical 4K walkthrough](Guided-Folder)
 - [Start with a Folder: 4K animated guide](Start-with-a-Folder)
 - [Introduction video and archived poster](Introductory-Video)
@@ -20,6 +20,7 @@
 - [Historical use-case workflows](Use-Case-Infographics)
 - [Four current system maps](Four-Part-System-Infographic)
 - [Current maps, seven agent guides, and atlas](Current-Visual-Guide)
+- [8K engineering master companion](Current-Visual-Guide#engineering-master-companion)
 - [Agent guide text and CLI flows](Detailed-Agent-Field-Guides)
 - [Visual guide and historical diagrams](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)

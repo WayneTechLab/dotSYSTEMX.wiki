@@ -4,9 +4,32 @@ The current public graphic set has **four system maps, seven detailed agent guid
 
 These images explain the selected beta source. They do not start agents, authenticate providers, grant access, or prove deployment. Use the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/CLI-TOOLS.md) before running commands.
 
+
 ## Watch the current source explained
 
-[Watch the beta.4 film](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Read its chapter and scene guide](Beta-Video-Guide) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md). The film animates this twelve-image library around a fictional task. Its software baseline is `v1.11.0-beta.4`; the illustrations keep their beta.3 asset provenance. Use the full-size panels and text companion for exact commands and authority boundaries. The film does not demonstrate a live provider, device security, or downstream deployment.
+[Watch the 10:55 beta.4 product film](https://www.youtube.com/watch?v=uCJ_o-3BsRg) ·
+[Chapter and scene guide](Beta-Video-Guide) ·
+[Descriptive transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Descriptive-Transcript.md) · [English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt).
+The film combines an eight-second Blender opening, full-screen original maps,
+focused current diagrams, large isolated local CLI captures, and animated
+task/review paths. Software remains `v1.11.0-beta.4` and white-paper edition 2.2;
+the twelve canonical illustrations keep their beta.3 provenance.
+
+## Engineering master companion
+
+![Engineering master connecting request, scope, canonical records, seven roles, reviewed decisions, host tools, rework, returned evidence, and checkpoint.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png)
+
+[Open the full 7680 × 4320 PNG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map.svg) ·
+[Reading-order text](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-Text.md) · [Media edition 2.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v2.0) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
+
+This new native vector/text process map is a **separate media companion**.
+It uses the original four maps' white/blue engineering layout and role colors
+to connect the human work loop to exact files, the seven roles, governance,
+host execution, owner review, and evidence return. Its text companion includes
+all twenty standard Access Matrix actor rows and ten unset Agenda entries.
+It adds no permission grant or installed worker and does not replace the
+twelve canonical template SVGs below. Use its full-size regions and text
+companion for dense reference labels; the film moves from overview to detail.
 
 ## Combined overview
 

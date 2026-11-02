@@ -11,7 +11,7 @@ install transport. Use the exact command manuals for syntax and permissions.
 
 ## Current beta.4 video
 
-[Watch .SYSTEMX Beta.4 Explained](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Chapter and scene guide](Beta-Video-Guide). The hosted film uses the current maps and seven agent guides to explain a fictional task, reviewable evidence, default-deny access records, and the first-run/host toolchain. Its baseline is the immutable beta.4 release and edition 2.2 paper. The diagrams do not prove a live provider or deployment.
+[Watch .SYSTEMX Beta.4 — The Complete Project Workflow](https://www.youtube.com/watch?v=uCJ_o-3BsRg) · [Chapter and scene guide](Beta-Video-Guide). The 10:55 full-screen film reuses the original four maps, focused current guides, large local CLI captures, and a new 8K engineering master companion to explain a fictional task, reviewable evidence, default-deny access records, and the first-run/host toolchain. Its baseline is the immutable beta.4 release and edition 2.2 paper. The diagrams do not prove a live provider or deployment.
 
 ## Historical film: The Guided Folder
 

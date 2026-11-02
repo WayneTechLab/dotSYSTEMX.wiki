@@ -9,16 +9,32 @@ retain recoverable project backups, and validate in the adopted environment.
 Template checks do not certify a deployed application, device, provider account,
 or security posture. Earlier beta and alpha sections below remain their historical records.
 
-## Current hosted beta.4 explainer — separate media edition
 
-[Watch the public film](https://www.youtube.com/watch?v=5A3k_sLzovU) · [Chapter and source guide](Beta-Video-Guide) · [Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) · [Transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Transcript.md) · [English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v1.0/SYSTEMX-Beta-Explainer-Captions.en.srt).
+## Current beta.4 product film — media edition 2.0
 
-This film explains the existing `v1.11.0-beta.4` source, white-paper edition
-2.2, and twelve current diagrams from the beta.3 visual edition. It does not
-change the immutable software tag, Python package, paper, or graphic asset
-identities. The task and provider screens are illustrations; they do not prove
-a live integration, security result, deployment, or measured token savings.
-The hosted media and its asset checksums have their own publication receipt.
+[Watch the public 4K film](https://www.youtube.com/watch?v=uCJ_o-3BsRg) · [Chapter and source guide](Beta-Video-Guide) ·
+[Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v2.0) · [Descriptive transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Descriptive-Transcript.md) ·
+[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt) · [New 8K master](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
+
+The **10:55.333** remake is 19,660 frames at 3840 × 2160 and 30 fps. An
+eight-second Blender opening precedes the retained twenty-three narrated
+scenes. Full-screen original maps, current diagram details, actual isolated
+CLI excerpts, and animated review/evidence paths replace the earlier visual
+treatment. Eleven chapters and 133 English caption cues accompany it.
+
+The native 8K engineering master, editable SVG, and reading-order text are
+separate media-release assets. The twelve canonical template graphics retain
+their beta.3 provenance. Media edition 2.0 explains `v1.11.0-beta.4` and
+white-paper edition 2.2 without changing the immutable software tag, package,
+or paper. The fictional task and source/local examples do not establish a
+provider integration, device-security result, deployment, or measured savings.
+
+### Historical first beta explainer — media edition 1.0
+
+The [earlier 10:47 beta.4 film](https://www.youtube.com/watch?v=5A3k_sLzovU) and
+[media release 1.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v1.0) retain their original publication identity and
+assets. The remake adds eight seconds and a new visual treatment to the
+retained narration. Earlier software and media records below stay historical.
 
 ## 1.11.0-beta.4 — White paper edition 2.2 — 2026-10-31
 

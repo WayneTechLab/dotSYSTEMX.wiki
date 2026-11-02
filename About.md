@@ -11,7 +11,7 @@ The current [edition 2.2 white paper](White-Paper) documents the beta record
 model and evidence limits. Historical edition 2.0 remains a 24-page alpha.4
 baseline with a hypothetical resource example, not measured savings.
 
-[Watch the current beta.4 explainer](https://www.youtube.com/watch?v=5A3k_sLzovU) for a guided example
+[Watch the current beta.4 product film](https://www.youtube.com/watch?v=uCJ_o-3BsRg) for a guided example
 of the record model, optional roles, governance, security review, and host-owned
 CLI routes. The [chapter and scene guide](Beta-Video-Guide) links its transcript
 and source references. The original [1:50 introduction](Introductory-Video) and
