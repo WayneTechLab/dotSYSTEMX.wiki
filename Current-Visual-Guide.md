@@ -1,9 +1,39 @@
 # Current visual guide
 
-The current public graphic set has **four system maps, seven detailed agent guides, and one combined atlas**. Each topic has one canonical SVG in the template. The art is illustrative; exact paths, commands and boundaries are selectable vector text with an adjacent [full text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md). The SVG canvas is 7680 × 4320; embedded generated art has its own smaller native resolution.
+The current visual library has a **complete Synergy Map companion**, plus the
+portable template's **four system maps, seven detailed agent guides, and one combined atlas**. Each of those twelve topics has one canonical SVG in the template. Their generated art is illustrative; exact paths, commands and boundaries are selectable vector text with an adjacent [full text companion](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.3/.SYSTEMX/MEDIA/Reference/visual-guide.md). The SVG canvas is 7680 × 4320; embedded generated art has its own smaller native resolution.
 
 These images explain the selected beta source. They do not start agents, authenticate providers, grant access, or prove deployment. Use the [versioned CLI manual](https://github.com/WayneTechLab/dotSYSTEMX/blob/v1.11.0-beta.4/.SYSTEMX/docs/CLI-TOOLS.md) before running commands.
 
+
+## Complete Synergy Map — expanded engineering companion
+
+![Complete .SYSTEMX synergy map with 49 blocks, 120 directed connections, seven processing stages and all agent roles.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-8K.png)
+
+[Read the map guide](Synergy-Map) · [Download the interactive ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-Package.zip) ·
+[Full 7680 × 4320 PNG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-8K.png) ·
+[Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map.svg) · [Connection reading guide](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-Reading-Guide.md) ·
+[Media edition 1.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-synergy-map-v1.0) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SHA256SUMS.txt)
+
+The **49-block / 120-connection / 92-icon** map joins inputs, selected scope and
+canonical records, Agent 0, seven specialist/worker lanes, tools and processing,
+evidence/review, accepted output, and continuity. Lower catalogs show all ten
+AUTOBOT functions, twenty security domains, provider support levels and direct I/O.
+The HTML viewer's complete reference includes 400 Agent1 questions, 100 Agent Z
+questions, twenty provider/navigation targets, and the stock Access/Agenda catalogs.
+
+**Use the detail at full size:** download/extract the ZIP and open
+`SYSTEMX-Synergy-Map.html` locally to search, pan, zoom, select a block's inputs and
+outputs, or follow one of three worked routes. GitHub downloads HTML release
+assets rather than hosting the viewer as an application. The standalone SVG keeps
+selectable text and embedded fonts; the PNG is rendered natively at 7680 × 4320.
+[Getting Started Easy Mode](Getting-Started-Easy-Mode) supplies a short first-use path.
+
+This separate media edition documents `1.11.0-beta.4` at reviewed source
+`3db12866e552a3cdc190d0a23c8f89a87ba3d3b9`. Arrow styles distinguish local data,
+generated views, references, selected external actions, review and rework.
+External provider, permission, deployment and security claims still need their own
+evidence. The canonical twelve template graphics retain their beta.3 provenance.
 
 ## Watch the current source explained
 
@@ -15,14 +45,17 @@ focused current diagrams, large isolated local CLI captures, and animated
 task/review paths. Software remains `v1.11.0-beta.4` and white-paper edition 2.2;
 the twelve canonical illustrations keep their beta.3 provenance.
 
-## Engineering master companion
+<a id="engineering-master-companion"></a>
 
-![Engineering master connecting request, scope, canonical records, seven roles, reviewed decisions, host tools, rework, returned evidence, and checkpoint.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png)
+## Film engineering master — original media edition 2.0
 
 [Open the full 7680 × 4320 PNG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map.svg) ·
 [Reading-order text](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-Text.md) · [Media edition 2.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v2.0) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
 
-This new native vector/text process map is a **separate media companion**.
+This original native vector/text process map is the film's **separate media companion**.
+The [expanded Synergy Map](Synergy-Map) above supplies the newer dense all-in-one
+overview and interactive connection tracing. The film map keeps its original bytes
+and publication identity.
 It uses the original four maps' white/blue engineering layout and role colors
 to connect the human work loop to exact files, the seven roles, governance,
 host execution, owner review, and evidence return. Its text companion includes

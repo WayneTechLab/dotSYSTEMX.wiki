@@ -6,6 +6,7 @@ portable `.SYSTEMX` folder. The aim is continuity: make it easier to resume
 useful work without losing the objective or repeatedly reconstructing the past.
 
 For practical instructions, begin with the [user manual](Home),
+[Getting Started Easy Mode](Getting-Started-Easy-Mode),
 [first-time setup](First-Time-Setup), and [daily workflow](Daily-Workflow).
 The current [edition 2.2 white paper](White-Paper) documents the beta record
 model and evidence limits. Historical edition 2.0 remains a 24-page alpha.4
@@ -17,6 +18,11 @@ CLI routes. The [chapter and scene guide](Beta-Video-Guide) links its transcript
 and source references. The original [1:50 introduction](Introductory-Video) and
 its 4K poster remain available as a historical edition on the
 [Wayne Tech Lab channel](https://www.youtube.com/@WayneTechLab).
+
+The [complete synergy map](Synergy-Map) connects all seven named roles,
+canonical records, processing, evidence and feedback through 49 blocks and
+120 directed connections. Its offline viewer provides searchable paths,
+commands, source references and full review catalogs.
 
 > **Beta prerelease: validate the selected version in your project.** See [Release policy](Release-Policy).
 

@@ -1,5 +1,10 @@
 # System MAP
 
+For the complete reusable template workflow, open the [synergy map](Synergy-Map):
+49 blocks connect inputs, records, agents, tools, evidence and feedback.
+For your first adopted project, use [Getting Started Easy Mode](Getting-Started-Easy-Mode).
+The project MAP described below records that project’s actual topology.
+
 The System MAP is a compact route through an adopted project's source locations,
 interfaces, records, environments, and acceptance boundaries. Fill the blank
 `.SYSTEMX/PLAN/MAP.md` after choosing the workspace. A child project uses its

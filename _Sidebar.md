@@ -4,6 +4,8 @@
 
 **1. Start here**
 
+- [Getting Started Easy Mode](Getting-Started-Easy-Mode)
+- [Complete Synergy Map: inputs, processing, outputs](Synergy-Map)
 - [Current beta product film: chapters and scenes](Beta-Video-Guide)
 - [The Guided Folder: historical 4K walkthrough](Guided-Folder)
 - [Start with a Folder: 4K animated guide](Start-with-a-Folder)
@@ -20,7 +22,7 @@
 - [Historical use-case workflows](Use-Case-Infographics)
 - [Four current system maps](Four-Part-System-Infographic)
 - [Current maps, seven agent guides, and atlas](Current-Visual-Guide)
-- [8K engineering master companion](Current-Visual-Guide#engineering-master-companion)
+- [Film engineering master: original companion](Current-Visual-Guide#engineering-master-companion)
 - [Agent guide text and CLI flows](Detailed-Agent-Field-Guides)
 - [Visual guide and historical diagrams](Visual-Guide)
 - [New chat setup prompt](New-Chat-Setup-Prompt)

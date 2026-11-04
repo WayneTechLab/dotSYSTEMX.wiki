@@ -10,11 +10,45 @@ Template checks do not certify a deployed application, device, provider account,
 or security posture. Earlier beta and alpha sections below remain their historical records.
 
 
+## Complete Synergy Map — media edition 1.0 — 2026-11-03
+
+[Map and connection guide](Synergy-Map) · [Getting Started Easy Mode](Getting-Started-Easy-Mode) ·
+[Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-synergy-map-v1.0) · [Interactive ZIP](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-Package.zip) ·
+[Native 8K PNG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-8K.png) · [Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map.svg) ·
+[Reading guide](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-Reading-Guide.md) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SHA256SUMS.txt)
+
+This separate source-bound engineering companion documents software
+`1.11.0-beta.4` at reviewed source `3db12866e552a3cdc190d0a23c8f89a87ba3d3b9`.
+It contains **49 blocks, 120 directed connections and 92 vector icon instances**
+on a native 7680 × 4320 canvas. Inputs, selected records, coordination, specialist
+roles, actual host/tool processing, evidence/review, delivery and feedback are
+connected with six named arrow types.
+
+The self-contained local HTML viewer adds block-level input/output tracing,
+search, zoom, three worked routes and the complete public reference catalogs:
+400 Agent1 questions, 100 Agent Z questions, twenty provider/navigation targets,
+ten AUTOBOT functions, twenty stock Access Matrix rows, ten Agenda settings, and
+ten security event buckets. Its source catalog records 43 reviewed file hashes.
+The ZIP is an offline document bundle; HTML release assets are downloads.
+
+The media package retains its source and verification receipts. Fourteen JSDOM
+functional checks covered every node, exact connection counts, route navigation,
+search/catalog coverage and zoom/reset. Raster inspection and text/glyph checks
+qualified the export. Native-browser visual acceptance and full accessibility
+conformance remain unverified. No software/package/white-paper version changes,
+new runtime integration or measured token-savings claim follow from this map.
+The twelve canonical template graphics retain beta.3 provenance, and the film and
+its original engineering master retain media edition 2.0 identity.
+
+The moving README and wiki add the Easy Mode entry and current map links without
+populating blank project records. Existing published software and media histories
+remain intact; GitHub Actions remains disabled for this repository.
+
 ## Current beta.4 product film — media edition 2.0
 
 [Watch the public 4K film](https://www.youtube.com/watch?v=uCJ_o-3BsRg) · [Chapter and source guide](Beta-Video-Guide) ·
 [Media release](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-beta-explainer-v2.0) · [Descriptive transcript](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film-Descriptive-Transcript.md) ·
-[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt) · [New 8K master](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
+[English captions](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Beta-Product-Film.en.srt) · [Film’s original 8K master](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SYSTEMX-Master-Map-8K.png) · [Checksums](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-beta-explainer-v2.0/SHA256SUMS.txt)
 
 The **10:55.333** remake is 19,660 frames at 3840 × 2160 and 30 fps. An
 eight-second Blender opening precedes the retained twenty-three narrated

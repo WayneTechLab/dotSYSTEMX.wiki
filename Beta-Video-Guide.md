@@ -15,7 +15,7 @@ diagram relationships.
 
 The film explains software `1.11.0-beta.4`, Python package `1.11.0b4`,
 white-paper edition 2.2, and the twelve current SVG guides whose art was
-published with beta.3. The new engineering master below is a **separate media
+published with beta.3. The original engineering master below is a **separate media
 companion**. The [source tag](https://github.com/WayneTechLab/dotSYSTEMX/tree/v1.11.0-beta.4)
 pins the implementation; media edition 2.0 does not update the software package.
 
@@ -37,6 +37,14 @@ pins the implementation; media edition 2.0 does not update the software package.
 
 Times are rounded down to the displayed YouTube chapter second; the export is
 19,660 frames at 30 fps. The eight-second opening is part of the first chapter.
+
+## Expanded synergy map
+
+The newer [complete synergy map](Synergy-Map) expands the same beta.4 record
+model into 49 blocks, 120 directed connections and an offline searchable
+viewer. It is a separate media edition published after this film; it does not
+change the film’s chapter timings or its original engineering-master views.
+For a first project, use [Getting Started Easy Mode](Getting-Started-Easy-Mode).
 
 ## Engineering master companion
 

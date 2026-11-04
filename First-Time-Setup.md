@@ -2,6 +2,10 @@
 
 > **Beta prerelease: review the selected version.** See the [release policy](Release-Policy).
 
+For a shorter walkthrough, start with **[Getting Started Easy Mode](Getting-Started-Easy-Mode)**.
+Use the **[Synergy Map](Synergy-Map)** to trace where the setup records, agents,
+commands, evidence, and outputs connect.
+
 This guide takes a new user from choosing a workspace to a project with a pinned
 `.SYSTEMX` installation, empty command configuration, and a clear next step.
 It does not install a product stack, fill in invented requirements, or start agents.

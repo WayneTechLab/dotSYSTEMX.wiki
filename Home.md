@@ -18,11 +18,41 @@ The `v1.9.0-alpha.1` tag was withdrawn after a distribution-manifest mismatch;
 do not install it. See [Versions and changelog](Versions-and-Changelog).
 
 [Repository](https://github.com/WayneTechLab/dotSYSTEMX) ·
+[Getting Started Easy Mode](Getting-Started-Easy-Mode) ·
 [First-time setup](First-Time-Setup) · [Agent 0 roster](Agent-0-Roster) ·
 [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) ·
 [Provider and harness onboarding](Provider-and-Harness-Onboarding) ·
 [Copy a setup prompt](New-Chat-Setup-Prompt) ·
 [Read white paper edition 2.2 (beta.4 baseline)](White-Paper) · [Watch the beta video](Beta-Video-Guide)
+
+## Start with Easy Mode
+
+[Getting Started Easy Mode](Getting-Started-Easy-Mode) walks through one project,
+one objective, one task, and a useful first checkpoint. Choose the document-only
+route or the optional pinned CLI setup, then add only the features your work needs.
+
+## Complete synergy map
+
+![Detailed .SYSTEMX synergy map: inputs, selected context, Agent 0, specialist agents, tools, evidence, outputs, and feedback.](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-8K.png)
+
+[Open the full map and connection guide](Synergy-Map) ·
+[Download the interactive package](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-Package.zip) ·
+[8K poster](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map-8K.png) · [Editable SVG](https://github.com/WayneTechLab/dotSYSTEMX/releases/download/media-synergy-map-v1.0/SYSTEMX-Synergy-Map.svg)
+
+The expanded engineering companion connects **49 blocks with 120 directed
+connections and 92 vector icon instances**. It traces request inputs through
+selected project records, all seven named agent roles, real host/tool execution,
+original evidence, owner acceptance, delivery, and the next session. The package's
+self-contained HTML viewer adds input/output tracing, search, zoom, three worked
+routes, and the complete 400-question Agent1 and 100-question Agent Z catalogs.
+Download the ZIP, extract it, and open the HTML locally; GitHub serves HTML release
+assets as downloads. Local generated views, reference context, external actions,
+review, and rework have distinct line styles. External services still require
+actual permissions, selected tools, and readback.
+
+This separate [media edition 1.0](https://github.com/WayneTechLab/dotSYSTEMX/releases/tag/media-synergy-map-v1.0) documents software
+`1.11.0-beta.4` at reviewed source `3db12866e552a3cdc190d0a23c8f89a87ba3d3b9`.
+The twelve canonical template graphics below retain their beta.3 provenance.
 
 ## Current beta reference
 
@@ -55,8 +85,9 @@ captured local CLI excerpts and animated decision paths explain the workflow.
 Eleven chapters and 133 English caption cues support review.
 
 It explains immutable `v1.11.0-beta.4` and white-paper edition 2.2.
-The [new engineering master](Current-Visual-Guide#engineering-master-companion)
-is a separate media companion to the twelve canonical template guides.
+The [film engineering master](Current-Visual-Guide#engineering-master-companion)
+retains its original media edition 2.0 identity. The newer [Synergy Map](Synergy-Map)
+adds a denser connected overview and searchable local viewer.
 The isolated sample task and diagrams do not prove provider execution,
 device security, deployment, or owner acceptance.
 
@@ -112,7 +143,9 @@ or another process with clear outcomes and evidence.
 
 | Start here | What you will learn |
 | --- | --- |
+| [Getting Started Easy Mode](Getting-Started-Easy-Mode) | Follow the shortest path to one objective, one task, and a first checkpoint |
 | [Getting started](Getting-Started) | Choose a project, directory, Drive, or chat workspace |
+| [Complete Synergy Map](Synergy-Map) | Trace inputs, processing, outputs, evidence, role boundaries, and continuity |
 | [Agent 0 roster](Agent-0-Roster) | Find registered roles, named instances, setup paths, and external CLI boundaries |
 | [Agent 0 toolchain I/O](Agent-0-Toolchain-IO) | Read local roster/settings/onboarding through project CLI or bounded stdio; review host integration targets |
 | [First-time setup](First-Time-Setup) | Preview installation, add project facts, and verify setup |

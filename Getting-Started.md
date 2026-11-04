@@ -1,16 +1,23 @@
-# Setup
+# Getting Started
+
+<a id="setup"></a>
 
 > **Beta prerelease.** Pin reviewed defaults, retain a recoverable backup, and validate them in your project. See the [release policy](Release-Policy).
 
-New users should start with [First-Time Setup](First-Time-Setup), including preview,
-local installation logs, first project facts, verification, and removal planning.
+New users can start with **[Getting Started Easy Mode](Getting-Started-Easy-Mode)**:
+one project, one objective, one task, and a useful first checkpoint. It offers a
+document-only route and optional pinned CLI commands. The full
+[First-Time Setup](First-Time-Setup) guide adds installation logs, profile choices,
+verification, migration details, and removal planning.
 Open the [Agent 0 roster](Agent-0-Roster) to find the selected scope's
 registered roles, named instances, setup paths, and external CLI boundaries.
 For Codex/DOT, Amazon Kiro, another coding CLI, an IDE harness, or a named
 online BOT, follow the
 [provider and harness onboarding](Provider-and-Harness-Onboarding) sequence
 alongside Agent1's access and secret review.
-The [current system atlas](Current-Visual-Guide#combined-overview), [four maps](Four-Part-System-Infographic), and [seven detailed agent guides](Detailed-Agent-Field-Guides) show the record paths, CLI routes, and authority boundaries before first use.
+The **[complete Synergy Map](Synergy-Map)** connects 49 input, processing, evidence,
+and output blocks with 120 directed links. Its downloadable local viewer adds
+search, input/output tracing, and worked routes. The [canonical system atlas](Current-Visual-Guide#combined-overview), [four maps](Four-Part-System-Infographic), and [seven detailed agent guides](Detailed-Agent-Field-Guides) retain their source paths, CLI routes, and role boundaries.
 Once installed, record the project's actual routes in the [System MAP](System-MAP)
 and verified action boundaries in the [Access Matrix](Access-Matrix).
 

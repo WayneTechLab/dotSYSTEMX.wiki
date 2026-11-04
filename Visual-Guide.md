@@ -1,6 +1,15 @@
 # Visual Guide
 
-For the current public graphic set, see [four system maps, seven detailed agent guides, and one atlas](Current-Visual-Guide). This page retains the record-flow explanations and links to historical films without embedding their old artwork.
+Start with the **[complete Synergy Map](Synergy-Map)** for the newest dense
+input → context → agents → processing → evidence → output → continuity overview.
+Its 49 blocks and 120 directed connections include exact commands and source
+references, with a downloadable searchable local viewer.
+[Getting Started Easy Mode](Getting-Started-Easy-Mode) turns that overview into a
+short first-use path.
+
+The portable template retains [four system maps, seven detailed agent guides, and
+one atlas](Current-Visual-Guide) with their beta.3 art provenance. This page adds
+record-flow explanations and historical film links.
 
 The current **[four-map field guide](Four-Part-System-Infographic)** shows
 ROOT internal rules/planning, canonical task and harness/optional-bot TODO
