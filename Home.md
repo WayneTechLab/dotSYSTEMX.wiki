@@ -300,3 +300,7 @@ template validation do not certify a downstream project's production readiness.
 Both guides explain the shared-context feedback model and provide copyable prompts.
 Verified project knowledge can accumulate across turns; persistence and review
 remain explicit rather than automatic model training or a guarantee of AGI.
+
+## Codex add-on beta.15
+
+[Native Mac acceptance and browser compatibility](Codex-Plugin-Native-Acceptance) records the four dashboard link results and the full native walkthrough.
